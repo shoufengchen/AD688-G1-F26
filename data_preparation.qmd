@@ -1,0 +1,45 @@
+---
+title: "Data Preparation"
+subtitle: "Instructor data-preparation sequence · NAICS 5132 / Product & Data Analytics"
+---
+
+## Research purpose
+
+This page documents how the course **Jobs_2026** data will be inspected, connected to the selected **NAICS 5132 — Software Publishers** industry, and filtered to **Product & Data Analytics** job postings before any market analysis.
+
+The instructor's demonstrated order is: create this QMD page, add it to the site navigation, reopen the earlier Parquet/EC2 assignment, load a manageable sample to inspect the schema, and **only then** perform the full preprocessing and export static results for the website.
+
+::: {.callout-note}
+**Status: framework only.** A preliminary employer-name audit has already been completed for the externally sourced ten employers, but the final industry-and-career analytical sample is **not yet established**. This page does not present sample statistics or modeling conclusions.
+:::
+
+## 1. Data provenance and current scope
+
+| Item | Verified scope |
+|---|---|
+| Source | BU MET Career Compass / `Jobs_2026` US V3 |
+| Source data date | October 2026 snapshot; see source README |
+| Source format | 20 Parquet parts in the approved EC2 workspace |
+| Selected employer industry | 2022 NAICS `5132` / U.S. `513210` |
+| Career pathway | Product & Data Analytics |
+| External employer research | Ten directory-listed employers; see [Employer Research](employer_research.qmd) |
+
+## 2. Data processing plan
+
+1. Inspect the prior M02/AD688 Parquet preparation code and adapt it to this project.
+2. Verify the file locations and required schema fields in the EC2 environment.
+3. Load a small **exploratory sample**, with clearly labeled sample size and sampling method.
+4. Define trusted employer/NAICS inclusion and job-title or occupation inclusion rules.
+5. Identify duplicates, missing salary/skills/experience, and other coverage limits.
+6. Run the reproducible full-sample processing workflow only after the rules are checked.
+7. Export reviewed, public-safe aggregate tables and figures for this Quarto website.
+
+## 3. Prior evidence — not yet the final sample
+
+The teacher's employer-name lookup is documented in the [project repository](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP05_ACCEPTANCE.md). Historical directory labels and the Jobs_2026 V3 employer NAICS codes do not always match. Those discrepancies will be resolved or explicitly retained as limitations, not silently overwritten.
+
+## 4. Code and results
+
+The next incremental commit will add **one small, tested Parquet inspection step**, following the same Markdown explanation → code cell → output check format used in the course.
+
+No heavy Spark process is executed when GitHub Pages renders this page. The underlying dataset remains in the authorized EC2 workspace; the public site only displays vetted research text and outputs.
