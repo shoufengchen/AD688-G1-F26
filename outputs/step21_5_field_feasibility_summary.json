@@ -1,0 +1,60 @@
+{
+  "stage": "21.5 preliminary role cohort field availability ONLY",
+  "raw_industry_population": 3036,
+  "retained_industry_population": 2825,
+  "cohorts": {
+    "core": {
+      "posting_rows": 41,
+      "normalized_salary_numeric": 31,
+      "salary_currency_usd_numeric": 29,
+      "skills_nonempty": 25,
+      "experience_years": 0,
+      "remote_type_nonempty": 15,
+      "soc_label_nonempty": 27,
+      "salary_status_counts": {
+        "hour_x2080": 1,
+        "multiple_offers_or_conflicts": 2,
+        "annual_unchanged": 30,
+        "unknown_period": 5,
+        "no_supported_salary": 3
+      }
+    },
+    "review": {
+      "posting_rows": 123,
+      "normalized_salary_numeric": 71,
+      "salary_currency_usd_numeric": 63,
+      "skills_nonempty": 82,
+      "experience_years": 1,
+      "remote_type_nonempty": 53,
+      "soc_label_nonempty": 81,
+      "salary_status_counts": {
+        "no_supported_salary": 21,
+        "annual_unchanged": 68,
+        "hour_x2080": 3,
+        "multiple_offers_or_conflicts": 10,
+        "unknown_period": 21
+      }
+    },
+    "exclude": {
+      "posting_rows": 2661,
+      "normalized_salary_numeric": 1230,
+      "salary_currency_usd_numeric": 1075,
+      "skills_nonempty": 1246,
+      "experience_years": 37,
+      "remote_type_nonempty": 1309,
+      "soc_label_nonempty": 1295,
+      "salary_status_counts": {
+        "annual_unchanged": 1140,
+        "unknown_period": 574,
+        "multiple_offers_or_conflicts": 198,
+        "no_supported_salary": 665,
+        "amount_review": 13,
+        "hour_x2080": 62,
+        "month_x12": 8,
+        "week_x52": 1
+      }
+    }
+  },
+  "warning": "These are preliminary title-only segments, NOT validated career cohorts. Non-null normalized salary is not automatically valid USD annual compensation; salary source/period/status requires additional validation.",
+  "next": "Use the availability results when deciding final role inclusion, regression feasibility and baseline denominator."
+}

@@ -1,0 +1,4 @@
+preliminary_decision,postings,distinct_employer_names,normalized_salary_numeric,salary_numeric_and_currency_usd,skill_name_nonempty,required_experience_years,remote_type_nonempty,v3_soc_label_nonempty
+core,41,11,31,29,25,0,15,27
+review,123,40,71,63,82,1,53,81
+exclude,2661,275,1230,1075,1246,37,1309,1295
