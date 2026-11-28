@@ -1,0 +1,16 @@
+{
+  "stage": "Step 21.17 high-priority Analyst false-negative duty audit",
+  "title_variants_checked": 5,
+  "postings_checked": 8,
+  "described_postings": 7,
+  "missing_description_postings": 1,
+  "described_status_counts": {
+    "sensitivity_client_solutions": 2,
+    "sensitivity_competitive_intelligence": 2,
+    "sensitivity_trust_safety_intelligence": 1,
+    "sensitivity_product_finance": 2
+  },
+  "accepted_as_primary": 0,
+  "scope_note": "Seven described roles are adjacent analytics specialties (client implementation, competitive intelligence, trust/safety, finance); they are not direct Product Analyst posts.",
+  "warning": "This is a per-title analytical review and does not reclassify records with absent descriptions."
+}
