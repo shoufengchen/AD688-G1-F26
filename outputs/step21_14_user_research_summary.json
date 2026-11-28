@@ -1,0 +1,21 @@
+{
+  "step": "M02 21.14 excluded Product/User Research boundary audit",
+  "title_variants": 11,
+  "posting_records": 12,
+  "usable_description_records": 10,
+  "description_missing_records": 2,
+  "described_only_provisional_status": {
+    "needs_more_evidence": 3,
+    "senior_management_context": 1,
+    "exclude_other_track": 1,
+    "sensitivity_user_research": 3,
+    "sensitivity_ai_evaluation": 2
+  },
+  "conclusion": "No confirmed additional strict Product/Data Analytics title based on this 12-record research group. UX and AI evaluation can be included in a clearly separated research-adjacent sensitivity cohort if justified.",
+  "warnings": [
+    "User/UX research is not identical to data analytics",
+    "Three described roles lacked enough job-specific duties in the private excerpt",
+    "Two Core Product Strategy Researcher postings have no BODY descriptions",
+    "Do not transfer evidence from similar titles or company descriptions."
+  ]
+}
