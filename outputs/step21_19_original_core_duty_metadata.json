@@ -1,0 +1,15 @@
+{
+  "stage": "Step 21.19 private review of original provisional core-41",
+  "reviewed_title_variants": 25,
+  "original_core_title_matched_postings": 41,
+  "postings_with_readable_descriptions": 29,
+  "postings_with_missing_description_UNVERIFIED": 12,
+  "available_description_duty_groups": {
+    "primary_product_measurement": 13,
+    "primary_business_analytics": 6,
+    "adjacent_product_ml_platform": 10
+  },
+  "source": "Jobs_2026 V3, employer NAICS exactly 513210, IS_DUPLICATE is not True",
+  "critical_method_note": "Description-based groups are qualitative provisional evidence; postings with absent description remain unverified even if same title has product duties. A title grouping does not prove unique vacancies.",
+  "next": "Complete remaining R2/R3 false-negative screening, define executable record-level primary/sensitivity inclusion, validate overlap/salary skills and freeze only then."
+}
