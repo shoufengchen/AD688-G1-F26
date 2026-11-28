@@ -1,0 +1,11 @@
+employer,historical_directory_naics,historical_directory_report_date,jobs2026_raw_name_matched,not_flagged_duplicate,jobs2026_v3_5132_rows,jobs2026_other_code_rows,jobs2026_missing_naics_rows,jobs2026_code_breakdown,reconciliation_status,decision
+Microsoft Corporation,513210,2022-07-01,1296,1283,0,1289,7,541512:1289; (missing):7,V3 non-5132 or missing - EXTERNAL PROFILE ONLY,Do not override the V3 code or include non-5132 jobs in industry cohort automatically
+Vmware Inc,513210,2022-07-01,0,0,0,0,0,(no matches),NO NAME MATCH,Do not override the V3 code or include non-5132 jobs in industry cohort automatically
+Oracle Corporation,513210,2022-07-01,60,44,0,0,60,(missing):60,V3 non-5132 or missing - EXTERNAL PROFILE ONLY,Do not override the V3 code or include non-5132 jobs in industry cohort automatically
+Intuit Inc,513210,2022-07-01,15,3,0,0,15,(missing):15,V3 non-5132 or missing - EXTERNAL PROFILE ONLY,Do not override the V3 code or include non-5132 jobs in industry cohort automatically
+Salesforce Inc,513210,2022-07-01,101,85,0,101,0,541512:101,V3 non-5132 or missing - EXTERNAL PROFILE ONLY,Do not override the V3 code or include non-5132 jobs in industry cohort automatically
+Activision Blizzard Inc,513210,2022-07-01,0,0,0,0,0,(no matches),NO NAME MATCH,Do not override the V3 code or include non-5132 jobs in industry cohort automatically
+Block Inc,513210,2022-07-01,307,276,0,14,293,(missing):293; 522320:14,V3 non-5132 or missing - EXTERNAL PROFILE ONLY,Do not override the V3 code or include non-5132 jobs in industry cohort automatically
+Global Payments Inc,513210,2022-07-01,8,3,0,0,8,(missing):8,V3 non-5132 or missing - EXTERNAL PROFILE ONLY,Do not override the V3 code or include non-5132 jobs in industry cohort automatically
+Adobe Inc,513210,2022-07-01,348,346,0,0,348,(missing):348,V3 non-5132 or missing - EXTERNAL PROFILE ONLY,Do not override the V3 code or include non-5132 jobs in industry cohort automatically
+Zillow Group Inc,513210,2022-07-01,0,0,0,0,0,(no matches),NO NAME MATCH,Do not override the V3 code or include non-5132 jobs in industry cohort automatically
