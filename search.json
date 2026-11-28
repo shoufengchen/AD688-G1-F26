@@ -39,56 +39,56 @@
     "href": "introduction.html",
     "title": "Industry Scope & Research Rationale",
     "section": "",
-    "text": "We select 2022 NAICS 5132 — Software Publishers. The U.S. Census Bureau identifies the corresponding U.S. six-digit industry 513210 as establishments primarily engaged in software publishing (U.S. Census Bureau 2022).\nWe will verify employer classification rather than assume that every well-known technology, social media, or cloud firm belongs to this industry."
+    "text": "We select 2022 NAICS 5132 — Software Publishers. The U.S. Census Bureau defines the corresponding U.S. six-digit industry 513210 as establishments primarily engaged in software publishing (U.S. Census Bureau 2022). The classification distinguishes software publishing from contracted computing infrastructure and web-hosting activities classified in 518210.\nWe must verify employer classification rather than assume that every technology, social media, or cloud company belongs to 5132."
   },
   {
     "objectID": "introduction.html#selected-industry",
     "href": "introduction.html#selected-industry",
     "title": "Industry Scope & Research Rationale",
     "section": "",
-    "text": "We select 2022 NAICS 5132 — Software Publishers. The U.S. Census Bureau identifies the corresponding U.S. six-digit industry 513210 as establishments primarily engaged in software publishing (U.S. Census Bureau 2022).\nWe will verify employer classification rather than assume that every well-known technology, social media, or cloud firm belongs to this industry."
+    "text": "We select 2022 NAICS 5132 — Software Publishers. The U.S. Census Bureau defines the corresponding U.S. six-digit industry 513210 as establishments primarily engaged in software publishing (U.S. Census Bureau 2022). The classification distinguishes software publishing from contracted computing infrastructure and web-hosting activities classified in 518210.\nWe must verify employer classification rather than assume that every technology, social media, or cloud company belongs to 5132."
   },
   {
     "objectID": "introduction.html#selected-career-pathway",
     "href": "introduction.html#selected-career-pathway",
     "title": "Industry Scope & Research Rationale",
     "section": "2. Selected career pathway",
-    "text": "2. Selected career pathway\nOur single career pathway is Product & Data Analytics: roles involving product performance measurement, user or business data interpretation, experimentation, business intelligence, and analytics for software-related decisions.\nCandidate job-title search terms, subject to validation against Jobs_2026, include:\n\nProduct Analyst / Product Data Analyst\nData Analyst / Business Data Analyst\nProduct Analytics / Growth Analytics Analyst\nBusiness Intelligence Analyst\n\nThe final inclusion rules will be explicit, and roles outside this analytical pathway will be excluded. A Data Scientist role will be added only if its duties fit our defined pathway and the team documents why."
+    "text": "2. Selected career pathway\nOur single target pathway is Product & Data Analytics: roles that interpret product performance, customer/business data, experiments, and software-product decisions.\nCandidate title search terms, subject to validation against Jobs_2026, include:\n\nProduct Analyst and Product Data Analyst\nData Analyst and Business Data Analyst\nProduct Analytics / Growth Analytics Analyst\nBusiness Intelligence Analyst\n\nThe final title and occupation filters will be explicitly documented. Data Scientist will be considered only if the role’s duties are relevant to this defined pathway."
   },
   {
-    "objectID": "introduction.html#intended-user-and-problem",
-    "href": "introduction.html#intended-user-and-problem",
+    "objectID": "introduction.html#intended-audience-and-product-question",
+    "href": "introduction.html#intended-audience-and-product-question",
     "title": "Industry Scope & Research Rationale",
-    "section": "3. Intended user and problem",
-    "text": "3. Intended user and problem\nThe primary audience is a graduate student or early-career applicant interested in analytics positions at software publishers. The product should help the reader understand where to apply, which capabilities to improve, and how posted pay and requirements vary."
+    "section": "3. Intended audience and product question",
+    "text": "3. Intended audience and product question\nOur primary audience is a graduate student or early-career applicant targeting product/data analytics roles at software publishers.\nProduct question: Which opportunities within NAICS 5132 balance demand, pay, entry requirements, and skill fit, and what should an applicant learn next?"
   },
   {
-    "objectID": "introduction.html#preliminary-evidence-and-literature-context",
-    "href": "introduction.html#preliminary-evidence-and-literature-context",
+    "objectID": "introduction.html#preliminary-literature-and-industry-background",
+    "href": "introduction.html#preliminary-literature-and-industry-background",
     "title": "Industry Scope & Research Rationale",
-    "section": "4. Preliminary evidence and literature context",
-    "text": "4. Preliminary evidence and literature context\nA 2026 U.S. Bureau of Labor Statistics review discusses how AI and information technology relate to occupational employment projections (U.S. Bureau of Labor Statistics 2026a). BLS also publishes occupational outlook resources for data scientists (U.S. Bureau of Labor Statistics 2026b) and market research analysts (U.S. Bureau of Labor Statistics 2026c).\nThese national occupational sources are contextual background only. They do not establish hiring growth, pay premiums, or AI adoption rates specifically within NAICS 5132. Industry-specific claims will require separate sources and evidence derived from our selected job-posting sample."
+    "section": "4. Preliminary literature and industry background",
+    "text": "4. Preliminary literature and industry background\n\n4.1 Industry boundary — U.S. Census Bureau (2022)\nThe NAICS reference gives the operational definition needed to delimit our sample. It also warns against combining software publishers (513210) with web hosting or data infrastructure providers (518210) simply because both offer digital products (U.S. Census Bureau 2022).\nUse in this study: Industry inclusion/exclusion rules.\nLimit: The classification alone does not verify a specific company or its hiring activity.\n\n\n4.2 Industry-level labor outlook — BLS Monthly Labor Review (2026)\nThe U.S. Bureau of Labor Statistics projects software-publishing employment from 645.7 thousand in 2024 to 770.3 thousand in 2034, an estimated 19.3% increase in its 2024–2034 projections (U.S. Bureau of Labor Statistics 2026c).\nThis is a national industry forecast, not an observed 2026 hiring count, and it covers all occupations—not only Product & Data Analytics.\nUse in this study: A source-backed rationale for investigating the software-publishing labor market.\nLimit: Cannot establish salary levels, vacancies, or hiring growth in our Jobs_2026 sample.\n\n\n4.3 Experimentation careers in software organizations — Stotz et al. (2026)\nStotz, Anderson, and Drews analyzed nearly 1,800 job advertisements from 2022–2025 involving experimentation roles, grouped into several families, including Data & Analytics and Product. Their study emphasizes the cross-functional nature of experimentation and variation in skill needs (Stotz et al. 2026).\nUse in this study: Motivates distinguishing product-oriented analytical roles from generic software engineering jobs and measuring skill demand.\nLimit: The study uses a specialized job board, not a verified NAICS 5132 sample; its figures must not be reused as statistics for our dataset.\n\n\n4.4 Occupational outlook — BLS (2026)\nBLS provides career descriptions, preparation expectations, and national outlook context for Data Scientists (U.S. Bureau of Labor Statistics 2026b) and Market Research Analysts (U.S. Bureau of Labor Statistics 2026d). These adjacent occupations inform our role/skill taxonomy without defining our product-analytics pathway by themselves.\nUse in this study: Context for technical, analytical, and communication competencies.\nLimit: Neither occupational category is identical to our chosen pathway or specific NAICS industry.\n\n\n4.5 AI and information technology context — BLS (2026)\nBLS reports how AI and broader information technology developments relate to employment projections (U.S. Bureau of Labor Statistics 2026a).\nUse in this study: General explanation for exploring analytics skills alongside AI-related job requirements.\nLimit: This is not evidence of how frequently an AI skill appears in our software-publisher postings."
   },
   {
     "objectID": "introduction.html#research-questions",
     "href": "introduction.html#research-questions",
     "title": "Industry Scope & Research Rationale",
     "section": "5. Research questions",
-    "text": "5. Research questions\n\nWhat demand, salary, location, remote-work, and experience patterns characterize Product & Data Analytics postings within NAICS 5132?\nWhat skills distinguish the pathways accessible to students from those requiring greater experience?\nWhich job types and employers best align with the measured candidate skill profiles?\nHow sensitive are the final career rankings or models to missing data and modeling choices?"
+    "text": "5. Research questions\n\nWhich Product & Data Analytics roles are present within a verified NAICS 5132 employer sample?\nHow do posting counts, reported compensation, experience, geography, and remote-work requirements vary?\nWhich competencies appear most frequently, and how do they compare with student/team profiles?\nWhat structured opportunity evaluation can help an applicant prioritize roles and learning goals?"
   },
   {
-    "objectID": "introduction.html#next-source-review-tasks",
-    "href": "introduction.html#next-source-review-tasks",
+    "objectID": "introduction.html#research-ethics-and-methodological-constraints",
+    "href": "introduction.html#research-ethics-and-methodological-constraints",
     "title": "Industry Scope & Research Rationale",
-    "section": "6. Next source-review tasks",
-    "text": "6. Next source-review tasks\n\nLocate at least three to five relevant scholarly or industry sources, read them, and record their methodological relevance.\nResearch candidate software-publishing employers from reliable company and industry sources.\nVerify that the selected companies and postings genuinely fall within our target NAICS group.\nDo not claim the proposed employer shortlist is an exhaustive top-ten industry ranking without comparable evidence."
+    "section": "6. Research ethics and methodological constraints",
+    "text": "6. Research ethics and methodological constraints\nExternal top-employer lists are starting points for discovery, not independently sufficient proof that the employers are still classified under 5132. Where the course dataset lacks reliable NAICS codes, any verified-company analysis must be described as a limited employer-based sample, not a census of the full industry.\nAll job counts, pay figures, skill frequencies, and model statistics on subsequent pages will be computed only after the actual Jobs_2026 tables are inspected."
   },
   {
     "objectID": "introduction.html#references",
     "href": "introduction.html#references",
     "title": "Industry Scope & Research Rationale",
     "section": "References",
-    "text": "References\n\n\nU.S. Bureau of Labor Statistics. 2026a. “Artificial Intelligence, Information Technology, and Employment, 2024–34.” July 16. https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm.\n\n\nU.S. Bureau of Labor Statistics. 2026b. “Data Scientists: Occupational Outlook Handbook.” https://www.bls.gov/ooh/math/data-scientists.htm.\n\n\nU.S. Bureau of Labor Statistics. 2026c. “Market Research Analysts: Occupational Outlook Handbook.” https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm.\n\n\nU.S. Census Bureau. 2022. “2022 NAICS Definition: 513210 Software Publishers.” https://www.census.gov/naics/?chart=2022&details=513210&input=513210."
+    "text": "References\n\n\nStotz, Nils, Kevin Anderson, and Paul Drews. 2026. “Mapping the Skills and Roles of Experimentation in Software Organizations: Evidence from 1,800 Job Postings.” CHASE 2026 Research Track. https://conf.researchr.org/details/chase-2026/chase-2026-papers/2/Mapping-the-Skills-and-Roles-of-Experimentation-in-Software-Organizations-Evidence-f.\n\n\nU.S. Bureau of Labor Statistics. 2026a. “Artificial Intelligence, Information Technology, and Employment, 2024–34.” July 16. https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm.\n\n\nU.S. Bureau of Labor Statistics. 2026b. “Data Scientists: Occupational Outlook Handbook.” https://www.bls.gov/ooh/math/data-scientists.htm.\n\n\nU.S. Bureau of Labor Statistics. 2026c. “Industry and Occupational Employment Projections Overview and Highlights, 2024–34.” Monthly Labor Review. https://www.bls.gov/opub/mlr/2026/article/industry-and-occupational-employment-projections-overview.htm.\n\n\nU.S. Bureau of Labor Statistics. 2026d. “Market Research Analysts: Occupational Outlook Handbook.” https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm.\n\n\nU.S. Census Bureau. 2022. “2022 NAICS Definition: 513210 Software Publishers.” https://www.census.gov/naics/?chart=2022&details=513210&input=513210."
   },
   {
     "objectID": "index.html",
