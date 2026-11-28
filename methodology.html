@@ -187,7 +187,7 @@ Warning
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Data-preparation selection counts have been computed and published.</strong> Market Baseline, salary modeling and final career conclusions have <strong>not</strong> yet been validated. The current working data scope is explicitly <strong>Full-time-only</strong>.</p>
+<p><strong>The expanded 91-record descriptive baseline and skill benchmark have been computed.</strong> Stored-source salary evidence has been reconciled for 57 records; all 91 source records have completed repost and experience QA (72 have stated numeric years); actual team ratings and final career evaluation remain pending. The active scope is strictly <strong>Full-time-only</strong>.</p>
 </div>
 </div>
 </section>
@@ -214,12 +214,12 @@ Warning
 <p>If a trusted NAICS value is present, use it to build the primary industry-wide sample, then audit externally identified employers as an additional check.</p>
 <p>If the data does not contain a reliable industry field, identify a verified <strong>employer-based sample</strong>, explicitly label its limited coverage, and avoid generalizing to every NAICS 5132 employer.</p>
 <p><strong>Implemented employment filter (current):</strong> After exact <code>513210</code> employer NAICS matching and the dataset’s duplicate marker, retain only records with <code>JOB_TYPES = ['Full-time']</code> and no conflicting employment evidence or explicit fixed-term/internship/part-time title indication. Exclude missing, mixed, Contract, Internship, Temporary and Part-time types instead of inferring Full-time from the job text or remote status. This leaves <strong>1,980</strong> of the original <strong>2,825</strong> non-duplicate-flagged industry-coded records (see <a href="./data_preparation.html">Data Preparation</a>).</p>
-<p>Next, classify these <strong>1,980 Full-time source records</strong> using the reviewed role-duty taxonomy and posting-level job description. Current provisional results: <strong>28 direct Product &amp; Data Analytics candidates</strong>, <strong>63 adjacent-role candidates</strong>, <strong>49 with missing descriptions</strong> and <strong>7 with insufficient duties evidence</strong>. These are <em>posting records</em>, not unique vacancies or a finalized sample. Internship results from the earlier audit are now excluded from the active analysis.</p>
+<p>Next, classify these <strong>1,980 Full-time source records</strong> using the reviewed role-duty taxonomy and posting-level job description. Current results: <strong>28 direct Product &amp; Data Analytics candidates</strong> and <strong>63 adjacent-role candidates</strong> form the active <strong>91-record</strong> descriptive sample; <strong>49 with missing descriptions</strong> and <strong>7 with insufficient duties evidence</strong> remain excluded. These are <em>posting records</em>, not unique vacancies. Internship results from the earlier audit are now excluded from the active analysis.</p>
 </section>
 <section id="stage-6-data-quality-and-baseline-statistics" class="level2">
 <h2 class="anchored" data-anchor-id="stage-6-data-quality-and-baseline-statistics">Stage 6 — Data quality and baseline statistics</h2>
 <p>Document duplicate handling, salary-period normalization, missing values, location definitions, remote/onsite encoding, experience and education categorization, and skill extraction.</p>
-<p>Compute job-volume, pay, geography, work arrangement, experience, and employer summaries from the final validated sample only.</p>
+<p>Compute job-volume, pay, geography, work arrangement, experience, and employer summaries from the 91-record expanded sample using explicit field-specific denominators. Use 77 canonical links only for sensitivity; do not infer missing geography or experience.</p>
 </section>
 <section id="stage-7-career-evaluation" class="level2">
 <h2 class="anchored" data-anchor-id="stage-7-career-evaluation">Stage 7 — Career evaluation</h2>
@@ -261,7 +261,15 @@ Warning
 </tr>
 <tr class="odd">
 <td><code>outputs/step22_2_full_time_record_level_cohort_metadata.json</code></td>
-<td>Current Full-time cohort status; not frozen</td>
+<td>Historical selection audit; 28 direct + 63 adjacent</td>
+</tr>
+<tr class="even">
+<td><code>outputs/step28_expanded_summary.json</code></td>
+<td>Expanded 91-record baseline and skill evidence</td>
+</tr>
+<tr class="odd">
+<td><code>outputs/step29_expanded_qa_summary.json</code></td>
+<td>Current full source QA, experience and link sensitivity</td>
 </tr>
 </tbody>
 </table>

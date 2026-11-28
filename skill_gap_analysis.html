@@ -140,10 +140,8 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#current-expanded-skill-benchmark-step-28" id="toc-current-expanded-skill-benchmark-step-28" class="nav-link active" data-scroll-target="#current-expanded-skill-benchmark-step-28">Current expanded skill benchmark (Step 28)</a></li>
-  <li><a href="#historical-direct-only-skill-analysis-step-27-comparison-only" id="toc-historical-direct-only-skill-analysis-step-27-comparison-only" class="nav-link" data-scroll-target="#historical-direct-only-skill-analysis-step-27-comparison-only">Historical direct-only skill analysis (Step 27; comparison only)</a></li>
-  <li><a href="#skill-evidence-and-coverage" id="toc-skill-evidence-and-coverage" class="nav-link" data-scroll-target="#skill-evidence-and-coverage">1. Skill evidence and coverage</a></li>
-  <li><a href="#competency-benchmark" id="toc-competency-benchmark" class="nav-link" data-scroll-target="#competency-benchmark">2. Competency benchmark</a></li>
-  <li><a href="#sensitivity-to-repeated-links-and-employer-concentration" id="toc-sensitivity-to-repeated-links-and-employer-concentration" class="nav-link" data-scroll-target="#sensitivity-to-repeated-links-and-employer-concentration">3. Sensitivity to repeated links and employer concentration</a></li>
+  <li><a href="#expanded-sensitivity-to-employer-and-link-concentration" id="toc-expanded-sensitivity-to-employer-and-link-concentration" class="nav-link" data-scroll-target="#expanded-sensitivity-to-employer-and-link-concentration">Expanded sensitivity to employer and link concentration</a></li>
+  <li><a href="#direct-stratum-historical-evidence" id="toc-direct-stratum-historical-evidence" class="nav-link" data-scroll-target="#direct-stratum-historical-evidence">Direct-stratum historical evidence</a></li>
   <li><a href="#team-self-assessment-protocol" id="toc-team-self-assessment-protocol" class="nav-link" data-scroll-target="#team-self-assessment-protocol">4. Team self-assessment protocol</a></li>
   <li><a href="#proposed-learning-plan-before-individual-assessment" id="toc-proposed-learning-plan-before-individual-assessment" class="nav-link" data-scroll-target="#proposed-learning-plan-before-individual-assessment">5. Proposed learning plan (before individual assessment)</a></li>
   <li><a href="#reproduction" id="toc-reproduction" class="nav-link" data-scroll-target="#reproduction">6. Reproduction</a></li>
@@ -286,106 +284,20 @@ ul.task-list li input[type="checkbox"] {
 <p><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_competency_benchmark.csv">Expanded skill benchmark</a> | <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_raw_skills.csv">Expanded raw skill labels</a></p>
 <hr>
 </section>
-<section id="historical-direct-only-skill-analysis-step-27-comparison-only" class="level2">
-<h2 class="anchored" data-anchor-id="historical-direct-only-skill-analysis-step-27-comparison-only">Historical direct-only skill analysis (Step 27; comparison only)</h2>
+<section id="expanded-sensitivity-to-employer-and-link-concentration" class="level2">
+<h2 class="anchored" data-anchor-id="expanded-sensitivity-to-employer-and-link-concentration">Expanded sensitivity to employer and link concentration</h2>
+<p><img src="figures/expanded_qa/skill_sensitivity.svg" class="img-fluid"></p>
+<p>The combined benchmark has 76 covered records. The latest-link sensitivity has 65, and excluding Roblox and Strava leaves 48 records of which 36 have skill labels. SQL appears in 19/36 and Python in 14/36; product analytics/strategy appears in 10/36 and BI/visualization in 8/36. Causal inference and machine learning each appear in 1/36. These differences support retaining distinct career tracks and treating specialist signals as employer-sensitive, not using missing labels as negative evidence.</p>
+<p><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_expanded_skill_sensitivity.csv">Expanded skill sensitivity table</a></p>
 </section>
-<section id="skill-evidence-and-coverage" class="level2">
-<h2 class="anchored" data-anchor-id="skill-evidence-and-coverage">1. Skill evidence and coverage</h2>
-<p>This M03 analysis uses the fixed NAICS 513210 Full-time career panel from <a href="./market_baseline.html">Market Baseline</a>. We count each extracted skill label at most once per posting, retaining missing lists as unknown rather than assuming the skill is not required. The direct cohort has 23 skill-covered records out of 28 (82.1%) and 75 distinct labels. The adjacent cohort has 53 of 63 covered (84.1%) and 204 distinct labels; it is not pooled with the direct cohort.</p>
-<p><img src="figures/skill_gap/top_raw_skills.svg" class="img-fluid" alt="Most frequent raw skill labels: SQL 21, Python 19, Data Science 18, Causal Inference 12"></p>
-<p>SQL appears in 21 of 28 direct postings (75.0%) and 21 of 23 covered postings (91.3%). Python appears in 19 of 28 (67.9%) and 19 of 23 covered (82.6%). These are observed extraction frequencies, not a census of mandatory employer requirements. Generic Data Science (18) and other broad labels should not be interpreted as discrete software tools.</p>
-</section>
-<section id="competency-benchmark" class="level2">
-<h2 class="anchored" data-anchor-id="competency-benchmark">2. Competency benchmark</h2>
-<p>We group explicit labels into a curated, non-exhaustive set of assessable competencies. A posting containing several labels in one group contributes only once to that group. For example, Experimentation, A/B Testing, Experimental Design and Test Design are combined by a logical OR. Competency groups may overlap; Tableau is also contained in BI and visualization and is not scored twice in the team index.</p>
-<p><img src="figures/skill_gap/competency_comparison.svg" class="img-fluid" alt="Comparison of covered-posting skill shares between primary and adjacent cohorts"></p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 27%">
-<col style="width: 36%">
-<col style="width: 36%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Competency</th>
-<th style="text-align: right;">Direct count (covered n=23)</th>
-<th style="text-align: right;">Adjacent count (covered n=53)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>SQL</td>
-<td style="text-align: right;">21</td>
-<td style="text-align: right;">20</td>
-</tr>
-<tr class="even">
-<td>Python</td>
-<td style="text-align: right;">19</td>
-<td style="text-align: right;">17</td>
-</tr>
-<tr class="odd">
-<td>Data science</td>
-<td style="text-align: right;">18</td>
-<td style="text-align: right;">21</td>
-</tr>
-<tr class="even">
-<td>Data engineering</td>
-<td style="text-align: right;">16</td>
-<td style="text-align: right;">16</td>
-</tr>
-<tr class="odd">
-<td>Statistical analysis and modeling</td>
-<td style="text-align: right;">14</td>
-<td style="text-align: right;">12</td>
-</tr>
-<tr class="even">
-<td>Causal inference</td>
-<td style="text-align: right;">12</td>
-<td style="text-align: right;">14</td>
-</tr>
-<tr class="odd">
-<td>Product analytics and strategy</td>
-<td style="text-align: right;">10</td>
-<td style="text-align: right;">6</td>
-</tr>
-<tr class="even">
-<td>Experimentation and A/B testing</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">10</td>
-</tr>
-<tr class="odd">
-<td>Machine learning</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">13</td>
-</tr>
-<tr class="even">
-<td>BI and visualization</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">6</td>
-</tr>
-<tr class="odd">
-<td>Tableau (BI subset; not separately scored)</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">5</td>
-</tr>
-<tr class="even">
-<td>Excel</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">5</td>
-</tr>
-</tbody>
-</table>
-<p>These shares characterize the selected snapshot, not the entire software industry. The full raw-label audit and exact group mappings are provided in the linked CSVs.</p>
-</section>
-<section id="sensitivity-to-repeated-links-and-employer-concentration" class="level2">
-<h2 class="anchored" data-anchor-id="sensitivity-to-repeated-links-and-employer-concentration">3. Sensitivity to repeated links and employer concentration</h2>
-<p><img src="figures/skill_gap/skill_sensitivity.svg" class="img-fluid" alt="Skill frequencies compared across source records, latest links and excluding Roblox and Strava"></p>
-<p>The latest-record-per-canonical-link sensitivity contains 21 skill-covered units out of 23. SQL and Python remain the most frequent signals (19 and 17). Excluding Roblox and Strava leaves only 7 skill-covered records out of 11. SQL appears in 5, Python in 4, product analytics/strategy in 5 and BI/visualization in 4. Causal inference and machine learning have zero extracted mentions in that small subset. This does not establish their absence from other jobs: it demonstrates the influence of employer concentration and missingness. Broad learning priorities should therefore emphasize transferable fundamentals and treat specialist methods as pathway-specific.</p>
+<section id="direct-stratum-historical-evidence" class="level2">
+<h2 class="anchored" data-anchor-id="direct-stratum-historical-evidence">Direct-stratum historical evidence</h2>
+<p>The earlier direct-only analysis remains reproducible in <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step27_skill_summary.json">Step 27 outputs</a>. It is not the main analysis.</p>
 </section>
 <section id="team-self-assessment-protocol" class="level2">
 <h2 class="anchored" data-anchor-id="team-self-assessment-protocol">4. Team self-assessment protocol</h2>
 <p>Each group member privately completes one 11-competency form using the instructor’s scale: 1 Beginner, 2 Basic knowledge, 3 Intermediate, 4 Advanced, 5 Expert. Use a pseudonymous member ID and a short example of coursework or a project for each score. Only actual, consented ratings may be used. Missing scores are not zero.</p>
-<p>The proposed learning target is 3 (intermediate) for all scored competencies. This is a transparent educational planning convention, not a measured employer proficiency requirement. For competency j, gap = max(0, 3 - self-rating). The demand weight is its primary posting count divided by the sum of counts across the 11 scored groups. Weighted gap = weight times gap; lower is closer to the proposed target. This index is not an employment probability. Overlapping competencies represent different learning objectives, so weights are relative priorities rather than market shares. Tableau is excluded as a separate index component to avoid direct double counting of the BI subset.</p>
+<p>The proposed learning target is 3 (intermediate) for all scored competencies. This is a transparent educational planning convention, not a measured employer proficiency requirement. For competency j, gap = max(0, 3 - self-rating). The demand weight is its combined posting count divided by the sum of counts across the 11 scored groups. Weighted gap = weight times gap; lower is closer to the proposed target. This index is not an employment probability. Overlapping competencies represent different learning objectives, so weights are relative priorities rather than market shares. Tableau is excluded as a separate index component to avoid direct double counting of the BI subset.</p>
 <p><strong>Team assessment status: pending real member submissions.</strong> No individual ratings, aggregate team gaps or heatmap have been invented. The reproducible script validates complete consented input and generates a private gap table and heatmap. Any publication of team results requires consent and a separate review.</p>
 <p><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/research/step27_blank_team_skill_assessment.csv">Blank team assessment CSV</a></p>
 </section>
@@ -437,9 +349,9 @@ ul.task-list li input[type="checkbox"] {
 <section id="reproduction" class="level2">
 <h2 class="anchored" data-anchor-id="reproduction">6. Reproduction</h2>
 <ul>
-<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step27_raw_skill_frequency.csv">Raw extracted skill frequencies</a></li>
-<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step27_competency_benchmark.csv">Competency mapping and benchmark</a></li>
-<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step27_skill_demand.py">Market skills analysis script</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_raw_skills.csv">Raw extracted skill frequencies</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_competency_benchmark.csv">Competency mapping and benchmark</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step28_expanded_scope.py">Market skills analysis script</a></li>
 <li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step27_team_skill_gap.py">Private team gap calculation script</a></li>
 </ul>
 <p>All charts shown above use only actual Jobs_2026 aggregate skill evidence. The private career panel and completed member assessments are excluded from the public repository.</p>

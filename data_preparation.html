@@ -174,7 +174,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#active-scope-update-step-28" id="toc-active-scope-update-step-28" class="nav-link active" data-scroll-target="#active-scope-update-step-28">Active scope update (Step 28)</a></li>
+  <li><a href="#current-source-quality-audit-step-29-active-91-record-scope" id="toc-current-source-quality-audit-step-29-active-91-record-scope" class="nav-link active" data-scroll-target="#current-source-quality-audit-step-29-active-91-record-scope">Current source quality audit (Step 29; active 91-record scope)</a>
+  <ul class="collapse">
+  <li><a href="#experience-source-review-and-seniority" id="toc-experience-source-review-and-seniority" class="nav-link" data-scroll-target="#experience-source-review-and-seniority">Experience source review and seniority</a></li>
+  <li><a href="#salary-source-sensitivity" id="toc-salary-source-sensitivity" class="nav-link" data-scroll-target="#salary-source-sensitivity">Salary-source sensitivity</a></li>
+  <li><a href="#reproduction-and-current-evidence" id="toc-reproduction-and-current-evidence" class="nav-link" data-scroll-target="#reproduction-and-current-evidence">Reproduction and current evidence</a></li>
+  </ul></li>
+  <li><a href="#historical-data-preparation-and-selection-audit-steps-128" id="toc-historical-data-preparation-and-selection-audit-steps-128" class="nav-link" data-scroll-target="#historical-data-preparation-and-selection-audit-steps-128">Historical data preparation and selection audit (Steps 1?28)</a></li>
   <li><a href="#research-purpose" id="toc-research-purpose" class="nav-link" data-scroll-target="#research-purpose">Research purpose</a></li>
   <li><a href="#data-provenance-and-current-scope" id="toc-data-provenance-and-current-scope" class="nav-link" data-scroll-target="#data-provenance-and-current-scope">1. Data provenance and current scope</a></li>
   <li><a href="#data-processing-plan" id="toc-data-processing-plan" class="nav-link" data-scroll-target="#data-processing-plan">2. Data processing plan</a></li>
@@ -227,9 +233,216 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<section id="active-scope-update-step-28" class="level2">
-<h2 class="anchored" data-anchor-id="active-scope-update-step-28">Active scope update (Step 28)</h2>
-<p>The active main descriptive population is now <strong>91 strict Full-time records</strong> (28 direct, 63 adjacent), preserving distinct career strata. Adjacent salaries were source-text reconciled under the same gate as the direct records; 57 of 91 are eligible for descriptive salary analysis. The 77 canonical links are sensitivity only, excluding one missing URL. See <a href="./market_baseline.html">Market Baseline</a> and <a href="./skill_gap_analysis.html">Skill Gap Analysis</a>. Prior direct-only decisions below are historical and no longer define the main denominator.</p>
+<section id="current-source-quality-audit-step-29-active-91-record-scope" class="level2">
+<h2 class="anchored" data-anchor-id="current-source-quality-audit-step-29-active-91-record-scope">Current source quality audit (Step 29; active 91-record scope)</h2>
+<p>All 91 records were matched to the saved original Parquet data and rechecked for exact 513210 industry code, duplicate flag and strict Full-time selection. The 91-record main population, 28 direct and 63 adjacent, supersedes all earlier direct-only analysis. Two rotational program listings and one general application are flagged as special listing types; they are source postings, not confirmed independently open vacancies. No posting is counted as verified available today.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Quality check</th>
+<th>Combined result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>distinct exact content signatures</td>
+<td>84</td>
+</tr>
+<tr class="even">
+<td>repeat text groups</td>
+<td>7</td>
+</tr>
+<tr class="odd">
+<td>records in repeat text groups</td>
+<td>14</td>
+</tr>
+<tr class="even">
+<td>canonical links</td>
+<td>77</td>
+</tr>
+<tr class="odd">
+<td>missing link records</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>reused link groups</td>
+<td>12</td>
+</tr>
+<tr class="odd">
+<td>records in reused link groups</td>
+<td>25</td>
+</tr>
+<tr class="even">
+<td>excess link records</td>
+<td>13</td>
+</tr>
+<tr class="odd">
+<td>cross cohort links</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>salary conflicting link groups</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>The exact-content signature includes normalized employer, title and description. Reused links and repeated descriptions are not automatically deleted. No canonical link spans both career strata and no reconciled salary ranges conflict within a link. A latest-link sensitivity keeps one record per canonical URL (date and stable source ID tie-break); one missing URL remains in the main analysis only.</p>
+<section id="experience-source-review-and-seniority" class="level3">
+<h3 class="anchored" data-anchor-id="experience-source-review-and-seniority">Experience source review and seniority</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Experience years / lower bound</th>
+<th>Combined (91)</th>
+<th>Direct (28)</th>
+<th>Adjacent (63)</th>
+<th>Latest link (77)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>4</td>
+<td>1</td>
+<td>3</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>4</td>
+<td>2</td>
+<td>2</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>7</td>
+<td>2</td>
+<td>5</td>
+<td>6</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>15</td>
+<td>2</td>
+<td>13</td>
+<td>13</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>29</td>
+<td>13</td>
+<td>16</td>
+<td>23</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>3</td>
+<td>0</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>4</td>
+<td>0</td>
+<td>4</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>3</td>
+<td>2</td>
+<td>1</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>10</td>
+<td>3</td>
+<td>0</td>
+<td>3</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>Unknown</td>
+<td>19</td>
+<td>6</td>
+<td>13</td>
+<td>16</td>
+</tr>
+</tbody>
+</table>
+<p>The 72 reviewed numeric statements include 50 adjacent and 22 direct records; 64/91 state at least three years or a range lower bound of three years or more. They include preferred, domain-specific and degree-conditional statements. Three adjacent records have a 10-year ordinary route or six with a PhD, and one has a four-year ordinary route or two with a PhD. The direct conditional master’s route remains marked. Do not treat the 19 unknown statements or the 25 unverified structured zeros as entry-level. The structured fields alone contain only 15 positive values and 51 missing values. Advanced title markers appear in 59 records; the remaining 32 do not establish entry-level eligibility. Required education is not reliably separated in the source.</p>
+</section>
+<section id="salary-source-sensitivity" class="level3">
+<h3 class="anchored" data-anchor-id="salary-source-sensitivity">Salary-source sensitivity</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Sensitivity unit</th>
+<th>Eligible records</th>
+<th>Median USD</th>
+<th>Mean USD</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>combined</td>
+<td>57</td>
+<td>216,000.00</td>
+<td>214,472.46</td>
+</tr>
+<tr class="even">
+<td>latest link</td>
+<td>50</td>
+<td>214,500.00</td>
+<td>211,551.45</td>
+</tr>
+<tr class="odd">
+<td>any nonconflicting link</td>
+<td>53</td>
+<td>216,000.00</td>
+<td>214,271.18</td>
+</tr>
+<tr class="even">
+<td>excluding roblox strava</td>
+<td>24</td>
+<td>156,000.00</td>
+<td>154,504.17</td>
+</tr>
+<tr class="odd">
+<td>combined body only</td>
+<td>23</td>
+<td>242,525.00</td>
+<td>226,840.43</td>
+</tr>
+</tbody>
+</table>
+<p>All 57 structurally eligible annual USD records reconcile to stored BODY (23) or structured SALARIES text (34); 34 are excluded by the structural gate. Matching stored text does not establish live employer validity or equivalent base/total compensation. The latest-link and any-evidence link checks preserve different explicit selection rules. The 24-record employer-exclusion result demonstrates remaining concentration.</p>
+</section>
+<section id="reproduction-and-current-evidence" class="level3">
+<h3 class="anchored" data-anchor-id="reproduction-and-current-evidence">Reproduction and current evidence</h3>
+<ul>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_all_posting_qa.csv">91-record posting QA flags</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_all_link_audit.csv">77 canonical-link audit</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_repeat_text_groups.csv">Repeated-text groups</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_expanded_qa_summary.json">Current expanded QA summary</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step29_expanded_source_qa.py">Replay code</a></li>
+</ul>
+<p>The active restricted panel is data/interim/career_market_panel_expanded_reviewed.csv on EC2. Raw descriptions, original IDs, URLs and row-level pay are not published.</p>
+<hr>
+</section>
+</section>
+<section id="historical-data-preparation-and-selection-audit-steps-128" class="level2">
+<h2 class="anchored" data-anchor-id="historical-data-preparation-and-selection-audit-steps-128">Historical data preparation and selection audit (Steps 1?28)</h2>
+<p>The following sections retain original sequential evidence; prior 28-record statistics are historical direct-stratum comparisons, not the current main sample.</p>
 </section>
 <section id="research-purpose" class="level2">
 <h2 class="anchored" data-anchor-id="research-purpose">Research purpose</h2>
@@ -245,7 +458,7 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Status: framework only.</strong> A preliminary employer-name audit has already been completed for the externally sourced ten employers, but the final industry-and-career analytical sample is <strong>not yet established</strong>. This page does not present sample statistics or modeling conclusions.</p>
+<p><strong>Historical initial status:</strong> the employer-name audit preceded the final sample selection. Refer to the current Step 29 summary above for validated descriptive counts.</p>
 </div>
 </div>
 </section>
@@ -826,7 +1039,7 @@ Important
 </tbody>
 </table>
 <p>Some years statements are conditional on education or describe preferred/ideal candidates; missing values are not zero. Roblox and Strava account for 17 of the 28 direct posting records and 13 of the 16 reconciled salary records, limiting generalizability.</p>
-<p>For the next bounded descriptive stage, fix the operational posting-level snapshot at <strong>28 direct records</strong>, preserve <strong>63 adjacent candidates</strong> separately, and report <strong>23 canonical-link groups</strong> only as a denominator sensitivity. This is not a confirmed unique-vacancy population. Adjacent field-level QA, pay comparability and entry-level eligibility remain limited. No sector-wide salary regression or state-level map is supported.</p>
+<p>At Step 25, the historical direct-only snapshot used <strong>28 direct records</strong>, retained <strong>63 adjacent candidates</strong> separately, and reported <strong>23 canonical-link groups</strong> as a sensitivity. Step 29 supersedes that main analysis with 91 records and 77 links. This is not a confirmed unique-vacancy population. Adjacent field-level QA, pay comparability and entry-level eligibility remain limited. No sector-wide salary regression or state-level map is supported.</p>
 <p><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP25_STORED_SOURCE_AND_SCOPE.md">Step 25 audit and scope decision</a> | <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step25_source_evidence_flags.csv">Public-safe evidence flags</a></p>
 <p>The cleaned posting-level panel, data dictionary and denominator-aware EDA are documented in <a href="./market_baseline.html">Market Baseline</a>. The 91-row restricted panel remains on EC2; public results are aggregate only.</p>
 
