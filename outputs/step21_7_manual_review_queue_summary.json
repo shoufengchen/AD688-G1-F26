@@ -1,0 +1,15 @@
+{
+  "status": "M02 Step 21.7: review queue established, not final cohort",
+  "review_title_variants": 83,
+  "review_postings": 123,
+  "posts_with_nonempty_description": 94,
+  "posts_missing_descriptions": 29,
+  "titles_already_targeted": 15,
+  "priority_posting_counts": {
+    "P1": 41,
+    "P2": 33,
+    "P3": 34,
+    "P4": 15
+  },
+  "next_step": "Check P1/P2 job duties individually in private EC2, determine a documented primary and sensitivity cohort, validate false negatives separately."
+}
