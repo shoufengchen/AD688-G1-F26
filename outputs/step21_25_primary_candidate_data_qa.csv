@@ -1,0 +1,6 @@
+provisional_primary_category,source_posting_records,numeric_normalized_salary,numeric_usd_salary,annual_unchanged_numeric_usd,min_years_experience_nonempty,dim_min_experience_nonempty,experience_required_nonempty,required_experience_min_years_nonempty,remote_type_present,status
+primary_advanced_experimentation,2,2,2,2,0,0,0,0,0,PROVISIONAL; no salary average or unique vacancy claim
+primary_business_data_analytics,6,2,1,1,4,0,0,0,3,PROVISIONAL; no salary average or unique vacancy claim
+primary_phd_only_research_internship,1,0,0,0,0,0,0,0,1,PROVISIONAL; no salary average or unique vacancy claim
+primary_product_analytics,23,14,13,13,6,0,2,0,11,PROVISIONAL; no salary average or unique vacancy claim
+primary_product_internship,4,0,0,0,3,0,0,0,2,PROVISIONAL; no salary average or unique vacancy claim

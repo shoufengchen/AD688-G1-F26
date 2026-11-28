@@ -1,0 +1,29 @@
+{
+  "stage": "21.25 preliminary primary candidate source repost / salary / experience QA",
+  "provisional_primary_source_postings": 36,
+  "source_title_values": 29,
+  "distinct_employer_name_values": 13,
+  "distinct_exact_company_title_body_signatures": 31,
+  "exact_repeated_content_signature_groups": 5,
+  "postings_in_exact_repeated_content_signature_groups": 10,
+  "caveat": "An identical body can occur in separate legitimate vacancies, and varied bodies can mask reposts. This is a text-duplicate signal, not a verified unique vacancy count.",
+  "normalized_salary_numeric_usd_records": 16,
+  "annual_unchanged_numeric_usd_records": 16,
+  "salary_normalization_status_counts": {
+    "multiple_offers_or_conflicts": 4,
+    "annual_unchanged": 18,
+    "no_supported_salary": 5,
+    "unknown_period": 9
+  },
+  "original_pay_period_counts": {
+    "(missing)": 18,
+    "year": 18
+  },
+  "salary_extraction_status_counts": {
+    "multiple_offers_or_conflicts": 4,
+    "selected": 27,
+    "no_supported_salary": 5
+  },
+  "experience_coverage_by_group_file": "outputs/step21_25_primary_candidate_data_qa.csv",
+  "important": "Do not run salary regression or claim an average until per-offer salary period and extraction evidence are validated. Original 36 are preliminary duty-gated postings."
+}
