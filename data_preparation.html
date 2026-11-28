@@ -188,6 +188,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#recomputed-full-time-career-pathway" id="toc-recomputed-full-time-career-pathway" class="nav-link" data-scroll-target="#recomputed-full-time-career-pathway">7.2 Recomputed Full-time career pathway</a></li>
   <li><a href="#data-quality-salary-and-skill-limitations" id="toc-data-quality-salary-and-skill-limitations" class="nav-link" data-scroll-target="#data-quality-salary-and-skill-limitations">7.3 Data quality, salary and skill limitations</a></li>
   <li><a href="#executable-evidence-and-team-workbook" id="toc-executable-evidence-and-team-workbook" class="nav-link" data-scroll-target="#executable-evidence-and-team-workbook">7.4 Executable evidence and team workbook</a></li>
+  <li><a href="#source-level-reposting-and-qualification-qa-step-23" id="toc-source-level-reposting-and-qualification-qa-step-23" class="nav-link" data-scroll-target="#source-level-reposting-and-qualification-qa-step-23">7.5 Source-level reposting and qualification QA (Step 23)</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -609,6 +610,85 @@ Warning
 <li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step22_3_full_time_primary_data_qa_metadata.json">Full-time primary posting/salary/reposting QA</a></li>
 <li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/AD688_5132_Research_Evidence_Register.xlsx">Master Excel research evidence register</a></li>
 </ul>
+</section>
+<section id="source-level-reposting-and-qualification-qa-step-23" class="level3">
+<h3 class="anchored" data-anchor-id="source-level-reposting-and-qualification-qa-step-23">7.5 Source-level reposting and qualification QA (Step 23)</h3>
+<p>An additional full-data scan reconstructed the <strong>28 strictly Full-time provisional primary posting records</strong> and checked canonical job URLs, publication dates, exact ad text, pay-normalization status and alternative experience evidence.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 42%">
+<col style="width: 57%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Source evidence check</th>
+<th style="text-align: right;">Observed records or groups</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Source posting records (not confirmed distinct vacancies)</td>
+<td style="text-align: right;"><strong>28</strong></td>
+</tr>
+<tr class="even">
+<td>Different canonical job URLs</td>
+<td style="text-align: right;"><strong>23</strong></td>
+</tr>
+<tr class="odd">
+<td>Canonical URLs reused across records</td>
+<td style="text-align: right;"><strong>4 groups / 9 records</strong></td>
+</tr>
+<tr class="even">
+<td>Exact company + title + description repeats</td>
+<td style="text-align: right;"><strong>4 groups / 8 records</strong></td>
+</tr>
+<tr class="odd">
+<td>Numeric USD/year with selected annual-unchanged extraction</td>
+<td style="text-align: right;"><strong>16</strong></td>
+</tr>
+<tr class="even">
+<td>Numeric pay needing further source review</td>
+<td style="text-align: right;"><strong>2</strong></td>
+</tr>
+<tr class="odd">
+<td>No supported numeric normalized salary</td>
+<td style="text-align: right;"><strong>10</strong></td>
+</tr>
+<tr class="even">
+<td>Populated extracted minimum experience years</td>
+<td style="text-align: right;"><strong>8</strong></td>
+</tr>
+<tr class="odd">
+<td>Clear Senior/Lead/Staff/Founding title marker</td>
+<td style="text-align: right;"><strong>19</strong></td>
+</tr>
+<tr class="even">
+<td>Source <code>V3_JOB_STATE</code> values available</td>
+<td style="text-align: right;"><strong>0</strong></td>
+</tr>
+</tbody>
+</table>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Warning
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The dataset provides <strong>no usable state values</strong> for these 28 primary postings, so geographical comparisons based on this field are not defensible. Likewise, repeated job URLs may indicate reposts or refreshed ads; the 23 distinct URLs must <strong>not</strong> be described as 23 verified job vacancies. The 16 annual USD salary records are structural candidates, not a validated wage distribution.</p>
+</div>
+</div>
+<p>The audit retains all 28 source records as provisional pending posting-level deduplication; it does not silently remove advertised roles based only on common text. Research files:</p>
+<ul>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step23_fulltime_source_qa.py">Full-time source evidence script</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step23_fulltime_primary_posting_qa.csv">28-row posting QA audit</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step23_fulltime_reused_url_groups.csv">Reused canonical URL groups</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP23_FULLTIME_PRIMARY_SOURCE_QA.md">Source QA limitations and decisions</a></li>
+</ul>
+<p><strong>Next gate:</strong> validate the original salary ranges and repeated listings before freezing any unique-opening count or computing salary summaries.</p>
 
 
 </section>
