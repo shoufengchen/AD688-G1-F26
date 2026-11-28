@@ -149,7 +149,7 @@ div.csl-indent {
   <li><a href="#selected-industry" id="toc-selected-industry" class="nav-link active" data-scroll-target="#selected-industry">1. Selected industry</a></li>
   <li><a href="#selected-career-pathway" id="toc-selected-career-pathway" class="nav-link" data-scroll-target="#selected-career-pathway">2. Selected career pathway</a></li>
   <li><a href="#intended-audience-and-product-question" id="toc-intended-audience-and-product-question" class="nav-link" data-scroll-target="#intended-audience-and-product-question">3. Intended audience and product question</a></li>
-  <li><a href="#preliminary-literature-and-industry-background" id="toc-preliminary-literature-and-industry-background" class="nav-link" data-scroll-target="#preliminary-literature-and-industry-background">4. Preliminary literature and industry background</a>
+  <li><a href="#research-introduction-employer-scope-and-dataset-verification" id="toc-research-introduction-employer-scope-and-dataset-verification" class="nav-link" data-scroll-target="#research-introduction-employer-scope-and-dataset-verification">4. Research introduction: employer scope and dataset verification</a>
   <ul class="collapse">
   <li><a href="#industry-boundary-u.s.-census-bureau-2022" id="toc-industry-boundary-u.s.-census-bureau-2022" class="nav-link" data-scroll-target="#industry-boundary-u.s.-census-bureau-2022">4.1 Industry boundary — U.S. Census Bureau (2022)</a></li>
   <li><a href="#industry-level-labor-outlook-bls-monthly-labor-review-2026" id="toc-industry-level-labor-outlook-bls-monthly-labor-review-2026" class="nav-link" data-scroll-target="#industry-level-labor-outlook-bls-monthly-labor-review-2026">4.2 Industry-level labor outlook — BLS Monthly Labor Review (2026)</a></li>
@@ -207,8 +207,14 @@ div.csl-indent {
 <p>Our primary audience is a graduate student or early-career applicant targeting product/data analytics roles at software publishers.</p>
 <p><strong>Product question:</strong> Which opportunities within NAICS 5132 balance demand, pay, entry requirements, and skill fit, and what should an applicant learn next?</p>
 </section>
-<section id="preliminary-literature-and-industry-background" class="level2">
-<h2 class="anchored" data-anchor-id="preliminary-literature-and-industry-background">4. Preliminary literature and industry background</h2>
+<section id="research-introduction-employer-scope-and-dataset-verification" class="level2">
+<h2 class="anchored" data-anchor-id="research-introduction-employer-scope-and-dataset-verification">4. Research introduction: employer scope and dataset verification</h2>
+<p>Following the course demonstration, we started with an externally sourced list of <strong>ten historical Software Publishers employers</strong>, then searched those names in the Jobs_2026 dataset using exact normalized names and reviewed aliases.</p>
+<p>The list was published under “Top Businesses by Annual Sales” by NAICS Association; the individual company profiles are dated <strong>July 1, 2022</strong>. It is <strong>not</strong> a verified list of the largest 2026 employers or 2026 hiring leaders.</p>
+<p>The mandatory employer-name lookup yielded <strong>seven matched and three unmatched employer names</strong> across the <strong>815,193-record</strong> Jobs_2026 U.S. V3 release. The seven matched names account for <strong>2,135 raw job-posting records</strong>, of which <strong>2,040</strong> are not flagged as duplicates. The three unmatched names are VMware, Activision Blizzard, and Zillow Group. No parent-company or likely subsidiary postings were automatically counted for these three companies.</p>
+<p>A second validation found that <strong>none</strong> of the 2,135 employer-name-matched records has the V3 NAICS classification <strong>513210</strong>: 1,404 have another code and 731 have missing NAICS. These observations demonstrate a <strong>classification and coverage limitation</strong> between the historical external directory and the course dataset. They are <strong>not</strong> the final NAICS 5132 Product &amp; Data Analytics analytical sample.</p>
+<p>Accordingly, the team will use the external list as an employer-identity audit, preserve unmatched and conflicting evidence, and specify the industry and career inclusion rules separately before generating market statistics.</p>
+<p>Supporting evidence: <a href="./employer_research.html">Step 4 employer profiles</a> and the reproducible <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP05_ACCEPTANCE.md">Step 5 acceptance record</a>. ## 4. Preliminary literature and industry background</p>
 <section id="industry-boundary-u.s.-census-bureau-2022" class="level3">
 <h3 class="anchored" data-anchor-id="industry-boundary-u.s.-census-bureau-2022">4.1 Industry boundary — U.S. Census Bureau (2022)</h3>
 <p>The NAICS reference gives the operational definition needed to delimit our sample. It also warns against combining software publishers (513210) with web hosting or data infrastructure providers (518210) simply because both offer digital products <span class="citation" data-cites="census_naics_513210">(<a href="#ref-census_naics_513210" role="doc-biblioref">U.S. Census Bureau 2022</a>)</span>.</p>
@@ -253,7 +259,7 @@ div.csl-indent {
 <section id="research-ethics-and-methodological-constraints" class="level2">
 <h2 class="anchored" data-anchor-id="research-ethics-and-methodological-constraints">6. Research ethics and methodological constraints</h2>
 <p>External top-employer lists are starting points for discovery, not independently sufficient proof that the employers are still classified under 5132. Where the course dataset lacks reliable NAICS codes, any verified-company analysis must be described as a <strong>limited employer-based sample</strong>, not a census of the full industry.</p>
-<p>All job counts, pay figures, skill frequencies, and model statistics on subsequent pages will be computed only after the actual Jobs_2026 tables are inspected.</p>
+<p>Although initial source tables and employer names have now been inspected, all salary, skill-frequency, and model statistics must be computed only from the final validated NAICS 5132 Product &amp; Data Analytics sample. The employer-name lookup itself is not that sample.</p>
 </section>
 <section id="references" class="level2">
 <h2 class="anchored" data-anchor-id="references">References</h2>
