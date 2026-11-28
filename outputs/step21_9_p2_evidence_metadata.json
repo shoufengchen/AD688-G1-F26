@@ -1,0 +1,15 @@
+{
+  "stage": "M02 Step 21.9 P2 manual review, NOT final cohort",
+  "title_variants": 26,
+  "postings": 33,
+  "described_postings_reviewed": 31,
+  "postings_without_descriptions_unverified": 2,
+  "described_only_provisional_dispositions": {
+    "primary_candidate": 1,
+    "sensitivity_adjacent": 22,
+    "exclude_other_track": 4,
+    "needs_more_evidence": 4
+  },
+  "limitation": "Per-title dispositions are qualitative; do not transfer description evidence to same-title postings without BODY content.",
+  "next": "Review P3/P4 and false negatives before freezing primary/sensitivity career cohorts."
+}
