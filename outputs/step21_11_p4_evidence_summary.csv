@@ -1,0 +1,12 @@
+job_title,posting_records,descriptions_reviewed_in_private,description_missing_unverified,described_postings_provisional_disposition,postings_with_that_disposition,paraphrased_duties_evidence,role_boundary_note,final_inclusion_decision
+"Data Scientist, Social",2,0,2,needs_more_evidence,0,No readable description from two source records,Title resembles possible product analytics but evidence missing,NOT FROZEN
+Principal Data Scientist - Safety,2,0,2,needs_more_evidence,0,No readable description from two records,"Safety science may be policy, abuse prevention or ML; cannot infer",NOT FROZEN
+"Senior Analyst, SEC Reporting & Technical Accounting",2,1,1,exclude_other_track,1,"SEC filings, XBRL and accounting position memos",Financial accounting reporting rather than product analytics,NOT FROZEN
+Technical Director - Data Science (Discovery),2,0,2,needs_more_evidence,0,No readable description; a similar differently punctuated technical director variant exists but is a separate record,Do not inherit evidence from another title variant,NOT FROZEN
+Assoc CRM Marketing Analyst (Switch News),1,0,1,needs_more_evidence,0,No readable description,CRM/marketing analytics possible sensitivity only if duties verified,NOT FROZEN
+Content Management Consultant (CPA/Audit/Financial Reporting),1,1,0,exclude_other_track,1,Accounting/auditing guidance and publication writing,"Domain content consultancy, not product data analysis",NOT FROZEN
+Principal Product Manager (Health Data Platform),1,1,0,exclude_other_track,1,Owns healthcare platform strategy roadmap and delivery,Product management distinct from analyst,NOT FROZEN
+Product Manager (Data Platform),1,1,0,exclude_other_track,1,"Owns data platform backlog, roadmap and portfolio delivery",Product management distinct from analyst,NOT FROZEN
+Revenue Operations Analyst,1,1,0,sensitivity_adjacent,1,"GTM data models, integrations and reporting infrastructure","Revenue operations and data architecture, not product user analytics",NOT FROZEN
+"Senior Product Manager, Data Federation",1,1,0,exclude_other_track,1,Data federation product strategy and platform roadmap,Product manager not analyst,NOT FROZEN
+"Sr. Accountant, Financial Reporting",1,1,0,exclude_other_track,1,"SEC reporting, financial statements and GAAP reconciliations",Accounting practitioner not product analytics,NOT FROZEN
