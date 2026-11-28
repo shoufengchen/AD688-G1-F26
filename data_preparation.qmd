@@ -221,3 +221,33 @@ All full-time filters and aggregate outputs are reproducible and intentionally e
 - [Current Full-time cohort counts](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step22_2_full_time_record_level_cohort_metadata.json)
 - [Full-time primary posting/salary/reposting QA](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step22_3_full_time_primary_data_qa_metadata.json)
 - [Master Excel research evidence register](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/AD688_5132_Research_Evidence_Register.xlsx)
+
+### 7.5 Source-level reposting and qualification QA (Step 23)
+
+An additional full-data scan reconstructed the **28 strictly Full-time provisional primary posting records** and checked canonical job URLs, publication dates, exact ad text, pay-normalization status and alternative experience evidence.
+
+| Source evidence check | Observed records or groups |
+|---|---:|
+| Source posting records (not confirmed distinct vacancies) | **28** |
+| Different canonical job URLs | **23** |
+| Canonical URLs reused across records | **4 groups / 9 records** |
+| Exact company + title + description repeats | **4 groups / 8 records** |
+| Numeric USD/year with selected annual-unchanged extraction | **16** |
+| Numeric pay needing further source review | **2** |
+| No supported numeric normalized salary | **10** |
+| Populated extracted minimum experience years | **8** |
+| Clear Senior/Lead/Staff/Founding title marker | **19** |
+| Source `V3_JOB_STATE` values available | **0** |
+
+::: {.callout-warning}
+The dataset provides **no usable state values** for these 28 primary postings, so geographical comparisons based on this field are not defensible. Likewise, repeated job URLs may indicate reposts or refreshed ads; the 23 distinct URLs must **not** be described as 23 verified job vacancies. The 16 annual USD salary records are structural candidates, not a validated wage distribution.
+:::
+
+The audit retains all 28 source records as provisional pending posting-level deduplication; it does not silently remove advertised roles based only on common text. Research files:
+
+- [Full-time source evidence script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step23_fulltime_source_qa.py)
+- [28-row posting QA audit](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step23_fulltime_primary_posting_qa.csv)
+- [Reused canonical URL groups](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step23_fulltime_reused_url_groups.csv)
+- [Source QA limitations and decisions](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP23_FULLTIME_PRIMARY_SOURCE_QA.md)
+
+**Next gate:** validate the original salary ranges and repeated listings before freezing any unique-opening count or computing salary summaries.

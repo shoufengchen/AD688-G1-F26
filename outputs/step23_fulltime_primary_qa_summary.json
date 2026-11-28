@@ -1,0 +1,33 @@
+{
+  "source_fulltime_primary_postings": 28,
+  "source_titles": 23,
+  "source_employer_name_values": 10,
+  "exact_content_signatures": 24,
+  "repeated_text_groups": 4,
+  "postings_in_repeated_text_groups": 8,
+  "canonical_job_urls_present": 28,
+  "reused_canonical_url_groups": 4,
+  "postings_in_reused_url_groups": 9,
+  "salary_structural_status_counts": {
+    "source_pay_requires_review": 2,
+    "no_numeric_salary": 10,
+    "usd_annual_structurally_comparable": 16
+  },
+  "experience_status_counts": {
+    "missing_not_zero": 20,
+    "min_years_extracted": 8
+  },
+  "title_seniority_counts": {
+    "not_determined_by_title": 9,
+    "advanced_title": 19
+  },
+  "posted_date_present": 28,
+  "location_state_present": 0,
+  "limits": [
+    "Distinct source IDs are not verified distinct vacancies",
+    "Exact ad text may represent different geographic positions",
+    "Structural salary comparability does not certify original offer ranges",
+    "Missing years of experience are not treated as zero",
+    "Primary career cohort remains provisional"
+  ]
+}
