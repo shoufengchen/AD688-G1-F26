@@ -1,0 +1,19 @@
+{
+  "step": "21.22 Generic-keyword excluded-title role-boundary check",
+  "title_values": 9,
+  "source_posting_records": 11,
+  "descriptions_read_privately": 11,
+  "direct_product_data_analytics_accepted": 0,
+  "provisional_dispositions": {
+    "sensitivity_applied_research": 2,
+    "exclude_sales": 1,
+    "sensitivity_data_operations": 1,
+    "sensitivity_data_services": 3,
+    "exclude_operations": 1,
+    "sensitivity_user_research": 1,
+    "exclude_tax_profession": 1,
+    "exclude_executive_product_management": 1
+  },
+  "warning": "These 11 postings were inspected for title-recall errors. None has sufficient direct role-duty evidence for strict Product/Data Analytics. User research/data services/AI science may be reported as separate adjacent sensitivity categories.",
+  "still_unreviewed_title_boundaries": "The separately flagged 90 engineering titles and 17 management titles remain excluded by explicit occupational-type rules; not every posting has been manually inspected."
+}
