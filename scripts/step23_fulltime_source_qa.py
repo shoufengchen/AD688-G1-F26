@@ -26,6 +26,7 @@ fields=["ID","TITLE_RAW","COMPANY_NAME","POSTED","URL","V3_JOB_STATE","V3_JOB_CI
         "WORK_TYPE_EVIDENCE","BODY","HTML_DESCRIPTION_TEXT","NORMALIZED_SALARY",
         "NORMALIZED_SALARY_FROM","NORMALIZED_SALARY_TO","SALARY_CURRENCY",
         "ORIGINAL_PAY_PERIOD","SALARY_NORMALIZATION_STATUS","SALARY_EXTRACTION_STATUS",
+        "SALARY_EXTRACTION_EVIDENCE","SALARY_SOURCE_RECOVERY_EVIDENCE","ENDPOINT_SALARY_EVIDENCE",
         "MIN_YEARS_EXPERIENCE","EXPERIENCE_REQUIRED"]
 assert set(fields)<=set(dataset.schema.names),set(fields)-set(dataset.schema.names)
 def text(x,n=200):
@@ -85,7 +86,14 @@ for b in dataset.scanner(columns=fields,filter=ds.field("V3_EMPLOYER_NAICS_CODE"
             "pay_status":pay,"pay_period":period or "missing",
             "currency":currency or "missing","normalization":norm_status or "missing",
             "extraction":extract or "missing","min_years":exp if expflag=="min_years_extracted" else "",
-            "experience_status":expflag,"seniority":advanced(title)})
+            "experience_status":expflag,"seniority":advanced(title),
+            # All the following diagnostic evidence stays PRIVATE on EC2.
+            "salary_mid_private":norm,"salary_low_private":low,"salary_high_private":high,
+            "salary_extraction_evidence_private":d["SALARY_EXTRACTION_EVIDENCE"][i],
+            "salary_recovery_evidence_private":d["SALARY_SOURCE_RECOVERY_EVIDENCE"][i],
+            "salary_endpoint_evidence_private":d["ENDPOINT_SALARY_EVIDENCE"][i],
+            "experience_required_private":d["EXPERIENCE_REQUIRED"][i],
+            "body_private":str(body)})
 assert len(records)==28,len(records)
 assert len({x["id_private"] for x in records})==28
 records.sort(key=lambda x:(x["employer"].casefold(),x["title"].casefold(),x["date"],x["state"],x["id_private"]))

@@ -251,3 +251,32 @@ The audit retains all 28 source records as provisional pending posting-level ded
 - [Source QA limitations and decisions](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP23_FULLTIME_PRIMARY_SOURCE_QA.md)
 
 **Next gate:** validate the original salary ranges and repeated listings before freezing any unique-opening count or computing salary summaries.
+
+### 7.6 Listing-link sensitivity and experience interpretation
+
+We additionally compared the **28 strictly Full-time provisional primary posting records** with their canonical job links, rather than assuming each source posting is an independent job vacancy. The source scan returns **23 distinct links**; four links are repeated across **nine** source postings.
+
+| Source quality or sensitivity check | Result |
+|---|---:|
+| Strict Full-time provisional primary source records | **28** |
+| Canonical job URLs | **23** |
+| Distinct URLs with at least one structurally valid annual USD salary | **15** |
+| URLs with a comparable salary when selecting only the latest-dated source posting | **14** |
+| Annual USD source posting records with arithmetically consistent amount ranges | **16** |
+| Extracted `MIN_YEARS_EXPERIENCE` values greater than zero | **3** |
+| Extracted zero-year values without confirmed zero-experience requirements | **5** |
+| Missing extracted minimum years | **20** |
+| Advanced/senior title indicators | **19** |
+
+::: {.callout-important}
+A repeated URL may represent refreshed advertising data, but it is **not proof of a single job vacancy**. Moreover, an extracted `0` in the experience field does **not** prove a job is open to entry-level applicants. We therefore avoid reporting either **23 confirmed openings** or an entry-level share from title/experience gaps.
+:::
+
+The same link can have different salary-extraction completeness across repeated source records. Our link-level sensitivity keeps two separate transparent definitions—**any supported annual salary on the link** versus **annual salary on the latest source posting**—instead of picking whichever observation has the most attractive salary.
+
+- [Link-level sensitivity data (23 groups)](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step24_fulltime_link_level_sensitivity.csv)
+- [Salary and experience evidence flags (28 source records)](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step24_fulltime_salary_experience_flags.csv)
+- [Reproducibility script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step24_fulltime_link_salary_audit.py)
+- [Full methods and limitations](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP24_FULLTIME_LISTING_SENSITIVITY.md)
+
+Salary averages, unique-vacancy totals and the final career cohort remain **unverified** at this stage.

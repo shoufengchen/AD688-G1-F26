@@ -1,0 +1,30 @@
+{
+  "analysis_stage": "Step24 full-time link-level and original salary evidence audit",
+  "primary_source_postings": 28,
+  "canonical_link_groups": 23,
+  "excess_records_after_one_per_link": 5,
+  "canonical_links_with_more_than_one_posting": 4,
+  "postings_on_reused_links": 9,
+  "annual_usd_structurally_comparable_source_records": 16,
+  "annual_usd_salary_source_range_checks": {
+    "not_applicable": 12,
+    "structural_range_ok": 16
+  },
+  "distinct_links_with_any_annual_usd_evidence": 15,
+  "latest_posting_per_link_with_annual_usd_evidence": 14,
+  "links_with_disagreeing_annual_usd_values": 0,
+  "experience_extraction_status": {
+    "not_extracted": 20,
+    "zero_extract_not_verified_as_zero_requirement": 5,
+    "positive_year_extracted": 3
+  },
+  "records_with_explicit_years_in_required_field": 2,
+  "advanced_title_status": {
+    "not_determined_by_title": 9,
+    "advanced_title": 19
+  },
+  "geography_flag": "V3_JOB_STATE missing for all 28 source postings",
+  "interpretation": "One-per-link is a sensitivity unit only, not an independently validated opening count; choosing latest observation changes salary coverage.",
+  "decision": "Do not average salaries, infer zero years from extracted 0.0, treat unknown-title seniority as entry-level, or silently deduplicate different dated posts.",
+  "next": "Validate underlying salary-range evidence and assess job-family concentration, then decide if descriptive Market Baseline is defensible."
+}
