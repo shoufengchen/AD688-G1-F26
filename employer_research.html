@@ -127,11 +127,10 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#research-protocol" id="toc-research-protocol" class="nav-link active" data-scroll-target="#research-protocol">Research protocol</a></li>
-  <li><a href="#external-discovery-not-yet-completed" id="toc-external-discovery-not-yet-completed" class="nav-link" data-scroll-target="#external-discovery-not-yet-completed">External discovery (not yet completed)</a></li>
-  <li><a href="#internal-validation-in-jobs_2026-pending" id="toc-internal-validation-in-jobs_2026-pending" class="nav-link" data-scroll-target="#internal-validation-in-jobs_2026-pending">Internal validation in Jobs_2026 (pending)</a></li>
-  <li><a href="#decision-rule" id="toc-decision-rule" class="nav-link" data-scroll-target="#decision-rule">Decision rule</a></li>
-  <li><a href="#pending-evidence-table" id="toc-pending-evidence-table" class="nav-link" data-scroll-target="#pending-evidence-table">Pending evidence table</a></li>
+  <li><a href="#purpose" id="toc-purpose" class="nav-link active" data-scroll-target="#purpose">Purpose</a></li>
+  <li><a href="#ten-candidate-employers-identified" id="toc-ten-candidate-employers-identified" class="nav-link" data-scroll-target="#ten-candidate-employers-identified">Ten candidate employers identified</a></li>
+  <li><a href="#next-cross-check-against-jobs_2026" id="toc-next-cross-check-against-jobs_2026" class="nav-link" data-scroll-target="#next-cross-check-against-jobs_2026">Next: cross-check against Jobs_2026</a></li>
+  <li><a href="#current-data-validation-status" id="toc-current-data-validation-status" class="nav-link" data-scroll-target="#current-data-validation-status">Current data validation status</a></li>
   </ul>
 </nav>
     </div>
@@ -157,70 +156,128 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="research-protocol" class="level2">
-<h2 class="anchored" data-anchor-id="research-protocol">Research protocol</h2>
-<p>The lecture demonstrated finding leading employers externally, then searching for those employers in course job-posting data. We will apply this to <strong>NAICS 5132</strong> using sources documented in <a href="./methodology.html">the Research Methodology</a>.</p>
+<section id="purpose" class="level2">
+<h2 class="anchored" data-anchor-id="purpose">Purpose</h2>
+<p>The classroom demonstration used <strong>external industry research</strong> to identify candidate employers before searching for them in the course’s job-postings dataset. This is our first externally sourced shortlist for <strong>NAICS 5132 — Software Publishers</strong>.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Warning
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Not a verified 2026 employer ranking.</strong> NAICS Association provides a “Top Businesses by Annual Sales” list, but its individual company profiles display <strong>2022-07-01</strong> report dates. The list mixes legacy subsidiary names and diversified business groups. These companies are <strong>candidates for validation and Jobs_2026 matching</strong>, not final ranked employers or measured job opportunities.</p>
+</div>
+</div>
 </section>
-<section id="external-discovery-not-yet-completed" class="level2">
-<h2 class="anchored" data-anchor-id="external-discovery-not-yet-completed">External discovery (not yet completed)</h2>
-<ol type="1">
-<li>Search <strong>NAICS 5132 Software Publishers largest companies</strong> and <strong>top employers</strong>.</li>
-<li>Inspect the source’s ranking year and metric (revenue vs.&nbsp;employment vs.&nbsp;hiring).</li>
-<li>Verify business type and potential parent/subsidiary distinctions against the NAICS industry definition.</li>
-<li>Capture canonical names, aliases, and citations for each of ten candidate employers.</li>
-<li>Do not claim a definitive rank when sources do not provide a comparable ranking.</li>
-</ol>
-</section>
-<section id="internal-validation-in-jobs_2026-pending" class="level2">
-<h2 class="anchored" data-anchor-id="internal-validation-in-jobs_2026-pending">Internal validation in Jobs_2026 (pending)</h2>
-<ol type="1">
-<li>Inspect <code>companies</code> and <code>job_postings</code> schema.</li>
-<li>Identify company keys and employer name columns.</li>
-<li>Prefer unique identifiers to unsafe substring matching.</li>
-<li>Match exact names, then review aliases; quarantine ambiguous matches.</li>
-<li>Count <strong>distinct</strong> postings and employers.</li>
-<li>Identify postings that belong to Product &amp; Data Analytics.</li>
-<li>Check coverage for salary, skills, geography, experience, and remote indicators.</li>
-</ol>
-</section>
-<section id="decision-rule" class="level2">
-<h2 class="anchored" data-anchor-id="decision-rule">Decision rule</h2>
-<p><strong>Preferred:</strong> A verified industry-code filter and an independent top-employer coverage check.</p>
-<p><strong>Fallback:</strong> A verified shortlist-based sample, clearly labeled as such, without claims that it represents all employers in 5132.</p>
-</section>
-<section id="pending-evidence-table" class="level2">
-<h2 class="anchored" data-anchor-id="pending-evidence-table">Pending evidence table</h2>
+<section id="ten-candidate-employers-identified" class="level2">
+<h2 class="anchored" data-anchor-id="ten-candidate-employers-identified">Ten candidate employers identified</h2>
+<p>All ten names appear on the <a href="https://www.naics.com/naics-code-description/?code=5132&amp;v=2022">NAICS Association industry page for 5132</a>. Their order below is a working checklist, <strong>not</strong> a claim that they ranked 1 through 10 by 2026 revenue or hiring.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
-<th>Check</th>
-<th>Current status</th>
+<th>Candidate company</th>
+<th>Evidence and follow-up</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Ten candidate employers with source links</td>
-<td>Not yet researched</td>
+<td><a href="https://www.naics.com/company-profile-page/?co=16303">Microsoft Corporation</a></td>
+<td>Secondary profile shows 513210; confirm employer entity in dataset</td>
 </tr>
 <tr class="even">
-<td>NAICS classification evidence</td>
-<td>Not yet checked</td>
+<td><a href="https://www.naics.com/company-profile-page/?co=3797">VMware Inc</a></td>
+<td>2022 profile; acquired by Broadcom in 2023; map parent/brand separately</td>
 </tr>
 <tr class="odd">
-<td>Names/aliases matched in Jobs_2026</td>
-<td>Pending EC2 access</td>
+<td><a href="https://www.naics.com/company-profile-page/?co=863">Oracle Corporation</a></td>
+<td>Secondary profile shows 513210</td>
 </tr>
 <tr class="even">
-<td>Distinct postings by employer</td>
-<td>Pending EC2 access</td>
+<td><a href="https://www.naics.com/company-profile-page/?co=16086">Intuit Inc</a></td>
+<td>Secondary profile shows 513210</td>
 </tr>
 <tr class="odd">
-<td>Valid salary / skill coverage</td>
-<td>Pending EC2 access</td>
+<td><a href="https://www.naics.com/company-profile-page/?co=681">Salesforce Inc</a></td>
+<td>Secondary profile shows 513210; another classification also listed</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.naics.com/company-profile-page/?co=8237">Activision Blizzard Inc</a></td>
+<td>2022 profile; acquired by Microsoft in 2023; do not double-count employer groups</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.naics.com/company-profile-page/?co=15209">Block Inc</a></td>
+<td>Industry listing; individual profile not accessible during first review</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.naics.com/company-profile-page/?co=9162">Global Payments Inc</a></td>
+<td>Secondary profile shows 513210; confirm software-vs-payment activities</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.naics.com/company-profile-page/?co=865">Adobe Inc</a></td>
+<td>Secondary profile shows 513210</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.naics.com/company-profile-page/?co=17001">Zillow Group Inc</a></td>
+<td>Secondary profile shows 513210 and 531210; verify inclusion carefully</td>
 </tr>
 </tbody>
 </table>
-<p>The raw tracking template is in <code>research/employer_research_template.csv</code>. Counts will be inserted only after they can be reproduced.</p>
+<p>Ownership changes are documented in <a href="https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware">Broadcom’s 2023 VMware closing announcement</a> and <a href="https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/">Microsoft’s 2023 Activision Blizzard announcement</a>.</p>
+<p><strong>Research note:</strong> The first ten candidates are intentionally taken from a single documented industry-specific list to reproduce the instructor’s workflow. Before defining the final analytical sample, compare the classifications with the most relevant company and employer records, and verify that the list is appropriate for the study’s scope.</p>
+</section>
+<section id="next-cross-check-against-jobs_2026" class="level2">
+<h2 class="anchored" data-anchor-id="next-cross-check-against-jobs_2026">Next: cross-check against Jobs_2026</h2>
+<ol type="1">
+<li>Check the real <code>companies</code> and <code>job_postings</code> schemas.</li>
+<li>Locate employer names and <strong>stable company identifiers</strong>.</li>
+<li>Match the ten names with reviewed aliases, recording exact/alias/ambiguous/unmatched status.</li>
+<li>Check any available NAICS/SIC fields rather than presuming a company belongs solely to 5132.</li>
+<li>Count distinct jobs, then filter to Product &amp; Data Analytics roles.</li>
+<li>Validate salaries, skills, locations, experience, and remote indicators.</li>
+<li>Decide whether a <strong>whole-industry 5132 slice</strong> is possible or whether a limited, clearly labeled employer-based sample is necessary.</li>
+</ol>
+</section>
+<section id="current-data-validation-status" class="level2">
+<h2 class="anchored" data-anchor-id="current-data-validation-status">Current data validation status</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Evidence</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>External industry-specific list</td>
+<td>Found</td>
+</tr>
+<tr class="even">
+<td>Company-level secondary NAICS profiles</td>
+<td>Partially reviewed</td>
+</tr>
+<tr class="odd">
+<td>2026 parent-company verification</td>
+<td>VMware and Activision checked</td>
+</tr>
+<tr class="even">
+<td>Current 2026 top-ten ranking</td>
+<td><strong>Not established</strong></td>
+</tr>
+<tr class="odd">
+<td>Names/aliases in Jobs_2026</td>
+<td><strong>Not checked — EC2 SSH unavailable</strong></td>
+</tr>
+<tr class="even">
+<td>Jobs / salary / skill sample sizes</td>
+<td><strong>Not computed</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The machine-readable tracking file is <code>research/employer_research_template.csv</code>. No employer match or hiring statistic should appear in the site until reproduced from the actual dataset.</p>
 
 
 </section>
