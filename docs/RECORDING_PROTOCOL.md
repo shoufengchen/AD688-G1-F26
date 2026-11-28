@@ -28,3 +28,6 @@ Never invent company rankings, treat a 2022 employer directory as a 2026 hiring 
 ## Updating the master workbook
 
 Open the workbook in the team repo, record each new step on the correct worksheet, save it, and commit/push the workbook along with code or the corresponding source/aggregate record. If another team member edited the file, pull first and reconcile changes; do not silently overwrite their work.
+
+## Verified execution log for Steps 08-16
+The team workbook docs/STEP08_16_EXECUTION_LOG.xlsx records each classroom step, its individual GitHub commit, Spark-preview QC, and successful Actions/Pages checks. It supplements (rather than replaces) the historical top-ten employer master workbook.
