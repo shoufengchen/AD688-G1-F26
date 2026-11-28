@@ -1,5 +1,7 @@
 # M02 Step 24 — Full-time Listing-Link Sensitivity and Salary/Experience Quality
 
+> Historical evidence at this step. The current main 91-record source QA and reviewed experience results are in [Step 29](STEP29_EXPANDED_SOURCE_QA.md).
+
 **Scope:** Jobs_2026 (20 Parquet files), NAICS 513210 software publishers, strict `JOB_TYPES = Full-time`, source `IS_DUPLICATE is not True`, reviewed direct Product/Data Analytics job duties.
 
 **Status:** A verified *sensitivity analysis* comparing **posting records** with **canonical job-link groups**. The final distinct-vacancy and salary-analysis populations are **not frozen**.

@@ -95,3 +95,6 @@ Never commit `.env`, API keys, credentials, private student assessments, or bulk
 
 
 **Step 28 - Expanded career scope (current):** Main descriptive analysis includes 91 strict Full-time records (28 direct + 63 adjacent), with 77 canonical-link sensitivity units and one missing link. Reconciled salary n=57; skills n=76. Combined baseline and skill benchmark are now the default; direct and adjacent strata remain distinct for comparison. Private expanded panel is on EC2; team gap weights use the combined benchmark. Actual team assessments and adjacent manual experience review remain pending.
+
+
+**Step 29 - Complete 91-record retrospective QA (current):** All source records replayed, 72 numeric experience statements reviewed, 59 advanced title markers, 84 exact content signatures, 77 canonical links, 57 source-reconciled salaries. Current data dictionary, Home, Methodology, Data Preparation, Market Baseline and Skill Gap pages are synchronized. Use the reviewed private panel for future career evaluation. The earlier 28-record audits are historical subgroup evidence.

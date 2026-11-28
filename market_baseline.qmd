@@ -3,7 +3,7 @@ title: "Market Baseline"
 subtitle: "Software Publishers | Product & Data Analytics"
 ---
 
-## Current analysis: expanded 91-record career scope (Step 28)
+## Current analysis: expanded 91-record career scope (Steps 28?29)
 
 The team has expanded the analytical scope to **91 strict Full-time source postings** within exact NAICS 513210: **28 direct Product & Data Analytics records and 63 adjacent analytics-related records**. This supersedes the former direct-only main analysis. All subsequent descriptive analysis uses the combined population, with the original direct and adjacent strata reported separately when relevant. The 1,980-record strict Full-time industry population and prior filtering rules are unchanged. The expanded snapshot covers the observed January?September 2026 career-posting dates. It is not a representative census, an independent vacancy count, or a claim that all adjacent roles have direct product duties.
 
@@ -36,9 +36,11 @@ The adjacent records underwent the same stored BODY/SALARIES text reconciliation
 | Analysis unit | Salary n | Median USD | Mean USD |
 | --- | --- | --- | --- |
 | Combined | 57 | 216,000 | 214,472 |
-| Direct | 16 | 246,262 | 236,313 |
+| Direct | 16 | 246,263 | 236,313 |
 | Adjacent | 41 | 207,545 | 205,949 |
 | Latest link | 50 | 214,500 | 211,551 |
+| Any reconciled nonconflicting link | 53 | 216,000 | 214,271 |
+| Combined BODY-source only | 23 | 242,525 | 226,840 |
 | Combined excluding Roblox and Strava | 24 | 156,000 | 154,504 |
 
 The combined median is $216,000, lower than the narrower direct snapshot. Excluding Roblox and Strava yields $156,000 with 24 eligible records; employer and role composition still matter. There are 77 canonical link groups among 90 records with a usable URL; one has no link and is retained in the posting-level analysis only. Latest-link salary results are a sensitivity view, not verified distinct vacancies.
@@ -55,7 +57,30 @@ The fallback location labels appear in 63 records; 28 lack a usable label. These
 
 ![](figures/expanded_scope/experience.svg)
 
-For an apples-to-apples comparison across all 91 records, only 15 positive structured experience values are currently usable (3 direct, 12 adjacent); 76 are missing, zero or otherwise not positive. The 22 manually reviewed direct descriptions remain a separate higher-context measure. Adjacent general experience and education statements still need manual review; no entry-level share can be inferred.
+For an apples-to-apples comparison across all 91 records, only 15 positive structured experience values are currently usable (3 direct, 12 adjacent); 76 are missing, zero or otherwise not positive. Manual review now covers both strata: 72 records have stated relevant years (22 direct, 50 adjacent). The chart below is the active experience distribution. The structured fields are retained only as a coverage comparison; no entry-level share can be inferred. Required education remains insufficiently separated.
+
+![](figures/expanded_qa/reviewed_experience.svg)
+
+| Experience years / lower bound | Combined (91) | Direct (28) | Adjacent (63) | Latest link (77) |
+| --- | --- | --- | --- | --- |
+| 1 | 4 | 1 | 3 | 4 |
+| 2 | 4 | 2 | 2 | 4 |
+| 3 | 7 | 2 | 5 | 6 |
+| 4 | 15 | 2 | 13 | 13 |
+| 5 | 29 | 13 | 16 | 23 |
+| 6 | 3 | 0 | 3 | 3 |
+| 7 | 4 | 0 | 4 | 3 |
+| 8 | 3 | 2 | 1 | 3 |
+| 10 | 3 | 0 | 3 | 2 |
+| Unknown | 19 | 6 | 13 | 16 |
+
+![](figures/expanded_qa/seniority.svg)
+
+59 records contain advanced title markers and 32 do not establish seniority by title.
+
+![](figures/expanded_qa/months.svg)
+
+Observed June counts are 34, July 19 and September 17; the source snapshot is not evidence of seasonal demand.
 
 ### Coverage
 
@@ -65,92 +90,17 @@ For an apples-to-apples comparison across all 91 records, only 15 positive struc
 | Usable raw location labels | 63 | 18 | 45 |
 | Known work arrangement | 45 | 12 | 33 |
 | Positive structured experience | 15 | 3 | 12 |
-| Manual description experience review | 22 | 22 | 0 |
+| Manual description experience review | 72 | 22 | 50 |
 | Stored-source-reconciled salary | 57 | 16 | 41 |
 | Separated minimum education | 0 | 0 | 0 |
 | Normalized state | 0 | 0 | 0 |
 
-The cleaned expanded panel is on EC2 at data/interim/career_market_panel_expanded.csv. Public aggregate outputs and reproducible code are linked below. Historical direct-only EDA follows for comparison; do not use its smaller denominator as the current main scope.
+The active reviewed expanded panel is on EC2 at data/interim/career_market_panel_expanded_reviewed.csv. All 91 records have source-matched QA flags. See [current source audit](data_preparation.qmd) and [Step 29 QA summary](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_expanded_qa_summary.json). Public aggregate outputs and reproducible code are linked below. Historical direct-only EDA follows for comparison; do not use its smaller denominator as the current main scope.
 
 [Expanded aggregate data](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_aggregates.csv) | [Expanded audit summary](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_summary.json) | [Expanded scope script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step28_expanded_scope.py)
 
 ---
 
-## Historical direct-only baseline (Step 26; comparison only)
+## Historical comparison
 
-
-## 1. Analytical scope and observed period
-
-The analysis uses Jobs_2026 US V3 (20 Parquet files), employer NAICS **513210** (within 5132), and strictly Full-time postings. The retained industry population contains 1,980 records dated January 8 to October 1, 2026. The fixed primary snapshot contains **28 direct career posting records** dated January 29 to September 28, 2026; 63 adjacent career records are retained separately for sensitivity analysis. The period is the observed source window, not a complete annual census. The 23 canonical links are a sensitivity denominator, not verified distinct vacancies.
-
-## 2. Job volume and employers
-
-![](figures/market_baseline/role_volume.svg){fig-alt="Product and growth 21, business data and BI 5, advanced experimentation 2"}
-
-Product/Growth Analytics accounts for 21 of 28 direct records, Business Data/BI for 5 and Advanced Experimentation for 2. The latest-record-per-link sensitivity yields 18, 4 and 1, respectively, preserving the same ordering. These counts describe the chosen occupational filter, not the entire industry or a national vacancy estimate.
-
-![](figures/market_baseline/employers.svg){fig-alt="Roblox and Strava are the most frequent employer labels"}
-
-Roblox (11) and Strava (6) together account for 17 of 28 records (60.7%). Concentration in these employers limits generalization. These are the most frequent employer labels within this selected snapshot, not the previously researched historical top ten software publishers.
-
-![](figures/market_baseline/months.svg){fig-alt="Observed posting months"}
-
-The largest observed monthly counts are June and August (8 each). Months absent from the chart had no observed direct records; this is not evidence of seasonal demand or comprehensive market coverage.
-
-## 3. Advertised annual salary distribution
-
-The 16 reconciled records (4 original BODY matches and 12 structured SALARIES text matches) have numeric annual USD values. For each record, the analysis uses the midpoint of the stored advertised range, including fixed amounts. Twelve records are not eligible for this analysis and are not imputed.
-
-![](figures/market_baseline/salary_distribution.svg){fig-alt="Distribution of annual salary midpoints for 16 source records"}
-
-| Analysis unit | Eligible n | Median midpoint (USD) | Mean midpoint (USD) |
-|---|---:|---:|---:|
-| Posting records | 16 | 246,263 | 236,313 |
-| Canonical link, any reconciled evidence | 15 | 242,525 | 235,401 |
-| Canonical link, latest record only | 14 | 242,525 | 231,269 |
-| Posting records excluding Roblox and Strava | 3 | 153,500 | 145,167 |
-
-The full 16-record midpoint range is $115,000 to $293,245. Roblox and Strava account for 13 of those 16 salary records. Excluding both lowers the observed median substantially, but leaves only three records; this is a sensitivity diagnostic, not a representative alternative estimate. No observation is trimmed solely for being high. The stored text is reconciled, not independently verified on live employer sites; geography, seniority, equity, bonuses and base/total compensation comparability remain uncertain. These are advertised midpoints, not wages earned, and must not be presented as expected graduate compensation.
-
-## 4. Work arrangement and location
-
-![](figures/market_baseline/arrangement.svg){fig-alt="8 onsite, 3 hybrid, 1 remote, 16 unknown"}
-
-Eight records are labelled On-site, three Hybrid and one Remote. Sixteen are unknown (57.1%); they cannot be assigned to onsite or remote. Among the 12 explicitly labelled records, eight are onsite, but the labelled subset may be selective. For the 63 adjacent records, the corresponding counts are 23 onsite, 8 hybrid, 2 remote and 30 unknown. The separate cohort is not pooled with the direct records.
-
-![](figures/market_baseline/location_labels.svg){fig-alt="San Mateo 11, San Francisco 3, New York 2, Bay Area 1, Denver 1, missing 10"}
-
-The normalized V3 city, state and country fields are absent across both career cohorts. The fallback CITY_NAMES field contains usable location-label mentions in 18 direct records. San Mateo is the most frequent label (11), followed by San Francisco (3), New York (2), Bay Area (1), and Denver (1); 10 have no usable label. Two-letter region tokens are excluded and explicit New York aliases harmonized. Bay Area is a region, not a city. These are unverified source labels, not confirmed work locations; labels can be multiple per record. No state-level map or geographical salary ranking is justified.
-
-## 5. Experience and education
-
-![](figures/market_baseline/experience.svg){fig-alt="Most common stated experience is five years, 13 records; six unknown"}
-
-The manual description review identifies relevant experience years in 22 records, compared with only three positive structured experience values. Nineteen mention a stated value or lower bound of at least three years; five years is the most frequent value (13). Six are unknown. Some statements are preferences or conditional on education, so the counts do not establish formal eligibility or the share of entry-level jobs. The numeric minimum required education is not reliably available: none of the 28 have a populated separated minimum, although one has a required-stated status and seven mention optional education. Generic education mentions are not substituted for required qualifications.
-
-## 6. Coverage and next analytical gate
-
-| Data availability / evidence | Primary (28) | Adjacent (63) |
-|---|---:|---:|
-| Valid posted date | 28 | 63 |
-| Nonempty extracted skills | 23 | 53 |
-| Known work arrangement | 12 | 33 |
-| Usable location labels (not verified geography) | 18 | 45 |
-| Normalized V3 state/city/country | 0 | 0 |
-| Separated minimum education | 0 | 0 |
-| Source SOC occupation label | 12 | 42 |
-| Positive structured experience | 3 | 12 |
-| Manually reviewed relevant experience | 22 | Not reviewed |
-| Structurally eligible annual USD salary | 16 | 41 |
-| Source-reconciled annual USD salary | 16 | Not reviewed |
-
-Skill coverage is sufficient for a bounded skills audit, not a complete statement of employer requirements. The 63 adjacent records must stay separate; their salary and experience evidence has not received the same manual reconciliation as the primary cohort. The next module will compare market skill signals with actual team self-assessments (not invented proficiency ratings).
-
-## 7. Reproduction and deliverables
-
-- [Cleaning and baseline script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step26_market_baseline.py)
-- [Aggregate baseline data](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step26_market_baseline_aggregates.csv)
-- [Detailed baseline summary](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step26_market_baseline_summary.json)
-- [Data dictionary](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP26_DATA_DICTIONARY.md)
-
-The cleaned 91-row panel is exported on authorized EC2 at data/interim/career_market_panel.csv. The private panel includes restricted source identifiers, URLs, and posting-level salary/skill data and is excluded from the public repository. The website is rendered using publication-safe aggregates and figures only.
+The prior direct-only baseline is archived in [Step 26 aggregate data](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step26_market_baseline_summary.json). Direct and adjacent subgroup comparisons are included in the active tables above.

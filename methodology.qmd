@@ -7,7 +7,7 @@ title: "Research Methodology"
 We follow the instructor's industry-first workflow, with separate external evidence collection and reproducible course-data validation.
 
 ::: {.callout-warning}
-**Data-preparation selection counts have been computed and published.** Market Baseline, salary modeling and final career conclusions have **not** yet been validated. The current working data scope is explicitly **Full-time-only**.
+**The expanded 91-record descriptive baseline and skill benchmark have been computed.** Stored-source salary evidence has been reconciled for 57 records; all 91 source records have completed repost and experience QA (72 have stated numeric years); actual team ratings and final career evaluation remain pending. The active scope is strictly **Full-time-only**.
 :::
 
 ## Stage 1 — Define the scope
@@ -38,13 +38,13 @@ If the data does not contain a reliable industry field, identify a verified **em
 
 **Implemented employment filter (current):** After exact `513210` employer NAICS matching and the dataset's duplicate marker, retain only records with `JOB_TYPES = ['Full-time']` and no conflicting employment evidence or explicit fixed-term/internship/part-time title indication. Exclude missing, mixed, Contract, Internship, Temporary and Part-time types instead of inferring Full-time from the job text or remote status. This leaves **1,980** of the original **2,825** non-duplicate-flagged industry-coded records (see [Data Preparation](data_preparation.qmd)).
 
-Next, classify these **1,980 Full-time source records** using the reviewed role-duty taxonomy and posting-level job description. Current provisional results: **28 direct Product & Data Analytics candidates**, **63 adjacent-role candidates**, **49 with missing descriptions** and **7 with insufficient duties evidence**. These are *posting records*, not unique vacancies or a finalized sample. Internship results from the earlier audit are now excluded from the active analysis.
+Next, classify these **1,980 Full-time source records** using the reviewed role-duty taxonomy and posting-level job description. Current results: **28 direct Product & Data Analytics candidates** and **63 adjacent-role candidates** form the active **91-record** descriptive sample; **49 with missing descriptions** and **7 with insufficient duties evidence** remain excluded. These are *posting records*, not unique vacancies. Internship results from the earlier audit are now excluded from the active analysis.
 
 ## Stage 6 — Data quality and baseline statistics
 
 Document duplicate handling, salary-period normalization, missing values, location definitions, remote/onsite encoding, experience and education categorization, and skill extraction.
 
-Compute job-volume, pay, geography, work arrangement, experience, and employer summaries from the final validated sample only.
+Compute job-volume, pay, geography, work arrangement, experience, and employer summaries from the 91-record expanded sample using explicit field-specific denominators. Use 77 canonical links only for sensitivity; do not infer missing geography or experience.
 
 ## Stage 7 — Career evaluation
 
@@ -62,4 +62,6 @@ Run heavy data processing in the authorized EC2 workspace, save only reviewed pu
 | `research/source_log.csv` | Initial verified background sources |
 | `research/employer_match_audit.csv` | Earlier employer-match workflow; see master research evidence register |
 | `outputs/step22_1_full_time_cleaning_metadata.json` | Verified Full-time work-type distribution |
-| `outputs/step22_2_full_time_record_level_cohort_metadata.json` | Current Full-time cohort status; not frozen |
+| `outputs/step22_2_full_time_record_level_cohort_metadata.json` | Historical selection audit; 28 direct + 63 adjacent |
+| `outputs/step28_expanded_summary.json` | Expanded 91-record baseline and skill evidence |
+| `outputs/step29_expanded_qa_summary.json` | Current full source QA, experience and link sensitivity |

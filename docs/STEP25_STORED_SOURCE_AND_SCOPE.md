@@ -1,5 +1,7 @@
 # M02 Step 25 - Stored salary-source reconciliation and bounded descriptive scope
 
+> Historical evidence at this step. The current main 91-record source QA and reviewed experience results are in [Step 29](STEP29_EXPANDED_SOURCE_QA.md).
+
 **Source:** Jobs_2026 US V3, 20 Parquet parts; exact employer NAICS 513210; strict Full-time work-type and prior career-duty filters. This is a dataset audit, not a fresh verification of live employer pages.
 
 ## Evidence findings

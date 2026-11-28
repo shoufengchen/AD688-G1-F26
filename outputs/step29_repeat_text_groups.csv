@@ -1,0 +1,8 @@
+group,records,audit_refs,distinct_links,distinct_dates,disposition
+T-001,2,ADJ-030; ADJ-031,2,2,not_automatically_deleted
+T-002,2,ADJ-033; ADJ-034,1,2,not_automatically_deleted
+T-003,2,ADJ-053; ADJ-054,1,2,not_automatically_deleted
+T-004,2,FT-003; FT-004,1,2,not_automatically_deleted
+T-005,2,FT-007; FT-008,1,2,not_automatically_deleted
+T-006,2,FT-015; FT-016,1,1,not_automatically_deleted
+T-007,2,FT-022; FT-023,1,2,not_automatically_deleted

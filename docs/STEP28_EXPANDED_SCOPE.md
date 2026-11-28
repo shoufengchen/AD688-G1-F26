@@ -1,5 +1,7 @@
 # Step 28 - Expanded career scope
 
+> Historical evidence at this step. The current main 91-record source QA and reviewed experience results are in [Step 29](STEP29_EXPANDED_SOURCE_QA.md).
+
 ## Current analysis: expanded 91-record career scope (Step 28)
 
 The team has expanded the analytical scope to **91 strict Full-time source postings** within exact NAICS 513210: **28 direct Product & Data Analytics records and 63 adjacent analytics-related records**. This supersedes the former direct-only main analysis. All subsequent descriptive analysis uses the combined population, with the original direct and adjacent strata reported separately when relevant. The 1,980-record strict Full-time industry population and prior filtering rules are unchanged. The expanded snapshot covers the observed January?September 2026 career-posting dates. It is not a representative census, an independent vacancy count, or a claim that all adjacent roles have direct product duties.

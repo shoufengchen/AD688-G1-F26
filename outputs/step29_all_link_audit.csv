@@ -1,0 +1,78 @@
+link_ref,records,audit_refs,distinct_bodies,distinct_titles,distinct_employer_labels,distinct_dates,latest_ref,salary_evidence_count,salary_conflict,latest_salary_eligible,disposition
+L-001,1,ADJ-001,1,1,1,1,ADJ-001,1,no,yes,link_sensitivity_not_vacancy
+L-002,1,ADJ-002,1,1,1,1,ADJ-002,1,no,yes,link_sensitivity_not_vacancy
+L-003,1,ADJ-003,1,1,1,1,ADJ-003,1,no,yes,link_sensitivity_not_vacancy
+L-004,1,ADJ-004,1,1,1,1,ADJ-004,1,no,yes,link_sensitivity_not_vacancy
+L-005,1,ADJ-005,1,1,1,1,ADJ-005,1,no,yes,link_sensitivity_not_vacancy
+L-006,1,ADJ-006,1,1,1,1,ADJ-006,0,no,no,link_sensitivity_not_vacancy
+L-007,1,ADJ-007,1,1,1,1,ADJ-007,0,no,no,link_sensitivity_not_vacancy
+L-008,1,ADJ-008,1,1,1,1,ADJ-008,0,no,no,link_sensitivity_not_vacancy
+L-009,1,ADJ-009,1,1,1,1,ADJ-009,1,no,yes,link_sensitivity_not_vacancy
+L-010,2,ADJ-010; ADJ-011,2,1,1,1,ADJ-011,0,no,no,link_sensitivity_not_vacancy
+L-011,2,ADJ-012; ADJ-013,2,1,1,1,ADJ-013,1,no,yes,link_sensitivity_not_vacancy
+L-012,1,ADJ-014,1,1,1,1,ADJ-014,1,no,yes,link_sensitivity_not_vacancy
+L-013,1,ADJ-015,1,1,1,1,ADJ-015,1,no,yes,link_sensitivity_not_vacancy
+L-014,1,ADJ-016,1,1,1,1,ADJ-016,1,no,yes,link_sensitivity_not_vacancy
+L-015,2,ADJ-017; ADJ-018,2,2,1,2,ADJ-017,1,no,no,link_sensitivity_not_vacancy
+L-016,1,ADJ-020,1,1,1,1,ADJ-020,0,no,no,link_sensitivity_not_vacancy
+L-017,1,ADJ-021,1,1,1,1,ADJ-021,0,no,no,link_sensitivity_not_vacancy
+L-018,1,ADJ-022,1,1,1,1,ADJ-022,0,no,no,link_sensitivity_not_vacancy
+L-019,1,ADJ-023,1,1,1,1,ADJ-023,1,no,yes,link_sensitivity_not_vacancy
+L-020,1,ADJ-024,1,1,1,1,ADJ-024,0,no,no,link_sensitivity_not_vacancy
+L-021,1,ADJ-025,1,1,1,1,ADJ-025,1,no,yes,link_sensitivity_not_vacancy
+L-022,1,ADJ-026,1,1,1,1,ADJ-026,0,no,no,link_sensitivity_not_vacancy
+L-023,1,ADJ-027,1,1,1,1,ADJ-027,1,no,yes,link_sensitivity_not_vacancy
+L-024,1,ADJ-028,1,1,1,1,ADJ-028,1,no,yes,link_sensitivity_not_vacancy
+L-025,1,ADJ-029,1,1,1,1,ADJ-029,1,no,yes,link_sensitivity_not_vacancy
+L-026,1,ADJ-030,1,1,1,1,ADJ-030,1,no,yes,link_sensitivity_not_vacancy
+L-027,2,ADJ-031; ADJ-038,2,2,1,1,ADJ-038,1,no,no,link_sensitivity_not_vacancy
+L-028,1,ADJ-032,1,1,1,1,ADJ-032,1,no,yes,link_sensitivity_not_vacancy
+L-029,2,ADJ-033; ADJ-034,1,1,1,2,ADJ-034,2,no,yes,link_sensitivity_not_vacancy
+L-030,1,ADJ-035,1,1,1,1,ADJ-035,0,no,no,link_sensitivity_not_vacancy
+L-031,1,ADJ-036,1,1,1,1,ADJ-036,1,no,yes,link_sensitivity_not_vacancy
+L-032,1,ADJ-037,1,1,1,1,ADJ-037,1,no,yes,link_sensitivity_not_vacancy
+L-033,1,ADJ-039,1,1,1,1,ADJ-039,1,no,yes,link_sensitivity_not_vacancy
+L-034,1,ADJ-040,1,1,1,1,ADJ-040,1,no,yes,link_sensitivity_not_vacancy
+L-035,1,ADJ-041,1,1,1,1,ADJ-041,1,no,yes,link_sensitivity_not_vacancy
+L-036,1,ADJ-042,1,1,1,1,ADJ-042,1,no,yes,link_sensitivity_not_vacancy
+L-037,2,ADJ-043; ADJ-044,2,1,1,1,ADJ-044,1,no,yes,link_sensitivity_not_vacancy
+L-038,1,ADJ-045,1,1,1,1,ADJ-045,1,no,yes,link_sensitivity_not_vacancy
+L-039,1,ADJ-046,1,1,1,1,ADJ-046,1,no,yes,link_sensitivity_not_vacancy
+L-040,1,ADJ-047,1,1,1,1,ADJ-047,1,no,yes,link_sensitivity_not_vacancy
+L-041,1,ADJ-048,1,1,1,1,ADJ-048,1,no,yes,link_sensitivity_not_vacancy
+L-042,1,ADJ-049,1,1,1,1,ADJ-049,1,no,yes,link_sensitivity_not_vacancy
+L-043,1,ADJ-050,1,1,1,1,ADJ-050,0,no,no,link_sensitivity_not_vacancy
+L-044,1,ADJ-051,1,1,1,1,ADJ-051,0,no,no,link_sensitivity_not_vacancy
+L-045,1,ADJ-052,1,1,1,1,ADJ-052,0,no,no,link_sensitivity_not_vacancy
+L-046,2,ADJ-053; ADJ-054,1,1,1,2,ADJ-054,2,no,yes,link_sensitivity_not_vacancy
+L-047,1,ADJ-055,1,1,1,1,ADJ-055,0,no,no,link_sensitivity_not_vacancy
+L-048,1,ADJ-056,1,1,1,1,ADJ-056,0,no,no,link_sensitivity_not_vacancy
+L-049,2,ADJ-057; ADJ-058,2,1,2,1,ADJ-058,2,no,yes,link_sensitivity_not_vacancy
+L-050,1,ADJ-059,1,1,1,1,ADJ-059,0,no,no,link_sensitivity_not_vacancy
+L-051,1,ADJ-060,1,1,1,1,ADJ-060,1,no,yes,link_sensitivity_not_vacancy
+L-052,1,ADJ-061,1,1,1,1,ADJ-061,1,no,yes,link_sensitivity_not_vacancy
+L-053,1,ADJ-062,1,1,1,1,ADJ-062,1,no,yes,link_sensitivity_not_vacancy
+L-054,1,ADJ-063,1,1,1,1,ADJ-063,1,no,yes,link_sensitivity_not_vacancy
+L-055,1,FT-001,1,1,1,1,FT-001,0,no,no,link_sensitivity_not_vacancy
+L-056,1,FT-002,1,1,1,1,FT-002,0,no,no,link_sensitivity_not_vacancy
+L-057,2,FT-003; FT-004,1,1,1,2,FT-004,1,no,yes,link_sensitivity_not_vacancy
+L-058,1,FT-005,1,1,1,1,FT-005,0,no,no,link_sensitivity_not_vacancy
+L-059,1,FT-006,1,1,1,1,FT-006,0,no,no,link_sensitivity_not_vacancy
+L-060,2,FT-007; FT-008,1,1,1,2,FT-008,1,no,yes,link_sensitivity_not_vacancy
+L-061,1,FT-009,1,1,1,1,FT-009,1,no,yes,link_sensitivity_not_vacancy
+L-062,1,FT-010,1,1,1,1,FT-010,1,no,yes,link_sensitivity_not_vacancy
+L-063,1,FT-011,1,1,1,1,FT-011,1,no,yes,link_sensitivity_not_vacancy
+L-064,1,FT-012,1,1,1,1,FT-012,1,no,yes,link_sensitivity_not_vacancy
+L-065,1,FT-013,1,1,1,1,FT-013,1,no,yes,link_sensitivity_not_vacancy
+L-066,1,FT-014,1,1,1,1,FT-014,1,no,yes,link_sensitivity_not_vacancy
+L-067,3,FT-015; FT-016; FT-017,2,1,1,1,FT-017,1,no,no,link_sensitivity_not_vacancy
+L-068,1,FT-018,1,1,1,1,FT-018,1,no,yes,link_sensitivity_not_vacancy
+L-069,1,FT-019,1,1,1,1,FT-019,1,no,yes,link_sensitivity_not_vacancy
+L-070,1,FT-020,1,1,1,1,FT-020,0,no,no,link_sensitivity_not_vacancy
+L-071,1,FT-021,1,1,1,1,FT-021,1,no,yes,link_sensitivity_not_vacancy
+L-072,2,FT-022; FT-023,1,1,1,2,FT-023,2,no,yes,link_sensitivity_not_vacancy
+L-073,1,FT-024,1,1,1,1,FT-024,1,no,yes,link_sensitivity_not_vacancy
+L-074,1,FT-025,1,1,1,1,FT-025,0,no,no,link_sensitivity_not_vacancy
+L-075,1,FT-026,1,1,1,1,FT-026,0,no,no,link_sensitivity_not_vacancy
+L-076,1,FT-027,1,1,1,1,FT-027,1,no,yes,link_sensitivity_not_vacancy
+L-077,1,FT-028,1,1,1,1,FT-028,0,no,no,link_sensitivity_not_vacancy

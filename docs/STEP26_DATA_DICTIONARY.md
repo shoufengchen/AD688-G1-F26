@@ -30,3 +30,8 @@ Public CSV: step26_market_baseline_aggregates.csv uses metric, label, count and 
 ## Step 28 expanded panel amendment
 
 The original panel remains as a reproducible historical input. The new private career_market_panel_expanded.csv retains 91 rows and adds expanded_family (title-based adjacent segment or prior direct category). Salary columns now hold only the 57 stored-source-reconciled annual USD records, including 41 adjacent; pay_source_status uses the same stored BODY/SALARIES matching rule across strata. Structured positive experience is comparable across both; reviewed_years remains direct-only. The active public benchmark is Step 28; older outputs are historical comparisons.
+
+
+## Step 29 active reviewed panel amendment
+
+The active private panel is career_market_panel_expanded_reviewed.csv (91 records). The Step 28 panel remains an input. Adjacent audit_ref is ADJ-001 to ADJ-063 in stable employer/title/date/source-ID order. reviewed_years and experience_context now cover 72 direct plus adjacent statements; blanks are unknown. alternate_degree_years records explicit alternative PhD routes for four adjacent records. structured_experience_status distinguishes missing, positive, zero_unverified and out_of_range. title_seniority distinguishes advanced_title and not_determined_by_title; listing_type_note records rotational, general application or conditional masters evidence. Source IDs and URL remain private; fingerprints are never written into published output. Current QA results use Step 29.

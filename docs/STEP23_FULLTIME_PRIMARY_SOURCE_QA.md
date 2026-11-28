@@ -1,5 +1,7 @@
 # M02 Step 23 — Full-time Primary Job-Advertisement Evidence QA
 
+> Historical evidence at this step. The current main 91-record source QA and reviewed experience results are in [Step 29](STEP29_EXPANDED_SOURCE_QA.md).
+
 **Research:** NAICS 513210 Software Publishers × Product & Data Analytics, Jobs_2026 V3  
 **Status:** Completed record-level audit of the **28 provisional Full-time primary job-posting records**. This is **not a final job-opening census** or approved salary sample.
 

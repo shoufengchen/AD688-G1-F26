@@ -32,51 +32,23 @@ The 11 scored learning competencies retain a proposed intermediate target of 3. 
 
 ---
 
-## Historical direct-only skill analysis (Step 27; comparison only)
+## Expanded sensitivity to employer and link concentration
 
+![](figures/expanded_qa/skill_sensitivity.svg)
 
-## 1. Skill evidence and coverage
+The combined benchmark has 76 covered records. The latest-link sensitivity has 65, and excluding Roblox and Strava leaves 48 records of which 36 have skill labels. SQL appears in 19/36 and Python in 14/36; product analytics/strategy appears in 10/36 and BI/visualization in 8/36. Causal inference and machine learning each appear in 1/36. These differences support retaining distinct career tracks and treating specialist signals as employer-sensitive, not using missing labels as negative evidence.
 
-This M03 analysis uses the fixed NAICS 513210 Full-time career panel from [Market Baseline](market_baseline.qmd). We count each extracted skill label at most once per posting, retaining missing lists as unknown rather than assuming the skill is not required. The direct cohort has 23 skill-covered records out of 28 (82.1%) and 75 distinct labels. The adjacent cohort has 53 of 63 covered (84.1%) and 204 distinct labels; it is not pooled with the direct cohort.
+[Expanded skill sensitivity table](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_expanded_skill_sensitivity.csv)
 
-![](figures/skill_gap/top_raw_skills.svg){fig-alt="Most frequent raw skill labels: SQL 21, Python 19, Data Science 18, Causal Inference 12"}
+## Direct-stratum historical evidence
 
-SQL appears in 21 of 28 direct postings (75.0%) and 21 of 23 covered postings (91.3%). Python appears in 19 of 28 (67.9%) and 19 of 23 covered (82.6%). These are observed extraction frequencies, not a census of mandatory employer requirements. Generic Data Science (18) and other broad labels should not be interpreted as discrete software tools.
-
-## 2. Competency benchmark
-
-We group explicit labels into a curated, non-exhaustive set of assessable competencies. A posting containing several labels in one group contributes only once to that group. For example, Experimentation, A/B Testing, Experimental Design and Test Design are combined by a logical OR. Competency groups may overlap; Tableau is also contained in BI and visualization and is not scored twice in the team index.
-
-![](figures/skill_gap/competency_comparison.svg){fig-alt="Comparison of covered-posting skill shares between primary and adjacent cohorts"}
-
-| Competency | Direct count (covered n=23) | Adjacent count (covered n=53) |
-|---|---:|---:|
-| SQL | 21 | 20 |
-| Python | 19 | 17 |
-| Data science | 18 | 21 |
-| Data engineering | 16 | 16 |
-| Statistical analysis and modeling | 14 | 12 |
-| Causal inference | 12 | 14 |
-| Product analytics and strategy | 10 | 6 |
-| Experimentation and A/B testing | 8 | 10 |
-| Machine learning | 8 | 13 |
-| BI and visualization | 6 | 6 |
-| Tableau (BI subset; not separately scored) | 2 | 5 |
-| Excel | 1 | 5 |
-
-These shares characterize the selected snapshot, not the entire software industry. The full raw-label audit and exact group mappings are provided in the linked CSVs.
-
-## 3. Sensitivity to repeated links and employer concentration
-
-![](figures/skill_gap/skill_sensitivity.svg){fig-alt="Skill frequencies compared across source records, latest links and excluding Roblox and Strava"}
-
-The latest-record-per-canonical-link sensitivity contains 21 skill-covered units out of 23. SQL and Python remain the most frequent signals (19 and 17). Excluding Roblox and Strava leaves only 7 skill-covered records out of 11. SQL appears in 5, Python in 4, product analytics/strategy in 5 and BI/visualization in 4. Causal inference and machine learning have zero extracted mentions in that small subset. This does not establish their absence from other jobs: it demonstrates the influence of employer concentration and missingness. Broad learning priorities should therefore emphasize transferable fundamentals and treat specialist methods as pathway-specific.
+The earlier direct-only analysis remains reproducible in [Step 27 outputs](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step27_skill_summary.json). It is not the main analysis.
 
 ## 4. Team self-assessment protocol
 
 Each group member privately completes one 11-competency form using the instructor's scale: 1 Beginner, 2 Basic knowledge, 3 Intermediate, 4 Advanced, 5 Expert. Use a pseudonymous member ID and a short example of coursework or a project for each score. Only actual, consented ratings may be used. Missing scores are not zero.
 
-The proposed learning target is 3 (intermediate) for all scored competencies. This is a transparent educational planning convention, not a measured employer proficiency requirement. For competency j, gap = max(0, 3 - self-rating). The demand weight is its primary posting count divided by the sum of counts across the 11 scored groups. Weighted gap = weight times gap; lower is closer to the proposed target. This index is not an employment probability. Overlapping competencies represent different learning objectives, so weights are relative priorities rather than market shares. Tableau is excluded as a separate index component to avoid direct double counting of the BI subset.
+The proposed learning target is 3 (intermediate) for all scored competencies. This is a transparent educational planning convention, not a measured employer proficiency requirement. For competency j, gap = max(0, 3 - self-rating). The demand weight is its combined posting count divided by the sum of counts across the 11 scored groups. Weighted gap = weight times gap; lower is closer to the proposed target. This index is not an employment probability. Overlapping competencies represent different learning objectives, so weights are relative priorities rather than market shares. Tableau is excluded as a separate index component to avoid direct double counting of the BI subset.
 
 **Team assessment status: pending real member submissions.** No individual ratings, aggregate team gaps or heatmap have been invented. The reproducible script validates complete consented input and generates a private gap table and heatmap. Any publication of team results requires consent and a separate review.
 
@@ -96,9 +68,9 @@ The priorities are provisional. Individual learning plans will be based on actua
 
 ## 6. Reproduction
 
-- [Raw extracted skill frequencies](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step27_raw_skill_frequency.csv)
-- [Competency mapping and benchmark](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step27_competency_benchmark.csv)
-- [Market skills analysis script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step27_skill_demand.py)
+- [Raw extracted skill frequencies](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_raw_skills.csv)
+- [Competency mapping and benchmark](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_competency_benchmark.csv)
+- [Market skills analysis script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step28_expanded_scope.py)
 - [Private team gap calculation script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step27_team_skill_gap.py)
 
 All charts shown above use only actual Jobs_2026 aggregate skill evidence. The private career panel and completed member assessments are excluded from the public repository.
