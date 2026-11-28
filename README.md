@@ -3,7 +3,7 @@
 **Course:** BU MET AD688 — Big Data and Cloud Analytics for Business  
 **Industry:** 2022 NAICS **5132 — Software Publishers**  
 **Career pathway:** **Product & Data Analytics**  
-**Status:** M01 foundation; labor-market figures have **not** been validated.
+**Status:** M01 foundation and first M02 data-preparation/visualization milestones complete. The final Product & Data Analytics career sample and career-market conclusions are **not yet validated**.
 
 ## Product question
 
@@ -31,7 +31,7 @@ For graduate students targeting product and data analytics careers within U.S. s
 | `docs/TEAM_WORKPLAN.md` | Module deliverables and team coordination |
 | `references.bib` | Verified official references |
 
-Planned later pages: `data_preparation.qmd`, `market_baseline.qmd`, `skill_gap_analysis.qmd`, `career_evaluation.qmd`, `final_analytics.qmd`, `final_recommendations.qmd`, and `final_report.qmd`.
+Current data preparation page: `data_preparation.qmd`. Planned later pages: `market_baseline.qmd`, `skill_gap_analysis.qmd`, `career_evaluation.qmd`, `final_analytics.qmd`, `final_recommendations.qmd`, and `final_report.qmd`.
 
 ## Render the initial website
 
@@ -52,4 +52,14 @@ Never commit `.env`, API keys, credentials, private student assessments, or bulk
 - [BLS — AI, IT and Employment, 2024–34](https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm)
 - [Quarto — Publishing to GitHub Pages](https://quarto.org/docs/publishing/github-pages.html)
 
-**Current progress:** a documented ten-company NAICS Association *candidate* shortlist has been added. Those profiles mostly date to 2022, and there is no verified 2026 ranking or Jobs_2026 match yet. **Next step:** reconnect EC2, inspect Jobs_2026, verify current classifications and company identifiers, and complete the employer match audit.
+**Verified progress (November 27, 2026):**
+
+- The team Quarto site now has five rendered pages, including [Data Preparation](https://shoufengchen.github.io/AD688-G1-F26/data_preparation.html).
+- Ten historical NAICS Association employer profiles have been checked; seven employer names matched in Jobs_2026 (three did not). Historical 2022 labels conflict with much of the V3 industry coding.
+- The course **Jobs_2026 US V3** release contains **815,193 postings in 20 Parquet parts**. A first-file 1,000-row Spark preview showed 217 columns; that preview is not representative.
+- Full-source data **code coverage**, not career demand: 135,970 records have non-missing employer NAICS; 3,036 are coded 513210; 2,825 of those are not flagged as duplicate.
+- Plotly HTML, PNG and SVG exports were saved in `outputs/figures/` and the static SVG was embedded in the website.
+- GitHub Actions [Step 19.2 deployment run 46101242045](https://github.com/shoufengchen/AD688-G1-F26/actions/runs/46101242045) **passed**; the public Data Preparation page and SVG both returned HTTP 200.
+- Source/evidence: `docs/STEP20_LIVE_DEPLOYMENT_QA.md`, `docs/STEP08_16_EXECUTION_LOG.xlsx`, and `docs/AD688_5132_Research_Evidence_Register.xlsx`.
+
+**Next substantive step:** define, test and document the Product & Data Analytics title/occupation filter within a defensible NAICS 5132 employer sample before generating salary, skill-gap or final ranking claims.
