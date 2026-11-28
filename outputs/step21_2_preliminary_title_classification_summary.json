@@ -1,0 +1,576 @@
+{
+  "stage": "21.2 title-only preliminary occupation taxonomy",
+  "source": "NAICS 513210, source IS_DUPLICATE is not True, Step 21.1 inventory",
+  "total_postings": 2825,
+  "distinct_titles": 2004,
+  "rule_count": 14,
+  "decisions_posting_counts": {
+    "exclude": 2661,
+    "review": 123,
+    "core": 41
+  },
+  "groups_posting_counts": {
+    "nonanalytics_management": 1061,
+    "not_analytics_title": 1110,
+    "data_engineering_or_ml": 490,
+    "analytics_management": 36,
+    "product_data_science": 32,
+    "general_data_science": 45,
+    "ambiguous_business_insights": 26,
+    "domain_specific_analyst": 4,
+    "marketing_analytics": 6,
+    "data_analytics": 7,
+    "product_management_analytics": 3,
+    "analytics_engineering": 3,
+    "product_analytics": 2
+  },
+  "sample_titles_by_group": {
+    "nonanalytics_management": [
+      [
+        "Product Manager",
+        27,
+        "exclude_managers"
+      ],
+      [
+        "Senior Product Manager",
+        12,
+        "exclude_managers"
+      ],
+      [
+        "Business Development Manager",
+        12,
+        "exclude_managers"
+      ],
+      [
+        "Customer Success Manager",
+        10,
+        "exclude_managers"
+      ],
+      [
+        "Field Marketing Manager",
+        10,
+        "exclude_managers"
+      ],
+      [
+        "Product Marketing Manager",
+        10,
+        "exclude_managers"
+      ],
+      [
+        "SMB Sales Manager",
+        9,
+        "exclude_managers"
+      ],
+      [
+        "Senior Product Marketing Manager",
+        8,
+        "exclude_managers"
+      ],
+      [
+        "Growth Marketing Manager",
+        5,
+        "exclude_managers"
+      ],
+      [
+        "Head of IT & Security",
+        5,
+        "exclude_managers"
+      ],
+      [
+        "Sr. Product Marketing Manager",
+        5,
+        "exclude_managers"
+      ],
+      [
+        "Lead Product Manager",
+        5,
+        "exclude_managers"
+      ]
+    ],
+    "not_analytics_title": [
+      [
+        "Enterprise Account Executive",
+        19,
+        "remaining_titles"
+      ],
+      [
+        "Account Executive",
+        15,
+        "remaining_titles"
+      ],
+      [
+        "Sales Development Representative",
+        11,
+        "remaining_titles"
+      ],
+      [
+        "Senior Account Executive - API Platform",
+        9,
+        "remaining_titles"
+      ],
+      [
+        "Business Development Representative",
+        8,
+        "remaining_titles"
+      ],
+      [
+        "Product Designer",
+        7,
+        "remaining_titles"
+      ],
+      [
+        "Mid-Market Account Executive",
+        6,
+        "remaining_titles"
+      ],
+      [
+        "General Application — Data & AI/ML Engineering",
+        5,
+        "remaining_titles"
+      ],
+      [
+        "Account Executive, SMB",
+        5,
+        "remaining_titles"
+      ],
+      [
+        "Senior Security GRC Analyst",
+        5,
+        "remaining_titles"
+      ],
+      [
+        "Senior Account Executive",
+        5,
+        "remaining_titles"
+      ],
+      [
+        "Senior Accountant",
+        5,
+        "remaining_titles"
+      ]
+    ],
+    "data_engineering_or_ml": [
+      [
+        "Senior Software Engineer",
+        10,
+        "technical_data_adjacent"
+      ],
+      [
+        "Data Engineer",
+        7,
+        "technical_data_adjacent"
+      ],
+      [
+        "Principal Software Engineer",
+        6,
+        "technical_data_adjacent"
+      ],
+      [
+        "Staff Software Engineer",
+        5,
+        "technical_data_adjacent"
+      ],
+      [
+        "Senior Machine Learning Engineer (Systems), Embodied AI/NPCs, ML Platform - PhD Early Career",
+        5,
+        "technical_data_adjacent"
+      ],
+      [
+        "Principal Software Engineer, Data Engineering",
+        4,
+        "technical_data_adjacent"
+      ],
+      [
+        "Principal Machine Learning Engineer, Content Safety",
+        4,
+        "technical_data_adjacent"
+      ],
+      [
+        "Senior Machine Learning Scientist",
+        4,
+        "technical_data_adjacent"
+      ],
+      [
+        "Principal/Senior Machine Learning Scientist - Search and Discovery",
+        4,
+        "technical_data_adjacent"
+      ],
+      [
+        "Principal Machine Learning Engineer, Embodied AI and Smart NPCs",
+        4,
+        "technical_data_adjacent"
+      ],
+      [
+        "Distinguished Machine Learning Engineer - Safety",
+        4,
+        "technical_data_adjacent"
+      ],
+      [
+        "Software Engineer Intern (Summer 2027)",
+        4,
+        "technical_data_adjacent"
+      ]
+    ],
+    "analytics_management": [
+      [
+        "Director, Business Intelligence & Analytics (BIA) - USA Remote",
+        6,
+        "review_analytics_leadership"
+      ],
+      [
+        "Manager, Data Science - AI Product",
+        3,
+        "review_analytics_leadership"
+      ],
+      [
+        "Engineering Manager, Creator Analytics",
+        3,
+        "review_analytics_leadership"
+      ],
+      [
+        "Technical Program Manager (Data Science & Analytics, Short Term)",
+        2,
+        "review_analytics_leadership"
+      ],
+      [
+        "Technical Director - Data Science (Discovery)",
+        2,
+        "review_analytics_leadership"
+      ],
+      [
+        "Lead Data Scientist (Experimentation Platform)",
+        2,
+        "review_analytics_leadership"
+      ],
+      [
+        "Director, Data Science",
+        2,
+        "review_analytics_leadership"
+      ],
+      [
+        "Director of Strategic Insights",
+        1,
+        "review_analytics_leadership"
+      ],
+      [
+        "People Analytics Lead (Recruiting)",
+        1,
+        "review_analytics_leadership"
+      ],
+      [
+        "Senior Product Manager, Analytics & Experiments",
+        1,
+        "review_analytics_leadership"
+      ],
+      [
+        "Senior Director, Strategic Analytics",
+        1,
+        "review_analytics_leadership"
+      ],
+      [
+        "Sr Director, Pipeline Strategy & Analytics",
+        1,
+        "review_analytics_leadership"
+      ]
+    ],
+    "product_data_science": [
+      [
+        "Senior Data Scientist - Consumer Frontend",
+        5,
+        "product_data_scientist"
+      ],
+      [
+        "Senior / Principal Data Scientist - Discovery",
+        4,
+        "product_data_scientist"
+      ],
+      [
+        "Senior Data Scientist - Machine Intelligence (Creator Services)",
+        3,
+        "product_data_scientist"
+      ],
+      [
+        "Senior Data Scientist, Creator Platform",
+        3,
+        "product_data_scientist"
+      ],
+      [
+        "Data Scientist, Product",
+        2,
+        "product_data_scientist"
+      ],
+      [
+        "Senior Data Scientist - Growth Measurement",
+        2,
+        "product_data_scientist"
+      ],
+      [
+        "Data Scientist (Growth)",
+        2,
+        "product_data_scientist"
+      ],
+      [
+        "Senior Data Scientist (Creator Platform)",
+        2,
+        "product_data_scientist"
+      ],
+      [
+        "Senior Data Scientist - Analytical Data Product (Short Term)",
+        1,
+        "product_data_scientist"
+      ],
+      [
+        "Senior Data Scientist, Consumer Apps",
+        1,
+        "product_data_scientist"
+      ],
+      [
+        "Data Scientist, Growth",
+        1,
+        "product_data_scientist"
+      ],
+      [
+        "Senior Data Scientist - Discovery",
+        1,
+        "product_data_scientist"
+      ]
+    ],
+    "general_data_science": [
+      [
+        "Senior Data Scientist",
+        5,
+        "other_data_scientist"
+      ],
+      [
+        "Data Scientist, Finance",
+        4,
+        "other_data_scientist"
+      ],
+      [
+        "Data Scientist, Core Data - PhD (2026)",
+        3,
+        "other_data_scientist"
+      ],
+      [
+        "Data Scientist",
+        3,
+        "other_data_scientist"
+      ],
+      [
+        "Data Scientist, Marketing",
+        3,
+        "other_data_scientist"
+      ],
+      [
+        "Senior Data Scientist - Family Experience",
+        3,
+        "other_data_scientist"
+      ],
+      [
+        "Senior Data Scientist, Engine Systems",
+        3,
+        "other_data_scientist"
+      ],
+      [
+        "Data Scientist, Social",
+        2,
+        "other_data_scientist"
+      ],
+      [
+        "Principal Data Scientist - Safety",
+        2,
+        "other_data_scientist"
+      ],
+      [
+        "Senior Data Scientist (Ecosystem and Learning Platform)",
+        1,
+        "other_data_scientist"
+      ],
+      [
+        "Senior Data Scientist (Family Experience)",
+        1,
+        "other_data_scientist"
+      ],
+      [
+        "Data Scientist (Social)",
+        1,
+        "other_data_scientist"
+      ]
+    ],
+    "ambiguous_business_insights": [
+      [
+        "Business Analyst I - OEM",
+        4,
+        "ambiguous_analyst_insights"
+      ],
+      [
+        "Senior Analyst, SEC Reporting & Technical Accounting",
+        2,
+        "ambiguous_analyst_insights"
+      ],
+      [
+        "People Analytics & Operations, University Hire (Rotational Program)",
+        1,
+        "ambiguous_analyst_insights"
+      ],
+      [
+        "Client Success Operations Analyst",
+        1,
+        "ambiguous_analyst_insights"
+      ],
+      [
+        "Revenue Operations Analyst",
+        1,
+        "ambiguous_analyst_insights"
+      ],
+      [
+        "People Analytics & Operations (Rotational Program)",
+        1,
+        "ambiguous_analyst_insights"
+      ],
+      [
+        "Senior Business Analyst (6 Month )",
+        1,
+        "ambiguous_analyst_insights"
+      ],
+      [
+        "Senior Accounting Operations Analyst",
+        1,
+        "ambiguous_analyst_insights"
+      ],
+      [
+        "SAP NS2 DevOps Engineer (SAP Analytics Cloud)",
+        1,
+        "ambiguous_analyst_insights"
+      ],
+      [
+        "Portfolio Analytics Architect (Investment Management)",
+        1,
+        "ambiguous_analyst_insights"
+      ],
+      [
+        "Sales Operations Analyst - Public Sector",
+        1,
+        "ambiguous_analyst_insights"
+      ],
+      [
+        "Business Operations Analyst",
+        1,
+        "ambiguous_analyst_insights"
+      ]
+    ],
+    "domain_specific_analyst": [
+      [
+        "Senior Marketing Data Analyst",
+        3,
+        "domain_specific_data_analyst"
+      ],
+      [
+        "Senior Clinical Data Analyst (Healthcare Analytics)",
+        1,
+        "domain_specific_data_analyst"
+      ]
+    ],
+    "marketing_analytics": [
+      [
+        "Lead Marketing Analyst (Growth Marketing)",
+        2,
+        "marketing_growth_analyst"
+      ],
+      [
+        "Lead Marketing Analyst",
+        2,
+        "marketing_growth_analyst"
+      ],
+      [
+        "Principal, Insights & Analytics (PR, Social Media, Influencer Marketing)",
+        1,
+        "marketing_growth_analyst"
+      ],
+      [
+        "Assoc CRM Marketing Analyst (Switch News)",
+        1,
+        "marketing_growth_analyst"
+      ]
+    ],
+    "data_analytics": [
+      [
+        "Data Analyst",
+        2,
+        "general_data_analyst"
+      ],
+      [
+        "Staff Business Intelligence Data Analyst",
+        1,
+        "general_data_analyst"
+      ],
+      [
+        "BI Analyst",
+        1,
+        "general_data_analyst"
+      ],
+      [
+        "Senior Business Intelligence Analyst",
+        1,
+        "general_data_analyst"
+      ],
+      [
+        "Research Data Analyst",
+        1,
+        "general_data_analyst"
+      ],
+      [
+        "Data Analyst - Data Operations",
+        1,
+        "general_data_analyst"
+      ]
+    ],
+    "product_management_analytics": [
+      [
+        "Product Manager (Data Platform)",
+        1,
+        "review_product_manager_with_analytics"
+      ],
+      [
+        "Senior Product Manager, Data Federation",
+        1,
+        "review_product_manager_with_analytics"
+      ],
+      [
+        "Principal Product Manager (Health Data Platform)",
+        1,
+        "review_product_manager_with_analytics"
+      ]
+    ],
+    "analytics_engineering": [
+      [
+        "Principal Analytics Engineer",
+        1,
+        "analytics_engineer"
+      ],
+      [
+        "Senior Analytics Engineer",
+        1,
+        "analytics_engineer"
+      ],
+      [
+        "Finance Analytics Engineer",
+        1,
+        "analytics_engineer"
+      ]
+    ],
+    "product_analytics": [
+      [
+        "Senior Product Analyst",
+        1,
+        "product_analyst"
+      ],
+      [
+        "Senior Data Analyst (Product Analyst)",
+        1,
+        "product_analyst"
+      ]
+    ]
+  },
+  "scope_warning": "Core is PROVISIONAL; title matching alone may be too broad, role duties not checked; reviewed/other roles are not the final cohort."
+}
