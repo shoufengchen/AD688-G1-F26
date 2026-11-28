@@ -1,0 +1,18 @@
+{
+  "jobs_2026_source": "Oct 19 2026 US V3 as described in README",
+  "source_parquet_parts": 20,
+  "source_rows_seen": 815193,
+  "employer_search_type": "ten source-listed employers; exact name or reviewed aliases only",
+  "matching_employers": 7,
+  "unmatched_employers": [
+    "Vmware Inc",
+    "Activision Blizzard Inc",
+    "Zillow Group Inc"
+  ],
+  "limitations": [
+    "2022 external source classification not always same as 2026 V3 employer NAICS",
+    "A missing company does not imply no hiring",
+    "This is a cross-check of an external employer shortlist, not a census of 5132",
+    "Unreviewed subsidiary / parent aliases are excluded from this first pass"
+  ]
+}

@@ -1,0 +1,9 @@
+source_employer,dataset_company_name,matched_rows,verification
+Microsoft Corporation,Microsoft,1296,exact reviewed alias; check ownership/current NAICS
+Oracle Corporation,Oracle,60,exact reviewed alias; check ownership/current NAICS
+Intuit Inc,Intuit,15,exact reviewed alias; check ownership/current NAICS
+Salesforce Inc,Salesforce,101,exact reviewed alias; check ownership/current NAICS
+Block Inc,Block,293,exact reviewed alias; check ownership/current NAICS
+Block Inc,Square,14,exact reviewed alias; check ownership/current NAICS
+Global Payments Inc,Global Payments Inc.,8,exact reviewed alias; check ownership/current NAICS
+Adobe Inc,Adobe,348,exact reviewed alias; check ownership/current NAICS
