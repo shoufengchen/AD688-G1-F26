@@ -280,3 +280,23 @@ The same link can have different salary-extraction completeness across repeated 
 - [Full methods and limitations](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP24_FULLTIME_LISTING_SENSITIVITY.md)
 
 Salary averages, unique-vacancy totals and the final career cohort remain **unverified** at this stage.
+
+### 7.7 Stored salary-source and experience evidence (Step 25)
+
+The EC2 audit reconciled all 16 structurally eligible annual USD records to text stored in the dataset: four to the original advertisement BODY and twelve to the original SALARIES text. This is stored-source reconciliation, not independent verification of a live employer advertisement or a comparable base-pay distribution.
+
+| Evidence or scope | Records / groups |
+|---|---:|
+| Reconciled annual USD salary source records | **16** |
+| Direct BODY matches | **4** |
+| Structured SALARIES text matches | **12** |
+| Canonical links with any reconciled salary / latest-only | **15 / 14** |
+| General relevant-experience years identified in descriptions | **22** |
+| Reviewed general experience lower bound or stated years of at least three | **19** |
+| General years not established in reviewed text | **6** |
+
+Some years statements are conditional on education or describe preferred/ideal candidates; missing values are not zero. Roblox and Strava account for 17 of the 28 direct posting records and 13 of the 16 reconciled salary records, limiting generalizability.
+
+For the next bounded descriptive stage, fix the operational posting-level snapshot at **28 direct records**, preserve **63 adjacent candidates** separately, and report **23 canonical-link groups** only as a denominator sensitivity. This is not a confirmed unique-vacancy population. Adjacent field-level QA, pay comparability and entry-level eligibility remain limited. No sector-wide salary regression or state-level map is supported.
+
+[Step 25 audit and scope decision](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP25_STORED_SOURCE_AND_SCOPE.md) | [Public-safe evidence flags](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step25_source_evidence_flags.csv)

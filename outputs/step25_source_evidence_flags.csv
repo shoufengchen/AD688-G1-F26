@@ -1,0 +1,29 @@
+audit_ref,employer,category,title,salary_source_status,experience_years_reviewed,experience_context,title_seniority
+FT-001,Bikky,primary_business_data_analytics,Data Analyst - Data Operations,excluded_prior_structural_gate,1,range_1_to_3_ideal,not_determined_by_title
+FT-002,Contentful,primary_business_data_analytics,Senior Business Intelligence Analyst,excluded_prior_structural_gate,,no_explicit_general_years_reviewed,advanced_title
+FT-003,Notion,primary_product_analytics,Data Scientist (Growth),excluded_prior_structural_gate,,no_explicit_general_years_reviewed,not_determined_by_title
+FT-004,Notion,primary_product_analytics,Data Scientist (Growth),stored_salary_field_match,,no_explicit_general_years_reviewed,not_determined_by_title
+FT-005,Notion,primary_product_analytics,"Data Scientist, Growth",excluded_prior_structural_gate,,no_explicit_general_years_reviewed,not_determined_by_title
+FT-006,Outtake,primary_product_analytics,Founding Applied Data Scientist,excluded_prior_structural_gate,5,combined_experience,advanced_title
+FT-007,RevenueCat,primary_business_data_analytics,Data Analyst,excluded_prior_structural_gate,,no_explicit_general_years_reviewed,not_determined_by_title
+FT-008,RevenueCat,primary_business_data_analytics,Data Analyst,stored_salary_field_match,,no_explicit_general_years_reviewed,not_determined_by_title
+FT-009,Roblox,primary_product_analytics,Data Scientist (Social),stored_salary_field_match,2,masters_conditional,not_determined_by_title
+FT-010,Roblox,primary_product_analytics,Senior Data Scientist (Consumer Apps),stored_salary_field_match,8,industry,advanced_title
+FT-011,Roblox,primary_product_analytics,Senior Data Scientist (Consumer Frontend),stored_salary_field_match,5,industry,advanced_title
+FT-012,Roblox,primary_product_analytics,Senior Data Scientist (Family Experience),stored_salary_field_match,5,industry,advanced_title
+FT-013,Roblox,primary_product_analytics,Senior Data Scientist (Growth Measurement),stored_salary_field_match,4,role_specific,advanced_title
+FT-014,Roblox,primary_product_analytics,Senior Data Scientist - Authentication,stored_body_text_match,5,industry,advanced_title
+FT-015,Roblox,primary_product_analytics,Senior Data Scientist - Consumer Frontend,excluded_prior_structural_gate,5,industry,advanced_title
+FT-016,Roblox,primary_product_analytics,Senior Data Scientist - Consumer Frontend,stored_body_text_match,5,industry,advanced_title
+FT-017,Roblox,primary_product_analytics,Senior Data Scientist - Consumer Frontend,excluded_prior_structural_gate,5,industry,advanced_title
+FT-018,Roblox,primary_product_analytics,Senior Data Scientist - Family Experience,stored_body_text_match,5,industry,advanced_title
+FT-019,Roblox,primary_product_analytics,"Senior Data Scientist, Consumer Apps",stored_body_text_match,8,industry,advanced_title
+FT-020,Storable,primary_business_data_analytics,BI Analyst,excluded_prior_structural_gate,3,range_3_to_5,not_determined_by_title
+FT-021,Strava,primary_product_analytics,Lead Data Scientist (Data Products),stored_salary_field_match,5,domain,advanced_title
+FT-022,Strava,primary_advanced_experimentation,Lead Data Scientist (Experimentation Platform),stored_salary_field_match,5,domain,advanced_title
+FT-023,Strava,primary_advanced_experimentation,Lead Data Scientist (Experimentation Platform),stored_salary_field_match,5,domain,advanced_title
+FT-024,Strava,primary_product_analytics,Lead Data Scientist (Inference),stored_salary_field_match,5,domain,advanced_title
+FT-025,Strava,primary_product_analytics,"Lead Data Scientist, Inference",excluded_prior_structural_gate,5,domain,advanced_title
+FT-026,Strava,primary_product_analytics,Senior Product Analyst,excluded_prior_structural_gate,4,fulltime,advanced_title
+FT-027,Thunkable,primary_product_analytics,Senior Data Analyst (Product Analyst),stored_salary_field_match,3,work,advanced_title
+FT-028,Zynga,primary_product_analytics,Business Operations Analyst,excluded_prior_structural_gate,2,at_least,not_determined_by_title

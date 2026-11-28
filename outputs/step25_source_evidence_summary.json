@@ -1,0 +1,49 @@
+{
+  "primary_source_postings": 28,
+  "canonical_link_groups": 23,
+  "adjacent_candidate_postings": 63,
+  "salary_source_status": {
+    "excluded_prior_structural_gate": 12,
+    "stored_salary_field_match": 12,
+    "stored_body_text_match": 4
+  },
+  "source_text_reconciled_records": 16,
+  "links_with_any_reconciled_salary": 15,
+  "latest_links_with_reconciled_salary": 14,
+  "manual_general_experience_years": {
+    "1": 1,
+    "not_determined": 6,
+    "5": 13,
+    "2": 2,
+    "8": 2,
+    "4": 2,
+    "3": 2
+  },
+  "manual_experience_evidence_records": 22,
+  "experience_at_least_3_years_records": 19,
+  "employer_source_posting_counts": {
+    "Bikky": 1,
+    "Contentful": 1,
+    "Notion": 3,
+    "Outtake": 1,
+    "RevenueCat": 2,
+    "Roblox": 11,
+    "Storable": 1,
+    "Strava": 6,
+    "Thunkable": 1,
+    "Zynga": 1
+  },
+  "salary_reconciled_employer_counts": {
+    "Notion": 1,
+    "RevenueCat": 1,
+    "Roblox": 9,
+    "Strava": 4,
+    "Thunkable": 1
+  },
+  "career_family_counts": {
+    "primary_business_data_analytics": 5,
+    "primary_product_analytics": 21,
+    "primary_advanced_experimentation": 2
+  },
+  "policy": "Freeze only the operational posting-level descriptive scope (28 direct records, 63 adjacent separate); 23 canonical URLs are a sensitivity denominator, not vacancies. No sector-wide inference, entry-level share, state analysis or regression. Pay source matching verifies the stored dataset, not live employer pages or base/total comparability."
+}
