@@ -1,0 +1,16 @@
+{
+  "stage": "Step 21.13: 2027 Data Science internship false-negative review",
+  "title_variants": 4,
+  "source_posting_records": 6,
+  "records_with_descriptions": 6,
+  "provisional_primary_internship_records": 4,
+  "provisional_primary_phd_only_records": 1,
+  "provisional_adjacent_ml_engineering_records": 1,
+  "critical": "5 of the 6 incorrectly excluded internship postings show direct product analytics or product/user data research responsibilities; 1 primarily concerns applied industrial AI/ML deployment.",
+  "qualifiers": [
+    "The 3 Notion Winter internships are posting records, not verified distinct vacancies",
+    "Figma PhD internship is not generally open to Masters students",
+    "These are provisional false-negative corrections; sample inclusion is not frozen.",
+    "Any prospective applicant must check current eligibility and recruitment dates independently."
+  ]
+}
