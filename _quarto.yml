@@ -1,6 +1,11 @@
 project:
   type: website
   output-dir: _site
+  render:
+    - index.qmd
+    - introduction.qmd
+    - methodology.qmd
+    - employer_research.qmd
 
 website:
   title: "AD688 | Software Analytics Career Compass"
