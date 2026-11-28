@@ -1,0 +1,22 @@
+{
+  "purpose": "Instructor M02/lecture first Parquet + first 1000 rows preview",
+  "data_root": "/home/ubuntu/Jobs_2026",
+  "parts_discovered": 20,
+  "preview_part": "jobs_2026_part_00001.parquet",
+  "preview_method": "spark.read.parquet(first_part).limit(1000), without ordering",
+  "preview_rows": 1000,
+  "schema_columns": 217,
+  "inspected_fields": [
+    "ID",
+    "COMPANY_NAME",
+    "TITLE_RAW",
+    "V3_EMPLOYER_NAICS_CODE",
+    "NORMALIZED_SALARY",
+    "SKILLS_NAME",
+    "REQUIRED_EXPERIENCE_MIN_YEARS",
+    "IS_DUPLICATE"
+  ],
+  "missing_expected_fields": [],
+  "no_row_level_export": true,
+  "warning": "First 1000 rows of first part are an exploration preview only; not a representative sample. No population or salary conclusions."
+}
