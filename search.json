@@ -1,136 +1,45 @@
 [
   {
-    "objectID": "employer_research.html",
-    "href": "employer_research.html",
-    "title": "Employer Research — Instructor Step 4",
+    "objectID": "data_preparation.html",
+    "href": "data_preparation.html",
+    "title": "Data Preparation",
     "section": "",
-    "text": "The instructor’s classroom demonstration searches NAICS 5416 Top 10 Employers and then uses the employers’ names to look them up in the course recruitment data. Our team applies the same sequence to our selected industry NAICS 5132 — Software Publishers.\nExternal source: NAICS Association — 5132 Software Publishers, Top Businesses by Annual Sales. Its 2022 U.S. six-digit definition is 513210 Software Publishers.\n\n\n\n\n\n\nWarning\n\n\n\nThe list is not a verified 2026 Top 10 Employers-by-hiring ranking. The site labels these entries “Top Businesses by Annual Sales”; the ten linked company reports are dated July 1, 2022. The order shown below reproduces the displayed company list, not numeric ranks. The companies’ historic sales and employee counts must not be presented as current figures or used to rank 2026 employment."
+    "text": "This page documents how the course Jobs_2026 data will be inspected, connected to the selected NAICS 5132 — Software Publishers industry, and filtered to Product & Data Analytics job postings before any market analysis.\nThe instructor’s demonstrated order is: create this QMD page, add it to the site navigation, reopen the earlier Parquet/EC2 assignment, load a manageable sample to inspect the schema, and only then perform the full preprocessing and export static results for the website.\n\n\n\n\n\n\nNote\n\n\n\nStatus: framework only. A preliminary employer-name audit has already been completed for the externally sourced ten employers, but the final industry-and-career analytical sample is not yet established. This page does not present sample statistics or modeling conclusions."
   },
   {
-    "objectID": "employer_research.html#step-4-external-employer-discovery-completed",
-    "href": "employer_research.html#step-4-external-employer-discovery-completed",
-    "title": "Employer Research — Instructor Step 4",
+    "objectID": "data_preparation.html#research-purpose",
+    "href": "data_preparation.html#research-purpose",
+    "title": "Data Preparation",
     "section": "",
-    "text": "The instructor’s classroom demonstration searches NAICS 5416 Top 10 Employers and then uses the employers’ names to look them up in the course recruitment data. Our team applies the same sequence to our selected industry NAICS 5132 — Software Publishers.\nExternal source: NAICS Association — 5132 Software Publishers, Top Businesses by Annual Sales. Its 2022 U.S. six-digit definition is 513210 Software Publishers.\n\n\n\n\n\n\nWarning\n\n\n\nThe list is not a verified 2026 Top 10 Employers-by-hiring ranking. The site labels these entries “Top Businesses by Annual Sales”; the ten linked company reports are dated July 1, 2022. The order shown below reproduces the displayed company list, not numeric ranks. The companies’ historic sales and employee counts must not be presented as current figures or used to rank 2026 employment."
+    "text": "This page documents how the course Jobs_2026 data will be inspected, connected to the selected NAICS 5132 — Software Publishers industry, and filtered to Product & Data Analytics job postings before any market analysis.\nThe instructor’s demonstrated order is: create this QMD page, add it to the site navigation, reopen the earlier Parquet/EC2 assignment, load a manageable sample to inspect the schema, and only then perform the full preprocessing and export static results for the website.\n\n\n\n\n\n\nNote\n\n\n\nStatus: framework only. A preliminary employer-name audit has already been completed for the externally sourced ten employers, but the final industry-and-career analytical sample is not yet established. This page does not present sample statistics or modeling conclusions."
   },
   {
-    "objectID": "employer_research.html#employers-identified-and-individually-checked",
-    "href": "employer_research.html#employers-identified-and-individually-checked",
-    "title": "Employer Research — Instructor Step 4",
-    "section": "10 employers identified and individually checked",
-    "text": "10 employers identified and individually checked\n\n\n\nEmployer in external industry list\nHistorical 513210 profile\nCurrent name/ownership considerations\n\n\n\n\nMicrosoft Corporation\n2022 profile\nCheck Microsoft and separate subsidiaries\n\n\nVMware Inc\n2022 profile\nAcquired by Broadcom, Nov 22 2023\n\n\nOracle Corporation\n2022 profile\nSearch Oracle aliases\n\n\nIntuit Inc\n2022 profile\nSearch Intuit aliases\n\n\nSalesforce Inc\n2022 profile\nSearch Salesforce and Salesforce.com\n\n\nActivision Blizzard Inc\n2022 profile\nAcquired by Microsoft, Oct 13 2023; separate brand/parent counts\n\n\nBlock Inc\n2022 profile\nCheck Block vs Square and payments classification\n\n\nGlobal Payments Inc\n2022 profile\nCheck payments/software industry overlap\n\n\nAdobe Inc\n2022 profile\nSearch Adobe and historical name variants\n\n\nZillow Group Inc\n2022 profile\nVerify real-estate/software classification overlap\n\n\n\nVerification performed: Each of the 10 linked profiles explicitly records NAICS 1: 513210 Software Publishers, and each shows a historical Date of Report: 2022-07-01. These are third-party historical classifications, not current primary records. Source URLs and historical profile values are preserved in the accompanying CSV for auditability."
+    "objectID": "data_preparation.html#data-provenance-and-current-scope",
+    "href": "data_preparation.html#data-provenance-and-current-scope",
+    "title": "Data Preparation",
+    "section": "1. Data provenance and current scope",
+    "text": "1. Data provenance and current scope\n\n\n\nItem\nVerified scope\n\n\n\n\nSource\nBU MET Career Compass / Jobs_2026 US V3\n\n\nSource data date\nOctober 2026 snapshot; see source README\n\n\nSource format\n20 Parquet parts in the approved EC2 workspace\n\n\nSelected employer industry\n2022 NAICS 5132 / U.S. 513210\n\n\nCareer pathway\nProduct & Data Analytics\n\n\nExternal employer research\nTen directory-listed employers; see Employer Research"
   },
   {
-    "objectID": "employer_research.html#extra-checks-do-not-replace-instructor-steps",
-    "href": "employer_research.html#extra-checks-do-not-replace-instructor-steps",
-    "title": "Employer Research — Instructor Step 4",
-    "section": "Extra checks (do not replace instructor steps)",
-    "text": "Extra checks (do not replace instructor steps)\n\nAnother industry directory, Veridion / True NAICS, also shows software-publishing firms, but its list is not an independently verified ranking of ten employers.\n2026 software-company revenue rankings are a different sampling frame from a NAICS 5132 employer list. We do not mix these metrics.\nA firm can be missing, assigned another NAICS code, or grouped under a parent in Jobs_2026. We will document discrepancies rather than silently overriding either dataset."
+    "objectID": "data_preparation.html#data-processing-plan",
+    "href": "data_preparation.html#data-processing-plan",
+    "title": "Data Preparation",
+    "section": "2. Data processing plan",
+    "text": "2. Data processing plan\n\nInspect the prior M02/AD688 Parquet preparation code and adapt it to this project.\nVerify the file locations and required schema fields in the EC2 environment.\nLoad a small exploratory sample, with clearly labeled sample size and sampling method.\nDefine trusted employer/NAICS inclusion and job-title or occupation inclusion rules.\nIdentify duplicates, missing salary/skills/experience, and other coverage limits.\nRun the reproducible full-sample processing workflow only after the rules are checked.\nExport reviewed, public-safe aggregate tables and figures for this Quarto website."
   },
   {
-    "objectID": "employer_research.html#next-step-5-only-after-step-4",
-    "href": "employer_research.html#next-step-5-only-after-step-4",
-    "title": "Employer Research — Instructor Step 4",
-    "section": "Next — Step 5 only after Step 4",
-    "text": "Next — Step 5 only after Step 4\nFollow the teacher’s exact demonstration: search each of the ten Employer Names in Jobs_2026 and count matching records. Use current company names, explicitly reviewed aliases, and independently examine ambiguous names. Record source company name, match method, raw and distinct posting counts, dataset NAICS code, job-title relevance, and any exceptions.\nOnly after this employer-name comparison will we decide on final inclusion/exclusion rules and the Product & Data Analytics slice. No market-baseline figures are part of Step 4."
+    "objectID": "data_preparation.html#prior-evidence-not-yet-the-final-sample",
+    "href": "data_preparation.html#prior-evidence-not-yet-the-final-sample",
+    "title": "Data Preparation",
+    "section": "3. Prior evidence — not yet the final sample",
+    "text": "3. Prior evidence — not yet the final sample\nThe teacher’s employer-name lookup is documented in the project repository. Historical directory labels and the Jobs_2026 V3 employer NAICS codes do not always match. Those discrepancies will be resolved or explicitly retained as limitations, not silently overwritten."
   },
   {
-    "objectID": "employer_research.html#audit-file",
-    "href": "employer_research.html#audit-file",
-    "title": "Employer Research — Instructor Step 4",
-    "section": "Audit file",
-    "text": "Audit file\nDownloadable CSV of ten external company profiles. The file is the source trail, not a current 2026 employer ranking."
-  },
-  {
-    "objectID": "introduction.html",
-    "href": "introduction.html",
-    "title": "Industry Scope & Research Rationale",
-    "section": "",
-    "text": "We select 2022 NAICS 5132 — Software Publishers. The U.S. Census Bureau defines the corresponding U.S. six-digit industry 513210 as establishments primarily engaged in software publishing (U.S. Census Bureau 2022). The classification distinguishes software publishing from contracted computing infrastructure and web-hosting activities classified in 518210.\nWe must verify employer classification rather than assume that every technology, social media, or cloud company belongs to 5132."
-  },
-  {
-    "objectID": "introduction.html#selected-industry",
-    "href": "introduction.html#selected-industry",
-    "title": "Industry Scope & Research Rationale",
-    "section": "",
-    "text": "We select 2022 NAICS 5132 — Software Publishers. The U.S. Census Bureau defines the corresponding U.S. six-digit industry 513210 as establishments primarily engaged in software publishing (U.S. Census Bureau 2022). The classification distinguishes software publishing from contracted computing infrastructure and web-hosting activities classified in 518210.\nWe must verify employer classification rather than assume that every technology, social media, or cloud company belongs to 5132."
-  },
-  {
-    "objectID": "introduction.html#selected-career-pathway",
-    "href": "introduction.html#selected-career-pathway",
-    "title": "Industry Scope & Research Rationale",
-    "section": "2. Selected career pathway",
-    "text": "2. Selected career pathway\nOur single target pathway is Product & Data Analytics: roles that interpret product performance, customer/business data, experiments, and software-product decisions.\nCandidate title search terms, subject to validation against Jobs_2026, include:\n\nProduct Analyst and Product Data Analyst\nData Analyst and Business Data Analyst\nProduct Analytics / Growth Analytics Analyst\nBusiness Intelligence Analyst\n\nThe final title and occupation filters will be explicitly documented. Data Scientist will be considered only if the role’s duties are relevant to this defined pathway."
-  },
-  {
-    "objectID": "introduction.html#intended-audience-and-product-question",
-    "href": "introduction.html#intended-audience-and-product-question",
-    "title": "Industry Scope & Research Rationale",
-    "section": "3. Intended audience and product question",
-    "text": "3. Intended audience and product question\nOur primary audience is a graduate student or early-career applicant targeting product/data analytics roles at software publishers.\nProduct question: Which opportunities within NAICS 5132 balance demand, pay, entry requirements, and skill fit, and what should an applicant learn next?"
-  },
-  {
-    "objectID": "introduction.html#research-introduction-employer-scope-and-dataset-verification",
-    "href": "introduction.html#research-introduction-employer-scope-and-dataset-verification",
-    "title": "Industry Scope & Research Rationale",
-    "section": "4. Research introduction: employer scope and dataset verification",
-    "text": "4. Research introduction: employer scope and dataset verification\nFollowing the course demonstration, we started with an externally sourced list of ten historical Software Publishers employers, then searched those names in the Jobs_2026 dataset using exact normalized names and reviewed aliases.\nThe list was published under “Top Businesses by Annual Sales” by NAICS Association; the individual company profiles are dated July 1, 2022. It is not a verified list of the largest 2026 employers or 2026 hiring leaders.\nThe mandatory employer-name lookup yielded seven matched and three unmatched employer names across the 815,193-record Jobs_2026 U.S. V3 release. The seven matched names account for 2,135 raw job-posting records, of which 2,040 are not flagged as duplicates. The three unmatched names are VMware, Activision Blizzard, and Zillow Group. No parent-company or likely subsidiary postings were automatically counted for these three companies.\nA second validation found that none of the 2,135 employer-name-matched records has the V3 NAICS classification 513210: 1,404 have another code and 731 have missing NAICS. These observations demonstrate a classification and coverage limitation between the historical external directory and the course dataset. They are not the final NAICS 5132 Product & Data Analytics analytical sample.\nAccordingly, the team will use the external list as an employer-identity audit, preserve unmatched and conflicting evidence, and specify the industry and career inclusion rules separately before generating market statistics.\nSupporting evidence: Step 4 employer profiles and the reproducible Step 5 acceptance record. ## 4. Preliminary literature and industry background\n\n4.1 Industry boundary — U.S. Census Bureau (2022)\nThe NAICS reference gives the operational definition needed to delimit our sample. It also warns against combining software publishers (513210) with web hosting or data infrastructure providers (518210) simply because both offer digital products (U.S. Census Bureau 2022).\nUse in this study: Industry inclusion/exclusion rules.\nLimit: The classification alone does not verify a specific company or its hiring activity.\n\n\n4.2 Industry-level labor outlook — BLS Monthly Labor Review (2026)\nThe U.S. Bureau of Labor Statistics projects software-publishing employment from 645.7 thousand in 2024 to 770.3 thousand in 2034, an estimated 19.3% increase in its 2024–2034 projections (U.S. Bureau of Labor Statistics 2026c).\nThis is a national industry forecast, not an observed 2026 hiring count, and it covers all occupations—not only Product & Data Analytics.\nUse in this study: A source-backed rationale for investigating the software-publishing labor market.\nLimit: Cannot establish salary levels, vacancies, or hiring growth in our Jobs_2026 sample.\n\n\n4.3 Experimentation careers in software organizations — Stotz et al. (2026)\nStotz, Anderson, and Drews analyzed nearly 1,800 job advertisements from 2022–2025 involving experimentation roles, grouped into several families, including Data & Analytics and Product. Their study emphasizes the cross-functional nature of experimentation and variation in skill needs (Stotz et al. 2026).\nUse in this study: Motivates distinguishing product-oriented analytical roles from generic software engineering jobs and measuring skill demand.\nLimit: The study uses a specialized job board, not a verified NAICS 5132 sample; its figures must not be reused as statistics for our dataset.\n\n\n4.4 Occupational outlook — BLS (2026)\nBLS provides career descriptions, preparation expectations, and national outlook context for Data Scientists (U.S. Bureau of Labor Statistics 2026b) and Market Research Analysts (U.S. Bureau of Labor Statistics 2026d). These adjacent occupations inform our role/skill taxonomy without defining our product-analytics pathway by themselves.\nUse in this study: Context for technical, analytical, and communication competencies.\nLimit: Neither occupational category is identical to our chosen pathway or specific NAICS industry.\n\n\n4.5 AI and information technology context — BLS (2026)\nBLS reports how AI and broader information technology developments relate to employment projections (U.S. Bureau of Labor Statistics 2026a).\nUse in this study: General explanation for exploring analytics skills alongside AI-related job requirements.\nLimit: This is not evidence of how frequently an AI skill appears in our software-publisher postings.\n\n\n4.6 Product experimentation methodology - Kohavi et al. (2009)\nControlled online experiments provide a methodological foundation for measuring the effects of product changes on users (Kohavi et al. 2009). This supports our selection of product experimentation and causal evaluation as possible skill categories, but the article is not evidence for the number of analytics jobs within NAICS 5132.\nUse in this study: Conceptual definition of A/B testing as a Product Analytics competency.\nLimit: A methods article, not current job-posting data. ## 5. Research questions\n\nWhich Product & Data Analytics roles are present within a verified NAICS 5132 employer sample?\nHow do posting counts, reported compensation, experience, geography, and remote-work requirements vary?\nWhich competencies appear most frequently, and how do they compare with student/team profiles?\nWhat structured opportunity evaluation can help an applicant prioritize roles and learning goals?"
-  },
-  {
-    "objectID": "introduction.html#research-ethics-and-methodological-constraints",
-    "href": "introduction.html#research-ethics-and-methodological-constraints",
-    "title": "Industry Scope & Research Rationale",
-    "section": "6. Research ethics and methodological constraints",
-    "text": "6. Research ethics and methodological constraints\nExternal top-employer lists are starting points for discovery, not independently sufficient proof that the employers are still classified under 5132. Where the course dataset lacks reliable NAICS codes, any verified-company analysis must be described as a limited employer-based sample, not a census of the full industry.\nAlthough initial source tables and employer names have now been inspected, all salary, skill-frequency, and model statistics must be computed only from the final validated NAICS 5132 Product & Data Analytics sample. The employer-name lookup itself is not that sample."
-  },
-  {
-    "objectID": "introduction.html#references",
-    "href": "introduction.html#references",
-    "title": "Industry Scope & Research Rationale",
-    "section": "References",
-    "text": "References\n\n\nKohavi, Ron, Roger Longbotham, Dan Sommerfield, and Randal M. Henne. 2009. “Controlled Experiments on the Web: Survey and Practical Guide.” Data Mining and Knowledge Discovery 18: 140–81. https://doi.org/10.1007/s10618-008-0114-1.\n\n\nStotz, Nils, Kevin Anderson, and Paul Drews. 2026. “Mapping the Skills and Roles of Experimentation in Software Organizations: Evidence from 1,800 Job Postings.” CHASE 2026 Research Track, 6–16. https://doi.org/10.1145/3794860.3794888.\n\n\nU.S. Bureau of Labor Statistics. 2026a. “Artificial Intelligence, Information Technology, and Employment, 2024–34.” July 16. https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm.\n\n\nU.S. Bureau of Labor Statistics. 2026b. “Data Scientists: Occupational Outlook Handbook.” https://www.bls.gov/ooh/math/data-scientists.htm.\n\n\nU.S. Bureau of Labor Statistics. 2026c. “Industry and Occupational Employment Projections Overview and Highlights, 2024–34.” Monthly Labor Review. https://www.bls.gov/opub/mlr/2026/article/industry-and-occupational-employment-projections-overview.htm.\n\n\nU.S. Bureau of Labor Statistics. 2026d. “Market Research Analysts: Occupational Outlook Handbook.” https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm.\n\n\nU.S. Census Bureau. 2022. “2022 NAICS Definition: 513210 Software Publishers.” https://www.census.gov/naics/?chart=2022&details=513210&input=513210."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Product & Data Analytics Careers in Software Publishing",
-    "section": "",
-    "text": "Note\n\n\n\nResearch status: Project scope and website framework established. Employer matching, job counts, compensation, skills, and final scoring are not yet analyzed.\n\n\n\n\n\n\n\n\n\nDimension\nSelected scope\n\n\n\n\nIndustry\nNAICS 5132 — Software Publishers\n\n\nCareer pathway\nProduct & Data Analytics\n\n\nIntended users\nGraduate students and early-career professionals\n\n\nJob data\nMet Career Compass / Jobs_2026; audit pending\n\n\nUnit of analysis\nJob posting within a verified software-publishing employer\n\n\nFinal decision support\nOpportunities, skill gaps, readiness, and recommendations"
-  },
-  {
-    "objectID": "index.html#project-at-a-glance",
-    "href": "index.html#project-at-a-glance",
-    "title": "Product & Data Analytics Careers in Software Publishing",
-    "section": "",
-    "text": "Note\n\n\n\nResearch status: Project scope and website framework established. Employer matching, job counts, compensation, skills, and final scoring are not yet analyzed.\n\n\n\n\n\n\n\n\n\nDimension\nSelected scope\n\n\n\n\nIndustry\nNAICS 5132 — Software Publishers\n\n\nCareer pathway\nProduct & Data Analytics\n\n\nIntended users\nGraduate students and early-career professionals\n\n\nJob data\nMet Career Compass / Jobs_2026; audit pending\n\n\nUnit of analysis\nJob posting within a verified software-publishing employer\n\n\nFinal decision support\nOpportunities, skill gaps, readiness, and recommendations"
-  },
-  {
-    "objectID": "index.html#product-question",
-    "href": "index.html#product-question",
-    "title": "Product & Data Analytics Careers in Software Publishing",
-    "section": "Product question",
-    "text": "Product question\nWhich product and data analytics opportunities in the U.S. software publishing industry best balance demand, salary, entry requirements, and skill fit for prospective applicants?\nWe will address four questions:\n\nMarket: What job opportunities and compensation patterns are visible in our validated industry-career sample?\nSkills: Which technical and business skills are requested most often?\nFit: How does a student or group skill profile compare with advertised job requirements?\nDecision support: Which roles or segments appear more accessible and worthwhile, and why?"
-  },
-  {
-    "objectID": "index.html#research-workflow",
-    "href": "index.html#research-workflow",
-    "title": "Product & Data Analytics Careers in Software Publishing",
-    "section": "Research workflow",
-    "text": "Research workflow\nDefine NAICS and pathway → Research employers → Verify matches in Jobs_2026 → Clean and filter postings → Analyze the market → Assess skill gaps → Evaluate career opportunities → Recommend next steps.\nThe first four stages establish a traceable analytical sample; subsequent pages will be populated with validated results, not illustrative counts."
-  },
-  {
-    "objectID": "index.html#explore-the-current-site",
-    "href": "index.html#explore-the-current-site",
-    "title": "Product & Data Analytics Careers in Software Publishing",
-    "section": "Explore the current site",
-    "text": "Explore the current site\n\nScope & Rationale: Industry definition, target users, and preliminary background.\nMethodology: How to audit and select a defensible Jobs_2026 sample.\nEmployer Research: How the proposed top-ten employer lookup will be verified in the dataset."
-  },
-  {
-    "objectID": "index.html#disclosure",
-    "href": "index.html#disclosure",
-    "title": "Product & Data Analytics Careers in Software Publishing",
-    "section": "Disclosure",
-    "text": "Disclosure\nThis is a course research prototype, not an employment or salary guarantee. Public aggregate indicators and transparent assumptions will be reported; no personal group assessments will be published without consent."
+    "objectID": "data_preparation.html#code-and-results",
+    "href": "data_preparation.html#code-and-results",
+    "title": "Data Preparation",
+    "section": "4. Code and results",
+    "text": "4. Code and results\nThe next incremental commit will add one small, tested Parquet inspection step, following the same Markdown explanation → code cell → output check format used in the course.\nNo heavy Spark process is executed when GitHub Pages renders this page. The underlying dataset remains in the authorized EC2 workspace; the public site only displays vetted research text and outputs."
   },
   {
     "objectID": "methodology.html",
@@ -208,5 +117,138 @@
     "title": "Research Methodology",
     "section": "Planned audit artifacts",
     "text": "Planned audit artifacts\n\n\n\n\n\n\n\nArtifact\nState\n\n\n\n\nresearch/employer_research_template.csv\nBlank source/audit template\n\n\nresearch/source_log.csv\nInitial verified background sources\n\n\nresearch/employer_match_audit.csv\nPending Jobs_2026 access\n\n\nresearch/industry_feasibility.csv\nPending Jobs_2026 access\n\n\ndata_dictionary.csv\nPending schema inspection"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Product & Data Analytics Careers in Software Publishing",
+    "section": "",
+    "text": "Note\n\n\n\nResearch status: Project scope and website framework established. Employer matching, job counts, compensation, skills, and final scoring are not yet analyzed.\n\n\n\n\n\n\n\n\n\nDimension\nSelected scope\n\n\n\n\nIndustry\nNAICS 5132 — Software Publishers\n\n\nCareer pathway\nProduct & Data Analytics\n\n\nIntended users\nGraduate students and early-career professionals\n\n\nJob data\nMet Career Compass / Jobs_2026; audit pending\n\n\nUnit of analysis\nJob posting within a verified software-publishing employer\n\n\nFinal decision support\nOpportunities, skill gaps, readiness, and recommendations"
+  },
+  {
+    "objectID": "index.html#project-at-a-glance",
+    "href": "index.html#project-at-a-glance",
+    "title": "Product & Data Analytics Careers in Software Publishing",
+    "section": "",
+    "text": "Note\n\n\n\nResearch status: Project scope and website framework established. Employer matching, job counts, compensation, skills, and final scoring are not yet analyzed.\n\n\n\n\n\n\n\n\n\nDimension\nSelected scope\n\n\n\n\nIndustry\nNAICS 5132 — Software Publishers\n\n\nCareer pathway\nProduct & Data Analytics\n\n\nIntended users\nGraduate students and early-career professionals\n\n\nJob data\nMet Career Compass / Jobs_2026; audit pending\n\n\nUnit of analysis\nJob posting within a verified software-publishing employer\n\n\nFinal decision support\nOpportunities, skill gaps, readiness, and recommendations"
+  },
+  {
+    "objectID": "index.html#product-question",
+    "href": "index.html#product-question",
+    "title": "Product & Data Analytics Careers in Software Publishing",
+    "section": "Product question",
+    "text": "Product question\nWhich product and data analytics opportunities in the U.S. software publishing industry best balance demand, salary, entry requirements, and skill fit for prospective applicants?\nWe will address four questions:\n\nMarket: What job opportunities and compensation patterns are visible in our validated industry-career sample?\nSkills: Which technical and business skills are requested most often?\nFit: How does a student or group skill profile compare with advertised job requirements?\nDecision support: Which roles or segments appear more accessible and worthwhile, and why?"
+  },
+  {
+    "objectID": "index.html#research-workflow",
+    "href": "index.html#research-workflow",
+    "title": "Product & Data Analytics Careers in Software Publishing",
+    "section": "Research workflow",
+    "text": "Research workflow\nDefine NAICS and pathway → Research employers → Verify matches in Jobs_2026 → Clean and filter postings → Analyze the market → Assess skill gaps → Evaluate career opportunities → Recommend next steps.\nThe first four stages establish a traceable analytical sample; subsequent pages will be populated with validated results, not illustrative counts."
+  },
+  {
+    "objectID": "index.html#explore-the-current-site",
+    "href": "index.html#explore-the-current-site",
+    "title": "Product & Data Analytics Careers in Software Publishing",
+    "section": "Explore the current site",
+    "text": "Explore the current site\n\nScope & Rationale: Industry definition, target users, and preliminary background.\nMethodology: How to audit and select a defensible Jobs_2026 sample.\nEmployer Research: How the proposed top-ten employer lookup will be verified in the dataset."
+  },
+  {
+    "objectID": "index.html#disclosure",
+    "href": "index.html#disclosure",
+    "title": "Product & Data Analytics Careers in Software Publishing",
+    "section": "Disclosure",
+    "text": "Disclosure\nThis is a course research prototype, not an employment or salary guarantee. Public aggregate indicators and transparent assumptions will be reported; no personal group assessments will be published without consent."
+  },
+  {
+    "objectID": "introduction.html",
+    "href": "introduction.html",
+    "title": "Industry Scope & Research Rationale",
+    "section": "",
+    "text": "We select 2022 NAICS 5132 — Software Publishers. The U.S. Census Bureau defines the corresponding U.S. six-digit industry 513210 as establishments primarily engaged in software publishing (U.S. Census Bureau 2022). The classification distinguishes software publishing from contracted computing infrastructure and web-hosting activities classified in 518210.\nWe must verify employer classification rather than assume that every technology, social media, or cloud company belongs to 5132."
+  },
+  {
+    "objectID": "introduction.html#selected-industry",
+    "href": "introduction.html#selected-industry",
+    "title": "Industry Scope & Research Rationale",
+    "section": "",
+    "text": "We select 2022 NAICS 5132 — Software Publishers. The U.S. Census Bureau defines the corresponding U.S. six-digit industry 513210 as establishments primarily engaged in software publishing (U.S. Census Bureau 2022). The classification distinguishes software publishing from contracted computing infrastructure and web-hosting activities classified in 518210.\nWe must verify employer classification rather than assume that every technology, social media, or cloud company belongs to 5132."
+  },
+  {
+    "objectID": "introduction.html#selected-career-pathway",
+    "href": "introduction.html#selected-career-pathway",
+    "title": "Industry Scope & Research Rationale",
+    "section": "2. Selected career pathway",
+    "text": "2. Selected career pathway\nOur single target pathway is Product & Data Analytics: roles that interpret product performance, customer/business data, experiments, and software-product decisions.\nCandidate title search terms, subject to validation against Jobs_2026, include:\n\nProduct Analyst and Product Data Analyst\nData Analyst and Business Data Analyst\nProduct Analytics / Growth Analytics Analyst\nBusiness Intelligence Analyst\n\nThe final title and occupation filters will be explicitly documented. Data Scientist will be considered only if the role’s duties are relevant to this defined pathway."
+  },
+  {
+    "objectID": "introduction.html#intended-audience-and-product-question",
+    "href": "introduction.html#intended-audience-and-product-question",
+    "title": "Industry Scope & Research Rationale",
+    "section": "3. Intended audience and product question",
+    "text": "3. Intended audience and product question\nOur primary audience is a graduate student or early-career applicant targeting product/data analytics roles at software publishers.\nProduct question: Which opportunities within NAICS 5132 balance demand, pay, entry requirements, and skill fit, and what should an applicant learn next?"
+  },
+  {
+    "objectID": "introduction.html#research-introduction-employer-scope-and-dataset-verification",
+    "href": "introduction.html#research-introduction-employer-scope-and-dataset-verification",
+    "title": "Industry Scope & Research Rationale",
+    "section": "4. Research introduction: employer scope and dataset verification",
+    "text": "4. Research introduction: employer scope and dataset verification\nFollowing the course demonstration, we started with an externally sourced list of ten historical Software Publishers employers, then searched those names in the Jobs_2026 dataset using exact normalized names and reviewed aliases.\nThe list was published under “Top Businesses by Annual Sales” by NAICS Association; the individual company profiles are dated July 1, 2022. It is not a verified list of the largest 2026 employers or 2026 hiring leaders.\nThe mandatory employer-name lookup yielded seven matched and three unmatched employer names across the 815,193-record Jobs_2026 U.S. V3 release. The seven matched names account for 2,135 raw job-posting records, of which 2,040 are not flagged as duplicates. The three unmatched names are VMware, Activision Blizzard, and Zillow Group. No parent-company or likely subsidiary postings were automatically counted for these three companies.\nA second validation found that none of the 2,135 employer-name-matched records has the V3 NAICS classification 513210: 1,404 have another code and 731 have missing NAICS. These observations demonstrate a classification and coverage limitation between the historical external directory and the course dataset. They are not the final NAICS 5132 Product & Data Analytics analytical sample.\nAccordingly, the team will use the external list as an employer-identity audit, preserve unmatched and conflicting evidence, and specify the industry and career inclusion rules separately before generating market statistics.\nSupporting evidence: Step 4 employer profiles and the reproducible Step 5 acceptance record. ## 4. Preliminary literature and industry background\n\n4.1 Industry boundary — U.S. Census Bureau (2022)\nThe NAICS reference gives the operational definition needed to delimit our sample. It also warns against combining software publishers (513210) with web hosting or data infrastructure providers (518210) simply because both offer digital products (U.S. Census Bureau 2022).\nUse in this study: Industry inclusion/exclusion rules.\nLimit: The classification alone does not verify a specific company or its hiring activity.\n\n\n4.2 Industry-level labor outlook — BLS Monthly Labor Review (2026)\nThe U.S. Bureau of Labor Statistics projects software-publishing employment from 645.7 thousand in 2024 to 770.3 thousand in 2034, an estimated 19.3% increase in its 2024–2034 projections (U.S. Bureau of Labor Statistics 2026c).\nThis is a national industry forecast, not an observed 2026 hiring count, and it covers all occupations—not only Product & Data Analytics.\nUse in this study: A source-backed rationale for investigating the software-publishing labor market.\nLimit: Cannot establish salary levels, vacancies, or hiring growth in our Jobs_2026 sample.\n\n\n4.3 Experimentation careers in software organizations — Stotz et al. (2026)\nStotz, Anderson, and Drews analyzed nearly 1,800 job advertisements from 2022–2025 involving experimentation roles, grouped into several families, including Data & Analytics and Product. Their study emphasizes the cross-functional nature of experimentation and variation in skill needs (Stotz et al. 2026).\nUse in this study: Motivates distinguishing product-oriented analytical roles from generic software engineering jobs and measuring skill demand.\nLimit: The study uses a specialized job board, not a verified NAICS 5132 sample; its figures must not be reused as statistics for our dataset.\n\n\n4.4 Occupational outlook — BLS (2026)\nBLS provides career descriptions, preparation expectations, and national outlook context for Data Scientists (U.S. Bureau of Labor Statistics 2026b) and Market Research Analysts (U.S. Bureau of Labor Statistics 2026d). These adjacent occupations inform our role/skill taxonomy without defining our product-analytics pathway by themselves.\nUse in this study: Context for technical, analytical, and communication competencies.\nLimit: Neither occupational category is identical to our chosen pathway or specific NAICS industry.\n\n\n4.5 AI and information technology context — BLS (2026)\nBLS reports how AI and broader information technology developments relate to employment projections (U.S. Bureau of Labor Statistics 2026a).\nUse in this study: General explanation for exploring analytics skills alongside AI-related job requirements.\nLimit: This is not evidence of how frequently an AI skill appears in our software-publisher postings.\n\n\n4.6 Product experimentation methodology - Kohavi et al. (2009)\nControlled online experiments provide a methodological foundation for measuring the effects of product changes on users (Kohavi et al. 2009). This supports our selection of product experimentation and causal evaluation as possible skill categories, but the article is not evidence for the number of analytics jobs within NAICS 5132.\nUse in this study: Conceptual definition of A/B testing as a Product Analytics competency.\nLimit: A methods article, not current job-posting data. ## 5. Research questions\n\nWhich Product & Data Analytics roles are present within a verified NAICS 5132 employer sample?\nHow do posting counts, reported compensation, experience, geography, and remote-work requirements vary?\nWhich competencies appear most frequently, and how do they compare with student/team profiles?\nWhat structured opportunity evaluation can help an applicant prioritize roles and learning goals?"
+  },
+  {
+    "objectID": "introduction.html#research-ethics-and-methodological-constraints",
+    "href": "introduction.html#research-ethics-and-methodological-constraints",
+    "title": "Industry Scope & Research Rationale",
+    "section": "6. Research ethics and methodological constraints",
+    "text": "6. Research ethics and methodological constraints\nExternal top-employer lists are starting points for discovery, not independently sufficient proof that the employers are still classified under 5132. Where the course dataset lacks reliable NAICS codes, any verified-company analysis must be described as a limited employer-based sample, not a census of the full industry.\nAlthough initial source tables and employer names have now been inspected, all salary, skill-frequency, and model statistics must be computed only from the final validated NAICS 5132 Product & Data Analytics sample. The employer-name lookup itself is not that sample."
+  },
+  {
+    "objectID": "introduction.html#references",
+    "href": "introduction.html#references",
+    "title": "Industry Scope & Research Rationale",
+    "section": "References",
+    "text": "References\n\n\nKohavi, Ron, Roger Longbotham, Dan Sommerfield, and Randal M. Henne. 2009. “Controlled Experiments on the Web: Survey and Practical Guide.” Data Mining and Knowledge Discovery 18: 140–81. https://doi.org/10.1007/s10618-008-0114-1.\n\n\nStotz, Nils, Kevin Anderson, and Paul Drews. 2026. “Mapping the Skills and Roles of Experimentation in Software Organizations: Evidence from 1,800 Job Postings.” CHASE 2026 Research Track, 6–16. https://doi.org/10.1145/3794860.3794888.\n\n\nU.S. Bureau of Labor Statistics. 2026a. “Artificial Intelligence, Information Technology, and Employment, 2024–34.” July 16. https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm.\n\n\nU.S. Bureau of Labor Statistics. 2026b. “Data Scientists: Occupational Outlook Handbook.” https://www.bls.gov/ooh/math/data-scientists.htm.\n\n\nU.S. Bureau of Labor Statistics. 2026c. “Industry and Occupational Employment Projections Overview and Highlights, 2024–34.” Monthly Labor Review. https://www.bls.gov/opub/mlr/2026/article/industry-and-occupational-employment-projections-overview.htm.\n\n\nU.S. Bureau of Labor Statistics. 2026d. “Market Research Analysts: Occupational Outlook Handbook.” https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm.\n\n\nU.S. Census Bureau. 2022. “2022 NAICS Definition: 513210 Software Publishers.” https://www.census.gov/naics/?chart=2022&details=513210&input=513210."
+  },
+  {
+    "objectID": "employer_research.html",
+    "href": "employer_research.html",
+    "title": "Employer Research — Instructor Step 4",
+    "section": "",
+    "text": "The instructor’s classroom demonstration searches NAICS 5416 Top 10 Employers and then uses the employers’ names to look them up in the course recruitment data. Our team applies the same sequence to our selected industry NAICS 5132 — Software Publishers.\nExternal source: NAICS Association — 5132 Software Publishers, Top Businesses by Annual Sales. Its 2022 U.S. six-digit definition is 513210 Software Publishers.\n\n\n\n\n\n\nWarning\n\n\n\nThe list is not a verified 2026 Top 10 Employers-by-hiring ranking. The site labels these entries “Top Businesses by Annual Sales”; the ten linked company reports are dated July 1, 2022. The order shown below reproduces the displayed company list, not numeric ranks. The companies’ historic sales and employee counts must not be presented as current figures or used to rank 2026 employment."
+  },
+  {
+    "objectID": "employer_research.html#step-4-external-employer-discovery-completed",
+    "href": "employer_research.html#step-4-external-employer-discovery-completed",
+    "title": "Employer Research — Instructor Step 4",
+    "section": "",
+    "text": "The instructor’s classroom demonstration searches NAICS 5416 Top 10 Employers and then uses the employers’ names to look them up in the course recruitment data. Our team applies the same sequence to our selected industry NAICS 5132 — Software Publishers.\nExternal source: NAICS Association — 5132 Software Publishers, Top Businesses by Annual Sales. Its 2022 U.S. six-digit definition is 513210 Software Publishers.\n\n\n\n\n\n\nWarning\n\n\n\nThe list is not a verified 2026 Top 10 Employers-by-hiring ranking. The site labels these entries “Top Businesses by Annual Sales”; the ten linked company reports are dated July 1, 2022. The order shown below reproduces the displayed company list, not numeric ranks. The companies’ historic sales and employee counts must not be presented as current figures or used to rank 2026 employment."
+  },
+  {
+    "objectID": "employer_research.html#employers-identified-and-individually-checked",
+    "href": "employer_research.html#employers-identified-and-individually-checked",
+    "title": "Employer Research — Instructor Step 4",
+    "section": "10 employers identified and individually checked",
+    "text": "10 employers identified and individually checked\n\n\n\nEmployer in external industry list\nHistorical 513210 profile\nCurrent name/ownership considerations\n\n\n\n\nMicrosoft Corporation\n2022 profile\nCheck Microsoft and separate subsidiaries\n\n\nVMware Inc\n2022 profile\nAcquired by Broadcom, Nov 22 2023\n\n\nOracle Corporation\n2022 profile\nSearch Oracle aliases\n\n\nIntuit Inc\n2022 profile\nSearch Intuit aliases\n\n\nSalesforce Inc\n2022 profile\nSearch Salesforce and Salesforce.com\n\n\nActivision Blizzard Inc\n2022 profile\nAcquired by Microsoft, Oct 13 2023; separate brand/parent counts\n\n\nBlock Inc\n2022 profile\nCheck Block vs Square and payments classification\n\n\nGlobal Payments Inc\n2022 profile\nCheck payments/software industry overlap\n\n\nAdobe Inc\n2022 profile\nSearch Adobe and historical name variants\n\n\nZillow Group Inc\n2022 profile\nVerify real-estate/software classification overlap\n\n\n\nVerification performed: Each of the 10 linked profiles explicitly records NAICS 1: 513210 Software Publishers, and each shows a historical Date of Report: 2022-07-01. These are third-party historical classifications, not current primary records. Source URLs and historical profile values are preserved in the accompanying CSV for auditability."
+  },
+  {
+    "objectID": "employer_research.html#extra-checks-do-not-replace-instructor-steps",
+    "href": "employer_research.html#extra-checks-do-not-replace-instructor-steps",
+    "title": "Employer Research — Instructor Step 4",
+    "section": "Extra checks (do not replace instructor steps)",
+    "text": "Extra checks (do not replace instructor steps)\n\nAnother industry directory, Veridion / True NAICS, also shows software-publishing firms, but its list is not an independently verified ranking of ten employers.\n2026 software-company revenue rankings are a different sampling frame from a NAICS 5132 employer list. We do not mix these metrics.\nA firm can be missing, assigned another NAICS code, or grouped under a parent in Jobs_2026. We will document discrepancies rather than silently overriding either dataset."
+  },
+  {
+    "objectID": "employer_research.html#next-step-5-only-after-step-4",
+    "href": "employer_research.html#next-step-5-only-after-step-4",
+    "title": "Employer Research — Instructor Step 4",
+    "section": "Next — Step 5 only after Step 4",
+    "text": "Next — Step 5 only after Step 4\nFollow the teacher’s exact demonstration: search each of the ten Employer Names in Jobs_2026 and count matching records. Use current company names, explicitly reviewed aliases, and independently examine ambiguous names. Record source company name, match method, raw and distinct posting counts, dataset NAICS code, job-title relevance, and any exceptions.\nOnly after this employer-name comparison will we decide on final inclusion/exclusion rules and the Product & Data Analytics slice. No market-baseline figures are part of Step 4."
+  },
+  {
+    "objectID": "employer_research.html#audit-file",
+    "href": "employer_research.html#audit-file",
+    "title": "Employer Research — Instructor Step 4",
+    "section": "Audit file",
+    "text": "Audit file\nDownloadable CSV of ten external company profiles. The file is the source trail, not a current 2026 employer ranking."
   }
 ]
