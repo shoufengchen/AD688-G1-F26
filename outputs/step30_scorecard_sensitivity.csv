@@ -1,0 +1,69 @@
+view,scenario,family,score,rank,eligible_segments
+Combined,Balanced,Direct: Product / Growth,64.7121,1,7
+Combined,Balanced,Adjacent: Data Science / Platform,63.5161,2,7
+Combined,Balanced,Adjacent: Risk / Security / Compliance,39.3687,3,7
+Combined,Balanced,Adjacent: People / Workforce,35.1653,4,7
+Combined,Balanced,Adjacent: Business / Marketing / Operations,27.0844,5,7
+Combined,Balanced,Adjacent: Research,25.9488,6,7
+Combined,Balanced,Adjacent: Finance / Compensation,23.6488,7,7
+Combined,Compensation focus,Adjacent: Data Science / Platform,70.216,1,7
+Combined,Compensation focus,Direct: Product / Growth,66.4166,2,7
+Combined,Compensation focus,Adjacent: Risk / Security / Compliance,41.375,3,7
+Combined,Compensation focus,Adjacent: People / Workforce,36.692,4,7
+Combined,Compensation focus,Adjacent: Research,36.0649,5,7
+Combined,Compensation focus,Adjacent: Finance / Compensation,19.9435,6,7
+Combined,Compensation focus,Adjacent: Business / Marketing / Operations,18.8539,7,7
+Combined,Early-career focus,Direct: Product / Growth,42.356,1,7
+Combined,Early-career focus,Adjacent: Data Science / Platform,39.4961,2,7
+Combined,Early-career focus,Adjacent: People / Workforce,34.2493,3,7
+Combined,Early-career focus,Adjacent: Risk / Security / Compliance,26.6324,4,7
+Combined,Early-career focus,Adjacent: Business / Marketing / Operations,20.4903,5,7
+Combined,Early-career focus,Adjacent: Finance / Compensation,20.1577,6,7
+Combined,Early-career focus,Adjacent: Research,14.1649,7,7
+Combined,Volume focus,Direct: Product / Growth,77.9116,1,7
+Combined,Volume focus,Adjacent: Data Science / Platform,72.8295,2,7
+Combined,Volume focus,Adjacent: Risk / Security / Compliance,45.8532,3,7
+Combined,Volume focus,Adjacent: Business / Marketing / Operations,39.711,4,7
+Combined,Volume focus,Adjacent: People / Workforce,34.2493,5,7
+Combined,Volume focus,Adjacent: Finance / Compensation,29.6815,6,7
+Combined,Volume focus,Adjacent: Research,23.6887,7,7
+Latest link,Balanced,Direct: Product / Growth,59.4145,1,7
+Latest link,Balanced,Adjacent: Data Science / Platform,56.0674,2,7
+Latest link,Balanced,Adjacent: People / Workforce,35.1653,3,7
+Latest link,Balanced,Adjacent: Risk / Security / Compliance,34.8429,4,7
+Latest link,Balanced,Adjacent: Research,25.9488,5,7
+Latest link,Balanced,Adjacent: Finance / Compensation,22.4583,6,7
+Latest link,Balanced,Adjacent: Business / Marketing / Operations,22.3929,7,7
+Latest link,Compensation focus,Direct: Product / Growth,63.1229,1,7
+Latest link,Compensation focus,Adjacent: Data Science / Platform,60.9709,2,7
+Latest link,Compensation focus,Adjacent: Risk / Security / Compliance,38.7893,3,7
+Latest link,Compensation focus,Adjacent: People / Workforce,36.692,4,7
+Latest link,Compensation focus,Adjacent: Research,36.0649,5,7
+Latest link,Compensation focus,Adjacent: Finance / Compensation,19.2292,6,7
+Latest link,Compensation focus,Adjacent: Business / Marketing / Operations,15.9643,7,7
+Latest link,Early-career focus,Direct: Product / Growth,39.6179,1,7
+Latest link,Early-career focus,Adjacent: Data Science / Platform,35.5429,2,7
+Latest link,Early-career focus,Adjacent: People / Workforce,34.2493,3,7
+Latest link,Early-career focus,Adjacent: Risk / Security / Compliance,25.1893,4,7
+Latest link,Early-career focus,Adjacent: Finance / Compensation,20.3958,5,7
+Latest link,Early-career focus,Adjacent: Business / Marketing / Operations,18.9643,6,7
+Latest link,Early-career focus,Adjacent: Research,14.1649,7,7
+Latest link,Volume focus,Direct: Product / Growth,68.9037,1,7
+Latest link,Volume focus,Adjacent: Data Science / Platform,64.8469,2,7
+Latest link,Volume focus,Adjacent: Risk / Security / Compliance,37.3321,3,7
+Latest link,Volume focus,Adjacent: People / Workforce,34.2493,4,7
+Latest link,Volume focus,Adjacent: Business / Marketing / Operations,31.1071,5,7
+Latest link,Volume focus,Adjacent: Finance / Compensation,27.0625,6,7
+Latest link,Volume focus,Adjacent: Research,23.6887,7,7
+Exclude Roblox and Strava,Balanced,Adjacent: Risk / Security / Compliance,26.2738,1,3
+Exclude Roblox and Strava,Balanced,Adjacent: Finance / Compensation,21.7083,2,3
+Exclude Roblox and Strava,Balanced,Adjacent: Business / Marketing / Operations,20.9207,3,3
+Exclude Roblox and Strava,Compensation focus,Adjacent: Risk / Security / Compliance,24.756,1,3
+Exclude Roblox and Strava,Compensation focus,Adjacent: Finance / Compensation,17.8542,2,3
+Exclude Roblox and Strava,Compensation focus,Adjacent: Business / Marketing / Operations,14.9419,3,3
+Exclude Roblox and Strava,Early-career focus,Adjacent: Risk / Security / Compliance,21.4702,1,3
+Exclude Roblox and Strava,Early-career focus,Adjacent: Finance / Compensation,20.0208,2,3
+Exclude Roblox and Strava,Early-career focus,Adjacent: Business / Marketing / Operations,18.7937,3,3
+Exclude Roblox and Strava,Volume focus,Adjacent: Risk / Security / Compliance,30.994,1,3
+Exclude Roblox and Strava,Volume focus,Adjacent: Business / Marketing / Operations,28.3175,2,3
+Exclude Roblox and Strava,Volume focus,Adjacent: Finance / Compensation,26.6875,3,3

@@ -98,3 +98,5 @@ Never commit `.env`, API keys, credentials, private student assessments, or bulk
 
 
 **Step 29 - Complete 91-record retrospective QA (current):** All source records replayed, 72 numeric experience statements reviewed, 59 advanced title markers, 84 exact content signatures, 77 canonical links, 57 source-reconciled salaries. Current data dictionary, Home, Methodology, Data Preparation, Market Baseline and Skill Gap pages are synchronized. Use the reviewed private panel for future career evaluation. The earlier 28-record audits are historical subgroup evidence.
+
+**Step 30 - Preliminary career scorecard:** nine segments, seven evidence-eligible on the combined 91-record sample. Three normalized dimensions, four weight scenarios and three sample views. Segment skill benchmarks are separate; actual team ratings remain pending. See [Career Scorecard](career_scorecard.qmd).

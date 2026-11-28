@@ -1,0 +1,100 @@
+family,competency,count,covered_n,all_n,covered_share,learning_weight
+Adjacent: Business / Marketing / Operations,SQL,5,11,12,0.454545,0.18518519
+Adjacent: Business / Marketing / Operations,Data science,4,11,12,0.363636,0.14814815
+Adjacent: Business / Marketing / Operations,Python,3,11,12,0.272727,0.11111111
+Adjacent: Business / Marketing / Operations,Data engineering,3,11,12,0.272727,0.11111111
+Adjacent: Business / Marketing / Operations,Causal inference,0,11,12,0.0,0.0
+Adjacent: Business / Marketing / Operations,Statistical analysis and modeling,0,11,12,0.0,0.0
+Adjacent: Business / Marketing / Operations,Machine learning,0,11,12,0.0,0.0
+Adjacent: Business / Marketing / Operations,Experimentation and A/B testing,3,11,12,0.272727,0.11111111
+Adjacent: Business / Marketing / Operations,Product analytics and strategy,2,11,12,0.181818,0.07407407
+Adjacent: Business / Marketing / Operations,BI and visualization,5,11,12,0.454545,0.18518519
+Adjacent: Business / Marketing / Operations,Excel,2,11,12,0.181818,0.07407407
+Adjacent: Data Science / Platform,SQL,2,16,19,0.125,0.02941176
+Adjacent: Data Science / Platform,Data science,11,16,19,0.6875,0.16176471
+Adjacent: Data Science / Platform,Python,3,16,19,0.1875,0.04411765
+Adjacent: Data Science / Platform,Data engineering,10,16,19,0.625,0.14705882
+Adjacent: Data Science / Platform,Causal inference,13,16,19,0.8125,0.19117647
+Adjacent: Data Science / Platform,Statistical analysis and modeling,11,16,19,0.6875,0.16176471
+Adjacent: Data Science / Platform,Machine learning,11,16,19,0.6875,0.16176471
+Adjacent: Data Science / Platform,Experimentation and A/B testing,7,16,19,0.4375,0.10294118
+Adjacent: Data Science / Platform,Product analytics and strategy,0,16,19,0.0,0.0
+Adjacent: Data Science / Platform,BI and visualization,0,16,19,0.0,0.0
+Adjacent: Data Science / Platform,Excel,0,16,19,0.0,0.0
+Adjacent: Finance / Compensation,SQL,4,8,8,0.5,0.2
+Adjacent: Finance / Compensation,Data science,3,8,8,0.375,0.15
+Adjacent: Finance / Compensation,Python,4,8,8,0.5,0.2
+Adjacent: Finance / Compensation,Data engineering,3,8,8,0.375,0.15
+Adjacent: Finance / Compensation,Causal inference,0,8,8,0.0,0.0
+Adjacent: Finance / Compensation,Statistical analysis and modeling,0,8,8,0.0,0.0
+Adjacent: Finance / Compensation,Machine learning,0,8,8,0.0,0.0
+Adjacent: Finance / Compensation,Experimentation and A/B testing,0,8,8,0.0,0.0
+Adjacent: Finance / Compensation,Product analytics and strategy,3,8,8,0.375,0.15
+Adjacent: Finance / Compensation,BI and visualization,0,8,8,0.0,0.0
+Adjacent: Finance / Compensation,Excel,3,8,8,0.375,0.15
+Adjacent: People / Workforce,SQL,5,5,7,1.0,0.55555556
+Adjacent: People / Workforce,Data science,0,5,7,0.0,0.0
+Adjacent: People / Workforce,Python,3,5,7,0.6,0.33333333
+Adjacent: People / Workforce,Data engineering,0,5,7,0.0,0.0
+Adjacent: People / Workforce,Causal inference,0,5,7,0.0,0.0
+Adjacent: People / Workforce,Statistical analysis and modeling,0,5,7,0.0,0.0
+Adjacent: People / Workforce,Machine learning,0,5,7,0.0,0.0
+Adjacent: People / Workforce,Experimentation and A/B testing,0,5,7,0.0,0.0
+Adjacent: People / Workforce,Product analytics and strategy,0,5,7,0.0,0.0
+Adjacent: People / Workforce,BI and visualization,1,5,7,0.2,0.11111111
+Adjacent: People / Workforce,Excel,0,5,7,0.0,0.0
+Adjacent: Research,SQL,3,4,5,0.75,0.25
+Adjacent: Research,Data science,2,4,5,0.5,0.16666667
+Adjacent: Research,Python,3,4,5,0.75,0.25
+Adjacent: Research,Data engineering,0,4,5,0.0,0.0
+Adjacent: Research,Causal inference,1,4,5,0.25,0.08333333
+Adjacent: Research,Statistical analysis and modeling,1,4,5,0.25,0.08333333
+Adjacent: Research,Machine learning,1,4,5,0.25,0.08333333
+Adjacent: Research,Experimentation and A/B testing,0,4,5,0.0,0.0
+Adjacent: Research,Product analytics and strategy,1,4,5,0.25,0.08333333
+Adjacent: Research,BI and visualization,0,4,5,0.0,0.0
+Adjacent: Research,Excel,0,4,5,0.0,0.0
+Adjacent: Risk / Security / Compliance,SQL,1,9,12,0.111111,0.25
+Adjacent: Risk / Security / Compliance,Data science,1,9,12,0.111111,0.25
+Adjacent: Risk / Security / Compliance,Python,1,9,12,0.111111,0.25
+Adjacent: Risk / Security / Compliance,Data engineering,0,9,12,0.0,0.0
+Adjacent: Risk / Security / Compliance,Causal inference,0,9,12,0.0,0.0
+Adjacent: Risk / Security / Compliance,Statistical analysis and modeling,0,9,12,0.0,0.0
+Adjacent: Risk / Security / Compliance,Machine learning,1,9,12,0.111111,0.25
+Adjacent: Risk / Security / Compliance,Experimentation and A/B testing,0,9,12,0.0,0.0
+Adjacent: Risk / Security / Compliance,Product analytics and strategy,0,9,12,0.0,0.0
+Adjacent: Risk / Security / Compliance,BI and visualization,0,9,12,0.0,0.0
+Adjacent: Risk / Security / Compliance,Excel,0,9,12,0.0,0.0
+Direct: Business Data / BI,SQL,1,3,5,0.333333,0.16666667
+Direct: Business Data / BI,Data science,0,3,5,0.0,0.0
+Direct: Business Data / BI,Python,1,3,5,0.333333,0.16666667
+Direct: Business Data / BI,Data engineering,1,3,5,0.333333,0.16666667
+Direct: Business Data / BI,Causal inference,0,3,5,0.0,0.0
+Direct: Business Data / BI,Statistical analysis and modeling,0,3,5,0.0,0.0
+Direct: Business Data / BI,Machine learning,0,3,5,0.0,0.0
+Direct: Business Data / BI,Experimentation and A/B testing,0,3,5,0.0,0.0
+Direct: Business Data / BI,Product analytics and strategy,1,3,5,0.333333,0.16666667
+Direct: Business Data / BI,BI and visualization,2,3,5,0.666667,0.33333333
+Direct: Business Data / BI,Excel,0,3,5,0.0,0.0
+Direct: Experimentation,SQL,1,1,2,1.0,
+Direct: Experimentation,Data science,1,1,2,1.0,
+Direct: Experimentation,Python,0,1,2,0.0,
+Direct: Experimentation,Data engineering,1,1,2,1.0,
+Direct: Experimentation,Causal inference,0,1,2,0.0,
+Direct: Experimentation,Statistical analysis and modeling,0,1,2,0.0,
+Direct: Experimentation,Machine learning,0,1,2,0.0,
+Direct: Experimentation,Experimentation and A/B testing,1,1,2,1.0,
+Direct: Experimentation,Product analytics and strategy,0,1,2,0.0,
+Direct: Experimentation,BI and visualization,0,1,2,0.0,
+Direct: Experimentation,Excel,0,1,2,0.0,
+Direct: Product / Growth,SQL,19,19,21,1.0,0.15447154
+Direct: Product / Growth,Data science,17,19,21,0.894737,0.13821138
+Direct: Product / Growth,Python,18,19,21,0.947368,0.14634146
+Direct: Product / Growth,Data engineering,14,19,21,0.736842,0.11382114
+Direct: Product / Growth,Causal inference,12,19,21,0.631579,0.09756098
+Direct: Product / Growth,Statistical analysis and modeling,14,19,21,0.736842,0.11382114
+Direct: Product / Growth,Machine learning,8,19,21,0.421053,0.06504065
+Direct: Product / Growth,Experimentation and A/B testing,7,19,21,0.368421,0.05691057
+Direct: Product / Growth,Product analytics and strategy,9,19,21,0.473684,0.07317073
+Direct: Product / Growth,BI and visualization,4,19,21,0.210526,0.03252033
+Direct: Product / Growth,Excel,1,19,21,0.052632,0.00813008

@@ -9,6 +9,7 @@ project:
     - data_preparation.qmd
     - market_baseline.qmd
     - skill_gap_analysis.qmd
+    - career_scorecard.qmd
 
 website:
   title: "AD688 | Software Analytics Career Compass"
@@ -32,6 +33,8 @@ website:
         text: Market Baseline
       - href: skill_gap_analysis.qmd
         text: Skill Gap Analysis
+      - href: career_scorecard.qmd
+        text: Career Scorecard
 
 format:
   html:

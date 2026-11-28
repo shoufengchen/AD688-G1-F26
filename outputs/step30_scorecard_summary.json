@@ -1,0 +1,828 @@
+{
+  "reference_anchors": {
+    "volume_max_records": 21,
+    "pay_low_usd": 100000,
+    "pay_high_usd": 300000,
+    "experience_proxy": "share of reviewed relevant year statements with ordinary-route stated value/lower bound <=2"
+  },
+  "minimum_evidence": {
+    "records": 5,
+    "salary_n": 3,
+    "experience_n": 3,
+    "segment_skill_covered_n": 3
+  },
+  "weights": {
+    "Balanced": {
+      "volume": 0.4,
+      "pay": 0.3,
+      "experience_proxy": 0.3
+    },
+    "Compensation focus": {
+      "volume": 0.25,
+      "pay": 0.55,
+      "experience_proxy": 0.2
+    },
+    "Early-career focus": {
+      "volume": 0.25,
+      "pay": 0.15,
+      "experience_proxy": 0.6
+    },
+    "Volume focus": {
+      "volume": 0.65,
+      "pay": 0.15,
+      "experience_proxy": 0.2
+    }
+  },
+  "combined_scores": [
+    {
+      "view": "Combined",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "records": 12,
+      "employer_labels": 9,
+      "largest_employer_share": 0.333333,
+      "salary_n": 7,
+      "salary_median_usd": 110000.0,
+      "salary_coverage": 0.583333,
+      "experience_n": 11,
+      "experience_median": 5,
+      "experience_coverage": 0.916667,
+      "stated_1_to_2_years_n": 1,
+      "stated_1_to_2_share_among_known": 0.090909,
+      "short_years_lower_bound": 0.083333,
+      "short_years_upper_bound": 0.166667,
+      "advanced_title_n": 7,
+      "skill_covered_n": 11,
+      "volume_score": 57.142857,
+      "pay_score": 5.0,
+      "experience_proxy_score": 9.090909,
+      "status": "eligible_for_descriptive_score",
+      "balanced_score": 27.0844,
+      "compensation_focus_score": 18.8539,
+      "early-career_focus_score": 20.4903,
+      "volume_focus_score": 39.711
+    },
+    {
+      "view": "Combined",
+      "family": "Adjacent: Data Science / Platform",
+      "records": 19,
+      "employer_labels": 6,
+      "largest_employer_share": 0.736842,
+      "salary_n": 14,
+      "salary_median_usd": 267885.0,
+      "salary_coverage": 0.736842,
+      "experience_n": 14,
+      "experience_median": 5.0,
+      "experience_coverage": 0.736842,
+      "stated_1_to_2_years_n": 1,
+      "stated_1_to_2_share_among_known": 0.071429,
+      "short_years_lower_bound": 0.052632,
+      "short_years_upper_bound": 0.315789,
+      "advanced_title_n": 18,
+      "skill_covered_n": 16,
+      "volume_score": 90.47619,
+      "pay_score": 83.9425,
+      "experience_proxy_score": 7.142857,
+      "status": "eligible_for_descriptive_score",
+      "balanced_score": 63.5161,
+      "compensation_focus_score": 70.216,
+      "early-career_focus_score": 39.4961,
+      "volume_focus_score": 72.8295
+    },
+    {
+      "view": "Combined",
+      "family": "Adjacent: Finance / Compensation",
+      "records": 8,
+      "employer_labels": 5,
+      "largest_employer_share": 0.375,
+      "salary_n": 7,
+      "salary_median_usd": 127500.0,
+      "salary_coverage": 0.875,
+      "experience_n": 7,
+      "experience_median": 3,
+      "experience_coverage": 0.875,
+      "stated_1_to_2_years_n": 1,
+      "stated_1_to_2_share_among_known": 0.142857,
+      "short_years_lower_bound": 0.125,
+      "short_years_upper_bound": 0.25,
+      "advanced_title_n": 4,
+      "skill_covered_n": 8,
+      "volume_score": 38.095238,
+      "pay_score": 13.75,
+      "experience_proxy_score": 14.285714,
+      "status": "eligible_for_descriptive_score",
+      "balanced_score": 23.6488,
+      "compensation_focus_score": 19.9435,
+      "early-career_focus_score": 20.1577,
+      "volume_focus_score": 29.6815
+    },
+    {
+      "view": "Combined",
+      "family": "Adjacent: People / Workforce",
+      "records": 7,
+      "employer_labels": 3,
+      "largest_employer_share": 0.571429,
+      "salary_n": 4,
+      "salary_median_usd": 178880.0,
+      "salary_coverage": 0.571429,
+      "experience_n": 3,
+      "experience_median": 4,
+      "experience_coverage": 0.428571,
+      "stated_1_to_2_years_n": 1,
+      "stated_1_to_2_share_among_known": 0.333333,
+      "short_years_lower_bound": 0.142857,
+      "short_years_upper_bound": 0.714286,
+      "advanced_title_n": 3,
+      "skill_covered_n": 5,
+      "volume_score": 33.333333,
+      "pay_score": 39.44,
+      "experience_proxy_score": 33.333333,
+      "status": "eligible_for_descriptive_score",
+      "balanced_score": 35.1653,
+      "compensation_focus_score": 36.692,
+      "early-career_focus_score": 34.2493,
+      "volume_focus_score": 34.2493
+    },
+    {
+      "view": "Combined",
+      "family": "Adjacent: Research",
+      "records": 5,
+      "employer_labels": 4,
+      "largest_employer_share": 0.4,
+      "salary_n": 3,
+      "salary_median_usd": 209500.0,
+      "salary_coverage": 0.6,
+      "experience_n": 4,
+      "experience_median": 5.0,
+      "experience_coverage": 0.8,
+      "stated_1_to_2_years_n": 0,
+      "stated_1_to_2_share_among_known": 0.0,
+      "short_years_lower_bound": 0.0,
+      "short_years_upper_bound": 0.2,
+      "advanced_title_n": 1,
+      "skill_covered_n": 4,
+      "volume_score": 23.809524,
+      "pay_score": 54.75,
+      "experience_proxy_score": 0.0,
+      "status": "eligible_for_descriptive_score",
+      "balanced_score": 25.9488,
+      "compensation_focus_score": 36.0649,
+      "early-career_focus_score": 14.1649,
+      "volume_focus_score": 23.6887
+    },
+    {
+      "view": "Combined",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "records": 12,
+      "employer_labels": 5,
+      "largest_employer_share": 0.333333,
+      "salary_n": 6,
+      "salary_median_usd": 191895.0,
+      "salary_coverage": 0.5,
+      "experience_n": 11,
+      "experience_median": 5,
+      "experience_coverage": 0.916667,
+      "stated_1_to_2_years_n": 1,
+      "stated_1_to_2_share_among_known": 0.090909,
+      "short_years_lower_bound": 0.083333,
+      "short_years_upper_bound": 0.166667,
+      "advanced_title_n": 7,
+      "skill_covered_n": 9,
+      "volume_score": 57.142857,
+      "pay_score": 45.9475,
+      "experience_proxy_score": 9.090909,
+      "status": "eligible_for_descriptive_score",
+      "balanced_score": 39.3687,
+      "compensation_focus_score": 41.375,
+      "early-career_focus_score": 26.6324,
+      "volume_focus_score": 45.8532
+    },
+    {
+      "view": "Combined",
+      "family": "Direct: Business Data / BI",
+      "records": 5,
+      "employer_labels": 4,
+      "largest_employer_share": 0.4,
+      "salary_n": 1,
+      "salary_median_usd": "",
+      "salary_coverage": 0.2,
+      "experience_n": 2,
+      "experience_median": "",
+      "experience_coverage": 0.4,
+      "stated_1_to_2_years_n": 1,
+      "stated_1_to_2_share_among_known": "",
+      "short_years_lower_bound": 0.2,
+      "short_years_upper_bound": 0.8,
+      "advanced_title_n": 1,
+      "skill_covered_n": 3,
+      "volume_score": 23.809524,
+      "pay_score": "",
+      "experience_proxy_score": "",
+      "status": "fewer_than_3_pay_records; fewer_than_3_experience_statements",
+      "balanced_score": "",
+      "compensation_focus_score": "",
+      "early-career_focus_score": "",
+      "volume_focus_score": ""
+    },
+    {
+      "view": "Combined",
+      "family": "Direct: Experimentation",
+      "records": 2,
+      "employer_labels": 1,
+      "largest_employer_share": 1.0,
+      "salary_n": 2,
+      "salary_median_usd": "",
+      "salary_coverage": 1.0,
+      "experience_n": 2,
+      "experience_median": "",
+      "experience_coverage": 1.0,
+      "stated_1_to_2_years_n": 0,
+      "stated_1_to_2_share_among_known": "",
+      "short_years_lower_bound": 0.0,
+      "short_years_upper_bound": 0.0,
+      "advanced_title_n": 2,
+      "skill_covered_n": 1,
+      "volume_score": 9.52381,
+      "pay_score": "",
+      "experience_proxy_score": "",
+      "status": "fewer_than_5_records; fewer_than_3_pay_records; fewer_than_3_experience_statements",
+      "balanced_score": "",
+      "compensation_focus_score": "",
+      "early-career_focus_score": "",
+      "volume_focus_score": ""
+    },
+    {
+      "view": "Combined",
+      "family": "Direct: Product / Growth",
+      "records": 21,
+      "employer_labels": 6,
+      "largest_employer_share": 0.52381,
+      "salary_n": 13,
+      "salary_median_usd": 242525.0,
+      "salary_coverage": 0.619048,
+      "experience_n": 18,
+      "experience_median": 5.0,
+      "experience_coverage": 0.857143,
+      "stated_1_to_2_years_n": 2,
+      "stated_1_to_2_share_among_known": 0.111111,
+      "short_years_lower_bound": 0.095238,
+      "short_years_upper_bound": 0.238095,
+      "advanced_title_n": 16,
+      "skill_covered_n": 19,
+      "volume_score": 100.0,
+      "pay_score": 71.2625,
+      "experience_proxy_score": 11.111111,
+      "status": "eligible_for_descriptive_score",
+      "balanced_score": 64.7121,
+      "compensation_focus_score": 66.4166,
+      "early-career_focus_score": 42.356,
+      "volume_focus_score": 77.9116
+    }
+  ],
+  "rankings": [
+    {
+      "view": "Combined",
+      "scenario": "Balanced",
+      "family": "Direct: Product / Growth",
+      "score": 64.7121,
+      "rank": 1,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Balanced",
+      "family": "Adjacent: Data Science / Platform",
+      "score": 63.5161,
+      "rank": 2,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Balanced",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 39.3687,
+      "rank": 3,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Balanced",
+      "family": "Adjacent: People / Workforce",
+      "score": 35.1653,
+      "rank": 4,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Balanced",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 27.0844,
+      "rank": 5,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Balanced",
+      "family": "Adjacent: Research",
+      "score": 25.9488,
+      "rank": 6,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Balanced",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 23.6488,
+      "rank": 7,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Compensation focus",
+      "family": "Adjacent: Data Science / Platform",
+      "score": 70.216,
+      "rank": 1,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Compensation focus",
+      "family": "Direct: Product / Growth",
+      "score": 66.4166,
+      "rank": 2,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Compensation focus",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 41.375,
+      "rank": 3,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Compensation focus",
+      "family": "Adjacent: People / Workforce",
+      "score": 36.692,
+      "rank": 4,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Compensation focus",
+      "family": "Adjacent: Research",
+      "score": 36.0649,
+      "rank": 5,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Compensation focus",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 19.9435,
+      "rank": 6,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Compensation focus",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 18.8539,
+      "rank": 7,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Early-career focus",
+      "family": "Direct: Product / Growth",
+      "score": 42.356,
+      "rank": 1,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Early-career focus",
+      "family": "Adjacent: Data Science / Platform",
+      "score": 39.4961,
+      "rank": 2,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Early-career focus",
+      "family": "Adjacent: People / Workforce",
+      "score": 34.2493,
+      "rank": 3,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Early-career focus",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 26.6324,
+      "rank": 4,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Early-career focus",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 20.4903,
+      "rank": 5,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Early-career focus",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 20.1577,
+      "rank": 6,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Early-career focus",
+      "family": "Adjacent: Research",
+      "score": 14.1649,
+      "rank": 7,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Volume focus",
+      "family": "Direct: Product / Growth",
+      "score": 77.9116,
+      "rank": 1,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Volume focus",
+      "family": "Adjacent: Data Science / Platform",
+      "score": 72.8295,
+      "rank": 2,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Volume focus",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 45.8532,
+      "rank": 3,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Volume focus",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 39.711,
+      "rank": 4,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Volume focus",
+      "family": "Adjacent: People / Workforce",
+      "score": 34.2493,
+      "rank": 5,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Volume focus",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 29.6815,
+      "rank": 6,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Volume focus",
+      "family": "Adjacent: Research",
+      "score": 23.6887,
+      "rank": 7,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Balanced",
+      "family": "Direct: Product / Growth",
+      "score": 59.4145,
+      "rank": 1,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Balanced",
+      "family": "Adjacent: Data Science / Platform",
+      "score": 56.0674,
+      "rank": 2,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Balanced",
+      "family": "Adjacent: People / Workforce",
+      "score": 35.1653,
+      "rank": 3,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Balanced",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 34.8429,
+      "rank": 4,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Balanced",
+      "family": "Adjacent: Research",
+      "score": 25.9488,
+      "rank": 5,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Balanced",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 22.4583,
+      "rank": 6,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Balanced",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 22.3929,
+      "rank": 7,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Compensation focus",
+      "family": "Direct: Product / Growth",
+      "score": 63.1229,
+      "rank": 1,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Compensation focus",
+      "family": "Adjacent: Data Science / Platform",
+      "score": 60.9709,
+      "rank": 2,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Compensation focus",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 38.7893,
+      "rank": 3,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Compensation focus",
+      "family": "Adjacent: People / Workforce",
+      "score": 36.692,
+      "rank": 4,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Compensation focus",
+      "family": "Adjacent: Research",
+      "score": 36.0649,
+      "rank": 5,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Compensation focus",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 19.2292,
+      "rank": 6,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Compensation focus",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 15.9643,
+      "rank": 7,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Early-career focus",
+      "family": "Direct: Product / Growth",
+      "score": 39.6179,
+      "rank": 1,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Early-career focus",
+      "family": "Adjacent: Data Science / Platform",
+      "score": 35.5429,
+      "rank": 2,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Early-career focus",
+      "family": "Adjacent: People / Workforce",
+      "score": 34.2493,
+      "rank": 3,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Early-career focus",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 25.1893,
+      "rank": 4,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Early-career focus",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 20.3958,
+      "rank": 5,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Early-career focus",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 18.9643,
+      "rank": 6,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Early-career focus",
+      "family": "Adjacent: Research",
+      "score": 14.1649,
+      "rank": 7,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Volume focus",
+      "family": "Direct: Product / Growth",
+      "score": 68.9037,
+      "rank": 1,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Volume focus",
+      "family": "Adjacent: Data Science / Platform",
+      "score": 64.8469,
+      "rank": 2,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Volume focus",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 37.3321,
+      "rank": 3,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Volume focus",
+      "family": "Adjacent: People / Workforce",
+      "score": 34.2493,
+      "rank": 4,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Volume focus",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 31.1071,
+      "rank": 5,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Volume focus",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 27.0625,
+      "rank": 6,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Volume focus",
+      "family": "Adjacent: Research",
+      "score": 23.6887,
+      "rank": 7,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Exclude Roblox and Strava",
+      "scenario": "Balanced",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 26.2738,
+      "rank": 1,
+      "eligible_segments": 3
+    },
+    {
+      "view": "Exclude Roblox and Strava",
+      "scenario": "Balanced",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 21.7083,
+      "rank": 2,
+      "eligible_segments": 3
+    },
+    {
+      "view": "Exclude Roblox and Strava",
+      "scenario": "Balanced",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 20.9207,
+      "rank": 3,
+      "eligible_segments": 3
+    },
+    {
+      "view": "Exclude Roblox and Strava",
+      "scenario": "Compensation focus",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 24.756,
+      "rank": 1,
+      "eligible_segments": 3
+    },
+    {
+      "view": "Exclude Roblox and Strava",
+      "scenario": "Compensation focus",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 17.8542,
+      "rank": 2,
+      "eligible_segments": 3
+    },
+    {
+      "view": "Exclude Roblox and Strava",
+      "scenario": "Compensation focus",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 14.9419,
+      "rank": 3,
+      "eligible_segments": 3
+    },
+    {
+      "view": "Exclude Roblox and Strava",
+      "scenario": "Early-career focus",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 21.4702,
+      "rank": 1,
+      "eligible_segments": 3
+    },
+    {
+      "view": "Exclude Roblox and Strava",
+      "scenario": "Early-career focus",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 20.0208,
+      "rank": 2,
+      "eligible_segments": 3
+    },
+    {
+      "view": "Exclude Roblox and Strava",
+      "scenario": "Early-career focus",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 18.7937,
+      "rank": 3,
+      "eligible_segments": 3
+    },
+    {
+      "view": "Exclude Roblox and Strava",
+      "scenario": "Volume focus",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 30.994,
+      "rank": 1,
+      "eligible_segments": 3
+    },
+    {
+      "view": "Exclude Roblox and Strava",
+      "scenario": "Volume focus",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 28.3175,
+      "rank": 2,
+      "eligible_segments": 3
+    },
+    {
+      "view": "Exclude Roblox and Strava",
+      "scenario": "Volume focus",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 26.6875,
+      "rank": 3,
+      "eligible_segments": 3
+    }
+  ],
+  "policy": "Analyst-selected descriptive preference weights and fixed anchors; not probabilities, verified vacancy counts, job eligibility or causal predictions. Salary and experience medians suppressed for fewer than 3 records; unknown not imputed. Title markers, coverage and employer concentration reported separately. Do not equate preferred/degree-conditional experience with eligibility. Individual skill-fit not scored without consented real input."
+}

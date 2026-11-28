@@ -1,0 +1,28 @@
+view,family,records,employer_labels,largest_employer_share,salary_n,salary_median_usd,salary_coverage,experience_n,experience_median,experience_coverage,stated_1_to_2_years_n,stated_1_to_2_share_among_known,short_years_lower_bound,short_years_upper_bound,advanced_title_n,skill_covered_n,volume_score,pay_score,experience_proxy_score,status,balanced_score,compensation_focus_score,early-career_focus_score,volume_focus_score
+Combined,Adjacent: Business / Marketing / Operations,12,9,0.333333,7,110000.0,0.583333,11,5,0.916667,1,0.090909,0.083333,0.166667,7,11,57.142857,5.0,9.090909,eligible_for_descriptive_score,27.0844,18.8539,20.4903,39.711
+Combined,Adjacent: Data Science / Platform,19,6,0.736842,14,267885.0,0.736842,14,5.0,0.736842,1,0.071429,0.052632,0.315789,18,16,90.47619,83.9425,7.142857,eligible_for_descriptive_score,63.5161,70.216,39.4961,72.8295
+Combined,Adjacent: Finance / Compensation,8,5,0.375,7,127500.0,0.875,7,3,0.875,1,0.142857,0.125,0.25,4,8,38.095238,13.75,14.285714,eligible_for_descriptive_score,23.6488,19.9435,20.1577,29.6815
+Combined,Adjacent: People / Workforce,7,3,0.571429,4,178880.0,0.571429,3,4,0.428571,1,0.333333,0.142857,0.714286,3,5,33.333333,39.44,33.333333,eligible_for_descriptive_score,35.1653,36.692,34.2493,34.2493
+Combined,Adjacent: Research,5,4,0.4,3,209500.0,0.6,4,5.0,0.8,0,0.0,0.0,0.2,1,4,23.809524,54.75,0.0,eligible_for_descriptive_score,25.9488,36.0649,14.1649,23.6887
+Combined,Adjacent: Risk / Security / Compliance,12,5,0.333333,6,191895.0,0.5,11,5,0.916667,1,0.090909,0.083333,0.166667,7,9,57.142857,45.9475,9.090909,eligible_for_descriptive_score,39.3687,41.375,26.6324,45.8532
+Combined,Direct: Business Data / BI,5,4,0.4,1,,0.2,2,,0.4,1,,0.2,0.8,1,3,23.809524,,,fewer_than_3_pay_records; fewer_than_3_experience_statements,,,,
+Combined,Direct: Experimentation,2,1,1.0,2,,1.0,2,,1.0,0,,0.0,0.0,2,1,9.52381,,,fewer_than_5_records; fewer_than_3_pay_records; fewer_than_3_experience_statements,,,,
+Combined,Direct: Product / Growth,21,6,0.52381,13,242525.0,0.619048,18,5.0,0.857143,2,0.111111,0.095238,0.238095,16,19,100.0,71.2625,11.111111,eligible_for_descriptive_score,64.7121,66.4166,42.356,77.9116
+Latest link,Adjacent: Business / Marketing / Operations,9,7,0.333333,5,110000.0,0.555556,8,5.0,0.888889,1,0.125,0.111111,0.222222,5,8,42.857143,5.0,12.5,eligible_for_descriptive_score,22.3929,15.9643,18.9643,31.1071
+Latest link,Adjacent: Data Science / Platform,17,6,0.705882,12,242525.0,0.705882,13,5,0.764706,1,0.076923,0.058824,0.294118,16,14,80.952381,71.2625,7.692308,eligible_for_descriptive_score,56.0674,60.9709,35.5429,64.8469
+Latest link,Adjacent: Finance / Compensation,7,5,0.428571,7,127500.0,1.0,6,3.5,0.857143,1,0.166667,0.142857,0.285714,4,7,33.333333,13.75,16.666667,eligible_for_descriptive_score,22.4583,19.2292,20.3958,27.0625
+Latest link,Adjacent: People / Workforce,7,3,0.571429,4,178880.0,0.571429,3,4,0.428571,1,0.333333,0.142857,0.714286,3,5,33.333333,39.44,33.333333,eligible_for_descriptive_score,35.1653,36.692,34.2493,34.2493
+Latest link,Adjacent: Research,5,4,0.4,3,209500.0,0.6,4,5.0,0.8,0,0.0,0.0,0.2,1,4,23.809524,54.75,0.0,eligible_for_descriptive_score,25.9488,36.0649,14.1649,23.6887
+Latest link,Adjacent: Risk / Security / Compliance,9,5,0.333333,5,193000.0,0.555556,8,5.0,0.888889,1,0.125,0.111111,0.222222,6,6,42.857143,46.5,12.5,eligible_for_descriptive_score,34.8429,38.7893,25.1893,37.3321
+Latest link,Direct: Business Data / BI,4,4,0.25,1,,0.25,2,,0.5,1,,0.25,0.75,1,3,19.047619,,,fewer_than_5_records; fewer_than_3_pay_records; fewer_than_3_experience_statements,,,,
+Latest link,Direct: Experimentation,1,1,1.0,1,,1.0,1,,1.0,0,,0.0,0.0,1,1,4.761905,,,fewer_than_5_records; fewer_than_3_pay_records; fewer_than_3_experience_statements,,,,
+Latest link,Direct: Product / Growth,18,6,0.5,12,242525.0,0.666667,16,5.0,0.888889,2,0.125,0.111111,0.222222,14,17,85.714286,71.2625,12.5,eligible_for_descriptive_score,59.4145,63.1229,39.6179,68.9037
+Exclude Roblox and Strava,Adjacent: Business / Marketing / Operations,8,8,0.125,5,109312.5,0.625,7,4,0.875,1,0.142857,0.125,0.25,3,7,38.095238,4.65625,14.285714,eligible_for_descriptive_score,20.9207,14.9419,18.7937,28.3175
+Exclude Roblox and Strava,Adjacent: Data Science / Platform,4,4,0.25,2,,0.5,4,5.5,1.0,1,0.25,0.25,0.25,3,2,19.047619,,25.0,fewer_than_5_records; fewer_than_3_pay_records,,,,
+Exclude Roblox and Strava,Adjacent: Finance / Compensation,7,4,0.428571,6,122500.0,0.857143,6,3.0,0.857143,1,0.166667,0.142857,0.285714,4,7,33.333333,11.25,16.666667,eligible_for_descriptive_score,21.7083,17.8542,20.0208,26.6875
+Exclude Roblox and Strava,Adjacent: People / Workforce,6,2,0.666667,3,171000.0,0.5,2,,0.333333,1,,0.166667,0.833333,2,5,28.571429,35.5,,fewer_than_3_experience_statements,,,,
+Exclude Roblox and Strava,Adjacent: Research,4,3,0.5,2,,0.5,3,5,0.75,0,0.0,0.0,0.25,0,3,19.047619,,0.0,fewer_than_5_records; fewer_than_3_pay_records,,,,
+Exclude Roblox and Strava,Adjacent: Risk / Security / Compliance,8,4,0.375,3,145000.0,0.375,7,5,0.875,1,0.142857,0.125,0.25,3,5,38.095238,22.5,14.285714,eligible_for_descriptive_score,26.2738,24.756,21.4702,30.994
+Exclude Roblox and Strava,Direct: Business Data / BI,5,4,0.4,1,,0.2,2,,0.4,1,,0.2,0.8,1,3,23.809524,,,fewer_than_3_pay_records; fewer_than_3_experience_statements,,,,
+Exclude Roblox and Strava,Direct: Experimentation,0,0,,0,,,0,,,0,,,,0,0,0.0,,,fewer_than_5_records; fewer_than_3_pay_records; fewer_than_3_experience_statements,,,,
+Exclude Roblox and Strava,Direct: Product / Growth,6,4,0.5,2,,0.333333,3,3,0.5,1,0.333333,0.166667,0.666667,2,4,28.571429,,33.333333,fewer_than_3_pay_records,,,,

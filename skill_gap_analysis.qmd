@@ -74,3 +74,5 @@ The priorities are provisional. Individual learning plans will be based on actua
 - [Private team gap calculation script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step27_team_skill_gap.py)
 
 All charts shown above use only actual Jobs_2026 aggregate skill evidence. The private career panel and completed member assessments are excluded from the public repository.
+
+See [Career Scorecard](career_scorecard.qmd) for the preliminary segment evaluation and segment-specific learning weights. Individual assessments remain pending.
