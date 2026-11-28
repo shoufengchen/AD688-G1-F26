@@ -1,55 +1,46 @@
 ---
-title: "Employer Research & Dataset Matching"
+title: "Employer Research — Instructor Step 4"
 ---
 
-## Purpose
+## Step 4: External employer discovery — completed
 
-The classroom demonstration used **external industry research** to identify candidate employers before searching for them in the course's job-postings dataset. This is our first externally sourced shortlist for **NAICS 5132 — Software Publishers**.
+The instructor's classroom demonstration searches **NAICS 5416 Top 10 Employers** and then uses the employers' names to look them up in the course recruitment data. Our team applies the **same sequence** to our selected industry **NAICS 5132 — Software Publishers**.
+
+**External source:** [NAICS Association — 5132 Software Publishers, Top Businesses by Annual Sales](https://www.naics.com/naics-code-description/?v=2022&code=5132). Its [2022 U.S. six-digit definition](https://www.naics.com/naics-code-description/?v=2022&code=513210) is **513210 Software Publishers**.
 
 ::: {.callout-warning}
-**Not a verified 2026 employer ranking.** NAICS Association provides a "Top Businesses by Annual Sales" list, but its individual company profiles display **2022-07-01** report dates. The list mixes legacy subsidiary names and diversified business groups. These companies are **candidates for validation and Jobs_2026 matching**, not final ranked employers or measured job opportunities.
+The list is **not a verified 2026 Top 10 Employers-by-hiring ranking**. The site labels these entries "Top Businesses by Annual Sales"; the ten linked company reports are dated **July 1, 2022**. The order shown below reproduces the displayed company list, **not numeric ranks**. The companies' historic sales and employee counts must not be presented as current figures or used to rank 2026 employment.
 :::
 
-## Ten candidate employers identified
+## 10 employers identified and individually checked
 
-All ten names appear on the [NAICS Association industry page for 5132](https://www.naics.com/naics-code-description/?code=5132&v=2022). Their order below is a working checklist, **not** a claim that they ranked 1 through 10 by 2026 revenue or hiring.
+| Employer in external industry list | Historical 513210 profile | Current name/ownership considerations |
+|---|---|---|
+| Microsoft Corporation | [2022 profile](https://www.naics.com/company-profile-page/?co=16303) | Check Microsoft and separate subsidiaries |
+| VMware Inc | [2022 profile](https://www.naics.com/company-profile-page/?co=3797) | [Acquired by Broadcom, Nov 22 2023](https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware) |
+| Oracle Corporation | [2022 profile](https://www.naics.com/company-profile-page/?co=863) | Search Oracle aliases |
+| Intuit Inc | [2022 profile](https://www.naics.com/company-profile-page/?co=16086) | Search Intuit aliases |
+| Salesforce Inc | [2022 profile](https://www.naics.com/company-profile-page/?co=681) | Search Salesforce and Salesforce.com |
+| Activision Blizzard Inc | [2022 profile](https://www.naics.com/company-profile-page/?co=8237) | [Acquired by Microsoft, Oct 13 2023](https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/); separate brand/parent counts |
+| Block Inc | [2022 profile](https://www.naics.com/company-profile-page/?co=15209) | Check Block vs Square and payments classification |
+| Global Payments Inc | [2022 profile](https://www.naics.com/company-profile-page/?co=9162) | Check payments/software industry overlap |
+| Adobe Inc | [2022 profile](https://www.naics.com/company-profile-page/?co=865) | Search Adobe and historical name variants |
+| Zillow Group Inc | [2022 profile](https://www.naics.com/company-profile-page/?co=17001) | Verify real-estate/software classification overlap |
 
-| Candidate company | Evidence and follow-up |
-|---|---|
-| [Microsoft Corporation](https://www.naics.com/company-profile-page/?co=16303) | Secondary profile shows 513210; confirm employer entity in dataset |
-| [VMware Inc](https://www.naics.com/company-profile-page/?co=3797) | 2022 profile; acquired by Broadcom in 2023; map parent/brand separately |
-| [Oracle Corporation](https://www.naics.com/company-profile-page/?co=863) | Secondary profile shows 513210 |
-| [Intuit Inc](https://www.naics.com/company-profile-page/?co=16086) | Secondary profile shows 513210 |
-| [Salesforce Inc](https://www.naics.com/company-profile-page/?co=681) | Secondary profile shows 513210; another classification also listed |
-| [Activision Blizzard Inc](https://www.naics.com/company-profile-page/?co=8237) | 2022 profile; acquired by Microsoft in 2023; do not double-count employer groups |
-| [Block Inc](https://www.naics.com/company-profile-page/?co=15209) | Industry listing; individual profile not accessible during first review |
-| [Global Payments Inc](https://www.naics.com/company-profile-page/?co=9162) | Secondary profile shows 513210; confirm software-vs-payment activities |
-| [Adobe Inc](https://www.naics.com/company-profile-page/?co=865) | Secondary profile shows 513210 |
-| [Zillow Group Inc](https://www.naics.com/company-profile-page/?co=17001) | Secondary profile shows 513210 and 531210; verify inclusion carefully |
+**Verification performed:** Each of the 10 linked profiles explicitly records `NAICS 1: 513210 Software Publishers`, and each shows a historical `Date of Report: 2022-07-01`. These are **third-party historical classifications**, not current primary records. Source URLs and historical profile values are preserved in the accompanying CSV for auditability.
 
-Ownership changes are documented in [Broadcom's 2023 VMware closing announcement](https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware) and [Microsoft's 2023 Activision Blizzard announcement](https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/).
+## Extra checks (do not replace instructor steps)
 
-**Research note:** The first ten candidates are intentionally taken from a single documented industry-specific list to reproduce the instructor's workflow. Before defining the final analytical sample, compare the classifications with the most relevant company and employer records, and verify that the list is appropriate for the study's scope.
+- Another industry directory, [Veridion / True NAICS](https://true-naics.com/naics/513210/companies), also shows software-publishing firms, but its list is not an independently verified ranking of ten employers.
+- 2026 software-company **revenue rankings** are a different sampling frame from a NAICS 5132 employer list. We do not mix these metrics.
+- A firm can be missing, assigned another NAICS code, or grouped under a parent in Jobs_2026. We will document discrepancies rather than silently overriding either dataset.
 
-## Next: cross-check against Jobs_2026
+## Next — Step 5 only after Step 4
 
-1. Check the real `companies` and `job_postings` schemas.
-2. Locate employer names and **stable company identifiers**.
-3. Match the ten names with reviewed aliases, recording exact/alias/ambiguous/unmatched status.
-4. Check any available NAICS/SIC fields rather than presuming a company belongs solely to 5132.
-5. Count distinct jobs, then filter to Product & Data Analytics roles.
-6. Validate salaries, skills, locations, experience, and remote indicators.
-7. Decide whether a **whole-industry 5132 slice** is possible or whether a limited, clearly labeled employer-based sample is necessary.
+Follow the teacher's exact demonstration: **search each of the ten Employer Names in Jobs_2026** and count matching records. Use current company names, explicitly reviewed aliases, and independently examine ambiguous names. Record source company name, match method, raw and distinct posting counts, dataset NAICS code, job-title relevance, and any exceptions.
 
-## Current data validation status
+Only after this employer-name comparison will we decide on final inclusion/exclusion rules and the Product & Data Analytics slice. **No market-baseline figures are part of Step 4**.
 
-| Evidence | Status |
-|---|---|
-| External industry-specific list | Found |
-| Company-level secondary NAICS profiles | Partially reviewed |
-| 2026 parent-company verification | VMware and Activision checked |
-| Current 2026 top-ten ranking | **Not established** |
-| Names/aliases in Jobs_2026 | **Not checked — EC2 SSH unavailable** |
-| Jobs / salary / skill sample sizes | **Not computed** |
+## Audit file
 
-The machine-readable tracking file is `research/employer_research_template.csv`. No employer match or hiring statistic should appear in the site until reproduced from the actual dataset.
+[Downloadable CSV of ten external company profiles](research/employer_research_verified.csv). The file is the source trail, **not** a current 2026 employer ranking.
