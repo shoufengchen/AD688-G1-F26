@@ -1,0 +1,16 @@
+{
+  "step": "M02 Step 21.8 P1 manual description review",
+  "target_title_variants": 24,
+  "all_p1_postings": 41,
+  "descriptions_reviewed_in_private": 26,
+  "missing_description_cannot_inherit_title_decision": 15,
+  "described_only_provisional_status": {
+    "needs_more_evidence": 3,
+    "sensitivity_adjacent": 9,
+    "primary_candidate": 9,
+    "exclude_other_track": 5
+  },
+  "method_note": "Reviewed up to 2 descriptions per title (all available P1 descriptions in this snapshot); no raw job descriptions exported.",
+  "critical_warning": "Provisional dispositions reflect observed job duties; do not add all postings of matching titles to primary cohort, especially postings with no description.",
+  "next": "Review P2, investigate false negatives and define an executable record-level inclusion rule before freezing primary/sensitivity cohorts."
+}
