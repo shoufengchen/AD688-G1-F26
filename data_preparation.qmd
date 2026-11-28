@@ -156,3 +156,52 @@ The title audit also found that some Data Scientist roles not identifiable as pr
 - [Salary, skills and experience field coverage](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_5_field_feasibility.csv)
 
 **Current gate:** Finalize a defensible career inclusion rule and explicitly separate any adjacent-role sensitivity sample before beginning Market Baseline statistics and salary modeling.
+
+
+## 7. Executed record-level career sample — provisional only
+
+The initial **41 core titles** in Section 6 were a broad *title-only* starting point. After reviewing job responsibilities, excluded-title false negatives (including Data Science internships), and neighboring analytics occupations, we built a second **record-level, evidence-gated** classification.
+
+This new rule reads each posting in the employer-NAICS `513210` subset, uses the actual job-description field and the audited title taxonomy, and assigns it to **exactly one** provisional status. It **does not** transform title counts into independent active job openings.
+
+| Record-level status | Posting records |
+|---|---:|
+| Direct product metrics / experimentation analytics | **23** |
+| Business data / business intelligence analytics | **6** |
+| Advanced experimentation data science individual contributors | **2** |
+| Product & data science internships | **4** |
+| PhD-specific research internship | **1** |
+| **All provisional primary career candidates** | **36** |
+| Related ML, research, finance, operations and specialty analytics (sensitivity candidates) | **95** |
+| Missing posting description — cannot verify duties | **54** |
+| Available description but insufficient duties evidence | **17** |
+| Reviewed, but outside direct career scope | **64** |
+| Unreviewed titles outside the selected direct career path | **2,559** |
+| **All 513210 postings not flagged duplicate** | **2,825** |
+
+::: {.callout-warning}
+**Sample not frozen.** The **36** records are provisional job-posting candidates, **not 36 distinct confirmed job openings**. The cohort contains senior/advanced titles, internship roles and one PhD-only internship, so these cannot all be interpreted as accessible entry-level opportunities.
+:::
+
+### 7.1 Salary, skills and posting-reuse quality
+
+A second source-level audit of those **36** provisional primary records found:
+
+- **16** with numeric USD salaries and an `annual_unchanged` normalization status; the salary source/range still needs verification.
+- **29** with populated skill names, before consistent skills standardization.
+- **13** with a value in the alternative `MIN_YEARS_EXPERIENCE` field, compared with zero in `REQUIRED_EXPERIENCE_MIN_YEARS`. Missing years are **not** interpreted as zero experience.
+- **31** distinct exact employer+title+cleaned-description signatures across the **36** records; **10 records** fall within five repeated-content groups. Matching text does not establish whether those are duplicate vacancies or separately recruited openings.
+
+We therefore **do not** calculate a generalizable mean salary, offer a job-availability ranking, or fit a salary regression at this stage.
+
+### 7.2 Reproducibility, limits and next step
+
+All counts above were computed on EC2 and committed as public-safe aggregates:
+
+- [Executable record-level career filter](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step21_23_provisional_record_level_filter.py)
+- [Mutually exclusive record groups](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_23_record_level_cohort_metadata.json)
+- [Posting reuse / salary / experience QA](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_25_primary_candidate_data_qa_metadata.json)
+- [Source-based analysis decisions](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP21_19_ORIGINAL_CORE_DUTY_REVIEW.md)
+- [Team's live Excel evidence register](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/AD688_5132_Research_Evidence_Register.xlsx)
+
+**Next methodological gate:** verify source-level pay evidence and potential reposted openings, document final primary-versus-sensitivity boundaries, and only then freeze the cohort for M02 Market Baseline, skills and career-evaluation modeling.
