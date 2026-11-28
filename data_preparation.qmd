@@ -38,8 +38,70 @@ The instructor's demonstrated order is: create this QMD page, add it to the site
 
 The teacher's employer-name lookup is documented in the [project repository](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP05_ACCEPTANCE.md). Historical directory labels and the Jobs_2026 V3 employer NAICS codes do not always match. Those discrepancies will be resolved or explicitly retained as limitations, not silently overwritten.
 
-## 4. Code and results
+## 4. First Parquet preview — executed on EC2
 
-The next incremental commit will add **one small, tested Parquet inspection step**, following the same Markdown explanation → code cell → output check format used in the course.
+### 4.1 Research explanation (Markdown)
 
-No heavy Spark process is executed when GitHub Pages renders this page. The underlying dataset remains in the authorized EC2 workspace; the public site only displays vetted research text and outputs.
+Following the classroom demonstration, we reused the Parquet-loading approach from the earlier M02 assignment. We first examined **one Parquet file** (`jobs_2026_part_00001.parquet`), selected **up to 1,000 rows** with Spark, and checked the schema and the presence of job-related fields.
+
+The live **EC2 verification succeeded**: 20 Parquet parts discovered, **1,000 preview rows**, and **217 schema columns** in the chosen file. Every required field tested by this stage was present by name.
+
+The full, reproducible inspection program is [`scripts/step16_parquet_sample_audit.py`](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step16_parquet_sample_audit.py). This snippet illustrates its loading step.
+
+### 4.2 PySpark code example — display only, executed separately on EC2
+
+The snippet is deliberately shown as an ordinary Markdown python code fence. An executable Quarto {python} chunk—even with eval: false—may initialize a Jupyter kernel during rendering. The script above is actually executed on EC2, and the static outputs are saved before publication.
+
+```python
+#| label: first-parquet-preview
+#| eval: false
+#| echo: true
+
+import os
+import sys
+from pathlib import Path
+from pyspark.sql import SparkSession
+
+os.environ["PYSPARK_PYTHON"] = sys.executable
+os.environ["PYSPARK_DRIVER_PYTHON"] = sys.executable
+
+spark = (
+    SparkSession.builder
+    .appName("AD688-Step16-Preview")
+    .master("local[2]")
+    .config("spark.driver.host", "localhost")
+    .config("spark.ui.enabled", "false")
+    .getOrCreate()
+)
+
+data_dir = Path("../Jobs_2026").resolve()
+parquet_files = sorted(data_dir.glob("jobs_2026_part_*.parquet"))
+
+first_file = parquet_files[0]
+jobs_preview = spark.read.parquet(first_file.as_uri()).limit(1000)
+jobs_preview.printSchema()
+print("Preview records:", jobs_preview.count())
+
+spark.stop()
+```
+
+### 4.3 Verified field coverage — *first-file preview only*
+
+| Field | Non-null out of 1,000 preview records |
+|---|---:|
+| `ID` | 1,000 |
+| `COMPANY_NAME` | 1,000 |
+| `TITLE_RAW` | 1,000 |
+| `V3_EMPLOYER_NAICS_CODE` | 26 |
+| `NORMALIZED_SALARY` | 69 |
+| `SKILLS_NAME` | 1,000 |
+| `REQUIRED_EXPERIENCE_MIN_YEARS` | 12 |
+| `IS_DUPLICATE` | 994 |
+
+The records above represent **the first 1,000 rows from the first Parquet part**, not a random or representative sample. Non-null `SKILLS_NAME` can contain an empty list, and non-null `IS_DUPLICATE` does not mean the record is duplicated.
+
+The [full static schema CSV](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step16_sample_schema.csv), [field coverage CSV](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step16_sample_field_coverage.csv), and [execution metadata](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step16_sample_metadata.json) are tracked separately in GitHub.
+
+### 4.4 Next analytical gate
+
+Only after the schema check will we define the **full industry filter (NAICS 5132)** and the **Product & Data Analytics career filter**. We will not draw population-wide inferences from these 1,000 preview rows.
