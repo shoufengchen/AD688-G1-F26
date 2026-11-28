@@ -62,4 +62,13 @@ Never commit `.env`, API keys, credentials, private student assessments, or bulk
 - GitHub Actions [Step 19.2 deployment run 46101242045](https://github.com/shoufengchen/AD688-G1-F26/actions/runs/46101242045) **passed**; the public Data Preparation page and SVG both returned HTTP 200.
 - Source/evidence: `docs/STEP20_LIVE_DEPLOYMENT_QA.md`, `docs/STEP08_16_EXECUTION_LOG.xlsx`, and `docs/AD688_5132_Research_Evidence_Register.xlsx`.
 
-**Next substantive step:** define, test and document the Product & Data Analytics title/occupation filter within a defensible NAICS 5132 employer sample before generating salary, skill-gap or final ranking claims.
+**M02 research update (November 28, 2026):**
+
+- Completed the initial P1–P4 manual role-duty audit (123 records) and additional internship, product/user research, finance/operations, and Analyst title-recall reviews.
+- The originally **41 title-matched core postings** do not all perform the same job: among **29 with readable descriptions**, 13 primarily concerned product measurement/experiments, 6 business analytics/BI, and 10 adjacent ML/platform work; 12 were missing descriptions.
+- Executed a mutually exclusive, record-level **PROVISIONAL** filter on the 2,825 posting records coded `513210` and not flagged duplicate: **36 primary Product/Data Analytics candidates**, **95 adjacent/sensitivity candidates**, **54 unverified due to missing descriptions**, and other out-of-scope/insufficient groups. These are **posting records, not verified independent vacancies**.
+- The 36 provisional primary postings include senior and PhD-only roles. There are 31 exact company-title-body signatures, with 10 postings in 5 repeated-content groups; **only 16** numeric USD annual-unchanged salary records.
+- The master [Excel Evidence Register](docs/AD688_5132_Research_Evidence_Register.xlsx) now archives role-review decisions, preliminary cohort counts, source salary/reposting QA and step-level GitHub commits.
+- The [public Data Preparation page](https://shoufengchen.github.io/AD688-G1-F26/data_preparation.html) includes the preliminary cohort and limitations. Both Quarto Actions and GitHub Pages deployment were verified successful (see `docs/STEP21_28_PUBLIC_RELEASE_QA.md`).
+
+**Next substantive research gate:** validate postings/reposts and salary extraction, define final mutually exclusive Primary vs Sensitivity inclusion, and only then publish the Market Baseline and attempt any predictive model.
