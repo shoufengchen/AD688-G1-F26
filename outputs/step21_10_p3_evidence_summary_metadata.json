@@ -1,0 +1,15 @@
+{
+  "step": "P3 targeted manual review",
+  "title_variants": 22,
+  "total_postings": 34,
+  "reviewed_description_records": 30,
+  "records_without_description_unverified": 4,
+  "provisional_dispositions_described_only": {
+    "senior_management_context": 17,
+    "needs_more_evidence": 2,
+    "primary_advanced_ic_candidate": 2,
+    "exclude_other_track": 6,
+    "sensitivity_adjacent": 3
+  },
+  "not_final": "A posting sharing a title does not automatically inherit another posting's described duties; all outcomes are provisional."
+}

@@ -1,0 +1,23 @@
+job_title,posting_records,descriptions_reviewed_in_private,description_missing_unverified,described_postings_provisional_disposition,postings_with_that_disposition,paraphrased_duties_evidence,role_boundary_note,final_inclusion_decision
+"Director, Business Intelligence & Analytics (BIA) - USA Remote",6,6,0,senior_management_context,6,Owns BI strategy governance and business metrics across revenue and operations,Senior leadership; not graduate-entry analyst,NOT FROZEN
+"Engineering Manager, Creator Analytics",3,1,2,senior_management_context,1,Leads senior engineering team building creator analytics systems,Engineering management not product-data IC,NOT FROZEN
+"Manager, Data Science - AI Product",3,1,2,needs_more_evidence,1,"Only visible excerpt concerned onboarding/privacy, not core responsibilities",Manager title suggests leadership but duties insufficient,NOT FROZEN
+"Director, Data Science",2,2,0,senior_management_context,2,Leads DS managers and AI product analytics strategy,Senior team leadership,NOT FROZEN
+Lead Data Scientist (Experimentation Platform),2,2,0,primary_advanced_ic_candidate,2,Explicit strategic individual contributor improving experimentation platform and experiment design,"Advanced Product/Data Analytics specialist, not people manager",NOT FROZEN
+"Technical Program Manager (Data Science & Analytics, Short Term)",2,2,0,exclude_other_track,2,Coordinates program milestones risks and cross-functional execution,Program management not hands-on analyst,NOT FROZEN
+Data Science & Engineering Manager,1,1,0,senior_management_context,1,"Manages data science and engineering team, infrastructure and production AI",Management role,NOT FROZEN
+Director of Strategic Insights,1,1,0,senior_management_context,1,Builds organization-wide competitive and market insights leadership,"Strategic leadership, separate from product analyst",NOT FROZEN
+"Director, Marketing Analytics",1,1,0,needs_more_evidence,1,Available excerpt only described geographic salary ranges,Cannot validate responsibilities from excerpt,NOT FROZEN
+Engineering Manager (Creator Analytics),1,1,0,senior_management_context,1,Leads engineers and delivers creator analytics platform roadmap,Engineering leadership,NOT FROZEN
+"Manager, HRIS, Analytics & Payroll",1,1,0,senior_management_context,1,Owns HRIS payroll administration and people data governance,People-systems management,NOT FROZEN
+Market Insights Manager (US),1,1,0,senior_management_context,1,Oversees market research and customer-insight studies,Market research management rather than product metrics IC,NOT FROZEN
+People Analytics Lead (Recruiting),1,1,0,sensitivity_adjacent,1,"Owns recruiting funnel analytics, hiring metrics and reporting infrastructure",HR/recruiting analytics domain,NOT FROZEN
+People Analytics Lead - Recruiting,1,1,0,sensitivity_adjacent,1,Builds recruiting pipeline funnel conversion and time-to-fill measurement,HR analytics domain,NOT FROZEN
+"Senior Director, Strategic Analytics",1,1,0,senior_management_context,1,Leads clinical performance measurement and benchmarking methodologies,Healthcare strategic analytics leadership,NOT FROZEN
+"Senior Product Manager, Analytics & Experiments",1,1,0,exclude_other_track,1,Owns roadmap for analytics/experimentation software product,Product management distinct from analyst,NOT FROZEN
+"Senior Product Manager, Analytics Features",1,1,0,exclude_other_track,1,Owns product feature vision roadmap and delivery,Product manager distinct from analyst,NOT FROZEN
+"Senior Program Manager, Insights Program Management",1,1,0,exclude_other_track,1,Manages healthcare customer implementation and project governance,Program management rather than analyst,NOT FROZEN
+"Sr Director, Pipeline Strategy & Analytics",1,1,0,senior_management_context,1,Directs marketing/sales pipeline analytics strategy and reporting,Revenue operations leadership,NOT FROZEN
+Staff Analytics Lead,1,1,0,sensitivity_adjacent,1,"Hands-on analytics transformation layer, dbt models and organization-wide measurement","Advanced analytics infrastructure, possible secondary path",NOT FROZEN
+"Technical Director (Data Science, Discovery)",1,1,0,senior_management_context,1,"Senior discovery ML and causal analytics strategy, 10+ years experience","Advanced technical leadership, not early-career",NOT FROZEN
+"Technical Program Manager, Data Science & Analytics (Short Term)",1,1,0,exclude_other_track,1,Runs cross-functional program delivery and metric review processes,Technical program management,NOT FROZEN
