@@ -79,6 +79,12 @@ BLS reports how AI and broader information technology developments relate to emp
 **Use in this study:** General explanation for exploring analytics skills alongside AI-related job requirements.  
 **Limit:** This is not evidence of how frequently an AI skill appears in our software-publisher postings.
 
+### 4.6 Product experimentation methodology - Kohavi et al. (2009)
+
+Controlled online experiments provide a methodological foundation for measuring the effects of product changes on users [@kohavi_controlled_experiments_2009]. This supports our selection of product experimentation and causal evaluation as possible skill categories, but the article is **not** evidence for the number of analytics jobs within NAICS 5132.
+
+**Use in this study:** Conceptual definition of A/B testing as a Product Analytics competency.  
+**Limit:** A methods article, not current job-posting data.
 ## 5. Research questions
 
 1. Which Product & Data Analytics roles are present within a verified NAICS 5132 employer sample?
