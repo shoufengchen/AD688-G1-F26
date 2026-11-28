@@ -1,0 +1,169 @@
+{
+  "industry_naics": "513210",
+  "industry_strict_fulltime_n": 1980,
+  "industry_observed_dates": {
+    "valid_n": 1980,
+    "min": "2026-01-08",
+    "max": "2026-10-01"
+  },
+  "cohort_coverage": {
+    "Primary": {
+      "source_postings": 28,
+      "valid_posted_date": 28,
+      "skills_nonempty": 23,
+      "work_arrangement_known": 12,
+      "city_label_present": 18,
+      "v3_city_present": 0,
+      "v3_state_present": 0,
+      "v3_country_present": 0,
+      "required_education_min_present": 0,
+      "source_soc_present": 12,
+      "structured_positive_experience": 3,
+      "manually_reviewed_experience": 22,
+      "structural_annual_usd_candidates": 16,
+      "source_reconciled_salary": 16
+    },
+    "Adjacent": {
+      "source_postings": 63,
+      "valid_posted_date": 63,
+      "skills_nonempty": 53,
+      "work_arrangement_known": 33,
+      "city_label_present": 45,
+      "v3_city_present": 0,
+      "v3_state_present": 0,
+      "v3_country_present": 0,
+      "required_education_min_present": 0,
+      "source_soc_present": 42,
+      "structured_positive_experience": 12,
+      "manually_reviewed_experience": 0,
+      "structural_annual_usd_candidates": 41,
+      "source_reconciled_salary": 0
+    }
+  },
+  "cohort_observed_dates": {
+    "Primary": {
+      "min": "2026-01-29",
+      "max": "2026-09-28"
+    },
+    "Adjacent": {
+      "min": "2026-01-21",
+      "max": "2026-09-24"
+    }
+  },
+  "primary_families": {
+    "primary_product_analytics": 21,
+    "primary_advanced_experimentation": 2,
+    "primary_business_data_analytics": 5
+  },
+  "primary_employers": {
+    "Roblox": 11,
+    "Notion": 3,
+    "Strava": 6,
+    "Storable": 1,
+    "Zynga": 1,
+    "Contentful": 1,
+    "Outtake": 1,
+    "RevenueCat": 2,
+    "Bikky": 1,
+    "Thunkable": 1
+  },
+  "primary_months": {
+    "2026-01": 1,
+    "2026-02": 1,
+    "2026-05": 1,
+    "2026-06": 8,
+    "2026-07": 3,
+    "2026-08": 8,
+    "2026-09": 6
+  },
+  "primary_arrangement": {
+    "On-site": 8,
+    "Unknown": 16,
+    "Remote": 1,
+    "Hybrid": 3
+  },
+  "adjacent_arrangement": {
+    "Unknown": 30,
+    "On-site": 23,
+    "Remote": 2,
+    "Hybrid": 8
+  },
+  "primary_city_labels": {
+    "San Mateo": 11,
+    "San Francisco": 3,
+    "Bay Area": 1,
+    "Denver": 1,
+    "New York (label)": 2
+  },
+  "primary_city_missing": 10,
+  "primary_education_status": {
+    "not_stated": 20,
+    "mentions_or_optional_only": 7,
+    "required_stated": 1
+  },
+  "adjacent_education_status": {
+    "mentions_or_optional_only": 25,
+    "not_stated": 37,
+    "preferred_only": 1
+  },
+  "primary_experience": {
+    "5": 13,
+    "2": 2,
+    "8": 2,
+    "Unknown": 6,
+    "3": 2,
+    "4": 2,
+    "1": 1
+  },
+  "salary_stats": {
+    "posting_records": {
+      "n": 16,
+      "min": 115000.0,
+      "median": 246262.5,
+      "mean": 236313.44,
+      "max": 293245.0
+    },
+    "any_evidence_link": {
+      "n": 15,
+      "min": 115000.0,
+      "median": 242525.0,
+      "mean": 235401.0,
+      "max": 293245.0
+    },
+    "latest_record_per_link": {
+      "n": 14,
+      "min": 115000.0,
+      "median": 242525.0,
+      "mean": 231269.29,
+      "max": 293245.0
+    },
+    "excluding_roblox_strava": {
+      "n": 3,
+      "median": 153500.0,
+      "mean": 145166.67
+    }
+  },
+  "salary_bins": {
+    "Under $100k": 0,
+    "$100k-<150k": 1,
+    "$150k-<200k": 2,
+    "$200k-<250k": 5,
+    "$250k-<300k": 8,
+    "$300k+": 0
+  },
+  "link_sensitivity": {
+    "n": 23,
+    "families": {
+      "primary_product_analytics": 18,
+      "primary_advanced_experimentation": 1,
+      "primary_business_data_analytics": 4
+    },
+    "arrangement": {
+      "On-site": 6,
+      "Unknown": 13,
+      "Remote": 1,
+      "Hybrid": 3
+    }
+  },
+  "notes": "All observed dates, no external date extrapolation. Record counts are not vacancies. City labels are unverified mentions; may be multiple; missing not imputed. Salary midpoints are advertised stored amounts, not comparable total or base pay; employer concentration and missingness limit interpretation. Adjacent pay not independently reconciled."
+}

@@ -300,3 +300,6 @@ Some years statements are conditional on education or describe preferred/ideal c
 For the next bounded descriptive stage, fix the operational posting-level snapshot at **28 direct records**, preserve **63 adjacent candidates** separately, and report **23 canonical-link groups** only as a denominator sensitivity. This is not a confirmed unique-vacancy population. Adjacent field-level QA, pay comparability and entry-level eligibility remain limited. No sector-wide salary regression or state-level map is supported.
 
 [Step 25 audit and scope decision](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP25_STORED_SOURCE_AND_SCOPE.md) | [Public-safe evidence flags](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step25_source_evidence_flags.csv)
+
+
+The cleaned posting-level panel, data dictionary and denominator-aware EDA are documented in [Market Baseline](market_baseline.qmd). The 91-row restricted panel remains on EC2; public results are aggregate only.

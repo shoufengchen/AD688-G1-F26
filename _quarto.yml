@@ -7,6 +7,7 @@ project:
     - methodology.qmd
     - employer_research.qmd
     - data_preparation.qmd
+    - market_baseline.qmd
 
 website:
   title: "AD688 | Software Analytics Career Compass"
@@ -26,6 +27,8 @@ website:
         text: Employer Research
       - href: data_preparation.qmd
         text: Data Preparation
+      - href: market_baseline.qmd
+        text: Market Baseline
 
 format:
   html:
