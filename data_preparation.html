@@ -182,10 +182,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul class="collapse">
   <li><a href="#evidence-availability-limits" id="toc-evidence-availability-limits" class="nav-link" data-scroll-target="#evidence-availability-limits">Evidence availability limits</a></li>
   </ul></li>
-  <li><a href="#executed-record-level-career-sample-provisional-only" id="toc-executed-record-level-career-sample-provisional-only" class="nav-link" data-scroll-target="#executed-record-level-career-sample-provisional-only">7. Executed record-level career sample — provisional only</a>
+  <li><a href="#current-analytical-scope-full-time-employment-only" id="toc-current-analytical-scope-full-time-employment-only" class="nav-link" data-scroll-target="#current-analytical-scope-full-time-employment-only">7. Current analytical scope — Full-time employment only</a>
   <ul class="collapse">
-  <li><a href="#salary-skills-and-posting-reuse-quality" id="toc-salary-skills-and-posting-reuse-quality" class="nav-link" data-scroll-target="#salary-skills-and-posting-reuse-quality">7.1 Salary, skills and posting-reuse quality</a></li>
-  <li><a href="#reproducibility-limits-and-next-step" id="toc-reproducibility-limits-and-next-step" class="nav-link" data-scroll-target="#reproducibility-limits-and-next-step">7.2 Reproducibility, limits and next step</a></li>
+  <li><a href="#verified-employment-type-cleaning" id="toc-verified-employment-type-cleaning" class="nav-link" data-scroll-target="#verified-employment-type-cleaning">7.1 Verified employment-type cleaning</a></li>
+  <li><a href="#recomputed-full-time-career-pathway" id="toc-recomputed-full-time-career-pathway" class="nav-link" data-scroll-target="#recomputed-full-time-career-pathway">7.2 Recomputed Full-time career pathway</a></li>
+  <li><a href="#data-quality-salary-and-skill-limitations" id="toc-data-quality-salary-and-skill-limitations" class="nav-link" data-scroll-target="#data-quality-salary-and-skill-limitations">7.3 Data quality, salary and skill limitations</a></li>
+  <li><a href="#executable-evidence-and-team-workbook" id="toc-executable-evidence-and-team-workbook" class="nav-link" data-scroll-target="#executable-evidence-and-team-workbook">7.4 Executable evidence and team workbook</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -463,10 +465,12 @@ Note
 <p><strong>Current gate:</strong> Finalize a defensible career inclusion rule and explicitly separate any adjacent-role sensitivity sample before beginning Market Baseline statistics and salary modeling.</p>
 </section>
 </section>
-<section id="executed-record-level-career-sample-provisional-only" class="level2">
-<h2 class="anchored" data-anchor-id="executed-record-level-career-sample-provisional-only">7. Executed record-level career sample — provisional only</h2>
-<p>The initial <strong>41 core titles</strong> in Section 6 were a broad <em>title-only</em> starting point. After reviewing job responsibilities, excluded-title false negatives (including Data Science internships), and neighboring analytics occupations, we built a second <strong>record-level, evidence-gated</strong> classification.</p>
-<p>This new rule reads each posting in the employer-NAICS <code>513210</code> subset, uses the actual job-description field and the audited title taxonomy, and assigns it to <strong>exactly one</strong> provisional status. It <strong>does not</strong> transform title counts into independent active job openings.</p>
+<section id="current-analytical-scope-full-time-employment-only" class="level2">
+<h2 class="anchored" data-anchor-id="current-analytical-scope-full-time-employment-only">7. Current analytical scope — Full-time employment only</h2>
+<p>The earlier <em>title-only</em> and <em>pre-employment-filter</em> estimates in Sections 5–6 are historical quality checks. <strong>This section now defines the active working population:</strong> explicit, non-conflicting <strong>Full-time</strong> roles within employer NAICS <code>513210</code>, excluding internships, part-time jobs, contracts, temporary/fixed-term openings, mixed employment types and postings with unknown job types.</p>
+<section id="verified-employment-type-cleaning" class="level3">
+<h3 class="anchored" data-anchor-id="verified-employment-type-cleaning">7.1 Verified employment-type cleaning</h3>
+<p>All counts below were computed by scanning <strong>all 20 Jobs_2026 V3 Parquet parts</strong> on EC2. The work arrangement is read from <code>JOB_TYPES</code> and corroborated, where populated, by <code>WORK_TYPE_EVIDENCE</code> — not from <code>REMOTE_TYPES</code>.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 42%">
@@ -474,58 +478,97 @@ Note
 </colgroup>
 <thead>
 <tr class="header">
-<th>Record-level status</th>
+<th>Selection or exclusion</th>
 <th style="text-align: right;">Posting records</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Direct product metrics / experimentation analytics</td>
-<td style="text-align: right;"><strong>23</strong></td>
+<td>Software Publishers: employer NAICS exactly <code>513210</code></td>
+<td style="text-align: right;"><strong>3,036</strong></td>
 </tr>
 <tr class="even">
-<td>Business data / business intelligence analytics</td>
-<td style="text-align: right;"><strong>6</strong></td>
+<td>After original dataset duplicate marker</td>
+<td style="text-align: right;"><strong>2,825</strong></td>
 </tr>
 <tr class="odd">
-<td>Advanced experimentation data science individual contributors</td>
+<td>Work type missing (excluded)</td>
+<td style="text-align: right;">481</td>
+</tr>
+<tr class="even">
+<td>Contract, part-time, temporary, internship or another non-Full-time type (excluded)</td>
+<td style="text-align: right;">295</td>
+</tr>
+<tr class="odd">
+<td>Full-time mixed with Contract / Part-time / Internship / Temporary (excluded)</td>
+<td style="text-align: right;">67</td>
+</tr>
+<tr class="even">
+<td>Marked Full-time, but title explicitly says six-month fixed-term (excluded)</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="odd">
+<td><strong>Strictly Full-time industry records retained</strong></td>
+<td style="text-align: right;"><strong>1,980</strong></td>
+</tr>
+</tbody>
+</table>
+<p>A source <code>JOB_TYPES = ['Full-time']</code> value occurs in <strong>1,982</strong> records, but two fixed-term conflicts are removed. <strong>No missing or ambiguous work type is imputed as Full-time.</strong></p>
+</section>
+<section id="recomputed-full-time-career-pathway" class="level3">
+<h3 class="anchored" data-anchor-id="recomputed-full-time-career-pathway">7.2 Recomputed Full-time career pathway</h3>
+<p>After applying the employment rule, the reviewed role-duty taxonomy and per-posting job-description evidence are applied in order. Every one of the 1,980 retained postings receives <strong>one</strong> provisional role classification:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 42%">
+<col style="width: 57%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Provisional Full-time posting classification</th>
+<th style="text-align: right;">Source records</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Direct product/growth analytics and experimentation</td>
+<td style="text-align: right;"><strong>21</strong></td>
+</tr>
+<tr class="even">
+<td>Business Data / BI analytics practitioners</td>
+<td style="text-align: right;"><strong>5</strong></td>
+</tr>
+<tr class="odd">
+<td>Advanced experimentation Data Science individual contributors</td>
 <td style="text-align: right;"><strong>2</strong></td>
 </tr>
 <tr class="even">
-<td>Product &amp; data science internships</td>
-<td style="text-align: right;"><strong>4</strong></td>
+<td><strong>Primary Product &amp; Data Analytics candidates</strong></td>
+<td style="text-align: right;"><strong>28</strong></td>
 </tr>
 <tr class="odd">
-<td>PhD-specific research internship</td>
-<td style="text-align: right;"><strong>1</strong></td>
+<td>Adjacent professional analytics / ML / research (sensitivity candidates)</td>
+<td style="text-align: right;"><strong>63</strong></td>
 </tr>
 <tr class="even">
-<td><strong>All provisional primary career candidates</strong></td>
-<td style="text-align: right;"><strong>36</strong></td>
+<td>Description missing — career fit unverified</td>
+<td style="text-align: right;"><strong>49</strong></td>
 </tr>
 <tr class="odd">
-<td>Related ML, research, finance, operations and specialty analytics (sensitivity candidates)</td>
-<td style="text-align: right;"><strong>95</strong></td>
+<td>Description present, job-duty evidence insufficient</td>
+<td style="text-align: right;"><strong>7</strong></td>
 </tr>
 <tr class="even">
-<td>Missing posting description — cannot verify duties</td>
-<td style="text-align: right;"><strong>54</strong></td>
+<td>Reviewed but outside direct career scope</td>
+<td style="text-align: right;"><strong>42</strong></td>
 </tr>
 <tr class="odd">
-<td>Available description but insufficient duties evidence</td>
-<td style="text-align: right;"><strong>17</strong></td>
+<td>Other unreviewed titles outside the direct occupational scope</td>
+<td style="text-align: right;"><strong>1,791</strong></td>
 </tr>
 <tr class="even">
-<td>Reviewed, but outside direct career scope</td>
-<td style="text-align: right;"><strong>64</strong></td>
-</tr>
-<tr class="odd">
-<td>Unreviewed titles outside the selected direct career path</td>
-<td style="text-align: right;"><strong>2,559</strong></td>
-</tr>
-<tr class="even">
-<td><strong>All 513210 postings not flagged duplicate</strong></td>
-<td style="text-align: right;"><strong>2,825</strong></td>
+<td><strong>Total retained Full-time population</strong></td>
+<td style="text-align: right;"><strong>1,980</strong></td>
 </tr>
 </tbody>
 </table>
@@ -539,31 +582,33 @@ Warning
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Sample not frozen.</strong> The <strong>36</strong> records are provisional job-posting candidates, <strong>not 36 distinct confirmed job openings</strong>. The cohort contains senior/advanced titles, internship roles and one PhD-only internship, so these cannot all be interpreted as accessible entry-level opportunities.</p>
+<p><strong>Do not confuse these with confirmed openings.</strong> The <strong>28 primary</strong> records are provisional Full-time job-posting candidates, not 28 verified distinct vacancies or 28 entry-level positions. Some contain Senior/Lead or otherwise advanced requirements. The earlier <strong>36 primary / 95 adjacent</strong> estimates from <strong>2,825 records</strong> were <strong>before</strong> the Full-time-only cleaning and are now superseded.</p>
 </div>
 </div>
-<section id="salary-skills-and-posting-reuse-quality" class="level3">
-<h3 class="anchored" data-anchor-id="salary-skills-and-posting-reuse-quality">7.1 Salary, skills and posting-reuse quality</h3>
-<p>A second source-level audit of those <strong>36</strong> provisional primary records found:</p>
-<ul>
-<li><strong>16</strong> with numeric USD salaries and an <code>annual_unchanged</code> normalization status; the salary source/range still needs verification.</li>
-<li><strong>29</strong> with populated skill names, before consistent skills standardization.</li>
-<li><strong>13</strong> with a value in the alternative <code>MIN_YEARS_EXPERIENCE</code> field, compared with zero in <code>REQUIRED_EXPERIENCE_MIN_YEARS</code>. Missing years are <strong>not</strong> interpreted as zero experience.</li>
-<li><strong>31</strong> distinct exact employer+title+cleaned-description signatures across the <strong>36</strong> records; <strong>10 records</strong> fall within five repeated-content groups. Matching text does not establish whether those are duplicate vacancies or separately recruited openings.</li>
-</ul>
-<p>We therefore <strong>do not</strong> calculate a generalizable mean salary, offer a job-availability ranking, or fit a salary regression at this stage.</p>
 </section>
-<section id="reproducibility-limits-and-next-step" class="level3">
-<h3 class="anchored" data-anchor-id="reproducibility-limits-and-next-step">7.2 Reproducibility, limits and next step</h3>
-<p>All counts above were computed on EC2 and committed as public-safe aggregates:</p>
+<section id="data-quality-salary-and-skill-limitations" class="level3">
+<h3 class="anchored" data-anchor-id="data-quality-salary-and-skill-limitations">7.3 Data quality, salary and skill limitations</h3>
+<p>A source-level follow-up audit of the <strong>28 Full-time primary candidates</strong> found:</p>
 <ul>
-<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step21_23_provisional_record_level_filter.py">Executable record-level career filter</a></li>
-<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_23_record_level_cohort_metadata.json">Mutually exclusive record groups</a></li>
-<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_25_primary_candidate_data_qa_metadata.json">Posting reuse / salary / experience QA</a></li>
-<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP21_19_ORIGINAL_CORE_DUTY_REVIEW.md">Source-based analysis decisions</a></li>
-<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/AD688_5132_Research_Evidence_Register.xlsx">Team’s live Excel evidence register</a></li>
+<li><strong>23</strong> job-title strings and <strong>10</strong> employer-name values.</li>
+<li><strong>24</strong> distinct exact employer + title + normalized job-description signatures; <strong>8</strong> postings belong to four repeated-text groups. Identical advertising text does <strong>not</strong> prove that the postings are the same opening.</li>
+<li><strong>16</strong> numeric USD salaries with <code>annual_unchanged</code> normalization status. Their original salary evidence and potential range/repost overlaps still need review before pay statistics.</li>
+<li><strong>8</strong> postings with <code>MIN_YEARS_EXPERIENCE</code> populated, without treating missing experience values as zero years.</li>
+<li>Internships are <strong>fully outside the current analytical sample</strong>, even if <code>JOB_TYPES</code> also mentions Full-time.</li>
 </ul>
-<p><strong>Next methodological gate:</strong> verify source-level pay evidence and potential reposted openings, document final primary-versus-sensitivity boundaries, and only then freeze the cohort for M02 Market Baseline, skills and career-evaluation modeling.</p>
+<p>Salary modeling and generalized job-market claims are <strong>not</strong> run at this stage. The remaining tasks are cross-posting deduplication, evidence validation and a formal Primary vs Sensitivity cohort freeze.</p>
+</section>
+<section id="executable-evidence-and-team-workbook" class="level3">
+<h3 class="anchored" data-anchor-id="executable-evidence-and-team-workbook">7.4 Executable evidence and team workbook</h3>
+<p>All full-time filters and aggregate outputs are reproducible and intentionally exclude raw job descriptions and personal details from the public repository.</p>
+<ul>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/full_time_policy.py">Full-time work-type policy</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step22_1_full_time_cleaning_metadata.json">Employment-type distribution audit</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step22_2_full_time_cohort.py">Record-level Full-time cohort script</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step22_2_full_time_record_level_cohort_metadata.json">Current Full-time cohort counts</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step22_3_full_time_primary_data_qa_metadata.json">Full-time primary posting/salary/reposting QA</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/AD688_5132_Research_Evidence_Register.xlsx">Master Excel research evidence register</a></li>
+</ul>
 
 
 </section>

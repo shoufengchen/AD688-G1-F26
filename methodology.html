@@ -179,7 +179,7 @@ Warning
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>No employment statistics have yet been calculated.</strong> This page documents a planned method, not completed results.</p>
+<p><strong>Data-preparation selection counts have been computed and published.</strong> Market Baseline, salary modeling and final career conclusions have <strong>not</strong> yet been validated. The current working data scope is explicitly <strong>Full-time-only</strong>.</p>
 </div>
 </div>
 </section>
@@ -205,7 +205,8 @@ Warning
 <h2 class="anchored" data-anchor-id="stage-5-define-the-analytical-sample">Stage 5 — Define the analytical sample</h2>
 <p>If a trusted NAICS value is present, use it to build the primary industry-wide sample, then audit externally identified employers as an additional check.</p>
 <p>If the data does not contain a reliable industry field, identify a verified <strong>employer-based sample</strong>, explicitly label its limited coverage, and avoid generalizing to every NAICS 5132 employer.</p>
-<p>Filter the analytical occupations using a documented title/occupation/skill rule, and keep audit counts for included/excluded observations.</p>
+<p><strong>Implemented employment filter (current):</strong> After exact <code>513210</code> employer NAICS matching and the dataset’s duplicate marker, retain only records with <code>JOB_TYPES = ['Full-time']</code> and no conflicting employment evidence or explicit fixed-term/internship/part-time title indication. Exclude missing, mixed, Contract, Internship, Temporary and Part-time types instead of inferring Full-time from the job text or remote status. This leaves <strong>1,980</strong> of the original <strong>2,825</strong> non-duplicate-flagged industry-coded records (see <a href="./data_preparation.html">Data Preparation</a>).</p>
+<p>Next, classify these <strong>1,980 Full-time source records</strong> using the reviewed role-duty taxonomy and posting-level job description. Current provisional results: <strong>28 direct Product &amp; Data Analytics candidates</strong>, <strong>63 adjacent-role candidates</strong>, <strong>49 with missing descriptions</strong> and <strong>7 with insufficient duties evidence</strong>. These are <em>posting records</em>, not unique vacancies or a finalized sample. Internship results from the earlier audit are now excluded from the active analysis.</p>
 </section>
 <section id="stage-6-data-quality-and-baseline-statistics" class="level2">
 <h2 class="anchored" data-anchor-id="stage-6-data-quality-and-baseline-statistics">Stage 6 — Data quality and baseline statistics</h2>
@@ -244,15 +245,15 @@ Warning
 </tr>
 <tr class="odd">
 <td><code>research/employer_match_audit.csv</code></td>
-<td>Pending Jobs_2026 access</td>
+<td>Earlier employer-match workflow; see master research evidence register</td>
 </tr>
 <tr class="even">
-<td><code>research/industry_feasibility.csv</code></td>
-<td>Pending Jobs_2026 access</td>
+<td><code>outputs/step22_1_full_time_cleaning_metadata.json</code></td>
+<td>Verified Full-time work-type distribution</td>
 </tr>
 <tr class="odd">
-<td><code>data_dictionary.csv</code></td>
-<td>Pending schema inspection</td>
+<td><code>outputs/step22_2_full_time_record_level_cohort_metadata.json</code></td>
+<td>Current Full-time cohort status; not frozen</td>
 </tr>
 </tbody>
 </table>
