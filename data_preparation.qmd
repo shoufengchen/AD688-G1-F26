@@ -105,3 +105,24 @@ The [full static schema CSV](https://github.com/shoufengchen/AD688-G1-F26/blob/m
 ### 4.4 Next analytical gate
 
 Only after the schema check will we define the **full industry filter (NAICS 5132)** and the **Product & Data Analytics career filter**. We will not draw population-wide inferences from these 1,000 preview rows.
+
+## 5. Full-source NAICS code coverage — data-preparation diagnostic
+
+Unlike the earlier first-file preview, this check scans **all 20 Jobs_2026 Parquet parts** to understand how frequently the employer's four-/six-digit NAICS classification is present. It still does **not** filter for the Product & Data Analytics career pathway.
+
+The following chart was generated on EC2, saved to **HTML / PNG / SVG**, and embedded here as a *static SVG*. It is not recomputed by GitHub Actions.
+
+![Jobs_2026 V3 NAICS industry-code selection funnel. The logarithmic axis distinguishes four nested groups: all 815,193 postings, 135,970 with non-missing NAICS, 3,036 with code 513210, and 2,825 code-513210 postings not flagged as duplicate.](outputs/figures/naics5132_coverage.svg){fig-alt="Horizontal logarithmic bar chart showing source postings, NAICS coverage, Software Publishers postings, and postings not flagged as duplicate." width="100%"}
+
+| Dataset selection stage | Posting records |
+|---|---:|
+| All Jobs_2026 source postings | **815,193** |
+| Non-missing V3 employer NAICS | **135,970** |
+| Employer NAICS exactly `513210` | **3,036** |
+| `513210` records not flagged duplicate | **2,825** |
+
+**Interpretation:** A large share of the source records lacks a usable employer industry code. Therefore a V3 `513210` filter yields an **industry-coded subset**, not a census of all software-publisher postings. The counts do **not** yet describe the number of Product & Data Analytics vacancies. Also note that "not flagged duplicate" is based on the dataset's duplicate marker, not an independently verified uniqueness guarantee.
+
+Source and reproducibility: [Python scanner and Plotly exporter](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step19_export_naics_coverage.py), [aggregated counts](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_counts.csv), [interactive HTML artifact](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage.html), and [export metadata](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_metadata.json).
+
+**Next analysis:** Define and validate the industry-and-career selection rules, then construct the actual Product & Data Analytics sample before producing salary, skill or opportunity conclusions.
