@@ -1,0 +1,156 @@
+{
+  "source": "Jobs_2026 US V3, 20 Parquet parts",
+  "industry_rule": "V3_EMPLOYER_NAICS_CODE exactly 513210",
+  "exclusion": "IS_DUPLICATE is True; null duplicate flags remain 'not flagged' and are not certified unique",
+  "all_source_rows": 815193,
+  "naics513210_raw_rows": 3036,
+  "excluded_flagged_duplicate": 211,
+  "retained_not_flagged_duplicate": 2825,
+  "distinct_nonnull_job_ids": 2825,
+  "distinct_title_values": 2004,
+  "missing_title_count": 0,
+  "distinct_nonempty_employer_names": 281,
+  "most_frequent_titles": [
+    [
+      "Product Manager",
+      27
+    ],
+    [
+      "Enterprise Account Executive",
+      19
+    ],
+    [
+      "Account Executive",
+      15
+    ],
+    [
+      "Senior Product Manager",
+      12
+    ],
+    [
+      "Business Development Manager",
+      12
+    ],
+    [
+      "Sales Development Representative",
+      11
+    ],
+    [
+      "Customer Success Manager",
+      10
+    ],
+    [
+      "Field Marketing Manager",
+      10
+    ],
+    [
+      "Senior Software Engineer",
+      10
+    ],
+    [
+      "Product Marketing Manager",
+      10
+    ],
+    [
+      "Senior Account Executive - API Platform",
+      9
+    ],
+    [
+      "SMB Sales Manager",
+      9
+    ],
+    [
+      "Senior Product Marketing Manager",
+      8
+    ],
+    [
+      "Business Development Representative",
+      8
+    ],
+    [
+      "Product Designer",
+      7
+    ],
+    [
+      "Data Engineer",
+      7
+    ],
+    [
+      "Director, Business Intelligence & Analytics (BIA) - USA Remote",
+      6
+    ],
+    [
+      "Mid-Market Account Executive",
+      6
+    ],
+    [
+      "Principal Software Engineer",
+      6
+    ],
+    [
+      "Staff Software Engineer",
+      5
+    ],
+    [
+      "Senior Data Scientist - Consumer Frontend",
+      5
+    ],
+    [
+      "General Application — Data & AI/ML Engineering",
+      5
+    ],
+    [
+      "Growth Marketing Manager",
+      5
+    ],
+    [
+      "Account Executive, SMB",
+      5
+    ],
+    [
+      "Senior Machine Learning Engineer (Systems), Embodied AI/NPCs, ML Platform - PhD Early Career",
+      5
+    ],
+    [
+      "Head of IT & Security",
+      5
+    ],
+    [
+      "Sr. Product Marketing Manager",
+      5
+    ],
+    [
+      "Lead Product Manager",
+      5
+    ],
+    [
+      "Senior Data Scientist",
+      5
+    ],
+    [
+      "Senior Security GRC Analyst",
+      5
+    ],
+    [
+      "Senior Product Manager, AI Content Safety",
+      5
+    ],
+    [
+      "Senior Account Executive",
+      5
+    ],
+    [
+      "Senior Accountant",
+      5
+    ],
+    [
+      "Warehouse Delivery Driver",
+      5
+    ],
+    [
+      "Forward Deployed Engineer",
+      5
+    ]
+  ],
+  "interpretation": "Title inventory ONLY; no Product & Data Analytics inclusion/exclusion has been applied. NAICS coverage is incomplete."
+}
