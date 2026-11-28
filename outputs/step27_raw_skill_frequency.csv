@@ -1,0 +1,236 @@
+label,primary_count,primary_covered_n,primary_all_n,adjacent_count,adjacent_covered_n,adjacent_all_n,latest_link_count,latest_link_covered_n,latest_link_all_n,excluding_roblox_strava_count,excluding_roblox_strava_covered_n,excluding_roblox_strava_all_n
+SQL (Programming Language),21,23,28,20,53,63,19,21,23,5,7,11
+Python (Programming Language),19,23,28,17,53,63,17,21,23,4,7,11
+Data Science,18,23,28,21,53,63,16,21,23,2,7,11
+Causal Inference,12,23,28,14,53,63,10,21,23,0,7,11
+Machine Learning,8,23,28,13,53,63,6,21,23,0,7,11
+Data Engineering,7,23,28,14,53,63,5,21,23,1,7,11
+Product Engineering,7,23,28,2,53,63,5,21,23,2,7,11
+Statistical Modeling,6,23,28,9,53,63,4,21,23,0,7,11
+Computer Science,5,23,28,7,53,63,5,21,23,0,7,11
+Data Processing,5,23,28,1,53,63,5,21,23,0,7,11
+Marketing,5,23,28,0,53,63,5,21,23,3,7,11
+Product Strategy,5,23,28,0,53,63,3,21,23,0,7,11
+Experimentation,4,23,28,5,53,63,4,21,23,2,7,11
+Writing,4,23,28,2,53,63,4,21,23,0,7,11
+Big Data,4,23,28,0,53,63,4,21,23,0,7,11
+Information Architecture,4,23,28,0,53,63,2,21,23,0,7,11
+Statistical Analysis,4,23,28,0,53,63,4,21,23,0,7,11
+A/B Testing,3,23,28,5,53,63,3,21,23,0,7,11
+Deep Learning,3,23,28,4,53,63,3,21,23,0,7,11
+Business Intelligence,3,23,28,0,53,63,3,21,23,3,7,11
+Roblox,2,23,28,10,53,63,2,21,23,0,7,11
+Tableau (Business Intelligence Software),2,23,28,5,53,63,2,21,23,2,7,11
+Leadership,2,23,28,4,53,63,2,21,23,1,7,11
+Finance,2,23,28,3,53,63,2,21,23,1,7,11
+Data Infrastructure,2,23,28,2,53,63,2,21,23,1,7,11
+Data Pipelines,2,23,28,2,53,63,2,21,23,1,7,11
+Data Analysis,2,23,28,1,53,63,2,21,23,1,7,11
+Data Visualization,2,23,28,1,53,63,2,21,23,1,7,11
+Experimental Design,2,23,28,1,53,63,2,21,23,0,7,11
+Raw Data,2,23,28,1,53,63,2,21,23,2,7,11
+Scripting,2,23,28,1,53,63,2,21,23,1,7,11
+Business Results,2,23,28,0,53,63,2,21,23,2,7,11
+Statistical Inference,2,23,28,0,53,63,2,21,23,2,7,11
+Analytics,1,23,28,13,53,63,1,21,23,0,7,11
+Microsoft Excel,1,23,28,5,53,63,1,21,23,1,7,11
+Operations,1,23,28,4,53,63,1,21,23,1,7,11
+AI Agents,1,23,28,3,53,63,1,21,23,1,7,11
+Research,1,23,28,3,53,63,1,21,23,0,7,11
+Tooling,1,23,28,3,53,63,1,21,23,0,7,11
+Analytical Skills,1,23,28,2,53,63,1,21,23,0,7,11
+Business Metrics,1,23,28,2,53,63,1,21,23,1,7,11
+Data Quality,1,23,28,2,53,63,1,21,23,1,7,11
+Product Analytics,1,23,28,2,53,63,1,21,23,1,7,11
+Sales,1,23,28,2,53,63,1,21,23,1,7,11
+Ad Hoc Analysis,1,23,28,1,53,63,1,21,23,1,7,11
+Business Decisions,1,23,28,1,53,63,1,21,23,1,7,11
+Capacity Planning,1,23,28,1,53,63,1,21,23,1,7,11
+Data Integrity,1,23,28,1,53,63,1,21,23,1,7,11
+Domain Knowledge,1,23,28,1,53,63,1,21,23,1,7,11
+Operational Efficiency,1,23,28,1,53,63,1,21,23,1,7,11
+Programming Languages,1,23,28,1,53,63,1,21,23,0,7,11
+Storytelling,1,23,28,1,53,63,1,21,23,1,7,11
+Applied Mathematics,1,23,28,0,53,63,1,21,23,0,7,11
+Business Intelligence Tools,1,23,28,0,53,63,1,21,23,0,7,11
+Business Mathematics,1,23,28,0,53,63,1,21,23,1,7,11
+Data Wrangling,1,23,28,0,53,63,1,21,23,0,7,11
+Databricks,1,23,28,0,53,63,1,21,23,1,7,11
+Dataset,1,23,28,0,53,63,1,21,23,1,7,11
+Field Capacity,1,23,28,0,53,63,1,21,23,1,7,11
+Go-to-Market Strategy,1,23,28,0,53,63,1,21,23,1,7,11
+Hygiene,1,23,28,0,53,63,1,21,23,1,7,11
+Investments,1,23,28,0,53,63,1,21,23,0,7,11
+Market Data,1,23,28,0,53,63,1,21,23,1,7,11
+Market Research,1,23,28,0,53,63,1,21,23,0,7,11
+Operations Research,1,23,28,0,53,63,1,21,23,0,7,11
+Process Management,1,23,28,0,53,63,1,21,23,1,7,11
+Product Management,1,23,28,0,53,63,1,21,23,1,7,11
+Quality Assurance,1,23,28,0,53,63,1,21,23,1,7,11
+Query Performance,1,23,28,0,53,63,1,21,23,1,7,11
+Regression Analysis,1,23,28,0,53,63,1,21,23,0,7,11
+Statistical Methods,1,23,28,0,53,63,1,21,23,0,7,11
+Statistical Programming,1,23,28,0,53,63,1,21,23,0,7,11
+Strong Work Ethic,1,23,28,0,53,63,1,21,23,1,7,11
+Test Design,1,23,28,0,53,63,1,21,23,0,7,11
+User Segmentation,1,23,28,0,53,63,1,21,23,1,7,11
+Financial Data,0,23,28,7,53,63,0,21,23,0,7,11
+Risk Management,0,23,28,5,53,63,0,21,23,0,7,11
+Data Modeling,0,23,28,4,53,63,0,21,23,0,7,11
+Financial Planning,0,23,28,4,53,63,0,21,23,0,7,11
+Prioritization,0,23,28,4,53,63,0,21,23,0,7,11
+Automation,0,23,28,3,53,63,0,21,23,0,7,11
+Business Operations,0,23,28,3,53,63,0,21,23,0,7,11
+Data Storytelling,0,23,28,3,53,63,0,21,23,0,7,11
+FedRAMP,0,23,28,3,53,63,0,21,23,0,7,11
+Google Sheets,0,23,28,3,53,63,0,21,23,0,7,11
+Governance,0,23,28,3,53,63,0,21,23,0,7,11
+IT Security,0,23,28,3,53,63,0,21,23,0,7,11
+Revenue Operations,0,23,28,3,53,63,0,21,23,0,7,11
+Salesforce,0,23,28,3,53,63,0,21,23,0,7,11
+Security Governance,0,23,28,3,53,63,0,21,23,0,7,11
+Statistics,0,23,28,3,53,63,0,21,23,0,7,11
+Trend Analysis,0,23,28,3,53,63,0,21,23,0,7,11
+Verbal Communication Skills,0,23,28,3,53,63,0,21,23,0,7,11
+AI Research,0,23,28,2,53,63,0,21,23,0,7,11
+Anthropology,0,23,28,2,53,63,0,21,23,0,7,11
+Automotive Industry,0,23,28,2,53,63,0,21,23,0,7,11
+Behavioral Science,0,23,28,2,53,63,0,21,23,0,7,11
+Brainstorming,0,23,28,2,53,63,0,21,23,0,7,11
+Brand Marketing,0,23,28,2,53,63,0,21,23,0,7,11
+Business Analysis,0,23,28,2,53,63,0,21,23,0,7,11
+Childbirth,0,23,28,2,53,63,0,21,23,0,7,11
+Collaboration,0,23,28,2,53,63,0,21,23,0,7,11
+Communication,0,23,28,2,53,63,0,21,23,0,7,11
+Cross-Functional Collaboration,0,23,28,2,53,63,0,21,23,0,7,11
+Customer Engagement,0,23,28,2,53,63,0,21,23,0,7,11
+Data Collection,0,23,28,2,53,63,0,21,23,0,7,11
+Factor Analysis,0,23,28,2,53,63,0,21,23,0,7,11
+Financial Analysis,0,23,28,2,53,63,0,21,23,0,7,11
+Financial Forecasting,0,23,28,2,53,63,0,21,23,0,7,11
+Financial Modeling,0,23,28,2,53,63,0,21,23,0,7,11
+Financial Systems,0,23,28,2,53,63,0,21,23,0,7,11
+Innovation,0,23,28,2,53,63,0,21,23,0,7,11
+Investigation Management,0,23,28,2,53,63,0,21,23,0,7,11
+Investor Relations,0,23,28,2,53,63,0,21,23,0,7,11
+Learning Development,0,23,28,2,53,63,0,21,23,0,7,11
+Lifecycle Management,0,23,28,2,53,63,0,21,23,0,7,11
+Logistics,0,23,28,2,53,63,0,21,23,0,7,11
+Memory Management,0,23,28,2,53,63,0,21,23,0,7,11
+Mental Health,0,23,28,2,53,63,0,21,23,0,7,11
+Metaverse,0,23,28,2,53,63,0,21,23,0,7,11
+People Analytics,0,23,28,2,53,63,0,21,23,0,7,11
+Quantitative Modeling,0,23,28,2,53,63,0,21,23,0,7,11
+Reference Data,0,23,28,2,53,63,0,21,23,0,7,11
+Report Analysis,0,23,28,2,53,63,0,21,23,0,7,11
+Revenue Recognition,0,23,28,2,53,63,0,21,23,0,7,11
+Sales Operations,0,23,28,2,53,63,0,21,23,0,7,11
+Security Policies,0,23,28,2,53,63,0,21,23,0,7,11
+Strategic Planning,0,23,28,2,53,63,0,21,23,0,7,11
+Supply Chain,0,23,28,2,53,63,0,21,23,0,7,11
+Technical Leadership,0,23,28,2,53,63,0,21,23,0,7,11
+Unstructured Data,0,23,28,2,53,63,0,21,23,0,7,11
+Workflow Automation,0,23,28,2,53,63,0,21,23,0,7,11
+Workforce Management,0,23,28,2,53,63,0,21,23,0,7,11
+Adobe Analytics,0,23,28,1,53,63,0,21,23,0,7,11
+All-Source Intelligence,0,23,28,1,53,63,0,21,23,0,7,11
+Alternative Investments,0,23,28,1,53,63,0,21,23,0,7,11
+Anomaly Detection,0,23,28,1,53,63,0,21,23,0,7,11
+Applied Research,0,23,28,1,53,63,0,21,23,0,7,11
+Biomedical Informatics,0,23,28,1,53,63,0,21,23,0,7,11
+Brand Awareness,0,23,28,1,53,63,0,21,23,0,7,11
+Business Continuity And Disaster Recovery,0,23,28,1,53,63,0,21,23,0,7,11
+Business Logic,0,23,28,1,53,63,0,21,23,0,7,11
+Business Objectives,0,23,28,1,53,63,0,21,23,0,7,11
+Business Planning,0,23,28,1,53,63,0,21,23,0,7,11
+Business Problems,0,23,28,1,53,63,0,21,23,0,7,11
+Business Statistics,0,23,28,1,53,63,0,21,23,0,7,11
+Business Systems,0,23,28,1,53,63,0,21,23,0,7,11
+Calibration,0,23,28,1,53,63,0,21,23,0,7,11
+Change Management,0,23,28,1,53,63,0,21,23,0,7,11
+ChatGPT,0,23,28,1,53,63,0,21,23,0,7,11
+Checklists,0,23,28,1,53,63,0,21,23,0,7,11
+Client Services,0,23,28,1,53,63,0,21,23,0,7,11
+Complex Adaptive Systems,0,23,28,1,53,63,0,21,23,0,7,11
+Construction,0,23,28,1,53,63,0,21,23,0,7,11
+Constructive Feedback,0,23,28,1,53,63,0,21,23,0,7,11
+Core Audio,0,23,28,1,53,63,0,21,23,0,7,11
+Criminal Justice,0,23,28,1,53,63,0,21,23,0,7,11
+Customer Support,0,23,28,1,53,63,0,21,23,0,7,11
+Data Access,0,23,28,1,53,63,0,21,23,0,7,11
+Data Dictionary,0,23,28,1,53,63,0,21,23,0,7,11
+Data Entry,0,23,28,1,53,63,0,21,23,0,7,11
+Data Management,0,23,28,1,53,63,0,21,23,0,7,11
+Data Management Platforms,0,23,28,1,53,63,0,21,23,0,7,11
+Data Warehousing,0,23,28,1,53,63,0,21,23,0,7,11
+Database Analysis,0,23,28,1,53,63,0,21,23,0,7,11
+Decision Making,0,23,28,1,53,63,0,21,23,0,7,11
+Digital Forensics,0,23,28,1,53,63,0,21,23,0,7,11
+Disabilities,0,23,28,1,53,63,0,21,23,0,7,11
+Economic Research,0,23,28,1,53,63,0,21,23,0,7,11
+Economics,0,23,28,1,53,63,0,21,23,0,7,11
+Expense Management,0,23,28,1,53,63,0,21,23,0,7,11
+Financial Acumen,0,23,28,1,53,63,0,21,23,0,7,11
+Financial Management,0,23,28,1,53,63,0,21,23,0,7,11
+Financial Services,0,23,28,1,53,63,0,21,23,0,7,11
+Gainsight,0,23,28,1,53,63,0,21,23,0,7,11
+Graph Theory,0,23,28,1,53,63,0,21,23,0,7,11
+Human-In-The-Loop,0,23,28,1,53,63,0,21,23,0,7,11
+Ideation,0,23,28,1,53,63,0,21,23,0,7,11
+Incident Response,0,23,28,1,53,63,0,21,23,0,7,11
+Industry Standards,0,23,28,1,53,63,0,21,23,0,7,11
+Influencer Marketing,0,23,28,1,53,63,0,21,23,0,7,11
+Internal Controls,0,23,28,1,53,63,0,21,23,0,7,11
+International Relations,0,23,28,1,53,63,0,21,23,0,7,11
+Investment Decisions,0,23,28,1,53,63,0,21,23,0,7,11
+IT Sales,0,23,28,1,53,63,0,21,23,0,7,11
+Knowledge Representation,0,23,28,1,53,63,0,21,23,0,7,11
+Legal Technology,0,23,28,1,53,63,0,21,23,0,7,11
+Management Consulting,0,23,28,1,53,63,0,21,23,0,7,11
+Marketing Analytics,0,23,28,1,53,63,0,21,23,0,7,11
+Marketing Mix Modeling,0,23,28,1,53,63,0,21,23,0,7,11
+Memos,0,23,28,1,53,63,0,21,23,0,7,11
+Microsoft Office,0,23,28,1,53,63,0,21,23,0,7,11
+Mitigation,0,23,28,1,53,63,0,21,23,0,7,11
+Model Building,0,23,28,1,53,63,0,21,23,0,7,11
+Open Access,0,23,28,1,53,63,0,21,23,0,7,11
+Open Platform,0,23,28,1,53,63,0,21,23,0,7,11
+Operating Systems,0,23,28,1,53,63,0,21,23,0,7,11
+Operational Excellence,0,23,28,1,53,63,0,21,23,0,7,11
+Partnership Act,0,23,28,1,53,63,0,21,23,0,7,11
+Penetration Testing,0,23,28,1,53,63,0,21,23,0,7,11
+Performance Improvement,0,23,28,1,53,63,0,21,23,0,7,11
+Physics,0,23,28,1,53,63,0,21,23,0,7,11
+Plan Execution,0,23,28,1,53,63,0,21,23,0,7,11
+Policy Management,0,23,28,1,53,63,0,21,23,0,7,11
+Product Design,0,23,28,1,53,63,0,21,23,0,7,11
+Product Marketing,0,23,28,1,53,63,0,21,23,0,7,11
+Product Support,0,23,28,1,53,63,0,21,23,0,7,11
+Prompt Engineering,0,23,28,1,53,63,0,21,23,0,7,11
+Psychology,0,23,28,1,53,63,0,21,23,0,7,11
+Reliability,0,23,28,1,53,63,0,21,23,0,7,11
+Requirements Analysis,0,23,28,1,53,63,0,21,23,0,7,11
+Scalability,0,23,28,1,53,63,0,21,23,0,7,11
+Scenario Analysis,0,23,28,1,53,63,0,21,23,0,7,11
+Scenario Planning,0,23,28,1,53,63,0,21,23,0,7,11
+Security Analysis,0,23,28,1,53,63,0,21,23,0,7,11
+Security Controls,0,23,28,1,53,63,0,21,23,0,7,11
+Security Systems,0,23,28,1,53,63,0,21,23,0,7,11
+Semantic Web,0,23,28,1,53,63,0,21,23,0,7,11
+Service Improvement,0,23,28,1,53,63,0,21,23,0,7,11
+Social Media,0,23,28,1,53,63,0,21,23,0,7,11
+Social Media Content,0,23,28,1,53,63,0,21,23,0,7,11
+Sociology,0,23,28,1,53,63,0,21,23,0,7,11
+Software Development,0,23,28,1,53,63,0,21,23,0,7,11
+Software Solutions,0,23,28,1,53,63,0,21,23,0,7,11
+Software Systems,0,23,28,1,53,63,0,21,23,0,7,11
+Stakeholder Management,0,23,28,1,53,63,0,21,23,0,7,11
+Surfacing,0,23,28,1,53,63,0,21,23,0,7,11
+Surveys,0,23,28,1,53,63,0,21,23,0,7,11
+Systems Automation,0,23,28,1,53,63,0,21,23,0,7,11
+Technical Communication,0,23,28,1,53,63,0,21,23,0,7,11
+Telemetry,0,23,28,1,53,63,0,21,23,0,7,11
+Time Series Modeling,0,23,28,1,53,63,0,21,23,0,7,11
+Triage,0,23,28,1,53,63,0,21,23,0,7,11
+Variance Analysis,0,23,28,1,53,63,0,21,23,0,7,11
+Vendor Management,0,23,28,1,53,63,0,21,23,0,7,11

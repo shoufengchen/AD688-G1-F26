@@ -1,0 +1,13 @@
+competency,included_source_labels,primary_count,primary_covered_n,primary_all_n,primary_covered_share,adjacent_count,adjacent_covered_n,adjacent_all_n,adjacent_covered_share,latest_link_count,latest_link_covered_n,latest_link_all_n,latest_link_covered_share,excluding_roblox_strava_count,excluding_roblox_strava_covered_n,excluding_roblox_strava_all_n,excluding_roblox_strava_covered_share
+SQL,SQL (Programming Language),21,23,28,0.913043,20,53,63,0.377358,19,21,23,0.904762,5,7,11,0.714286
+Python,Python (Programming Language),19,23,28,0.826087,17,53,63,0.320755,17,21,23,0.809524,4,7,11,0.571429
+Data science,Data Science,18,23,28,0.782609,21,53,63,0.396226,16,21,23,0.761905,2,7,11,0.285714
+Data engineering,Data Engineering | Data Pipelines | Data Infrastructure | Big Data | Data Processing,16,23,28,0.695652,16,53,63,0.301887,14,21,23,0.666667,2,7,11,0.285714
+Statistical analysis and modeling,Statistical Modeling | Statistical Analysis | Statistical Inference | Statistical Methods | Regression Analysis | Statistics | Statistical Programming,14,23,28,0.608696,12,53,63,0.226415,12,21,23,0.571429,2,7,11,0.285714
+Causal inference,Causal Inference,12,23,28,0.521739,14,53,63,0.264151,10,21,23,0.47619,0,7,11,0.0
+Product analytics and strategy,Product Analytics | Product Strategy | Product Management | Product Engineering | Business Metrics | User Segmentation,10,23,28,0.434783,6,53,63,0.113208,8,21,23,0.380952,5,7,11,0.714286
+Experimentation and A/B testing,Experimentation | A/B Testing | Experimental Design | Test Design,8,23,28,0.347826,10,53,63,0.188679,8,21,23,0.380952,2,7,11,0.285714
+Machine learning,Machine Learning | Deep Learning,8,23,28,0.347826,13,53,63,0.245283,6,21,23,0.285714,0,7,11,0.0
+BI and visualization,Business Intelligence | Business Intelligence Tools | Data Visualization | Tableau (Business Intelligence Software),6,23,28,0.26087,6,53,63,0.113208,6,21,23,0.285714,4,7,11,0.571429
+Tableau,Tableau (Business Intelligence Software),2,23,28,0.086957,5,53,63,0.09434,2,21,23,0.095238,2,7,11,0.285714
+Excel,Microsoft Excel,1,23,28,0.043478,5,53,63,0.09434,1,21,23,0.047619,1,7,11,0.142857

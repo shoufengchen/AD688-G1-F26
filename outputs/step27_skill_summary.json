@@ -1,0 +1,329 @@
+{
+  "coverage": {
+    "primary": {
+      "all": 28,
+      "covered": 23,
+      "distinct_labels": 75
+    },
+    "adjacent": {
+      "all": 63,
+      "covered": 53,
+      "distinct_labels": 204
+    },
+    "latest_link": {
+      "all": 23,
+      "covered": 21,
+      "distinct_labels": 75
+    },
+    "excluding_roblox_strava": {
+      "all": 11,
+      "covered": 7,
+      "distinct_labels": 46
+    }
+  },
+  "primary_top_raw_labels": [
+    {
+      "label": "SQL (Programming Language)",
+      "count": 21
+    },
+    {
+      "label": "Python (Programming Language)",
+      "count": 19
+    },
+    {
+      "label": "Data Science",
+      "count": 18
+    },
+    {
+      "label": "Causal Inference",
+      "count": 12
+    },
+    {
+      "label": "Machine Learning",
+      "count": 8
+    },
+    {
+      "label": "Data Engineering",
+      "count": 7
+    },
+    {
+      "label": "Product Engineering",
+      "count": 7
+    },
+    {
+      "label": "Statistical Modeling",
+      "count": 6
+    },
+    {
+      "label": "Computer Science",
+      "count": 5
+    },
+    {
+      "label": "Data Processing",
+      "count": 5
+    },
+    {
+      "label": "Marketing",
+      "count": 5
+    },
+    {
+      "label": "Product Strategy",
+      "count": 5
+    },
+    {
+      "label": "Experimentation",
+      "count": 4
+    },
+    {
+      "label": "Writing",
+      "count": 4
+    },
+    {
+      "label": "Big Data",
+      "count": 4
+    }
+  ],
+  "competencies": [
+    {
+      "competency": "SQL",
+      "included_source_labels": "SQL (Programming Language)",
+      "primary_count": 21,
+      "primary_covered_n": 23,
+      "primary_all_n": 28,
+      "primary_covered_share": 0.913043,
+      "adjacent_count": 20,
+      "adjacent_covered_n": 53,
+      "adjacent_all_n": 63,
+      "adjacent_covered_share": 0.377358,
+      "latest_link_count": 19,
+      "latest_link_covered_n": 21,
+      "latest_link_all_n": 23,
+      "latest_link_covered_share": 0.904762,
+      "excluding_roblox_strava_count": 5,
+      "excluding_roblox_strava_covered_n": 7,
+      "excluding_roblox_strava_all_n": 11,
+      "excluding_roblox_strava_covered_share": 0.714286
+    },
+    {
+      "competency": "Python",
+      "included_source_labels": "Python (Programming Language)",
+      "primary_count": 19,
+      "primary_covered_n": 23,
+      "primary_all_n": 28,
+      "primary_covered_share": 0.826087,
+      "adjacent_count": 17,
+      "adjacent_covered_n": 53,
+      "adjacent_all_n": 63,
+      "adjacent_covered_share": 0.320755,
+      "latest_link_count": 17,
+      "latest_link_covered_n": 21,
+      "latest_link_all_n": 23,
+      "latest_link_covered_share": 0.809524,
+      "excluding_roblox_strava_count": 4,
+      "excluding_roblox_strava_covered_n": 7,
+      "excluding_roblox_strava_all_n": 11,
+      "excluding_roblox_strava_covered_share": 0.571429
+    },
+    {
+      "competency": "Data science",
+      "included_source_labels": "Data Science",
+      "primary_count": 18,
+      "primary_covered_n": 23,
+      "primary_all_n": 28,
+      "primary_covered_share": 0.782609,
+      "adjacent_count": 21,
+      "adjacent_covered_n": 53,
+      "adjacent_all_n": 63,
+      "adjacent_covered_share": 0.396226,
+      "latest_link_count": 16,
+      "latest_link_covered_n": 21,
+      "latest_link_all_n": 23,
+      "latest_link_covered_share": 0.761905,
+      "excluding_roblox_strava_count": 2,
+      "excluding_roblox_strava_covered_n": 7,
+      "excluding_roblox_strava_all_n": 11,
+      "excluding_roblox_strava_covered_share": 0.285714
+    },
+    {
+      "competency": "Data engineering",
+      "included_source_labels": "Data Engineering | Data Pipelines | Data Infrastructure | Big Data | Data Processing",
+      "primary_count": 16,
+      "primary_covered_n": 23,
+      "primary_all_n": 28,
+      "primary_covered_share": 0.695652,
+      "adjacent_count": 16,
+      "adjacent_covered_n": 53,
+      "adjacent_all_n": 63,
+      "adjacent_covered_share": 0.301887,
+      "latest_link_count": 14,
+      "latest_link_covered_n": 21,
+      "latest_link_all_n": 23,
+      "latest_link_covered_share": 0.666667,
+      "excluding_roblox_strava_count": 2,
+      "excluding_roblox_strava_covered_n": 7,
+      "excluding_roblox_strava_all_n": 11,
+      "excluding_roblox_strava_covered_share": 0.285714
+    },
+    {
+      "competency": "Statistical analysis and modeling",
+      "included_source_labels": "Statistical Modeling | Statistical Analysis | Statistical Inference | Statistical Methods | Regression Analysis | Statistics | Statistical Programming",
+      "primary_count": 14,
+      "primary_covered_n": 23,
+      "primary_all_n": 28,
+      "primary_covered_share": 0.608696,
+      "adjacent_count": 12,
+      "adjacent_covered_n": 53,
+      "adjacent_all_n": 63,
+      "adjacent_covered_share": 0.226415,
+      "latest_link_count": 12,
+      "latest_link_covered_n": 21,
+      "latest_link_all_n": 23,
+      "latest_link_covered_share": 0.571429,
+      "excluding_roblox_strava_count": 2,
+      "excluding_roblox_strava_covered_n": 7,
+      "excluding_roblox_strava_all_n": 11,
+      "excluding_roblox_strava_covered_share": 0.285714
+    },
+    {
+      "competency": "Causal inference",
+      "included_source_labels": "Causal Inference",
+      "primary_count": 12,
+      "primary_covered_n": 23,
+      "primary_all_n": 28,
+      "primary_covered_share": 0.521739,
+      "adjacent_count": 14,
+      "adjacent_covered_n": 53,
+      "adjacent_all_n": 63,
+      "adjacent_covered_share": 0.264151,
+      "latest_link_count": 10,
+      "latest_link_covered_n": 21,
+      "latest_link_all_n": 23,
+      "latest_link_covered_share": 0.47619,
+      "excluding_roblox_strava_count": 0,
+      "excluding_roblox_strava_covered_n": 7,
+      "excluding_roblox_strava_all_n": 11,
+      "excluding_roblox_strava_covered_share": 0.0
+    },
+    {
+      "competency": "Product analytics and strategy",
+      "included_source_labels": "Product Analytics | Product Strategy | Product Management | Product Engineering | Business Metrics | User Segmentation",
+      "primary_count": 10,
+      "primary_covered_n": 23,
+      "primary_all_n": 28,
+      "primary_covered_share": 0.434783,
+      "adjacent_count": 6,
+      "adjacent_covered_n": 53,
+      "adjacent_all_n": 63,
+      "adjacent_covered_share": 0.113208,
+      "latest_link_count": 8,
+      "latest_link_covered_n": 21,
+      "latest_link_all_n": 23,
+      "latest_link_covered_share": 0.380952,
+      "excluding_roblox_strava_count": 5,
+      "excluding_roblox_strava_covered_n": 7,
+      "excluding_roblox_strava_all_n": 11,
+      "excluding_roblox_strava_covered_share": 0.714286
+    },
+    {
+      "competency": "Experimentation and A/B testing",
+      "included_source_labels": "Experimentation | A/B Testing | Experimental Design | Test Design",
+      "primary_count": 8,
+      "primary_covered_n": 23,
+      "primary_all_n": 28,
+      "primary_covered_share": 0.347826,
+      "adjacent_count": 10,
+      "adjacent_covered_n": 53,
+      "adjacent_all_n": 63,
+      "adjacent_covered_share": 0.188679,
+      "latest_link_count": 8,
+      "latest_link_covered_n": 21,
+      "latest_link_all_n": 23,
+      "latest_link_covered_share": 0.380952,
+      "excluding_roblox_strava_count": 2,
+      "excluding_roblox_strava_covered_n": 7,
+      "excluding_roblox_strava_all_n": 11,
+      "excluding_roblox_strava_covered_share": 0.285714
+    },
+    {
+      "competency": "Machine learning",
+      "included_source_labels": "Machine Learning | Deep Learning",
+      "primary_count": 8,
+      "primary_covered_n": 23,
+      "primary_all_n": 28,
+      "primary_covered_share": 0.347826,
+      "adjacent_count": 13,
+      "adjacent_covered_n": 53,
+      "adjacent_all_n": 63,
+      "adjacent_covered_share": 0.245283,
+      "latest_link_count": 6,
+      "latest_link_covered_n": 21,
+      "latest_link_all_n": 23,
+      "latest_link_covered_share": 0.285714,
+      "excluding_roblox_strava_count": 0,
+      "excluding_roblox_strava_covered_n": 7,
+      "excluding_roblox_strava_all_n": 11,
+      "excluding_roblox_strava_covered_share": 0.0
+    },
+    {
+      "competency": "BI and visualization",
+      "included_source_labels": "Business Intelligence | Business Intelligence Tools | Data Visualization | Tableau (Business Intelligence Software)",
+      "primary_count": 6,
+      "primary_covered_n": 23,
+      "primary_all_n": 28,
+      "primary_covered_share": 0.26087,
+      "adjacent_count": 6,
+      "adjacent_covered_n": 53,
+      "adjacent_all_n": 63,
+      "adjacent_covered_share": 0.113208,
+      "latest_link_count": 6,
+      "latest_link_covered_n": 21,
+      "latest_link_all_n": 23,
+      "latest_link_covered_share": 0.285714,
+      "excluding_roblox_strava_count": 4,
+      "excluding_roblox_strava_covered_n": 7,
+      "excluding_roblox_strava_all_n": 11,
+      "excluding_roblox_strava_covered_share": 0.571429
+    },
+    {
+      "competency": "Tableau",
+      "included_source_labels": "Tableau (Business Intelligence Software)",
+      "primary_count": 2,
+      "primary_covered_n": 23,
+      "primary_all_n": 28,
+      "primary_covered_share": 0.086957,
+      "adjacent_count": 5,
+      "adjacent_covered_n": 53,
+      "adjacent_all_n": 63,
+      "adjacent_covered_share": 0.09434,
+      "latest_link_count": 2,
+      "latest_link_covered_n": 21,
+      "latest_link_all_n": 23,
+      "latest_link_covered_share": 0.095238,
+      "excluding_roblox_strava_count": 2,
+      "excluding_roblox_strava_covered_n": 7,
+      "excluding_roblox_strava_all_n": 11,
+      "excluding_roblox_strava_covered_share": 0.285714
+    },
+    {
+      "competency": "Excel",
+      "included_source_labels": "Microsoft Excel",
+      "primary_count": 1,
+      "primary_covered_n": 23,
+      "primary_all_n": 28,
+      "primary_covered_share": 0.043478,
+      "adjacent_count": 5,
+      "adjacent_covered_n": 53,
+      "adjacent_all_n": 63,
+      "adjacent_covered_share": 0.09434,
+      "latest_link_count": 1,
+      "latest_link_covered_n": 21,
+      "latest_link_all_n": 23,
+      "latest_link_covered_share": 0.047619,
+      "excluding_roblox_strava_count": 1,
+      "excluding_roblox_strava_covered_n": 7,
+      "excluding_roblox_strava_all_n": 11,
+      "excluding_roblox_strava_covered_share": 0.142857
+    }
+  ],
+  "policy": "One mention per posting per label or competency; no imputation for empty skills. Conditional covered shares are not full-market demand. Groups overlap, so never sum competency percentages. Adjacent and latest-link units are separate sensitivity views. Source skill labels may reflect extraction rather than mandatory requirements. Proficiency targets are proposed learning goals, not measured employer ratings."
+}

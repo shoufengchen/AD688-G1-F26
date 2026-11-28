@@ -89,3 +89,6 @@ Never commit `.env`, API keys, credentials, private student assessments, or bulk
 
 
 **Step 26 - Market Baseline:** Exported the restricted 91-row career_market_panel.csv on EC2 (28 primary, 63 adjacent), documented its variables, and added the Market Baseline navigation and seven figures. The descriptive EDA covers posting volume, salary midpoint sensitivity, employer concentration, observed month, experience, work arrangement and unverified location labels. See [Market Baseline](market_baseline.qmd) and [data dictionary](docs/STEP26_DATA_DICTIONARY.md). Next: skill-gap analysis and actual team self-assessments.
+
+
+**Step 27 - Skill demand and team assessment protocol:** 23/28 direct and 53/63 adjacent records have extracted skill labels. SQL and Python remain frequent under link and employer sensitivity; the curated benchmark, three figures and blank self-assessment are available in [Skill Gap Analysis](skill_gap_analysis.qmd). Actual member ratings and heatmap are pending consented submissions. No private team scores are committed.
