@@ -1,0 +1,19 @@
+{
+  "step": "R2_adjacent_domain_review title-boundary description review",
+  "title_variants": 22,
+  "posting_records": 25,
+  "described_posting_records": 20,
+  "missing_description_posting_records": 5,
+  "described_only_provisional_dispositions": {
+    "sensitivity_operations_analytics": 1,
+    "exclude_support_systems": 5,
+    "needs_more_evidence": 2,
+    "sensitivity_business_systems": 1,
+    "sensitivity_finance_analytics": 5,
+    "sensitivity_revenue_ops": 3,
+    "exclude_business_systems": 2,
+    "sensitivity_supply_chain": 1
+  },
+  "note": "Source postings with no description remain UNVERIFIED; title-level reviews do not assign final population membership. Cannot assume all records have independent vacancies.",
+  "next": "Complete all R2/R3 boundaries, freeze mutually exclusive record-level primary/sensitivity codes only after overlap and data coverage QA."
+}

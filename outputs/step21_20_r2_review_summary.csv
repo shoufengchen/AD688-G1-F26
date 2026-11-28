@@ -1,0 +1,23 @@
+job_title,source_postings,available_description_records,description_missing_unverified,described_records_provisional_disposition,paraphrased_duties_evidence,scope_note,cohort_status
+Workforce Management Analyst,3,1,2,sensitivity_operations_analytics,"BPO workforce capacity forecasts, support-volume SQL reporting, agent performance metrics",Only 1 of 3 postings has duties text,NOT FROZEN
+Business Systems Support Analyst,2,2,0,exclude_support_systems,"Request intake, ticket triage, Salesforce access and workflow support","System administration, not analytical product measurement",NOT FROZEN
+"Analyst, Sales Operations",1,0,1,needs_more_evidence,Description unavailable,Title implies sales operations but no verified responsibilities,NOT FROZEN
+Business Systems Analyst,1,1,0,sensitivity_business_systems,"Sales and quoting business processes, requirements and workflow automation","Business systems role, not product data analysis",NOT FROZEN
+Financial Planning Analyst,1,1,0,sensitivity_finance_analytics,"FP&A financial reports, forecast modeling and budgets",Finance career,NOT FROZEN
+Senior Analyst of Revenue Operations (Strategy & Planning),1,1,0,sensitivity_revenue_ops,"GTM headcount and expense planning, comp plans and forecast roll-ups",Revenue operations career,NOT FROZEN
+"Senior Analyst, GTM Systems",1,0,1,needs_more_evidence,Description unavailable,GTM systems title alone insufficient,NOT FROZEN
+"Senior Analyst, Revenue Operations - Strategy & Planning",1,1,0,sensitivity_revenue_ops,Sales and revenue planning/operational analytics with limited role-detail excerpt,Revenue operations career,NOT FROZEN
+"Senior Analyst, Revenue Transformation",1,1,0,exclude_business_systems,"Quote-to-cash UAT, revenue billing systems, SOX controls and implementation",Revenue system change/program operations,NOT FROZEN
+"Senior Analyst, Sales Operations",1,0,1,needs_more_evidence,Description unavailable,No verified responsibilities,NOT FROZEN
+Senior Financial Analyst,1,1,0,sensitivity_finance_analytics,"Financial reporting, financial strategy, forecasts and financial modeling",FP&A not product metrics,NOT FROZEN
+Senior Financial Planning Analyst,1,1,0,sensitivity_finance_analytics,"Financial planning, forecasting and budget models",FP&A not product metrics,NOT FROZEN
+Senior Revenue Analyst,1,1,0,sensitivity_finance_analytics,Revenue/accounting operations; visible excerpt dominated by employer background,Exact duties should be checked more deeply before relying on this subtype,NOT FROZEN
+Senior Solutions Analyst (Financial),1,1,0,exclude_support_systems,Billing application technical support for healthcare customers,Technical support rather than analyst,NOT FROZEN
+Senior Technical Revenue Analyst,1,1,0,sensitivity_finance_analytics,"Deal support and month-end close, revenue finance processes",Finance/revenue analyst,NOT FROZEN
+Sr Business Systems Analyst,1,1,0,exclude_business_systems,Professional services automation/Salesforce PSA business systems design,Business process/systems rather than direct analytics,NOT FROZEN
+"Sr. Analyst, GTM Strategy & Operations",1,1,0,sensitivity_revenue_ops,"Account management planning, GTM metrics, forecasting and operations",Revenue/GTM analytics,NOT FROZEN
+Sr. Business Systems Analyst,1,1,0,needs_more_evidence,"Visible excerpt was employer overview, role-specific duties not established",Do not classify from company identity,NOT FROZEN
+"Strategic Financial Analyst, Revenue",1,1,0,needs_more_evidence,"Visible excerpt was employer overview, role-specific duties not established",Title finance but duty evidence insufficient,NOT FROZEN
+Supply Chain Analyst Intern,1,1,0,sensitivity_supply_chain,Works with retailer/wholesaler forecasting software and real supply-chain data,"Supply-chain analytics internship, separate from product-data career",NOT FROZEN
+Technical Solutions Analyst,1,1,0,exclude_support_systems,"Entry-level client technical support, troubleshooting and documentation",Technical support,NOT FROZEN
+US- Sr. Solutions Analyst (Clinical),1,1,0,exclude_support_systems,"Clinical software configuration and support, issue recreation/troubleshooting",Healthcare client technical support,NOT FROZEN
