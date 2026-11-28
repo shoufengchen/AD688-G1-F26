@@ -1,0 +1,109 @@
+{
+  "dataset_parts": 20,
+  "distinct_company_name_values": 34242,
+  "target_employers": [
+    "VMware Inc",
+    "Activision Blizzard Inc",
+    "Zillow Group Inc"
+  ],
+  "candidate_rows": 18,
+  "per_employer_candidates": {
+    "VMware Inc": [
+      {
+        "name": "Broadcom",
+        "raw_rows": 2,
+        "type": "parent_company_only"
+      }
+    ],
+    "Activision Blizzard Inc": [
+      {
+        "name": "Microsoft",
+        "raw_rows": 1296,
+        "type": "parent_company_only"
+      },
+      {
+        "name": "Gen-Digital",
+        "raw_rows": 96,
+        "type": "fuzzy_candidate_review"
+      },
+      {
+        "name": "2K Games",
+        "raw_rows": 17,
+        "type": "fuzzy_candidate_review"
+      },
+      {
+        "name": "Skylight Digital",
+        "raw_rows": 4,
+        "type": "fuzzy_candidate_review"
+      },
+      {
+        "name": "And-Digital",
+        "raw_rows": 3,
+        "type": "fuzzy_candidate_review"
+      },
+      {
+        "name": "Ignite Digital",
+        "raw_rows": 2,
+        "type": "fuzzy_candidate_review"
+      },
+      {
+        "name": "AI Digital",
+        "raw_rows": 1,
+        "type": "fuzzy_candidate_review"
+      },
+      {
+        "name": "GFI Digital",
+        "raw_rows": 1,
+        "type": "fuzzy_candidate_review"
+      },
+      {
+        "name": "ITI Digital",
+        "raw_rows": 1,
+        "type": "fuzzy_candidate_review"
+      },
+      {
+        "name": "Inca Digital",
+        "raw_rows": 1,
+        "type": "fuzzy_candidate_review"
+      },
+      {
+        "name": "Ionic Digital",
+        "raw_rows": 1,
+        "type": "fuzzy_candidate_review"
+      },
+      {
+        "name": "OCLI Vision",
+        "raw_rows": 1,
+        "type": "fuzzy_candidate_review"
+      }
+    ],
+    "Zillow Group Inc": [
+      {
+        "name": "Rula",
+        "raw_rows": 113,
+        "type": "fuzzy_candidate_review"
+      },
+      {
+        "name": "Trulioo",
+        "raw_rows": 5,
+        "type": "fuzzy_candidate_review"
+      },
+      {
+        "name": "Tula",
+        "raw_rows": 2,
+        "type": "fuzzy_candidate_review"
+      },
+      {
+        "name": "Willow",
+        "raw_rows": 1,
+        "type": "fuzzy_candidate_review"
+      },
+      {
+        "name": "Zillow Home Loans, LLC",
+        "raw_rows": 1,
+        "type": "keyword_or_alias_candidate"
+      }
+    ]
+  },
+  "important": "Candidate names are NOT matched records; parents are never auto-included."
+}

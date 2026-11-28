@@ -1,0 +1,19 @@
+source_employer,dataset_company_name,raw_rows,match_type,text_similarity,review_status,evidence
+Activision Blizzard Inc,Microsoft,1296,parent_company_only,0.235,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Activision Blizzard Inc,Gen-Digital,96,fuzzy_candidate_review,0.783,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Activision Blizzard Inc,2K Games,17,fuzzy_candidate_review,0.778,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Activision Blizzard Inc,Skylight Digital,4,fuzzy_candidate_review,0.786,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Activision Blizzard Inc,And-Digital,3,fuzzy_candidate_review,0.783,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Activision Blizzard Inc,Ignite Digital,2,fuzzy_candidate_review,0.769,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Activision Blizzard Inc,AI Digital,1,fuzzy_candidate_review,0.818,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Activision Blizzard Inc,GFI Digital,1,fuzzy_candidate_review,0.783,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Activision Blizzard Inc,ITI Digital,1,fuzzy_candidate_review,0.783,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Activision Blizzard Inc,Inca Digital,1,fuzzy_candidate_review,0.833,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Activision Blizzard Inc,Ionic Digital,1,fuzzy_candidate_review,0.8,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Activision Blizzard Inc,OCLI Vision,1,fuzzy_candidate_review,0.762,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+VMware Inc,Broadcom,2,parent_company_only,0.615,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Zillow Group Inc,Rula,113,fuzzy_candidate_review,0.8,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Zillow Group Inc,Trulioo,5,fuzzy_candidate_review,0.769,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Zillow Group Inc,Tula,2,fuzzy_candidate_review,0.8,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Zillow Group Inc,Willow,1,fuzzy_candidate_review,0.833,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
+Zillow Group Inc,"Zillow Home Loans, LLC",1,keyword_or_alias_candidate,0.444,NOT MATCHED: manual legal entity check required,Name similarity only; do not add to sample automatically
