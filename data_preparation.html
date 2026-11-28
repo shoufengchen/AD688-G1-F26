@@ -178,6 +178,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#next-analytical-gate" id="toc-next-analytical-gate" class="nav-link" data-scroll-target="#next-analytical-gate">4.4 Next analytical gate</a></li>
   </ul></li>
   <li><a href="#full-source-naics-code-coverage-data-preparation-diagnostic" id="toc-full-source-naics-code-coverage-data-preparation-diagnostic" class="nav-link" data-scroll-target="#full-source-naics-code-coverage-data-preparation-diagnostic">5. Full-source NAICS code coverage — data-preparation diagnostic</a></li>
+  <li><a href="#preliminary-career-role-inclusion-audit-not-final-market-demand" id="toc-preliminary-career-role-inclusion-audit-not-final-market-demand" class="nav-link" data-scroll-target="#preliminary-career-role-inclusion-audit-not-final-market-demand">6. Preliminary career-role inclusion audit — not final market demand</a>
+  <ul class="collapse">
+  <li><a href="#evidence-availability-limits" id="toc-evidence-availability-limits" class="nav-link" data-scroll-target="#evidence-availability-limits">Evidence availability limits</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -408,8 +412,53 @@ Note
 <p><strong>Interpretation:</strong> A large share of the source records lacks a usable employer industry code. Therefore a V3 <code>513210</code> filter yields an <strong>industry-coded subset</strong>, not a census of all software-publisher postings. The counts do <strong>not</strong> yet describe the number of Product &amp; Data Analytics vacancies. Also note that “not flagged duplicate” is based on the dataset’s duplicate marker, not an independently verified uniqueness guarantee.</p>
 <p>Source and reproducibility: <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step19_export_naics_coverage.py">Python scanner and Plotly exporter</a>, <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_counts.csv">aggregated counts</a>, <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage.html">interactive HTML artifact</a>, and <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_metadata.json">export metadata</a>.</p>
 <p><strong>Next analysis:</strong> Define and validate the industry-and-career selection rules, then construct the actual Product &amp; Data Analytics sample before producing salary, skill or opportunity conclusions.</p>
+</section>
+<section id="preliminary-career-role-inclusion-audit-not-final-market-demand" class="level2">
+<h2 class="anchored" data-anchor-id="preliminary-career-role-inclusion-audit-not-final-market-demand">6. Preliminary career-role inclusion audit — not final market demand</h2>
+<p>After confirming the employer NAICS 513210 subset, we inspected the actual job-title inventory, defined a precedence-based occupation rule list, and used the available <code>BODY</code> and SOC occupation fields to audit ambiguous titles.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Step</th>
+<th style="text-align: right;">Number of posting records</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>NAICS 513210, not flagged duplicate</td>
+<td style="text-align: right;"><strong>2,825</strong></td>
+</tr>
+<tr class="even">
+<td>Direct Product &amp; Data Analytics titles — <strong>provisional</strong></td>
+<td style="text-align: right;"><strong>41</strong></td>
+</tr>
+<tr class="odd">
+<td>Ambiguous or adjacent job titles requiring review</td>
+<td style="text-align: right;"><strong>123</strong></td>
+</tr>
+<tr class="even">
+<td>Other titles excluded from the direct pathway</td>
+<td style="text-align: right;"><strong>2,661</strong></td>
+</tr>
+</tbody>
+</table>
+<p>These categories sum to <strong>2,825</strong>. They are a <strong>title-rule audit</strong>, not a verified census of all Product &amp; Data Analytics job opportunities.</p>
+<section id="evidence-availability-limits" class="level3">
+<h3 class="anchored" data-anchor-id="evidence-availability-limits">Evidence availability limits</h3>
+<p>Within the 41 provisional core records, 29 have a numeric USD salary, 25 have a nonempty skill-name field, and none has an extracted numeric <code>REQUIRED_EXPERIENCE_MIN_YEARS</code>. This does <strong>not</strong> mean the roles require no work experience; other fields and original descriptions must be examined.</p>
+<p>The title audit also found that some Data Scientist roles not identifiable as product analytics from their title alone describe user experiments, feature evaluation or engagement measurement. These are held for explicit review instead of being silently added to the core.</p>
+<p><strong>Reproducibility and evidence:</strong></p>
+<ul>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_1_naics5132_title_inventory_metadata.json">Job-title inventory and counts</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/research/step21_2_role_taxonomy.csv">Occupation rule taxonomy</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_3_description_signal_summary.json">Description-field / SOC cross-check</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/research/step21_4_targeted_manual_review.csv">Targeted review decisions</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_5_field_feasibility.csv">Salary, skills and experience field coverage</a></li>
+</ul>
+<p><strong>Current gate:</strong> Finalize a defensible career inclusion rule and explicitly separate any adjacent-role sensitivity sample before beginning Market Baseline statistics and salary modeling.</p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
