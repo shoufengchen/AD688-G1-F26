@@ -3,6 +3,38 @@ title: "Skill Gap Analysis"
 subtitle: "Market evidence and team learning priorities"
 ---
 
+## Current expanded skill benchmark (Step 28)
+
+The active career population now contains 91 strict Full-time source postings: 28 direct and 63 adjacent. **76/91** have extracted skills (83.5%); 65/77 latest-link units have extracted skills. Each label or competency contributes at most once per posting; no missing lists are imputed. The combined benchmark is the main learning-planning input; retain the direct and adjacent columns for pathway-specific interpretation.
+
+![](figures/expanded_scope/skills.svg)
+
+| Competency | Combined count (76 covered) | Direct count (23 covered) | Adjacent count (53 covered) | Latest links (65 covered) |
+| --- | --- | --- | --- | --- |
+| SQL | 41 | 21 | 20 | 37 |
+| Data science | 39 | 18 | 21 | 34 |
+| Python | 36 | 19 | 17 | 33 |
+| Data engineering | 32 | 16 | 16 | 27 |
+| Causal inference | 26 | 12 | 14 | 22 |
+| Statistical analysis and modeling | 26 | 14 | 12 | 23 |
+| Machine learning | 21 | 8 | 13 | 18 |
+| Experimentation and A/B testing | 18 | 8 | 10 | 16 |
+| Product analytics and strategy | 16 | 10 | 6 | 12 |
+| BI and visualization | 12 | 6 | 6 | 10 |
+| Tableau | 7 | 2 | 5 | 5 |
+| Excel | 6 | 1 | 5 | 5 |
+
+SQL (41/76), Data Science (39/76), Python (36/76), and Data Engineering (32/76) lead the combined competency counts. Statistical analysis and causal inference each appear in 26 covered records. SQL and Python remain strong direct-career signals; the larger adjacent cohort contains more varied specialties and dilutes direct product-specific frequencies. The combined benchmark covers a broader career search rather than an identical occupational market.
+
+The 11 scored learning competencies retain a proposed intermediate target of 3. The active weighted gap now uses **combined competency counts**, normalized across the 11 scored groups; the direct-only benchmark remains an alternative for direct-career planning. Tableau is still a BI subset and not separately weighted. Actual team self-assessments remain pending; no ratings are fabricated.
+
+[Expanded skill benchmark](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_competency_benchmark.csv) | [Expanded raw skill labels](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_raw_skills.csv)
+
+---
+
+## Historical direct-only skill analysis (Step 27; comparison only)
+
+
 ## 1. Skill evidence and coverage
 
 This M03 analysis uses the fixed NAICS 513210 Full-time career panel from [Market Baseline](market_baseline.qmd). We count each extracted skill label at most once per posting, retaining missing lists as unknown rather than assuming the skill is not required. The direct cohort has 23 skill-covered records out of 28 (82.1%) and 75 distinct labels. The adjacent cohort has 53 of 63 covered (84.1%) and 204 distinct labels; it is not pooled with the direct cohort.

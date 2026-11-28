@@ -1,0 +1,71 @@
+metric,label,count,denominator
+family,Adjacent: Data Science / Platform,19,91
+family,Adjacent: Business / Marketing / Operations,12,91
+family,Adjacent: Finance / Compensation,8,91
+family,Adjacent: Risk / Security / Compliance,12,91
+family,Adjacent: People / Workforce,7,91
+family,Adjacent: Research,5,91
+family,Direct: Business Data / BI,5,91
+family,Direct: Product / Growth,21,91
+family,Direct: Experimentation,2,91
+employer,Addepar,1,91
+employer,Air,1,91
+employer,ClickHouse,2,91
+employer,Clio,1,91
+employer,Curve-Dental,1,91
+employer,Elastic,3,91
+employer,Everlaw,2,91
+employer,Figma,5,91
+employer,Govworx,2,91
+employer,Nintendo,1,91
+employer,Notion,10,91
+employer,Roblox,32,91
+employer,Smokeball - Legal Software,1,91
+employer,Sona,1,91
+employer,Strava,11,91
+employer,Synthesia,1,91
+employer,System Inc.,1,91
+employer,Tekion,1,91
+employer,Tekion Corp,1,91
+employer,Tendo,1,91
+employer,Uplight,1,91
+employer,Wolters Kluwer,3,91
+employer,Bikky,1,91
+employer,Contentful,1,91
+employer,Outtake,1,91
+employer,RevenueCat,2,91
+employer,Storable,1,91
+employer,Thunkable,1,91
+employer,Zynga,1,91
+arrangement,Remote,3,91
+arrangement,Unknown,46,91
+arrangement,Hybrid,11,91
+arrangement,On-site,31,91
+city_label,New York (label),12,91
+city_label,Provo,1,91
+city_label,Oakland,2,91
+city_label,Ca • New York,5,91
+city_label,Redmond,1,91
+city_label,San Francisco,6,91
+city_label,California,1,91
+city_label,San Mateo,32,91
+city_label,Chicago,2,91
+city_label,Illinois,1,91
+city_label,Denver,1,91
+city_label,Bay Area,1,91
+structured_experience,Unknown/nonpositive,76,91
+structured_experience,6.0,1,91
+structured_experience,5.0,3,91
+structured_experience,3.0,5,91
+structured_experience,2.0,2,91
+structured_experience,7.0,1,91
+structured_experience,4.0,1,91
+structured_experience,1.0,1,91
+structured_experience,8.0,1,91
+salary_bin,Under $100k,3,57
+salary_bin,$100k-<150k,8,57
+salary_bin,$150k-<200k,11,57
+salary_bin,$200k-<250k,20,57
+salary_bin,$250k-<300k,11,57
+salary_bin,$300k-<400k,4,57
+salary_bin,$400k+,0,57

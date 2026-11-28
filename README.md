@@ -92,3 +92,6 @@ Never commit `.env`, API keys, credentials, private student assessments, or bulk
 
 
 **Step 27 - Skill demand and team assessment protocol:** 23/28 direct and 53/63 adjacent records have extracted skill labels. SQL and Python remain frequent under link and employer sensitivity; the curated benchmark, three figures and blank self-assessment are available in [Skill Gap Analysis](skill_gap_analysis.qmd). Actual member ratings and heatmap are pending consented submissions. No private team scores are committed.
+
+
+**Step 28 - Expanded career scope (current):** Main descriptive analysis includes 91 strict Full-time records (28 direct + 63 adjacent), with 77 canonical-link sensitivity units and one missing link. Reconciled salary n=57; skills n=76. Combined baseline and skill benchmark are now the default; direct and adjacent strata remain distinct for comparison. Private expanded panel is on EC2; team gap weights use the combined benchmark. Actual team assessments and adjacent manual experience review remain pending.

@@ -25,3 +25,8 @@ Unit: one source posting record, not one vacancy. 91 rows (28 Primary, 63 Adjace
 | salary_mid_usd, salary_low_usd, salary_high_usd | Private amounts from NORMALIZED_SALARY / FROM / TO, populated only for 16 source-reconciled Primary records; no imputation or speculative currency/period conversion. Extreme amounts retained if structurally valid; employer exclusion shown separately as sensitivity. |
 
 Public CSV: step26_market_baseline_aggregates.csv uses metric, label, count and denominator. Salary histogram denominator is 16, other direct record metrics 28; city-label mentions can exceed their record denominator if multiple labels exist. Coverage rows use each cohort denominator (28/63). JSON additionally reports observed dates, salary unit sensitivity and missingness. All figures are generated from the actual EC2 data; no raw body, job ID, private URL or individual-level salary is public.
+
+
+## Step 28 expanded panel amendment
+
+The original panel remains as a reproducible historical input. The new private career_market_panel_expanded.csv retains 91 rows and adds expanded_family (title-based adjacent segment or prior direct category). Salary columns now hold only the 57 stored-source-reconciled annual USD records, including 41 adjacent; pay_source_status uses the same stored BODY/SALARIES matching rule across strata. Structured positive experience is comparable across both; reviewed_years remains direct-only. The active public benchmark is Step 28; older outputs are historical comparisons.

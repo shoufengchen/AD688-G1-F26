@@ -3,6 +3,10 @@ title: "Data Preparation"
 subtitle: "Instructor data-preparation sequence · NAICS 5132 / Product & Data Analytics"
 ---
 
+## Active scope update (Step 28)
+
+The active main descriptive population is now **91 strict Full-time records** (28 direct, 63 adjacent), preserving distinct career strata. Adjacent salaries were source-text reconciled under the same gate as the direct records; 57 of 91 are eligible for descriptive salary analysis. The 77 canonical links are sensitivity only, excluding one missing URL. See [Market Baseline](market_baseline.qmd) and [Skill Gap Analysis](skill_gap_analysis.qmd). Prior direct-only decisions below are historical and no longer define the main denominator.
+
 ## Research purpose
 
 This page documents how the course **Jobs_2026** data will be inspected, connected to the selected **NAICS 5132 — Software Publishers** industry, and filtered to **Product & Data Analytics** job postings before any market analysis.

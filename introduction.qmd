@@ -2,6 +2,10 @@
 title: "Industry Scope & Research Rationale"
 ---
 
+## Updated operational career scope
+
+The target remains software-publishing analytics (exact NAICS 513210). The active analysis includes direct Product & Data Analytics plus adjacent analytics-related career alternatives, with direct and adjacent results distinguished. The broader sample supports career exploration but not claims that adjacent security, finance, workforce, or research roles have identical duties. See [Market Baseline](market_baseline.qmd).
+
 ## 1. Selected industry
 
 We select **2022 NAICS 5132 — Software Publishers**. The U.S. Census Bureau defines the corresponding U.S. six-digit industry **513210** as establishments primarily engaged in software publishing [@census_naics_513210]. The classification distinguishes software publishing from contracted computing infrastructure and web-hosting activities classified in **518210**.

@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Calculate private team skill gaps from actual consented self-assessments.
 Copy the blank template once per member, concatenate rows into the private input.
 No scores are generated in the absence of input. Never publish member-level data.
@@ -9,11 +9,11 @@ import csv, math, sys, statistics
 R=Path(__file__).resolve().parents[1]
 def read(path):
     with path.open(encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f))
-bench=read(R/'outputs/step27_competency_benchmark.csv')
+bench=read(R/'outputs/step28_expanded_competency_benchmark.csv')
 # Exclude Tableau from weighting because it is already covered by BI.
 scored=[r for r in bench if r['competency']!='Tableau']
 targets={r['competency']:3 for r in scored}
-weights={r['competency']:int(r['primary_count'])/sum(int(t['primary_count']) for t in scored) for r in scored}
+weights={r['competency']:int(r['combined_count'])/sum(int(t['combined_count']) for t in scored) for r in scored}
 def evaluate(rows):
     members=defaultdict(dict)
     for r in rows:

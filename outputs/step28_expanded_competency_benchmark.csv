@@ -1,0 +1,13 @@
+competency,included_source_labels,primary_count,primary_covered_n,primary_all_n,primary_covered_share,adjacent_count,adjacent_covered_n,adjacent_all_n,adjacent_covered_share,latest_link_count,latest_link_covered_n,latest_link_all_n,latest_link_covered_share,excluding_roblox_strava_count,excluding_roblox_strava_covered_n,excluding_roblox_strava_all_n,excluding_roblox_strava_covered_share,combined_count,combined_covered_n,combined_all_n,combined_covered_share,direct_count,direct_covered_n,direct_all_n,direct_covered_share
+SQL,SQL (Programming Language),21,23,28,0.913043,20,53,63,0.377358,37,65,77,0.569231,5,7,11,0.714286,41,76,91,0.539474,21,23,28,0.913043
+Data science,Data Science,18,23,28,0.782609,21,53,63,0.396226,34,65,77,0.523077,2,7,11,0.285714,39,76,91,0.513158,18,23,28,0.782609
+Python,Python (Programming Language),19,23,28,0.826087,17,53,63,0.320755,33,65,77,0.507692,4,7,11,0.571429,36,76,91,0.473684,19,23,28,0.826087
+Data engineering,Data Engineering | Data Pipelines | Data Infrastructure | Big Data | Data Processing,16,23,28,0.695652,16,53,63,0.301887,27,65,77,0.415385,2,7,11,0.285714,32,76,91,0.421053,16,23,28,0.695652
+Causal inference,Causal Inference,12,23,28,0.521739,14,53,63,0.264151,22,65,77,0.338462,0,7,11,0.0,26,76,91,0.342105,12,23,28,0.521739
+Statistical analysis and modeling,Statistical Modeling | Statistical Analysis | Statistical Inference | Statistical Methods | Regression Analysis | Statistics | Statistical Programming,14,23,28,0.608696,12,53,63,0.226415,23,65,77,0.353846,2,7,11,0.285714,26,76,91,0.342105,14,23,28,0.608696
+Machine learning,Machine Learning | Deep Learning,8,23,28,0.347826,13,53,63,0.245283,18,65,77,0.276923,0,7,11,0.0,21,76,91,0.276316,8,23,28,0.347826
+Experimentation and A/B testing,Experimentation | A/B Testing | Experimental Design | Test Design,8,23,28,0.347826,10,53,63,0.188679,16,65,77,0.246154,2,7,11,0.285714,18,76,91,0.236842,8,23,28,0.347826
+Product analytics and strategy,Product Analytics | Product Strategy | Product Management | Product Engineering | Business Metrics | User Segmentation,10,23,28,0.434783,6,53,63,0.113208,12,65,77,0.184615,5,7,11,0.714286,16,76,91,0.210526,10,23,28,0.434783
+BI and visualization,Business Intelligence | Business Intelligence Tools | Data Visualization | Tableau (Business Intelligence Software),6,23,28,0.26087,6,53,63,0.113208,10,65,77,0.153846,4,7,11,0.571429,12,76,91,0.157895,6,23,28,0.26087
+Tableau,Tableau (Business Intelligence Software),2,23,28,0.086957,5,53,63,0.09434,5,65,77,0.076923,2,7,11,0.285714,7,76,91,0.092105,2,23,28,0.086957
+Excel,Microsoft Excel,1,23,28,0.043478,5,53,63,0.09434,5,65,77,0.076923,1,7,11,0.142857,6,76,91,0.078947,1,23,28,0.043478
