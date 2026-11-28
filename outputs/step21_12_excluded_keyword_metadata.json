@@ -1,0 +1,16 @@
+{
+  "excluded_postings_source": 2661,
+  "excluded_title_variants": 1896,
+  "keyword_flagged_title_variants": 152,
+  "keyword_flagged_postings": 209,
+  "data_science_intern_candidate_count": 6,
+  "reason_posting_counts": {
+    "adjacent_analyst_domain_review": 73,
+    "data_science_intern_possible_false_negative": 6,
+    "engineering_boundary": 90,
+    "generic_data_or_research_keyword": 11,
+    "management_boundary": 17,
+    "product_user_research_boundary_review": 12
+  },
+  "warning": "Keyword retrieval from excluded titles is an audit queue, not acceptance into Product & Data Analytics. Verify BODY and source SOC for candidate false negatives."
+}
