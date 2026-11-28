@@ -27,6 +27,19 @@ Our primary audience is a graduate student or early-career applicant targeting p
 
 **Product question:** Which opportunities within NAICS 5132 balance demand, pay, entry requirements, and skill fit, and what should an applicant learn next?
 
+## 4. Research introduction: employer scope and dataset verification
+
+Following the course demonstration, we started with an externally sourced list of **ten historical Software Publishers employers**, then searched those names in the Jobs_2026 dataset using exact normalized names and reviewed aliases.
+
+The list was published under "Top Businesses by Annual Sales" by NAICS Association; the individual company profiles are dated **July 1, 2022**. It is **not** a verified list of the largest 2026 employers or 2026 hiring leaders.
+
+The mandatory employer-name lookup yielded **seven matched and three unmatched employer names** across the **815,193-record** Jobs_2026 U.S. V3 release. The seven matched names account for **2,135 raw job-posting records**, of which **2,040** are not flagged as duplicates. The three unmatched names are VMware, Activision Blizzard, and Zillow Group. No parent-company or likely subsidiary postings were automatically counted for these three companies.
+
+A second validation found that **none** of the 2,135 employer-name-matched records has the V3 NAICS classification **513210**: 1,404 have another code and 731 have missing NAICS. These observations demonstrate a **classification and coverage limitation** between the historical external directory and the course dataset. They are **not** the final NAICS 5132 Product & Data Analytics analytical sample.
+
+Accordingly, the team will use the external list as an employer-identity audit, preserve unmatched and conflicting evidence, and specify the industry and career inclusion rules separately before generating market statistics.
+
+Supporting evidence: [Step 4 employer profiles](employer_research.qmd) and the reproducible [Step 5 acceptance record](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP05_ACCEPTANCE.md).
 ## 4. Preliminary literature and industry background
 
 ### 4.1 Industry boundary — U.S. Census Bureau (2022)
@@ -77,7 +90,7 @@ BLS reports how AI and broader information technology developments relate to emp
 
 External top-employer lists are starting points for discovery, not independently sufficient proof that the employers are still classified under 5132. Where the course dataset lacks reliable NAICS codes, any verified-company analysis must be described as a **limited employer-based sample**, not a census of the full industry.
 
-All job counts, pay figures, skill frequencies, and model statistics on subsequent pages will be computed only after the actual Jobs_2026 tables are inspected.
+Although initial source tables and employer names have now been inspected, all salary, skill-frequency, and model statistics must be computed only from the final validated NAICS 5132 Product & Data Analytics sample. The employer-name lookup itself is not that sample.
 
 ## References
 
