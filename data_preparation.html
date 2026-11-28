@@ -182,6 +182,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul class="collapse">
   <li><a href="#evidence-availability-limits" id="toc-evidence-availability-limits" class="nav-link" data-scroll-target="#evidence-availability-limits">Evidence availability limits</a></li>
   </ul></li>
+  <li><a href="#executed-record-level-career-sample-provisional-only" id="toc-executed-record-level-career-sample-provisional-only" class="nav-link" data-scroll-target="#executed-record-level-career-sample-provisional-only">7. Executed record-level career sample — provisional only</a>
+  <ul class="collapse">
+  <li><a href="#salary-skills-and-posting-reuse-quality" id="toc-salary-skills-and-posting-reuse-quality" class="nav-link" data-scroll-target="#salary-skills-and-posting-reuse-quality">7.1 Salary, skills and posting-reuse quality</a></li>
+  <li><a href="#reproducibility-limits-and-next-step" id="toc-reproducibility-limits-and-next-step" class="nav-link" data-scroll-target="#reproducibility-limits-and-next-step">7.2 Reproducibility, limits and next step</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -456,6 +461,109 @@ Note
 <li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_5_field_feasibility.csv">Salary, skills and experience field coverage</a></li>
 </ul>
 <p><strong>Current gate:</strong> Finalize a defensible career inclusion rule and explicitly separate any adjacent-role sensitivity sample before beginning Market Baseline statistics and salary modeling.</p>
+</section>
+</section>
+<section id="executed-record-level-career-sample-provisional-only" class="level2">
+<h2 class="anchored" data-anchor-id="executed-record-level-career-sample-provisional-only">7. Executed record-level career sample — provisional only</h2>
+<p>The initial <strong>41 core titles</strong> in Section 6 were a broad <em>title-only</em> starting point. After reviewing job responsibilities, excluded-title false negatives (including Data Science internships), and neighboring analytics occupations, we built a second <strong>record-level, evidence-gated</strong> classification.</p>
+<p>This new rule reads each posting in the employer-NAICS <code>513210</code> subset, uses the actual job-description field and the audited title taxonomy, and assigns it to <strong>exactly one</strong> provisional status. It <strong>does not</strong> transform title counts into independent active job openings.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 42%">
+<col style="width: 57%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Record-level status</th>
+<th style="text-align: right;">Posting records</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Direct product metrics / experimentation analytics</td>
+<td style="text-align: right;"><strong>23</strong></td>
+</tr>
+<tr class="even">
+<td>Business data / business intelligence analytics</td>
+<td style="text-align: right;"><strong>6</strong></td>
+</tr>
+<tr class="odd">
+<td>Advanced experimentation data science individual contributors</td>
+<td style="text-align: right;"><strong>2</strong></td>
+</tr>
+<tr class="even">
+<td>Product &amp; data science internships</td>
+<td style="text-align: right;"><strong>4</strong></td>
+</tr>
+<tr class="odd">
+<td>PhD-specific research internship</td>
+<td style="text-align: right;"><strong>1</strong></td>
+</tr>
+<tr class="even">
+<td><strong>All provisional primary career candidates</strong></td>
+<td style="text-align: right;"><strong>36</strong></td>
+</tr>
+<tr class="odd">
+<td>Related ML, research, finance, operations and specialty analytics (sensitivity candidates)</td>
+<td style="text-align: right;"><strong>95</strong></td>
+</tr>
+<tr class="even">
+<td>Missing posting description — cannot verify duties</td>
+<td style="text-align: right;"><strong>54</strong></td>
+</tr>
+<tr class="odd">
+<td>Available description but insufficient duties evidence</td>
+<td style="text-align: right;"><strong>17</strong></td>
+</tr>
+<tr class="even">
+<td>Reviewed, but outside direct career scope</td>
+<td style="text-align: right;"><strong>64</strong></td>
+</tr>
+<tr class="odd">
+<td>Unreviewed titles outside the selected direct career path</td>
+<td style="text-align: right;"><strong>2,559</strong></td>
+</tr>
+<tr class="even">
+<td><strong>All 513210 postings not flagged duplicate</strong></td>
+<td style="text-align: right;"><strong>2,825</strong></td>
+</tr>
+</tbody>
+</table>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Warning
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Sample not frozen.</strong> The <strong>36</strong> records are provisional job-posting candidates, <strong>not 36 distinct confirmed job openings</strong>. The cohort contains senior/advanced titles, internship roles and one PhD-only internship, so these cannot all be interpreted as accessible entry-level opportunities.</p>
+</div>
+</div>
+<section id="salary-skills-and-posting-reuse-quality" class="level3">
+<h3 class="anchored" data-anchor-id="salary-skills-and-posting-reuse-quality">7.1 Salary, skills and posting-reuse quality</h3>
+<p>A second source-level audit of those <strong>36</strong> provisional primary records found:</p>
+<ul>
+<li><strong>16</strong> with numeric USD salaries and an <code>annual_unchanged</code> normalization status; the salary source/range still needs verification.</li>
+<li><strong>29</strong> with populated skill names, before consistent skills standardization.</li>
+<li><strong>13</strong> with a value in the alternative <code>MIN_YEARS_EXPERIENCE</code> field, compared with zero in <code>REQUIRED_EXPERIENCE_MIN_YEARS</code>. Missing years are <strong>not</strong> interpreted as zero experience.</li>
+<li><strong>31</strong> distinct exact employer+title+cleaned-description signatures across the <strong>36</strong> records; <strong>10 records</strong> fall within five repeated-content groups. Matching text does not establish whether those are duplicate vacancies or separately recruited openings.</li>
+</ul>
+<p>We therefore <strong>do not</strong> calculate a generalizable mean salary, offer a job-availability ranking, or fit a salary regression at this stage.</p>
+</section>
+<section id="reproducibility-limits-and-next-step" class="level3">
+<h3 class="anchored" data-anchor-id="reproducibility-limits-and-next-step">7.2 Reproducibility, limits and next step</h3>
+<p>All counts above were computed on EC2 and committed as public-safe aggregates:</p>
+<ul>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step21_23_provisional_record_level_filter.py">Executable record-level career filter</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_23_record_level_cohort_metadata.json">Mutually exclusive record groups</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_25_primary_candidate_data_qa_metadata.json">Posting reuse / salary / experience QA</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP21_19_ORIGINAL_CORE_DUTY_REVIEW.md">Source-based analysis decisions</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/AD688_5132_Research_Evidence_Register.xlsx">Team’s live Excel evidence register</a></li>
+</ul>
+<p><strong>Next methodological gate:</strong> verify source-level pay evidence and potential reposted openings, document final primary-versus-sensitivity boundaries, and only then freeze the cohort for M02 Market Baseline, skills and career-evaluation modeling.</p>
 
 
 </section>
