@@ -52,4 +52,4 @@ Never commit `.env`, API keys, credentials, private student assessments, or bulk
 - [BLS — AI, IT and Employment, 2024–34](https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm)
 - [Quarto — Publishing to GitHub Pages](https://quarto.org/docs/publishing/github-pages.html)
 
-**Next step:** inspect the current Jobs_2026 employer and job tables, verify NAICS availability, then research and match industry employers before publishing findings.
+**Current progress:** a documented ten-company NAICS Association *candidate* shortlist has been added. Those profiles mostly date to 2022, and there is no verified 2026 ranking or Jobs_2026 match yet. **Next step:** reconnect EC2, inspect Jobs_2026, verify current classifications and company identifiers, and complete the employer match audit.
