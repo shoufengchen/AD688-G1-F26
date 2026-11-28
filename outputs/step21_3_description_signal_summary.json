@@ -1,0 +1,18 @@
+{
+  "dataset": "Jobs_2026 US V3; exact employer code 513210; IS_DUPLICATE is not True",
+  "matched_title_groups_postings": {
+    "core": 41,
+    "review": 123
+  },
+  "nonempty_descriptions_by_decision": {
+    "core": 29,
+    "review": 94
+  },
+  "analytics_keyword_mentions_by_decision": {
+    "core": 29,
+    "review": 90
+  },
+  "unique_titles_evaluated": 108,
+  "note": "Uses HTML_DESCRIPTION_TEXT if present, otherwise BODY; text keyword evidence is NOT final job relevance, and descriptions may be partial or boilerplate.",
+  "privacy": "No raw job descriptions, IDs or recruiter contacts exported to tracked CSV."
+}

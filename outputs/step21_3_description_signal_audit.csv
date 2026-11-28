@@ -1,0 +1,109 @@
+title,preliminary_decision,role_group,matched_postings,nonempty_description,description_product_user_signal,description_analytics_methods_signal,description_experiment_signal,description_sql_python_bi_tool_signal,most_common_soc,review_status
+Senior Data Scientist - Consumer Frontend,core,product_data_science,5,3,3,3,3,3,Data Scientists,PENDING human validation of job duties
+Senior / Principal Data Scientist - Discovery,core,product_data_science,4,2,2,2,2,2,Data Scientists,PENDING human validation of job duties
+Senior Data Scientist - Machine Intelligence (Creator Services),core,product_data_science,3,1,1,1,1,0,Data Scientists,PENDING human validation of job duties
+"Senior Data Scientist, Creator Platform",core,product_data_science,3,1,1,1,1,1,Data Scientists,PENDING human validation of job duties
+Data Analyst,core,data_analytics,2,2,2,2,0,0,(missing),PENDING human validation of job duties
+Data Scientist (Growth),core,product_data_science,2,2,2,2,2,2,(missing),PENDING human validation of job duties
+"Data Scientist, Product",core,product_data_science,2,0,0,0,0,0,Data Scientists,PENDING human validation of job duties
+Senior Data Scientist (Creator Platform),core,product_data_science,2,2,2,2,2,2,Data Scientists,PENDING human validation of job duties
+Senior Data Scientist - Growth Measurement,core,product_data_science,2,0,0,0,0,0,Data Scientists,PENDING human validation of job duties
+BI Analyst,core,data_analytics,1,1,1,1,0,1,Data Scientists,PENDING human validation of job duties
+Data Analyst - Data Operations,core,data_analytics,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+"Data Scientist, Growth",core,product_data_science,1,1,1,1,1,1,(missing),PENDING human validation of job duties
+Research Data Analyst,core,data_analytics,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+Senior / Principal Data Scientist (Discovery),core,product_data_science,1,1,1,1,1,1,Data Scientists,PENDING human validation of job duties
+Senior Business Intelligence Analyst,core,data_analytics,1,1,1,1,1,0,Models,PENDING human validation of job duties
+Senior Data Analyst (Product Analyst),core,product_analytics,1,1,1,1,1,1,(missing),PENDING human validation of job duties
+Senior Data Scientist (Consumer Apps),core,product_data_science,1,1,1,1,1,1,(missing),PENDING human validation of job duties
+Senior Data Scientist (Consumer Frontend),core,product_data_science,1,1,1,1,1,1,Data Scientists,PENDING human validation of job duties
+Senior Data Scientist (Growth Measurement),core,product_data_science,1,1,1,1,1,1,Data Scientists,PENDING human validation of job duties
+Senior Data Scientist (Machine Intelligence - Creator Services),core,product_data_science,1,1,1,1,1,0,Data Scientists,PENDING human validation of job duties
+Senior Data Scientist - Analytical Data Product (Short Term),core,product_data_science,1,1,1,1,1,0,Data Scientists,PENDING human validation of job duties
+Senior Data Scientist - Discovery,core,product_data_science,1,1,1,1,1,1,(missing),PENDING human validation of job duties
+"Senior Data Scientist, Consumer Apps",core,product_data_science,1,1,1,1,1,1,(missing),PENDING human validation of job duties
+Senior Product Analyst,core,product_analytics,1,1,1,1,1,1,(missing),PENDING human validation of job duties
+Staff Business Intelligence Data Analyst,core,data_analytics,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+"Director, Business Intelligence & Analytics (BIA) - USA Remote",review,analytics_management,6,6,6,6,0,6,Data Scientists,PENDING human validation of job duties
+Senior Data Scientist,review,general_data_science,5,2,2,2,1,2,Data Scientists,PENDING human validation of job duties
+Business Analyst I - OEM,review,ambiguous_business_insights,4,4,4,4,0,4,Management Analysts,PENDING human validation of job duties
+"Data Scientist, Finance",review,general_data_science,4,2,2,2,0,2,Data Scientists,PENDING human validation of job duties
+Data Scientist,review,general_data_science,3,1,1,1,0,1,Data Scientists,PENDING human validation of job duties
+"Data Scientist, Core Data - PhD (2026)",review,general_data_science,3,1,1,1,1,1,Data Scientists,PENDING human validation of job duties
+"Data Scientist, Marketing",review,general_data_science,3,1,1,1,1,1,Data Scientists,PENDING human validation of job duties
+"Engineering Manager, Creator Analytics",review,analytics_management,3,1,1,1,1,0,Data Scientists,PENDING human validation of job duties
+"Manager, Data Science - AI Product",review,analytics_management,3,1,1,1,1,0,Marketing Managers,PENDING human validation of job duties
+Senior Data Scientist - Family Experience,review,general_data_science,3,1,1,1,1,1,Data Scientists,PENDING human validation of job duties
+"Senior Data Scientist, Engine Systems",review,general_data_science,3,1,1,1,1,0,Data Scientists,PENDING human validation of job duties
+Senior Marketing Data Analyst,review,domain_specific_analyst,3,1,1,1,0,1,Data Scientists,PENDING human validation of job duties
+"Data Scientist, Social",review,general_data_science,2,0,0,0,0,0,Data Scientists,PENDING human validation of job duties
+"Director, Data Science",review,analytics_management,2,2,2,2,2,0,(missing),PENDING human validation of job duties
+Lead Data Scientist (Experimentation Platform),review,analytics_management,2,2,2,2,2,2,Data Scientists,PENDING human validation of job duties
+Lead Marketing Analyst,review,marketing_analytics,2,2,2,2,0,2,Data Scientists,PENDING human validation of job duties
+Lead Marketing Analyst (Growth Marketing),review,marketing_analytics,2,2,2,2,2,2,Data Scientists,PENDING human validation of job duties
+Principal Data Scientist - Safety,review,general_data_science,2,0,0,0,0,0,Data Scientists,PENDING human validation of job duties
+"Senior Analyst, SEC Reporting & Technical Accounting",review,ambiguous_business_insights,2,1,1,0,0,0,Actors,PENDING human validation of job duties
+Technical Director - Data Science (Discovery),review,analytics_management,2,0,0,0,0,0,Data Scientists,PENDING human validation of job duties
+"Technical Program Manager (Data Science & Analytics, Short Term)",review,analytics_management,2,2,2,2,0,0,Project Management Specialists,PENDING human validation of job duties
+Assoc CRM Marketing Analyst (Switch News),review,marketing_analytics,1,0,0,0,0,0,(missing),PENDING human validation of job duties
+Business Analyst,review,ambiguous_business_insights,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+"Business Analyst, Operations",review,ambiguous_business_insights,1,1,1,1,0,0,Management Analysts,PENDING human validation of job duties
+Business Operations Analyst,review,ambiguous_business_insights,1,1,1,1,1,1,(missing),PENDING human validation of job duties
+Client Success Operations Analyst,review,ambiguous_business_insights,1,1,1,1,0,0,Management Analysts,PENDING human validation of job duties
+Content Management Consultant (CPA/Audit/Financial Reporting),review,ambiguous_business_insights,1,1,1,0,0,0,(missing),PENDING human validation of job duties
+Data Science & Engineering Manager,review,analytics_management,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+Data Scientist (Social),review,general_data_science,1,1,1,1,1,1,Data Scientists,PENDING human validation of job duties
+Data Scientist/Senior Data Scientist,review,general_data_science,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+Director of Strategic Insights,review,analytics_management,1,1,1,1,0,0,Marketing Managers,PENDING human validation of job duties
+"Director, Marketing Analytics",review,analytics_management,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+"Engineer, Data Scientist (NTD)",review,general_data_science,1,1,0,1,0,1,(missing),PENDING human validation of job duties
+Engineering Manager (Creator Analytics),review,analytics_management,1,1,1,1,1,0,Data Scientists,PENDING human validation of job duties
+Finance Analytics Engineer,review,analytics_engineering,1,1,1,1,0,1,Database Architects,PENDING human validation of job duties
+Founding Applied Data Scientist,review,general_data_science,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+Junior Operations Analyst,review,ambiguous_business_insights,1,1,1,1,0,0,(missing),PENDING human validation of job duties
+Lead Data Scientist (Data Products),review,general_data_science,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+Lead Data Scientist (Inference),review,general_data_science,1,1,1,1,1,1,(missing),PENDING human validation of job duties
+"Lead Data Scientist, Data Products",review,general_data_science,1,1,1,1,1,1,(missing),PENDING human validation of job duties
+"Lead Data Scientist, Inference",review,general_data_science,1,1,1,1,1,1,(missing),PENDING human validation of job duties
+"Manager, HRIS, Analytics & Payroll",review,analytics_management,1,1,1,1,0,1,Data Scientists,PENDING human validation of job duties
+Market Insights Manager (US),review,analytics_management,1,1,1,1,0,0,(missing),PENDING human validation of job duties
+People Analytics & Operations (Rotational Program),review,ambiguous_business_insights,1,1,1,1,0,1,Data Scientists,PENDING human validation of job duties
+"People Analytics & Operations, University Hire (Rotational Program)",review,ambiguous_business_insights,1,1,1,1,1,1,Data Scientists,PENDING human validation of job duties
+People Analytics Lead (Recruiting),review,analytics_management,1,1,1,1,0,1,Data Scientists,PENDING human validation of job duties
+People Analytics Lead - Recruiting,review,analytics_management,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+Portfolio Analytics Architect,review,ambiguous_business_insights,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+Portfolio Analytics Architect (Investment Management),review,ambiguous_business_insights,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+Principal Analytics Engineer,review,analytics_engineering,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+Principal Data Scientist,review,general_data_science,1,1,1,1,1,1,Data Scientists,PENDING human validation of job duties
+Principal Product Manager (Health Data Platform),review,product_management_analytics,1,1,1,1,0,0,Marketing Managers,PENDING human validation of job duties
+"Principal, Insights & Analytics (PR, Social Media, Influencer Marketing)",review,marketing_analytics,1,1,0,1,0,1,Data Scientists,PENDING human validation of job duties
+Product Manager (Data Platform),review,product_management_analytics,1,1,1,1,0,1,Marketing Managers,PENDING human validation of job duties
+Revenue Operations Analyst,review,ambiguous_business_insights,1,1,0,0,0,0,Management Analysts,PENDING human validation of job duties
+SAP NS2 DevOps Engineer (SAP Analytics Cloud),review,ambiguous_business_insights,1,1,1,1,0,0,Models,PENDING human validation of job duties
+Sales Operations Analyst,review,ambiguous_business_insights,1,1,1,1,0,0,(missing),PENDING human validation of job duties
+Sales Operations Analyst - Public Sector,review,ambiguous_business_insights,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+Senior Accounting Operations Analyst,review,ambiguous_business_insights,1,1,1,1,0,0,(missing),PENDING human validation of job duties
+Senior Analytics Engineer,review,analytics_engineering,1,1,1,1,0,1,Data Scientists,PENDING human validation of job duties
+Senior Business Analyst (6 Month ),review,ambiguous_business_insights,1,1,1,1,0,0,Management Analysts,PENDING human validation of job duties
+Senior Clinical Data Analyst (Healthcare Analytics),review,domain_specific_analyst,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+Senior Data Scientist (Ecosystem and Learning Platform),review,general_data_science,1,1,1,1,1,1,Data Scientists,PENDING human validation of job duties
+Senior Data Scientist (Engine Systems),review,general_data_science,1,1,1,1,1,0,Data Scientists,PENDING human validation of job duties
+Senior Data Scientist (Family Experience),review,general_data_science,1,1,1,1,1,1,Data Scientists,PENDING human validation of job duties
+Senior Data Scientist - Authentication,review,general_data_science,1,1,1,1,1,1,Data Scientists,PENDING human validation of job duties
+"Senior Data Scientist, Engine Infra",review,general_data_science,1,1,1,1,1,0,(missing),PENDING human validation of job duties
+"Senior Director, Strategic Analytics",review,analytics_management,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+"Senior Product Manager, Analytics & Experiments",review,analytics_management,1,1,1,1,1,0,Marketing Managers,PENDING human validation of job duties
+"Senior Product Manager, Analytics Features",review,analytics_management,1,1,1,1,1,0,Marketing Managers,PENDING human validation of job duties
+"Senior Product Manager, Data Federation",review,product_management_analytics,1,1,1,1,0,0,(missing),PENDING human validation of job duties
+"Senior Program Manager, Insights Program Management",review,analytics_management,1,1,1,1,0,0,(missing),PENDING human validation of job duties
+Senior Sales Operations Analyst,review,ambiguous_business_insights,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+Senior/Lead Data Scientist,review,general_data_science,1,1,1,1,1,1,Data Scientists,PENDING human validation of job duties
+"Senior/Principal Data Scientist, AVC ( Audio/Video/Communications)",review,general_data_science,1,1,1,1,1,0,(missing),PENDING human validation of job duties
+"Sr Director, Pipeline Strategy & Analytics",review,analytics_management,1,1,1,1,0,1,(missing),PENDING human validation of job duties
+"Sr Engineer, Data Scientist (NTD)",review,general_data_science,1,1,0,1,0,1,(missing),PENDING human validation of job duties
+"Sr. Accountant, Financial Reporting",review,ambiguous_business_insights,1,1,0,0,0,0,(missing),PENDING human validation of job duties
+Sr. Data Analytics Developer ( Eligible),review,ambiguous_business_insights,1,1,0,1,0,1,(missing),PENDING human validation of job duties
+Sr. Partner Operations Analyst,review,ambiguous_business_insights,1,1,1,1,0,0,(missing),PENDING human validation of job duties
+Staff Analytics Lead,review,analytics_management,1,1,1,1,0,1,Data Scientists,PENDING human validation of job duties
+"Technical Director (Data Science, Discovery)",review,analytics_management,1,1,1,1,1,1,Data Scientists,PENDING human validation of job duties
+"Technical Program Manager, Data Science & Analytics (Short Term)",review,analytics_management,1,1,1,1,0,1,Project Management Specialists,PENDING human validation of job duties
