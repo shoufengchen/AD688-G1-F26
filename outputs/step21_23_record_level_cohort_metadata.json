@@ -1,0 +1,25 @@
+{
+  "step": "M02 Step21.23 first executable record-level career filter (PROVISIONAL)",
+  "source": "Jobs_2026 US V3, NAICS exactly 513210, IS_DUPLICATE not True",
+  "source_postings": 2825,
+  "distinct_source_ids_verified": 2825,
+  "reviewed_title_values": 189,
+  "decision_posting_counts": {
+    "out_of_scope_reviewed": 64,
+    "sensitivity_candidate": 95,
+    "out_of_scope_unreviewed_title": 2559,
+    "primary_product_analytics": 23,
+    "unverified_insufficient_duty_evidence": 17,
+    "unverified_missing_description": 54,
+    "primary_advanced_experimentation": 2,
+    "primary_product_internship": 4,
+    "primary_business_data_analytics": 6,
+    "primary_phd_only_research_internship": 1
+  },
+  "provisional_primary_candidate_postings": 36,
+  "provisional_adjacent_candidate_postings": 95,
+  "source_postings_reconciled": 2825,
+  "method": "Manual title-level dispositions + actual per-posting nonempty BODY + basic analytic/product duty signals; missing text is not verified",
+  "warning": "These are evidence-gated PRELIMINARY groups, not a validated final labor-market cohort or independent vacancy counts. Manual title review does not guarantee full duties for each source record. Group denominators and salary/skills need further QA.",
+  "next": "Validate 2,825 mutually exclusive dispositions, manually spot-check false positives/negatives, inspect missing and pay normalization, then freeze primary and sensitivity group definitions."
+}
