@@ -126,3 +126,33 @@ The following chart was generated on EC2, saved to **HTML / PNG / SVG**, and emb
 Source and reproducibility: [Python scanner and Plotly exporter](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step19_export_naics_coverage.py), [aggregated counts](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_counts.csv), [interactive HTML artifact](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage.html), and [export metadata](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_metadata.json).
 
 **Next analysis:** Define and validate the industry-and-career selection rules, then construct the actual Product & Data Analytics sample before producing salary, skill or opportunity conclusions.
+
+
+## 6. Preliminary career-role inclusion audit — not final market demand
+
+After confirming the employer NAICS 513210 subset, we inspected the actual job-title inventory, defined a precedence-based occupation rule list, and used the available `BODY` and SOC occupation fields to audit ambiguous titles.
+
+| Step | Number of posting records |
+|---|---:|
+| NAICS 513210, not flagged duplicate | **2,825** |
+| Direct Product & Data Analytics titles — **provisional** | **41** |
+| Ambiguous or adjacent job titles requiring review | **123** |
+| Other titles excluded from the direct pathway | **2,661** |
+
+These categories sum to **2,825**. They are a **title-rule audit**, not a verified census of all Product & Data Analytics job opportunities.
+
+### Evidence availability limits
+
+Within the 41 provisional core records, 29 have a numeric USD salary, 25 have a nonempty skill-name field, and none has an extracted numeric `REQUIRED_EXPERIENCE_MIN_YEARS`. This does **not** mean the roles require no work experience; other fields and original descriptions must be examined.
+
+The title audit also found that some Data Scientist roles not identifiable as product analytics from their title alone describe user experiments, feature evaluation or engagement measurement. These are held for explicit review instead of being silently added to the core.
+
+**Reproducibility and evidence:**
+
+- [Job-title inventory and counts](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_1_naics5132_title_inventory_metadata.json)
+- [Occupation rule taxonomy](https://github.com/shoufengchen/AD688-G1-F26/blob/main/research/step21_2_role_taxonomy.csv)
+- [Description-field / SOC cross-check](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_3_description_signal_summary.json)
+- [Targeted review decisions](https://github.com/shoufengchen/AD688-G1-F26/blob/main/research/step21_4_targeted_manual_review.csv)
+- [Salary, skills and experience field coverage](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_5_field_feasibility.csv)
+
+**Current gate:** Finalize a defensible career inclusion rule and explicitly separate any adjacent-role sensitivity sample before beginning Market Baseline statistics and salary modeling.
