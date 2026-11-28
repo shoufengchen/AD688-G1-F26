@@ -1,0 +1,5 @@
+stage,posting_records,share_of_all
+All source postings,815193,1.0
+Non-missing V3 employer NAICS,135970,0.166795
+NAICS 513210 software publishers,3036,0.003724
+513210 not flagged duplicate,2825,0.003465

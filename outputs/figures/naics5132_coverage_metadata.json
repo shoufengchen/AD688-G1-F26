@@ -1,0 +1,19 @@
+{
+  "purpose": "Instructor Plotly chart export demonstration using actual Jobs_2026 data, not Palmer Penguins",
+  "source_dataset": "Jobs_2026 U.S. V3, October 2026, 20 Parquet parts",
+  "counts": {
+    "All source postings": 815193,
+    "Non-missing V3 employer NAICS": 135970,
+    "NAICS 513210 software publishers": 3036,
+    "513210 not flagged duplicate": 2825
+  },
+  "exports": {
+    "html": "outputs/figures/naics5132_coverage.html",
+    "png": "outputs/figures/naics5132_coverage.png",
+    "svg": "outputs/figures/naics5132_coverage.svg",
+    "static_export_method": "Plotly with Kaleido",
+    "plotly_static_export_error": null
+  },
+  "important_scope": "The 513210 sample is an employer-industry code subset, NOT the final Product & Data Analytics pathway sample",
+  "naics_coverage_limitation": "Most Jobs_2026 records have missing V3 employer NAICS, so conclusions are not population-wide."
+}
