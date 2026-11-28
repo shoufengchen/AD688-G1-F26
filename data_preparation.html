@@ -177,6 +177,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#verified-field-coverage-first-file-preview-only" id="toc-verified-field-coverage-first-file-preview-only" class="nav-link" data-scroll-target="#verified-field-coverage-first-file-preview-only">4.3 Verified field coverage — <em>first-file preview only</em></a></li>
   <li><a href="#next-analytical-gate" id="toc-next-analytical-gate" class="nav-link" data-scroll-target="#next-analytical-gate">4.4 Next analytical gate</a></li>
   </ul></li>
+  <li><a href="#full-source-naics-code-coverage-data-preparation-diagnostic" id="toc-full-source-naics-code-coverage-data-preparation-diagnostic" class="nav-link" data-scroll-target="#full-source-naics-code-coverage-data-preparation-diagnostic">5. Full-source NAICS code coverage — data-preparation diagnostic</a></li>
   </ul>
 </nav>
     </div>
@@ -366,9 +367,49 @@ Note
 <section id="next-analytical-gate" class="level3">
 <h3 class="anchored" data-anchor-id="next-analytical-gate">4.4 Next analytical gate</h3>
 <p>Only after the schema check will we define the <strong>full industry filter (NAICS 5132)</strong> and the <strong>Product &amp; Data Analytics career filter</strong>. We will not draw population-wide inferences from these 1,000 preview rows.</p>
-
-
 </section>
+</section>
+<section id="full-source-naics-code-coverage-data-preparation-diagnostic" class="level2">
+<h2 class="anchored" data-anchor-id="full-source-naics-code-coverage-data-preparation-diagnostic">5. Full-source NAICS code coverage — data-preparation diagnostic</h2>
+<p>Unlike the earlier first-file preview, this check scans <strong>all 20 Jobs_2026 Parquet parts</strong> to understand how frequently the employer’s four-/six-digit NAICS classification is present. It still does <strong>not</strong> filter for the Product &amp; Data Analytics career pathway.</p>
+<p>The following chart was generated on EC2, saved to <strong>HTML / PNG / SVG</strong>, and embedded here as a <em>static SVG</em>. It is not recomputed by GitHub Actions.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="outputs/figures/naics5132_coverage.svg" class="img-fluid figure-img" style="width:100.0%" alt="Horizontal logarithmic bar chart showing source postings, NAICS coverage, Software Publishers postings, and postings not flagged as duplicate."></p>
+<figcaption>Jobs_2026 V3 NAICS industry-code selection funnel. The logarithmic axis distinguishes four nested groups: all 815,193 postings, 135,970 with non-missing NAICS, 3,036 with code 513210, and 2,825 code-513210 postings not flagged as duplicate.</figcaption>
+</figure>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Dataset selection stage</th>
+<th style="text-align: right;">Posting records</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>All Jobs_2026 source postings</td>
+<td style="text-align: right;"><strong>815,193</strong></td>
+</tr>
+<tr class="even">
+<td>Non-missing V3 employer NAICS</td>
+<td style="text-align: right;"><strong>135,970</strong></td>
+</tr>
+<tr class="odd">
+<td>Employer NAICS exactly <code>513210</code></td>
+<td style="text-align: right;"><strong>3,036</strong></td>
+</tr>
+<tr class="even">
+<td><code>513210</code> records not flagged duplicate</td>
+<td style="text-align: right;"><strong>2,825</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Interpretation:</strong> A large share of the source records lacks a usable employer industry code. Therefore a V3 <code>513210</code> filter yields an <strong>industry-coded subset</strong>, not a census of all software-publisher postings. The counts do <strong>not</strong> yet describe the number of Product &amp; Data Analytics vacancies. Also note that “not flagged duplicate” is based on the dataset’s duplicate marker, not an independently verified uniqueness guarantee.</p>
+<p>Source and reproducibility: <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step19_export_naics_coverage.py">Python scanner and Plotly exporter</a>, <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_counts.csv">aggregated counts</a>, <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage.html">interactive HTML artifact</a>, and <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_metadata.json">export metadata</a>.</p>
+<p><strong>Next analysis:</strong> Define and validate the industry-and-career selection rules, then construct the actual Product &amp; Data Analytics sample before producing salary, skill or opportunity conclusions.</p>
+
+
 </section>
 
 </main> <!-- /main -->
