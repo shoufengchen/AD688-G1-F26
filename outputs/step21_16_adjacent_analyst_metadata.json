@@ -1,0 +1,14 @@
+{
+  "step": "21.16 excluded analyst-domain recall audit",
+  "original_excluded_source_postings": 2661,
+  "adjacent_analyst_titles_checked": 57,
+  "adjacent_analyst_postings_checked": 73,
+  "descriptions_available": 62,
+  "descriptions_missing": 11,
+  "priority_posting_counts": {
+    "R1_targeted_role_duty_review": 8,
+    "R2_adjacent_domain_review": 25,
+    "R3_other_title_boundary": 40
+  },
+  "warning": "No role has been accepted as Product/Data Analytics from this coverage check. This is only a prioritization layer."
+}

@@ -1,0 +1,58 @@
+title,posting_records,descriptions_available,description_missing,source_soc_most_frequent,duty_review_priority,status
+AddeGrad Program (2027) - Client Solutions Analyst,2,2,0,(missing),R1_targeted_role_duty_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Principal Competitive Intelligence - Search - Product Marketing,2,2,0,(missing),R1_targeted_role_duty_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Child Safety Intelligence Analyst,2,1,1,(missing),R1_targeted_role_duty_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Finance Analyst (Product & Go-To-Market),1,1,0,Models,R1_targeted_role_duty_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+"Sr Finance Analyst, Product & GTM",1,1,0,Data Scientists,R1_targeted_role_duty_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Workforce Management Analyst,3,1,2,Management Analysts,R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Business Systems Support Analyst,2,2,0,Management Analysts,R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+"Analyst, Sales Operations",1,0,1,(missing),R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Business Systems Analyst,1,1,0,(missing),R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Financial Planning Analyst,1,1,0,Models,R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Analyst of Revenue Operations (Strategy & Planning),1,1,0,Data Scientists,R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+"Senior Analyst, GTM Systems",1,0,1,(missing),R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+"Senior Analyst, Revenue Operations - Strategy & Planning",1,1,0,Actors,R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+"Senior Analyst, Revenue Transformation",1,1,0,(missing),R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+"Senior Analyst, Sales Operations",1,0,1,(missing),R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Financial Analyst,1,1,0,Models,R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Financial Planning Analyst,1,1,0,Models,R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Revenue Analyst,1,1,0,(missing),R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Solutions Analyst (Financial),1,1,0,Software Developers,R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Technical Revenue Analyst,1,1,0,(missing),R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Sr Business Systems Analyst,1,1,0,Software Developers,R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+"Sr. Analyst, GTM Strategy & Operations",1,1,0,(missing),R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Sr. Business Systems Analyst,1,1,0,Management Analysts,R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+"Strategic Financial Analyst, Revenue",1,1,0,Actors,R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Supply Chain Analyst Intern,1,1,0,(missing),R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Technical Solutions Analyst,1,1,0,Software Developers,R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+US- Sr. Solutions Analyst (Clinical),1,1,0,(missing),R2_adjacent_domain_review,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Security GRC Analyst,5,3,2,Information Security Analysts,R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Data Center Asset Management Analyst,3,1,2,Management Analysts,R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Deal Desk Analyst (6 Month Fixed-Term),2,2,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+"Governance, Risk, Compliance & Trust Analyst",2,2,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Credit & Collections Analyst,2,1,1,Actors,R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Talent Acquisition Technology Analyst,2,2,0,Models,R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+"Advisory Services Analyst, SNAP and SNAP E&T ( Eligible)",1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Client Care Analyst,1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Client Support Analyst,1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Compensation Programs Senior Analyst,1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Deal Desk Analyst,1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+GRC Analyst,1,1,0,Information Security Analysts,R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+HRIS Analyst,1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+IT Security Analyst,1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Information Security Analyst,1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+International Payroll Analyst,1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+L1 Support Analyst,1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Payroll Analyst,1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+"Principal Security Compliance Analyst (Public Sector, Information Security)",1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Principal Security Compliance Analyst - Public Sector - InfoSec,1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Quality Assurance Analyst,1,1,0,Marketing Managers,R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+"RFP Proposal Analyst, AMER",1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Application Support Analyst,1,1,0,Software Developers,R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Compensation Analyst,1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+"Senior Compliance Analyst (Public Sector, Information Security)",1,1,0,Information Security Analysts,R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Governance Risk and Compliance Analyst,1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Sales Compensation Analyst,1,1,0,Models,R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Senior Security Compliance Analyst - Public Sector - Information Security,1,1,0,Information Security Analysts,R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Service Command Analyst,1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
+Sr. Trading Support Analyst,1,1,0,(missing),R3_other_title_boundary,Not included; requires review of duties and primary-vs-sensitivity boundary
