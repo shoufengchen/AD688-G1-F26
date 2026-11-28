@@ -1,0 +1,50 @@
+---
+title: "Industry Scope & Research Rationale"
+---
+
+## 1. Selected industry
+
+We select **2022 NAICS 5132 — Software Publishers**. The U.S. Census Bureau identifies the corresponding U.S. six-digit industry **513210** as establishments primarily engaged in software publishing [@census_naics_513210].
+
+We will verify employer classification rather than assume that every well-known technology, social media, or cloud firm belongs to this industry.
+
+## 2. Selected career pathway
+
+Our single career pathway is **Product & Data Analytics**: roles involving product performance measurement, user or business data interpretation, experimentation, business intelligence, and analytics for software-related decisions.
+
+Candidate job-title search terms, **subject to validation against Jobs_2026**, include:
+
+- Product Analyst / Product Data Analyst
+- Data Analyst / Business Data Analyst
+- Product Analytics / Growth Analytics Analyst
+- Business Intelligence Analyst
+
+The final inclusion rules will be explicit, and roles outside this analytical pathway will be excluded. A Data Scientist role will be added only if its duties fit our defined pathway and the team documents why.
+
+## 3. Intended user and problem
+
+The primary audience is a graduate student or early-career applicant interested in analytics positions at software publishers. The product should help the reader understand where to apply, which capabilities to improve, and how posted pay and requirements vary.
+
+## 4. Preliminary evidence and literature context
+
+A 2026 U.S. Bureau of Labor Statistics review discusses how AI and information technology relate to occupational employment projections [@bls_ai_it_2026]. BLS also publishes occupational outlook resources for data scientists [@bls_data_scientists_2026] and market research analysts [@bls_market_research_2026].
+
+These **national occupational sources are contextual background only**. They do **not** establish hiring growth, pay premiums, or AI adoption rates specifically within NAICS 5132. Industry-specific claims will require separate sources and evidence derived from our selected job-posting sample.
+
+## 5. Research questions
+
+1. What demand, salary, location, remote-work, and experience patterns characterize Product & Data Analytics postings within NAICS 5132?
+2. What skills distinguish the pathways accessible to students from those requiring greater experience?
+3. Which job types and employers best align with the measured candidate skill profiles?
+4. How sensitive are the final career rankings or models to missing data and modeling choices?
+
+## 6. Next source-review tasks
+
+- Locate at least three to five relevant **scholarly or industry** sources, read them, and record their methodological relevance.
+- Research candidate software-publishing employers from reliable company and industry sources.
+- Verify that the selected companies and postings genuinely fall within our target NAICS group.
+- Do not claim the proposed employer shortlist is an exhaustive top-ten industry ranking without comparable evidence.
+
+## References
+::: {#refs}
+:::

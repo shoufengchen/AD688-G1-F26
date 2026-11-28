@@ -1,0 +1,63 @@
+---
+title: "Research Methodology"
+---
+
+## Overview
+
+We follow the instructor's industry-first workflow, with separate external evidence collection and reproducible course-data validation.
+
+::: {.callout-warning}
+**No employment statistics have yet been calculated.** This page documents a planned method, not completed results.
+:::
+
+## Stage 1 — Define the scope
+
+Fix **NAICS 5132 — Software Publishers** and **Product & Data Analytics**. Document official definitions, the relevant posting date window, inclusion/exclusion rules, and target occupation titles.
+
+## Stage 2 — Identify candidate employers externally
+
+Search for **ten well-documented representative software-publishing employers**. Record exact names, common aliases, ownership, classification evidence, source URLs, the ranking criterion if a ranking is claimed, and access dates.
+
+A Google search or AI result is a discovery pointer, **not verification**. Multiple business lines or subsidiaries may have different classifications.
+
+## Stage 3 — Audit Jobs_2026
+
+Inspect actual Parquet paths, table names, column types, row counts, company identifiers, title/description fields, potential NAICS data, and coverage of salary, skills, experience, location, and work arrangements.
+
+## Stage 4 — Verify and match companies
+
+Prefer reliable company identifiers and industry codes. Build an alias-normalized employer dictionary only after checking the raw company names. Track exact, reviewed alias, ambiguous, and unmatched entries separately.
+
+**Missing from the dataset does not imply that an employer has no open positions.**
+
+## Stage 5 — Define the analytical sample
+
+If a trusted NAICS value is present, use it to build the primary industry-wide sample, then audit externally identified employers as an additional check.
+
+If the data does not contain a reliable industry field, identify a verified **employer-based sample**, explicitly label its limited coverage, and avoid generalizing to every NAICS 5132 employer.
+
+Filter the analytical occupations using a documented title/occupation/skill rule, and keep audit counts for included/excluded observations.
+
+## Stage 6 — Data quality and baseline statistics
+
+Document duplicate handling, salary-period normalization, missing values, location definitions, remote/onsite encoding, experience and education categorization, and skill extraction.
+
+Compute job-volume, pay, geography, work arrangement, experience, and employer summaries from the final validated sample only.
+
+## Stage 7 — Career evaluation
+
+Build a team/self skill table using a common 1–5 proficiency rubric and compare it with job-skill requirements. Choose and evaluate a final analytical track: regression, classification, or an interpreted and sensitivity-tested scorecard/ranking.
+
+## Reproducibility and publication
+
+Run heavy data processing in the authorized EC2 workspace, save only reviewed public-safe aggregates and figures, and use Quarto to publish static results. Do not assume `eval: false` preserves outputs; generated figures must be explicitly saved and referenced.
+
+## Planned audit artifacts
+
+| Artifact | State |
+|---|---|
+| `research/employer_research_template.csv` | Blank source/audit template |
+| `research/source_log.csv` | Initial verified background sources |
+| `research/employer_match_audit.csv` | Pending Jobs_2026 access |
+| `research/industry_feasibility.csv` | Pending Jobs_2026 access |
+| `data_dictionary.csv` | Pending schema inspection |

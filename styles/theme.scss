@@ -1,0 +1,17 @@
+/*-- scss:defaults --*/
+$primary: #204b6b;
+$secondary: #516b7c;
+$body-color: #263746;
+$headings-color: #173a53;
+$font-family-sans-serif: "Segoe UI", "Arial", sans-serif;
+
+/*-- scss:rules --*/
+.navbar-brand {
+  font-weight: 700;
+}
+.quarto-title h1.title {
+  letter-spacing: -0.02em;
+}
+table {
+  font-size: 0.96rem;
+}

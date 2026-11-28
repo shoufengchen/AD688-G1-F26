@@ -1,0 +1,43 @@
+---
+title: "Employer Research & Dataset Matching"
+---
+
+## Research protocol
+
+The lecture demonstrated finding leading employers externally, then searching for those employers in course job-posting data. We will apply this to **NAICS 5132** using sources documented in [the Research Methodology](methodology.qmd).
+
+## External discovery (not yet completed)
+
+1. Search **NAICS 5132 Software Publishers largest companies** and **top employers**.
+2. Inspect the source's ranking year and metric (revenue vs. employment vs. hiring).
+3. Verify business type and potential parent/subsidiary distinctions against the NAICS industry definition.
+4. Capture canonical names, aliases, and citations for each of ten candidate employers.
+5. Do not claim a definitive rank when sources do not provide a comparable ranking.
+
+## Internal validation in Jobs_2026 (pending)
+
+1. Inspect `companies` and `job_postings` schema.
+2. Identify company keys and employer name columns.
+3. Prefer unique identifiers to unsafe substring matching.
+4. Match exact names, then review aliases; quarantine ambiguous matches.
+5. Count **distinct** postings and employers.
+6. Identify postings that belong to Product & Data Analytics.
+7. Check coverage for salary, skills, geography, experience, and remote indicators.
+
+## Decision rule
+
+**Preferred:** A verified industry-code filter and an independent top-employer coverage check.
+
+**Fallback:** A verified shortlist-based sample, clearly labeled as such, without claims that it represents all employers in 5132.
+
+## Pending evidence table
+
+| Check | Current status |
+|---|---|
+| Ten candidate employers with source links | Not yet researched |
+| NAICS classification evidence | Not yet checked |
+| Names/aliases matched in Jobs_2026 | Pending EC2 access |
+| Distinct postings by employer | Pending EC2 access |
+| Valid salary / skill coverage | Pending EC2 access |
+
+The raw tracking template is in `research/employer_research_template.csv`. Counts will be inserted only after they can be reproduced.

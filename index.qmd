@@ -1,0 +1,46 @@
+---
+title: "Product & Data Analytics Careers in Software Publishing"
+subtitle: "AD688 Group 1 | Industry-specific career evaluation prototype"
+---
+
+## Project at a glance
+
+::: {.callout-note}
+**Research status:** Project scope and website framework established. Employer matching, job counts, compensation, skills, and final scoring are **not yet analyzed**.
+:::
+
+| Dimension | Selected scope |
+|---|---|
+| Industry | **NAICS 5132 — Software Publishers** |
+| Career pathway | **Product & Data Analytics** |
+| Intended users | Graduate students and early-career professionals |
+| Job data | Met Career Compass / Jobs_2026; audit pending |
+| Unit of analysis | Job posting within a verified software-publishing employer |
+| Final decision support | Opportunities, skill gaps, readiness, and recommendations |
+
+## Product question
+
+**Which product and data analytics opportunities in the U.S. software publishing industry best balance demand, salary, entry requirements, and skill fit for prospective applicants?**
+
+We will address four questions:
+
+1. **Market:** What job opportunities and compensation patterns are visible in our validated industry-career sample?
+2. **Skills:** Which technical and business skills are requested most often?
+3. **Fit:** How does a student or group skill profile compare with advertised job requirements?
+4. **Decision support:** Which roles or segments appear more accessible and worthwhile, and why?
+
+## Research workflow
+
+**Define NAICS and pathway** → **Research employers** → **Verify matches in Jobs_2026** → **Clean and filter postings** → **Analyze the market** → **Assess skill gaps** → **Evaluate career opportunities** → **Recommend next steps**.
+
+The first four stages establish a traceable analytical sample; subsequent pages will be populated with validated results, not illustrative counts.
+
+## Explore the current site
+
+- [Scope & Rationale](introduction.qmd): Industry definition, target users, and preliminary background.
+- [Methodology](methodology.qmd): How to audit and select a defensible Jobs_2026 sample.
+- [Employer Research](employer_research.qmd): How the proposed top-ten employer lookup will be verified in the dataset.
+
+## Disclosure
+
+This is a course research prototype, not an employment or salary guarantee. Public aggregate indicators and transparent assumptions will be reported; no personal group assessments will be published without consent.

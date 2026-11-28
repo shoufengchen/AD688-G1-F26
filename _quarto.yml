@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "AD688 | Software Analytics Career Compass"
+  site-url: "https://shoufengchen.github.io/AD688-G1-F26/"
+  page-footer:
+    center: "BU MET AD688 • Group 1 • Research prototype"
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: Home
+      - href: introduction.qmd
+        text: Scope & Rationale
+      - href: methodology.qmd
+        text: Methodology
+      - href: employer_research.qmd
+        text: Employer Research
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles/theme.scss
+    toc: true
+    code-copy: true
+    link-external-newwindow: true
+
+bibliography: references.bib
+execute:
+  freeze: auto

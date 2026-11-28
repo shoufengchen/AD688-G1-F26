@@ -218,3 +218,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AD688 project outputs and restricted raw data
+/_site/
+/.quarto/
+/data/raw/
+/data/interim/
+*.parquet
+*.zip

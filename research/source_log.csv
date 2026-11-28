@@ -1,0 +1,5 @@
+source_id,source_type,publisher,title,url,checked_date,used_for,limitations
+census_naics_513210,official,U.S. Census Bureau,2022 NAICS Definition 513210 Software Publishers,https://www.census.gov/naics/?chart=2022&details=513210&input=513210,2026-11-27,NAICS definition,Definition not evidence that a particular firm matches
+bls_ai_it_2026,official,U.S. Bureau of Labor Statistics,"Artificial intelligence information technology and employment 2024-34",https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm,2026-11-27,National labor-market context,Not software-publishing industry-specific
+bls_data_scientists_2026,official,U.S. Bureau of Labor Statistics,Data Scientists Occupational Outlook Handbook,https://www.bls.gov/ooh/math/data-scientists.htm,2026-11-27,Occupational context,Not industry-specific
+bls_market_research_2026,official,U.S. Bureau of Labor Statistics,Market Research Analysts Occupational Outlook Handbook,https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm,2026-11-27,Occupational context,Not industry-specific
