@@ -1,0 +1,32 @@
+{
+  "step": "M02 Step22.2 strictly full-time record-level career filter (PROVISIONAL)",
+  "source": "Jobs_2026 US V3, NAICS exactly 513210, IS_DUPLICATE not True, explicit strict JOB_TYPES Full-time only",
+  "not_duplicate_flagged_513210_postings_before_employment_filter": 2825,
+  "source_postings": 1980,
+  "employment_type_excluded_postings": 845,
+  "work_type_decision_counts": {
+    "non_full_time_type": 295,
+    "strict_full_time": 1980,
+    "missing_work_type": 481,
+    "mixed_full_time_and_other": 67,
+    "title_signals_non_permanent_role": 2
+  },
+  "distinct_source_ids_verified": 1980,
+  "reviewed_title_values": 189,
+  "decision_posting_counts": {
+    "sensitivity_candidate": 63,
+    "out_of_scope_unreviewed_title": 1791,
+    "out_of_scope_reviewed": 42,
+    "primary_product_analytics": 21,
+    "unverified_insufficient_duty_evidence": 7,
+    "unverified_missing_description": 49,
+    "primary_advanced_experimentation": 2,
+    "primary_business_data_analytics": 5
+  },
+  "provisional_primary_candidate_postings": 28,
+  "provisional_adjacent_candidate_postings": 63,
+  "source_postings_reconciled": 1980,
+  "method": "Strict employment_decision(JOB_TYPES,WORK_TYPE_EVIDENCE,title) first, then manual title-level dispositions + posting BODY analytics/product duty signals; missing employment and missing descriptions never imputed",
+  "warning": "These are evidence-gated PRELIMINARY groups, not a validated final labor-market cohort or independent vacancy counts. Manual title review does not guarantee full duties for each source record. Group denominators and salary/skills need further QA.",
+  "next": "Validate only strictly full-time cohort, audit reposting and salary/experience coverage; preserve 2825 pre-employment baseline separately."
+}

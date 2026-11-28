@@ -1,0 +1,30 @@
+{
+  "stage": "22.3 strictly Full-time primary candidate source repost / salary / experience QA",
+  "work_type_policy": "JOB_TYPES exclusively Full-time, no mixed employment or title/evidence contradiction",
+  "provisional_primary_source_postings": 28,
+  "source_title_values": 23,
+  "distinct_employer_name_values": 10,
+  "distinct_exact_company_title_body_signatures": 24,
+  "exact_repeated_content_signature_groups": 4,
+  "postings_in_exact_repeated_content_signature_groups": 8,
+  "caveat": "An identical body can occur in separate legitimate vacancies, and varied bodies can mask reposts. This is a text-duplicate signal, not a verified unique vacancy count.",
+  "normalized_salary_numeric_usd_records": 16,
+  "annual_unchanged_numeric_usd_records": 16,
+  "salary_normalization_status_counts": {
+    "multiple_offers_or_conflicts": 3,
+    "annual_unchanged": 18,
+    "unknown_period": 5,
+    "no_supported_salary": 2
+  },
+  "original_pay_period_counts": {
+    "(missing)": 10,
+    "year": 18
+  },
+  "salary_extraction_status_counts": {
+    "multiple_offers_or_conflicts": 3,
+    "selected": 23,
+    "no_supported_salary": 2
+  },
+  "experience_coverage_by_group_file": "outputs/step22_3_full_time_primary_data_qa.csv",
+  "important": "Do not run salary regression or claim an average until per-offer salary period and extraction evidence are validated. Current strict Full-time primary sample is preliminary duty-gated posting records."
+}

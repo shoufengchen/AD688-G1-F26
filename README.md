@@ -3,7 +3,7 @@
 **Course:** BU MET AD688 — Big Data and Cloud Analytics for Business  
 **Industry:** 2022 NAICS **5132 — Software Publishers**  
 **Career pathway:** **Product & Data Analytics**  
-**Status:** M01 foundation and first M02 data-preparation/visualization milestones complete. The final Product & Data Analytics career sample and career-market conclusions are **not yet validated**.
+**Status:** M02 data-preparation, source audit and **strict Full-time-only** employment cleaning completed. The final Product & Data Analytics career cohort and labor-market conclusions are **not yet validated**.
 
 ## Product question
 
@@ -71,4 +71,13 @@ Never commit `.env`, API keys, credentials, private student assessments, or bulk
 - The master [Excel Evidence Register](docs/AD688_5132_Research_Evidence_Register.xlsx) now archives role-review decisions, preliminary cohort counts, source salary/reposting QA and step-level GitHub commits.
 - The [public Data Preparation page](https://shoufengchen.github.io/AD688-G1-F26/data_preparation.html) includes the preliminary cohort and limitations. Both Quarto Actions and GitHub Pages deployment were verified successful (see `docs/STEP21_28_PUBLIC_RELEASE_QA.md`).
 
-**Next substantive research gate:** validate postings/reposts and salary extraction, define final mutually exclusive Primary vs Sensitivity inclusion, and only then publish the Market Baseline and attempt any predictive model.
+**Current Full-time data-cleaning update (November 28, 2026 — supersedes the pre-employment-filter sample above):**
+
+- Active analytical scope requires source `JOB_TYPES` **only `Full-time`**, with no conflicting `WORK_TYPE_EVIDENCE` or clearly non-permanent title. Mixed Full-time/Contract, Full-time/Internship, Temporary, Part-time and unknown employment types are **excluded**. `REMOTE_TYPES` is not used as a proxy for employment type.
+- Exact employer NAICS `513210`: **3,036** source postings, **2,825** not flagged duplicate, **1,980 strictly Full-time** after removing 845 records for absent/other/mixed/conflicting employment classification.
+- The active Full-time occupation and description filter finds **28 provisional direct Product & Data Analytics posting records** (21 product/growth, 5 data/BI, 2 advanced experimentation) and **63 adjacent candidate records**; **49** have missing descriptions and **7** have insufficient duty evidence. **No internships** are included in the current sample.
+- Of the 28 primary candidates, **16** have numeric USD salaries marked annual-unchanged; **8** are populated in `MIN_YEARS_EXPERIENCE`. Eight records fall in four duplicate-content signature groups, which are *not* verified as duplicate vacancies.
+- Current audit: `docs/STEP22_STRICT_FULL_TIME_CLEANING.md`; executable code: `scripts/full_time_policy.py`, `scripts/step22_2_full_time_cohort.py` and `scripts/step22_3_full_time_primary_data_qa.py`. Updated Quarto Data Preparation and the team's master evidence Excel contain the same current scope.
+- The historical **36 primary / 95 adjacent / 2,825** figures in older audit artifacts are explicitly **pre-Full-time-filter** results and must **not** be used as the active sample.
+
+**Next research gate:** verify repeated job advertisements and source salary evidence, then freeze the mutually exclusive Full-time Primary vs Sensitivity populations before Market Baseline or predictive modeling.

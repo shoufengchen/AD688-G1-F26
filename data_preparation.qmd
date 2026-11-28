@@ -158,50 +158,66 @@ The title audit also found that some Data Scientist roles not identifiable as pr
 **Current gate:** Finalize a defensible career inclusion rule and explicitly separate any adjacent-role sensitivity sample before beginning Market Baseline statistics and salary modeling.
 
 
-## 7. Executed record-level career sample — provisional only
+## 7. Current analytical scope — Full-time employment only
 
-The initial **41 core titles** in Section 6 were a broad *title-only* starting point. After reviewing job responsibilities, excluded-title false negatives (including Data Science internships), and neighboring analytics occupations, we built a second **record-level, evidence-gated** classification.
+The earlier *title-only* and *pre-employment-filter* estimates in Sections 5–6 are historical quality checks. **This section now defines the active working population:** explicit, non-conflicting **Full-time** roles within employer NAICS `513210`, excluding internships, part-time jobs, contracts, temporary/fixed-term openings, mixed employment types and postings with unknown job types.
 
-This new rule reads each posting in the employer-NAICS `513210` subset, uses the actual job-description field and the audited title taxonomy, and assigns it to **exactly one** provisional status. It **does not** transform title counts into independent active job openings.
+### 7.1 Verified employment-type cleaning
 
-| Record-level status | Posting records |
+All counts below were computed by scanning **all 20 Jobs_2026 V3 Parquet parts** on EC2. The work arrangement is read from `JOB_TYPES` and corroborated, where populated, by `WORK_TYPE_EVIDENCE` — not from `REMOTE_TYPES`.
+
+| Selection or exclusion | Posting records |
 |---|---:|
-| Direct product metrics / experimentation analytics | **23** |
-| Business data / business intelligence analytics | **6** |
-| Advanced experimentation data science individual contributors | **2** |
-| Product & data science internships | **4** |
-| PhD-specific research internship | **1** |
-| **All provisional primary career candidates** | **36** |
-| Related ML, research, finance, operations and specialty analytics (sensitivity candidates) | **95** |
-| Missing posting description — cannot verify duties | **54** |
-| Available description but insufficient duties evidence | **17** |
-| Reviewed, but outside direct career scope | **64** |
-| Unreviewed titles outside the selected direct career path | **2,559** |
-| **All 513210 postings not flagged duplicate** | **2,825** |
+| Software Publishers: employer NAICS exactly `513210` | **3,036** |
+| After original dataset duplicate marker | **2,825** |
+| Work type missing (excluded) | 481 |
+| Contract, part-time, temporary, internship or another non-Full-time type (excluded) | 295 |
+| Full-time mixed with Contract / Part-time / Internship / Temporary (excluded) | 67 |
+| Marked Full-time, but title explicitly says six-month fixed-term (excluded) | 2 |
+| **Strictly Full-time industry records retained** | **1,980** |
+
+A source `JOB_TYPES = ['Full-time']` value occurs in **1,982** records, but two fixed-term conflicts are removed. **No missing or ambiguous work type is imputed as Full-time.**
+
+### 7.2 Recomputed Full-time career pathway
+
+After applying the employment rule, the reviewed role-duty taxonomy and per-posting job-description evidence are applied in order. Every one of the 1,980 retained postings receives **one** provisional role classification:
+
+| Provisional Full-time posting classification | Source records |
+|---|---:|
+| Direct product/growth analytics and experimentation | **21** |
+| Business Data / BI analytics practitioners | **5** |
+| Advanced experimentation Data Science individual contributors | **2** |
+| **Primary Product & Data Analytics candidates** | **28** |
+| Adjacent professional analytics / ML / research (sensitivity candidates) | **63** |
+| Description missing — career fit unverified | **49** |
+| Description present, job-duty evidence insufficient | **7** |
+| Reviewed but outside direct career scope | **42** |
+| Other unreviewed titles outside the direct occupational scope | **1,791** |
+| **Total retained Full-time population** | **1,980** |
 
 ::: {.callout-warning}
-**Sample not frozen.** The **36** records are provisional job-posting candidates, **not 36 distinct confirmed job openings**. The cohort contains senior/advanced titles, internship roles and one PhD-only internship, so these cannot all be interpreted as accessible entry-level opportunities.
+**Do not confuse these with confirmed openings.** The **28 primary** records are provisional Full-time job-posting candidates, not 28 verified distinct vacancies or 28 entry-level positions. Some contain Senior/Lead or otherwise advanced requirements. The earlier **36 primary / 95 adjacent** estimates from **2,825 records** were **before** the Full-time-only cleaning and are now superseded.
 :::
 
-### 7.1 Salary, skills and posting-reuse quality
+### 7.3 Data quality, salary and skill limitations
 
-A second source-level audit of those **36** provisional primary records found:
+A source-level follow-up audit of the **28 Full-time primary candidates** found:
 
-- **16** with numeric USD salaries and an `annual_unchanged` normalization status; the salary source/range still needs verification.
-- **29** with populated skill names, before consistent skills standardization.
-- **13** with a value in the alternative `MIN_YEARS_EXPERIENCE` field, compared with zero in `REQUIRED_EXPERIENCE_MIN_YEARS`. Missing years are **not** interpreted as zero experience.
-- **31** distinct exact employer+title+cleaned-description signatures across the **36** records; **10 records** fall within five repeated-content groups. Matching text does not establish whether those are duplicate vacancies or separately recruited openings.
+- **23** job-title strings and **10** employer-name values.
+- **24** distinct exact employer + title + normalized job-description signatures; **8** postings belong to four repeated-text groups. Identical advertising text does **not** prove that the postings are the same opening.
+- **16** numeric USD salaries with `annual_unchanged` normalization status. Their original salary evidence and potential range/repost overlaps still need review before pay statistics.
+- **8** postings with `MIN_YEARS_EXPERIENCE` populated, without treating missing experience values as zero years.
+- Internships are **fully outside the current analytical sample**, even if `JOB_TYPES` also mentions Full-time.
 
-We therefore **do not** calculate a generalizable mean salary, offer a job-availability ranking, or fit a salary regression at this stage.
+Salary modeling and generalized job-market claims are **not** run at this stage. The remaining tasks are cross-posting deduplication, evidence validation and a formal Primary vs Sensitivity cohort freeze.
 
-### 7.2 Reproducibility, limits and next step
+### 7.4 Executable evidence and team workbook
 
-All counts above were computed on EC2 and committed as public-safe aggregates:
+All full-time filters and aggregate outputs are reproducible and intentionally exclude raw job descriptions and personal details from the public repository.
 
-- [Executable record-level career filter](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step21_23_provisional_record_level_filter.py)
-- [Mutually exclusive record groups](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_23_record_level_cohort_metadata.json)
-- [Posting reuse / salary / experience QA](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step21_25_primary_candidate_data_qa_metadata.json)
-- [Source-based analysis decisions](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP21_19_ORIGINAL_CORE_DUTY_REVIEW.md)
-- [Team's live Excel evidence register](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/AD688_5132_Research_Evidence_Register.xlsx)
-
-**Next methodological gate:** verify source-level pay evidence and potential reposted openings, document final primary-versus-sensitivity boundaries, and only then freeze the cohort for M02 Market Baseline, skills and career-evaluation modeling.
+- [Full-time work-type policy](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/full_time_policy.py)
+- [Employment-type distribution audit](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step22_1_full_time_cleaning_metadata.json)
+- [Record-level Full-time cohort script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step22_2_full_time_cohort.py)
+- [Current Full-time cohort counts](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step22_2_full_time_record_level_cohort_metadata.json)
+- [Full-time primary posting/salary/reposting QA](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step22_3_full_time_primary_data_qa_metadata.json)
+- [Master Excel research evidence register](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/AD688_5132_Research_Evidence_Register.xlsx)

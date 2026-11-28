@@ -1,0 +1,21 @@
+source_job_types_list,posting_records
+['Full-time'],1982
+[],481
+['Contract'],197
+"['Full-time', 'Contract']",39
+['Internship'],39
+['Part-time'],32
+['Temporary'],16
+"['Full-time', 'Internship']",9
+"['Full-time', 'Temporary']",8
+"['Contract', 'Temporary']",5
+"['Full-time', 'Part-time']",4
+"['Part-time', 'Internship']",3
+"['Full-time', 'Contract', 'Internship']",2
+"['Full-time', 'Contract', 'Temporary']",2
+"['Full-time', 'Temporary', 'Internship']",1
+"['Part-time', 'Contract']",1
+['Other'],1
+"['Contract', 'Full-time']",1
+"['Contract', 'Internship']",1
+"['Part-time', 'Full-time']",1

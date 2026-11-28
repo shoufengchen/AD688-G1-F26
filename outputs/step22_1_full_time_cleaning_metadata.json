@@ -1,0 +1,20 @@
+{
+  "module": "M02 strict full-time data cleaning",
+  "industry_naics_513210_source_records": 3036,
+  "industry_not_duplicate_flagged_records": 2825,
+  "full_time_eligible_source_records": 1980,
+  "work_type_decision_counts": {
+    "non_full_time_type": 295,
+    "strict_full_time": 1980,
+    "missing_work_type": 481,
+    "mixed_full_time_and_other": 67,
+    "title_signals_non_permanent_role": 2
+  },
+  "strict_full_time_definition": "JOB_TYPES exclusively ['Full-time']; no title signal indicating intern/temporary/part-time/short-term role; WORK_TYPE_EVIDENCE does not contradict",
+  "exclusions": "Part-time, Contract, Internship, Temporary, mixed types, missing types, malformed evidence and explicit non-permanent job titles are excluded",
+  "title_conflict_values": {
+    "Deal Desk Analyst (6 Month Fixed-Term)": 2
+  },
+  "source_data_warning": "Classification verifies source-coded employment type, not actual employer staffing contracts or distinct vacancies. Missing employment type is excluded, not assumed full time.",
+  "next": "Apply identical policy in both role cohort and data quality scripts, rerun reconciliation and update publication evidence."
+}
