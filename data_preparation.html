@@ -446,7 +446,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_all_link_audit.csv">77 canonical-link audit</a></li>
 <li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_repeat_text_groups.csv">Repeated-text groups</a></li>
 <li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_expanded_qa_summary.json">Current expanded QA summary</a></li>
-<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step29_expanded_source_qa.py">Replay code</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step29_expanded_source_qa.py">Replay code</a></li>
 </ul>
 <p>The active restricted panel is data/interim/career_market_panel_expanded_reviewed.csv on EC2. Raw descriptions, original IDs, URLs and row-level pay are not published.</p>
 <hr>
@@ -533,7 +533,7 @@ Note
 <h3 class="anchored" data-anchor-id="research-explanation-markdown">4.1 Research explanation (Markdown)</h3>
 <p>Following the classroom demonstration, we reused the Parquet-loading approach from the earlier M02 assignment. We first examined <strong>one Parquet file</strong> (<code>jobs_2026_part_00001.parquet</code>), selected <strong>up to 1,000 rows</strong> with Spark, and checked the schema and the presence of job-related fields.</p>
 <p>The live <strong>EC2 verification succeeded</strong>: 20 Parquet parts discovered, <strong>1,000 preview rows</strong>, and <strong>217 schema columns</strong> in the chosen file. Every required field tested by this stage was present by name.</p>
-<p>The full, reproducible inspection program is <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step16_parquet_sample_audit.py"><code>scripts/step16_parquet_sample_audit.py</code></a>. This snippet illustrates its loading step.</p>
+<p>The full, reproducible inspection program is <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step16_parquet_sample_audit.py"><code>archive/python/step16_parquet_sample_audit.py</code></a>. This snippet illustrates its loading step.</p>
 </section>
 <section id="pyspark-code-example-display-only-executed-separately-on-ec2" class="level3">
 <h3 class="anchored" data-anchor-id="pyspark-code-example-display-only-executed-separately-on-ec2">4.2 PySpark code example — display only, executed separately on EC2</h3>
@@ -658,7 +658,7 @@ Note
 </tbody>
 </table>
 <p><strong>Interpretation:</strong> A large share of the source records lacks a usable employer industry code. Therefore a V3 <code>513210</code> filter yields an <strong>industry-coded subset</strong>, not a census of all software-publisher postings. The counts do <strong>not</strong> yet describe the number of Product &amp; Data Analytics vacancies. Also note that “not flagged duplicate” is based on the dataset’s duplicate marker, not an independently verified uniqueness guarantee.</p>
-<p>Source and reproducibility: <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step19_export_naics_coverage.py">Python scanner and Plotly exporter</a>, <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_counts.csv">aggregated counts</a>, <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage.html">interactive HTML artifact</a>, and <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_metadata.json">export metadata</a>.</p>
+<p>Source and reproducibility: <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step19_export_naics_coverage.py">Python scanner and Plotly exporter</a>, <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_counts.csv">aggregated counts</a>, <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage.html">interactive HTML artifact</a>, and <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_metadata.json">export metadata</a>.</p>
 <p><strong>Next analysis:</strong> Define and validate the industry-and-career selection rules, then construct the actual Product &amp; Data Analytics sample before producing salary, skill or opportunity conclusions.</p>
 </section>
 <section id="preliminary-career-role-inclusion-audit-not-final-market-demand" class="level2">
@@ -1000,7 +1000,7 @@ Important
 <ul>
 <li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step24_fulltime_link_level_sensitivity.csv">Link-level sensitivity data (23 groups)</a></li>
 <li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step24_fulltime_salary_experience_flags.csv">Salary and experience evidence flags (28 source records)</a></li>
-<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step24_fulltime_link_salary_audit.py">Reproducibility script</a></li>
+<li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step24_fulltime_link_salary_audit.py">Reproducibility script</a></li>
 <li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP24_FULLTIME_LISTING_SENSITIVITY.md">Full methods and limitations</a></li>
 </ul>
 <p>Salary averages, unique-vacancy totals and the final career cohort remain <strong>unverified</strong> at this stage.</p>
@@ -1054,6 +1054,7 @@ Important
 <p>At Step 25, the historical direct-only snapshot used <strong>28 direct records</strong>, retained <strong>63 adjacent candidates</strong> separately, and reported <strong>23 canonical-link groups</strong> as a sensitivity. Step 29 supersedes that main analysis with 91 records and 77 links. This is not a confirmed unique-vacancy population. Adjacent field-level QA, pay comparability and entry-level eligibility remain limited. No sector-wide salary regression or state-level map is supported.</p>
 <p><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP25_STORED_SOURCE_AND_SCOPE.md">Step 25 audit and scope decision</a> | <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step25_source_evidence_flags.csv">Public-safe evidence flags</a></p>
 <p>The cleaned posting-level panel, data dictionary and denominator-aware EDA are documented in <a href="./market_baseline.html">Market Baseline</a>. The 91-row restricted panel remains on EC2; public results are aggregate only.</p>
+<p>Current analytical notebook: <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/02_Data_Preparation.ipynb">Data Preparation</a>.</p>
 
 
 </section>
