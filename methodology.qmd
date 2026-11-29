@@ -7,7 +7,7 @@ title: "Research Methodology"
 We follow the instructor's industry-first workflow, with separate external evidence collection and reproducible course-data validation.
 
 ::: {.callout-warning}
-**The expanded 91-record descriptive baseline and skill benchmark have been computed.** Stored-source salary evidence has been reconciled for 57 records; all 91 source records have completed repost and experience QA (72 have stated numeric years); the six-criterion career scorecard is computed and sensitivity-tested. Actual team ratings and M05 final packaging remain pending. The active scope is strictly **Full-time-only**.
+**The expanded 91-record descriptive baseline and skill benchmark have been computed.** Stored-source salary evidence has been reconciled for 57 records; all 91 source records have completed repost and experience QA (72 have stated numeric years); the six-criterion career scorecard is computed and sensitivity-tested. All three members have submitted ratings; the confirmed team skill-gap and core-pathway sensitivity are integrated. Pseudonymous results are approved for publication. The active scope is strictly **Full-time-only**.
 :::
 
 ## Stage 1 — Define the scope
@@ -52,7 +52,7 @@ Build a team/self skill table using a common 1–5 proficiency rubric and compar
 
 ## Reproducibility and publication
 
-Run heavy data processing in the authorized EC2 workspace, save only reviewed public-safe aggregates and figures, and use Quarto to publish static results. Do not assume `eval: false` preserves outputs; generated figures must be explicitly saved and referenced.
+Run heavy data processing in the authorized EC2 workspace. Publish only reviewed market aggregates, figures and the approved pseudonymous skill-analysis results; keep restricted source postings, original forms, personal notes and API keys outside the repository. Do not assume `eval: false` preserves outputs; generated figures must be explicitly saved and referenced.
 
 ## Audit artifacts
 

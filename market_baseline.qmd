@@ -3,9 +3,9 @@ title: "Market Baseline"
 subtitle: "Software Publishers | Product & Data Analytics"
 ---
 
-## Current analysis: expanded 91-record career scope (Steps 28?29)
+## Current analysis: direct pathway and expanded comparisons
 
-The team has expanded the analytical scope to **91 strict Full-time source postings** within exact NAICS 513210: **28 direct Product & Data Analytics records and 63 adjacent analytics-related records**. This supersedes the former direct-only main analysis. The combined population supports descriptive analysis, with the 28 direct records as the sole target occupational stratum and the 63 adjacent records as comparison alternatives; report strata separately where relevant. The 1,980-record strict Full-time industry population and prior filtering rules are unchanged. The expanded snapshot covers the observed January?September 2026 career-posting dates. It is not a representative census, an independent vacancy count, or a claim that all adjacent roles have direct product duties.
+The team has expanded the analytical scope to **91 strict Full-time source postings** within exact NAICS 513210: **28 direct Product & Data Analytics records and 63 adjacent analytics-related records**. This is the expanded descriptive view; the direct stratum remains the reference for target-pathway conclusions. The combined population supports descriptive analysis, with the 28 direct records as the sole target occupational stratum and the 63 adjacent records as comparison alternatives; report strata separately where relevant. The 1,980-record strict Full-time industry population and prior filtering rules are unchanged. The expanded snapshot covers the observed January–September 2026 career-posting dates. It is not a representative census, an independent vacancy count, or a claim that all adjacent roles have direct product duties.
 
 ### Career segments and employers
 
@@ -49,15 +49,15 @@ The combined median is $216,000, lower than the narrower direct snapshot. Exclud
 
 ![](figures/expanded_scope/arrangement.svg)
 
-31 onsite, 11 hybrid, 3 remote, and 46 unknown. Unknown is not imputed to onsite.
+{{< include _includes/m05_arrangement.qmd >}}
 
 ![](figures/expanded_scope/locations.svg)
 
-The fallback location labels appear in 63 records; 28 lack a usable label. These are raw or harmonized location mentions, including compound and regional labels (e.g., California and combined CA/New York), not verified cities/states. No state map or regional wage comparison is supported.
+{{< include _includes/m05_location.qmd >}}
 
 ![](figures/expanded_scope/experience.svg)
 
-For an apples-to-apples comparison across all 91 records, only 15 positive structured experience values are currently usable (3 direct, 12 adjacent); 76 are missing, zero or otherwise not positive. Manual review now covers both strata: 72 records have stated relevant years (22 direct, 50 adjacent). The chart below is the active experience distribution. The structured fields are retained only as a coverage comparison; no entry-level share can be inferred. Required education remains insufficiently separated.
+For an apples-to-apples comparison across all 91 records, only 15 positive structured experience values are currently usable (3 direct, 12 adjacent); 76 are missing, zero or otherwise not positive. Manual review now covers both strata: 72 records have stated relevant years (22 direct, 50 adjacent). The chart below is the active experience distribution. The structured fields are retained only as a coverage comparison; no entry-level share can be inferred. The separated minimum-degree field is unavailable for all 91 records. This is a field-coverage limitation, not evidence that no posting states an education requirement.
 
 ![](figures/expanded_qa/reviewed_experience.svg)
 
@@ -92,7 +92,7 @@ Observed June counts are 34, July 19 and September 17; the source snapshot is no
 | Positive structured experience | 15 | 3 | 12 |
 | Manual description experience review | 72 | 22 | 50 |
 | Stored-source-reconciled salary | 57 | 16 | 41 |
-| Separated minimum education | 0 | 0 | 0 |
+| Populated separated minimum-degree field | 0 | 0 | 0 |
 | Normalized state | 0 | 0 | 0 |
 
 The active reviewed expanded panel is on EC2 at data/interim/career_market_panel_expanded_reviewed.csv. All 91 records have source-matched QA flags. See [current source audit](data_preparation.qmd) and [Step 29 QA summary](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_expanded_qa_summary.json). Public aggregate outputs and reproducible code are linked below. Historical direct-only EDA follows for comparison; do not use its smaller denominator as the current main scope.

@@ -1,0 +1,8 @@
+| Goal | Criterion | Weight | Formula |
+|---|---|---:|---|
+| Employment | A: Accessibility | 25% | 100 ? short relevant years (1?2) AND no advanced title marker / reviewed numeric-year records |
+| Employment | O: Observed opportunities | 15% | 100 ? distinct canonical links / 18 (fixed full-panel maximum) |
+| Employment | D: Employer diversity | 10% | 100 ? (1 ? HHI); HHI = sum of squared employer-label posting shares |
+| Development proxy | T: Skill transferability | 30% | 100 ? mean cosine similarity to other eligible full-panel career skill profiles |
+| Benefits | S: Compensation | 15% | clip(100 ? (median reconciled annual USD midpoint ? 100,000) / 200,000, 0, 100) |
+| Benefits | F: Work flexibility | 5% | 100 ? remote or hybrid / known work arrangement |

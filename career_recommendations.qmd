@@ -1,11 +1,11 @@
 ---
 title: "Career Recommendations"
-subtitle: "M05 | Market-based recommendations; individual assessments pending"
+subtitle: "M05 | Confirmed team skill-gap results"
 ---
 
 ## 1. Target and decision
 
-The target is a recent business analytics graduate pursuing Product & Data Analytics in NAICS 513210 software publishing. Adjacent analytics roles are comparison alternatives, not a new study scope. Use the [Market Baseline](market_baseline.qmd), [Skill Gap Analysis](skill_gap_analysis.qmd), and [Career Scorecard](career_scorecard.qmd) together. Recommendations below are provisional until real team self-assessments are available.
+The target is a recent business analytics graduate pursuing Product & Data Analytics in NAICS 513210 software publishing. Adjacent analytics roles are comparison alternatives, not a new study scope. Use the [Market Baseline](market_baseline.qmd), [Skill Gap Analysis](skill_gap_analysis.qmd), and [Career Scorecard](career_scorecard.qmd) together. Recommendations incorporate the three-member confirmed self-assessment and the core-pathway sensitivity analysis. The pseudonymous results are approved for publication.
 
 ## 2. Prioritize the core pathway without assuming entry eligibility
 
@@ -26,17 +26,17 @@ Experimentation has only two records, from one employer label. Treat advanced ex
 
 Other adjacent categories remain comparison evidence in the scorecard. The score is not a personalized fit result.
 
-## 4. Proposed learning priorities
+## 4. Evidence-based learning priorities
 
-| Priority | Market evidence | Proposed activity and portfolio evidence |
-|---|---|---|
-| SQL and Python | SQL 41/76 and Python 36/76 across covered records; Product/Growth 19/19 and 18/19 | Build a reproducible SQL/Python analysis with joins, windows, data checks and clear business interpretation. |
-| Data engineering | 32/76 combined; 14/19 Product/Growth | Build a documented Parquet-to-analysis pipeline with data validation and an explicit data dictionary. |
-| Product analytics and BI | Product analytics/strategy 16/76, BI/visualization 12/76 combined | Create a software-product funnel or retention dashboard and document metric definitions, decisions and limitations. |
-| Statistics and experimentation | Statistical modeling 26/76 and experimentation 18/76 combined | Design and analyze an A/B test or a reproducible simulation with uncertainty and assumptions stated. |
-| Specialist competencies | ML and causal signals are sensitive to concentrated employers | Pursue these selectively according to the chosen role and actual personal skill gaps. |
+The 91-record combined and 28-record core benchmarks agree on SQL, data engineering and machine learning as the three largest team learning priorities. Core weighting moves product analytics above Python. Treat SQL and engineering as foundational; develop ML through a small evaluated model where relevant, while emphasizing product metrics and decision communication in the shared portfolio.
 
-The activities are proposed, not evidence of team members' current abilities. The self-assessment and individual priorities remain pending. A score of 3 is a proposed intermediate learning target, not a verified employer requirement.
+{{< include _includes/m05_member_priorities.qmd >}}
+
+{{< include _includes/m05_member_plan.qmd >}}
+
+### Shared portfolio project
+
+Build a product-event analytics pipeline: validate data and document a dictionary, use SQL for funnel and retention measures, create a reproducible Python analysis, assess an experiment or model with appropriate uncertainty and limitations, and deliver a concise dashboard. Assign learning tasks based on actual gaps and use peer review to turn self-ratings into demonstrable evidence. The proposed activities are not claims of work already completed.
 
 ## 5. How to use the scorecard responsibly
 
@@ -44,6 +44,6 @@ Use the default 50/30/20 allocation as a graduate-oriented planning preference. 
 
 Before applying, independently verify active vacancies, qualifications and fit. After graduation, reassess the market with newer evidence if available. The present study does not test whether recommendations improve real hiring outcomes.
 
-## 6. Pending finalization
+## 6. Remaining review
 
-The team will integrate consented real 1?5 ratings, complete market-versus-team skill gaps, and refine individual learning recommendations before final submission. No personal results are fabricated or included in this draft. The [Final Analytics](final_analytics.qmd) page interprets the Option C model. The Word report remains a working draft until actual assessments and contribution details are integrated.
+The confirmed M03 analysis is integrated. The coordinator confirmed all self-ratings without modification, approved publication of the skill-analysis results, and accepted the report layout. Verify actual team contributions before submission. The market scorecard is not changed by the skill-gap analysis; it describes opportunities, not personal fit or hiring success.

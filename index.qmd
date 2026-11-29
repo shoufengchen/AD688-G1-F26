@@ -6,7 +6,7 @@ subtitle: "AD688 Group 1 | Industry-specific career evaluation prototype"
 ## Project at a glance
 
 ::: {.callout-note}
-**Research status:** Source coverage, employer checks and **strict Full-time-only** data cleaning have been completed. The industry population includes **1,980 Full-time industry-coded posting records**. The active career sample is **91 postings: 28 direct and 63 adjacent**. Expanded descriptive salary (57 stored-source matches) and market skills (76 covered records) have been validated against the stored dataset; the 91-record source QA is complete, including 72 manually reviewed experience statements. The graduate-first six-criterion scorecard uses 50% employment, 30% transferable-skill development proxy and 20% benefits, with seven evidence-eligible segments. The M05 market-only Option C analysis is interpreted; actual team self-assessments and final submission remain pending.
+**Research status:** Source coverage, employer checks and **strict Full-time-only** data cleaning have been completed. The industry population includes **1,980 Full-time industry-coded posting records**. The active career sample is **91 postings: 28 direct and 63 adjacent**. Expanded descriptive salary (57 stored-source matches) and market skills (76 covered records) have been validated against the stored dataset; the 91-record source QA is complete, including 72 manually reviewed experience statements. The graduate-first six-criterion scorecard uses 50% employment, 30% transferable-skill development proxy and 20% benefits, with seven evidence-eligible segments. The M05 market-only Option C analysis is complete; the confirmed three-member M03 analysis is integrated. Results are approved for publication; final contribution review remains outstanding.
 :::
 
 | Dimension | Selected scope |
@@ -42,15 +42,15 @@ The research now has a traceable, explicitly **Full-time-only** working sample. 
 - [Employer Research](employer_research.qmd): Employer research and matching limitations.
 - [Data Preparation](data_preparation.qmd): Full-time source cleaning, current career sample, pay/experience coverage and caveats.
 - [Market Baseline](market_baseline.qmd): Expanded 91-record descriptive analysis.
-- [Skill Gap Analysis](skill_gap_analysis.qmd): Expanded skills benchmark and pending team assessment.
+- [Skill Gap Analysis](skill_gap_analysis.qmd): Expanded skills benchmark and confirmed three-member skill-gap results.
 - [Career Scorecard](career_scorecard.qmd): Graduate-first six-criterion evaluation and sensitivity.
 - [Final Analytics](final_analytics.qmd): Option C score decomposition, rank agreement and limitations.
 - [Career Recommendations](career_recommendations.qmd): Draft, evidence-based graduate actions and limitations.
 
 ## Disclosure
 
-This is a course research prototype, not an employment or salary guarantee. Public aggregate indicators and transparent assumptions will be reported; no personal group assessments will be published without consent.
+This is a course research prototype, not an employment or salary guarantee. Public aggregate indicators and approved pseudonymous skill-analysis results are reported with transparent assumptions.
 
 ## Jupyter research notebooks
 
-The six consolidated research notebooks are the analytical implementation; see the [Notebook index](https://github.com/shoufengchen/AD688-G1-F26/tree/main/notebooks). The Quarto site presents reviewed aggregate results. Team self-assessments remain pending.
+The six consolidated research notebooks are the analytical implementation; see the [Notebook index](https://github.com/shoufengchen/AD688-G1-F26/tree/main/notebooks). The Quarto site presents reviewed aggregate results. Three-member confirmed assessments are integrated.

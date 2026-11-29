@@ -1,7 +1,7 @@
 ---
 title: "Graduate-Oriented Career Evaluation in Software Publishing"
-subtitle: "AD688 Group 1 | Working draft - team skill assessment pending"
-author: "Group 1"
+subtitle: "AD688 Group 1 | Confirmed team assessments integrated"
+author: "Ethan Meng, Shoufeng Chen, Annabella Xu"
 format:
   docx:
     toc: true
@@ -15,11 +15,11 @@ execute:
 
 # Executive summary
 
-This research evaluates Product & Data Analytics opportunities in the software publishing industry for recent business analytics graduates. The source-coded industry is 2022 NAICS 513210 (Software Publishers). We analyze 91 strict Full-time records: 28 direct core records and 63 adjacent comparison records. Product/Growth leads the six-factor market score (57.9), but only two of its 21 postings meet our short-experience/nonadvanced-title screen. This limits the immediate employability interpretation. All ranking results are descriptive and sensitive to employer concentration. Team self-assessment is deferred; this is an incomplete working report, not a submission-ready final.
+This research evaluates Product & Data Analytics opportunities in the software publishing industry for recent business analytics graduates. The source-coded industry is 2022 NAICS 513210 (Software Publishers). We analyze 91 strict Full-time records: 28 direct core records and 63 adjacent comparison records. Product/Growth leads the six-factor market score (57.9), but only two of its 21 postings meet our short-experience/nonadvanced-title screen. This limits the immediate employability interpretation. All ranking results are descriptive and sensitive to employer concentration. All three members submitted self-assessments. Combined and direct-core weighting agree on SQL, data engineering and machine learning as the top three learning priorities; product analytics moves above Python under core weighting. All 33 self-ratings are confirmed unchanged and the pseudonymous results are approved for publication.
 
 # 1. Product framing and literature
 
-The intended audience is a recent graduate targeting Product & Data Analytics roles in software publishing. The product question asks which pathways balance short-term employment signals, transferable skill development and benefits, and what competencies graduates should develop. Adjacent roles provide comparative evidence, not new target industries or independent research topics.
+{{< include _includes/m05_product_framing.qmd >}}
 
 The U.S. Census Bureau distinguishes software publishing from computing infrastructure and web hosting [@census_naics_513210]. Industry-level employment projections provide motivation, not forecasts for our posting sample [@bls_industry_projections_2026; @bls_ai_it_2026]. BLS occupational descriptions for data scientists and market research analysts inform the adjacent skill taxonomy [@bls_data_scientists_2026; @bls_market_research_2026]. Research on experimentation roles highlights cross-functional demand [@stotz_experimentation_2026], while controlled experiments underpin product evaluation [@kohavi_controlled_experiments_2009]. These sources support our definitions, not observed counts or individual career outcomes.
 
@@ -38,6 +38,8 @@ Jobs_2026 U.S. V3 contains 20 Parquet parts and 815,193 source posting records. 
 
 Retain only records with an unambiguous Full-time job type and no conflicting employment evidence. Role-duty and title screening distinguishes core and adjacent analytics roles. The exclusion audit preserves missing and insufficient duty evidence; the unreviewed remainder is not claimed to contain no relevant roles. The 91 retained records span observed January?September 2026 dates. Repeated links and exact content are flagged; there are 77 canonical links among 90 records with links, 84 exact-content signatures and one missing link. The 77-link view retains the latest record per link for sensitivity, not verified vacancies.
 
+{{< include _includes/m05_data_scope.qmd >}}
+
 Salary eligibility requires structurally consistent annual USD amounts and matching saved text (57 records); descriptions were reviewed for experience (72 numeric statements). Zero/unverified experience and missing geography, skill, pay or work mode are not imputed. Private source rows remain on authorized EC2. Public aggregate code and outputs are in the repository.
 
 # 3. Market baseline
@@ -52,7 +54,11 @@ Among 72 reviewed numeric experience statements, 64 mention at least three years
 
 ![](figures/report/reviewed_experience.png){fig-alt="Reviewed experience distribution, including unknown records" width=100%}
 
-Work arrangement is known for 45 postings (31 onsite, 11 hybrid, 3 remote); 46 are unknown. Location labels are present for 63 and missing for 28. Compound and regional labels cannot support reliable state-level maps or regional wage comparisons. The normalized state field and clearly separated minimum education are unavailable. The scope and denominators constrain interpretation.
+{{< include _includes/m05_arrangement.qmd >}}
+
+{{< include _includes/m05_location.qmd >}}
+
+The normalized state and separated minimum-degree fields are unpopulated; this does not establish that no education requirement is stated. The scope and denominators constrain interpretation.
 
 # 4. Skill-gap analysis
 
@@ -60,56 +66,32 @@ Of 91 records, 76 have extracted skills (23 direct and 53 adjacent). SQL appears
 
 ![](figures/report/skills.png){fig-alt="Combined skill benchmark with direct and adjacent comparisons" width=100%}
 
-The team's planned 1?5 rubric follows instructor instructions (Beginner, Basic knowledge, Intermediate, Advanced, Expert). Target 3 is a proposed learning convention, not an employer requirement. For each competency, positive gap = max(0, 3 ? rating), weighted by observed competency count divided by the sum of the 11 scored counts. The segment-specific benchmark can support targeted learning.
+{{< include _includes/m05_skill_interpretation.qmd >}}
 
-**Required team results pending:** Actual consented member ratings have not yet been provided. No member matrix, team heatmap, calculated gaps or individual conclusions are included. Insert verified team comparison and personalized learning recommendations after receiving the completed self-assessments. Missing ratings must not be zero or invented.
+{{< include _includes/m05_team_gap_table.qmd >}}
+
+![](figures/m03_team/team_skill_heatmap.png){fig-alt="Team proficiency heatmap" width=100%}
+
+![](figures/m03_team/core_pathway_sensitivity.png){fig-alt="Combined and core learning priorities" width=100%}
+
+{{< include _includes/m05_member_priorities.qmd >}}
 
 # 5. Final analytics
 The scoring equation is:
 
 $$Score=0.25A+0.15O+0.10D+0.30T+0.15S+0.05F.$$
 
-| Indicator | Calculation (0?100) |
-|---|---|
-| A | 100 ? short (1?2 years) and nonadvanced-title count / numeric years known |
-| O | 100 ? distinct links / 18 (fixed reference maximum) |
-| D | 100 ? (1 ? employer-label HHI) |
-| T | 100 ? mean cosine similarity to other eligible full-panel profiles of 11 competency frequencies |
-| S | Clip 100 ? (median annual USD midpoint ? 100,000)/200,000 to 0?100 |
-| F | 100 ? remote or hybrid / known work mode |
+{{< include _includes/m05_scorecard_criteria.qmd >}}
 
 A composite requires at least five postings and three reviewed numeric experience, reconciled pay, known work-mode and skill-covered records, with a nonzero skill profile. Missing dimensions are not imputed or reweighted. The 100k/300k pay anchors and coverage gates are planning conventions. Full reference vectors and link anchor remain fixed across reduced views; stricter mention sensitivity rebuilds the relevant reference profiles.
 
 ## 5.1 Analytical choice and decision problem
 
-We selected the instructor's Option C (segmentation or ranking) rather than estimating a regression or classification model on a small, concentrated sample. The unit is a career segment, not an individual vacancy. The target remains Product & Data Analytics within software publishing; adjacent segments are comparisons. The 91-record source panel contains 28 direct and 63 adjacent records.
-
-The six-criterion MCDA combines observed posting links, short-experience/nonadvanced-title signals, employer-label diversity, observed competency-profile similarity, reconciled advertised pay and known work flexibility. The agreed allocation is 50% employment, 30% skill-transfer development proxy and 20% other benefits. The weights reflect a recent graduate's priorities; they are not estimated hiring effects. Accessibility (25%) receives more weight than links (15%) and employer diversity (10%) because a large market is not necessarily accessible. Skill overlap is the only supported development proxy (30%). Pay (15%) and flexibility (5%) are secondary benefits. No personal skill fit enters the market score.
+{{< include _includes/m05_option_c_logic.qmd >}}
 
 ## 5.2 Results
 
-| Career segment | Postings | Employment /50 | Development /30 | Benefits /20 | Total /100 |
-| --- | --- | --- | --- | --- | --- |
-| Product / Growth | 21 | 24.4 | 22.2 | 11.2 | 57.9 |
-| Data Science / Platform | 19 | 20.4 | 12.8 | 14.0 | 47.1 |
-| Risk / Security / Compliance | 12 | 17.4 | 19.0 | 9.7 | 46.2 |
-| People / Workforce | 7 | 19.9 | 17.7 | 6.9 | 44.5 |
-| Business / Marketing / Operations | 12 | 18.1 | 20.2 | 3.2 | 41.5 |
-| Research | 5 | 11.4 | 21.6 | 8.2 | 41.2 |
-| Finance / Compensation | 8 | 16.9 | 20.0 | 2.1 | 39.0 |
-| Business Data / BI | 5 | Not scored | 15.5 | Not scored | Not scored |
-| Experimentation | 2 | Not scored | Not scored | Not scored | Not scored |
-
-Partial group points are shown for unscored segments when evidence exists; they must not be summed into a substitute composite. Product/Growth scores 57.9, ahead of Data Science/Platform (47.1) and Risk/Compliance (46.2). Its 24.4 employment points include 15.0 points from observed links but only 2.8 from the accessibility signal. Its development contribution is 22.2. The two short-experience candidates among 21 postings are a more direct warning for a graduate than the composite rank. Data Science/Platform derives stronger pay points but lower skill-overlap and diversity points; 18 of its 19 titles have advanced markers. Risk/Compliance is close in total but the mapped general-analytics skills are sparse and do not cover all specialist requirements.
-
-| Criterion | Product/Growth | Data Science/Platform | Risk/Compliance |
-| --- | --- | --- | --- |
-| Accessibility | 11.1 | 7.1 | 9.1 |
-| Opportunity | 100.0 | 94.4 | 50.0 |
-| Diversity | 66.2 | 44.3 | 76.4 |
-| Transferability | 74.2 | 42.5 | 63.4 |
-| Compensation | 71.3 | 83.9 | 45.9 |
-| Flexibility | 11.1 | 27.3 | 57.1 |
+{{< include _includes/m05_score_results.qmd >}}
 
 ![](figures/report/scorecard.png){fig-alt="Weighted contributions to the seven complete career-segment scores" width=100%}
 
@@ -117,29 +99,13 @@ Business Data/BI and Experimentation are core segments, but lack the minimum evi
 
 ## 5.3 Evaluation
 
-We assess reproducibility, consistency and sensitivity rather than prediction accuracy: no verified hiring-outcome labels exist. The four Step 31 data outputs were reproduced byte-for-byte on authorized EC2, and the M04 test suite passed all 18 tests. All scores can be reconstructed from the documented variables and weights. No ROC, RMSE or out-of-sample hiring accuracy is claimed.
-
-Pair-order agreement compares the order of each unordered pair of segments ranked in both a sensitivity scenario and the combined default. The denominator is the number of common pairs, not all nine segments; a single eligible segment provides no comparison. The measure is descriptive agreement, not a confidence interval or predictive metric.
-
-| Scenario | Combined common n | Agreement | Latest-link common n | Agreement |
-| --- | --- | --- | --- | --- |
-| Default 50-30-20 | 7 | 100.0% | 6 | 93.3% |
-| Accessibility emphasis | 7 | 85.7% | 6 | 80.0% |
-| Opportunity emphasis | 7 | 95.2% | 6 | 93.3% |
-| Benefits emphasis within 20% | 7 | 90.5% | 6 | 86.7% |
-| Employment 60-25-15 sensitivity | 7 | 95.2% | 6 | 100.0% |
-| Development 40-40-20 sensitivity | 7 | 90.5% | 6 | 93.3% |
-| Strict skill mentions >=2 | 6 | 100.0% | 5 | 100.0% |
-
-Product/Growth is first in all six predefined weight scenarios in both the combined and latest-link views and also under the stricter skill-mention rule. The latest-link default reverses the second and third places, with 93.3% pair-order agreement across six common segments. The combined weight-only scenarios preserve 85.7% to 95.2% of pair orders relative to the default (excluding the identical default). The stricter two-mention rule preserves the ordering of six common segments but reduces coverage; this is not evidence of stability for the missing segment.
-
-Employer exclusion is more consequential: removing Roblox and Strava leaves 48 records but only one scoreable segment, so no meaningful ranking agreement is defined. This is a coverage failure under the fixed gates, not an alternative winner. The limited missingness bounds (varying unknown experience and work-mode assumptions only) leave Product/Growth's lower score of 57.2 above every other scoreable segment's upper bound (largest upper bound 48.2). These bounds hold pay, skills, links and diversity fixed and do not capture all sources of uncertainty.
+{{< include _includes/m05_evaluation.qmd >}}
 
 ![](figures/report/missingness.png){fig-alt="Limited sensitivity ranges for unknown experience and work mode" width=100%}
 
 ## 5.4 Decision implications
 
-Prioritize searching Product/Growth and Business Data/BI roles within the core pathway, checking each actual advertisement for entry eligibility and current vacancy status. Treat Data Science and other adjacent roles as comparison options depending on the applicant's domain and technical skills. Do not infer that high scores correspond to easy hiring. Use SQL/Python and reproducible data-pipeline projects as transferable learning priorities, then specialize in product metrics, BI or experimentation. Actual individual skill-gap recommendations require real team self-ratings and remain pending.
+Prioritize searching Product/Growth and Business Data/BI roles within the core pathway, checking each actual advertisement for entry eligibility and current vacancy status. Treat Data Science and other adjacent roles as comparison options depending on the applicant's domain and technical skills. Do not infer that high scores correspond to easy hiring. Use SQL/Python and reproducible data-pipeline projects as transferable learning priorities, then specialize in product metrics, BI or experimentation. The confirmed skill-gap analysis informs learning priorities without altering the market-only scorecard.
 
 This is a bounded, employer-concentrated 2026 posting snapshot. The score does not establish graduate salary, future market growth, causal returns to skills, promotions, job authorization, or personal hiring probability. The 11 mapped skills omit some specialist requirements; cosine is symmetric profile overlap, not observed occupational mobility. Full scoring gates are analyst-selected minimums, not statistical reliability thresholds. The sample is not representative of all U.S. software publishers.
 
@@ -147,21 +113,16 @@ This is a bounded, employer-concentrated 2026 posting snapshot. The score does n
 
 Prioritize the core Product/Growth and Business Data/BI search vocabulary while checking real qualifications and currently open listings. Do not equate high score with entry eligibility. Advanced experimentation is a potential specialist goal rather than a supported entry-level market ranking. Data science/platform, business operations, risk/compliance and finance analytics can be explored as comparative alternatives when duties and domain knowledge match.
 
-| Learning priority | Proposed action and evidence |
-|---|---|
-| SQL and Python | Build a reproducible analytical workflow using joins, windows and business interpretation. |
-| Data engineering | Document and validate a Parquet-to-analysis pipeline. |
-| Product and BI | Build a funnel or retention dashboard with metric definitions and decision implications. |
-| Statistics and experimentation | Design and evaluate an A/B test, reporting uncertainty and assumptions. |
-| Specialist skills | Tailor causal inference, ML or domain-specific learning to the target role and actual gaps. |
+{{< include _includes/m05_member_plan.qmd >}}
 
-Individual advice will be refined using real self-assessments. Independently verify work authorization, required experience, education and job availability before applying.
+
+The proposed individual plans use confirmed self-ratings and core-pathway demand weights. Independently verify work authorization, required experience, education and job availability before applying.
 
 # 7. Limitations and next steps
 
 The sample is small, concentrated, bounded in time and not a random or representative sample. Link deduplication is a sensitivity analysis, not vacancy verification. Source employer labels are not fully consolidated. Skill extraction may omit job requirements; the 11 competencies omit specialist domains. Career transferability is an overlap proxy, not longitudinal mobility. Advertised salary is not graduate starting compensation, and missing work mode or geography cannot be inferred. The model is a preference-weighted decision aid and has no verified hiring outcome labels. No claim of forecast accuracy, promotion or actual hiring success is justified.
 
-**Submission status:** Working draft. Actual team self-assessments and comparative skill-gap results, confirmed team contributions and instructor access remain pending. Complete them before final submission. The final report should be regenerated from this Quarto source after those updates and visually reviewed.
+**Submission status:** The research, confirmed skill-gap analysis, and Option C evaluation are complete. Team contribution statements and instructor access must be confirmed before submission. The current report shares curated content from the corresponding Quarto pages; figures are embedded as static PNGs.
 
 # References
 

@@ -1,0 +1,11 @@
+page,status,relative_resources_checked,html_bytes
+index.html,PASS,37,34483
+introduction.html,PASS,31,46303
+methodology.html,PASS,31,37543
+employer_research.html,PASS,29,36002
+data_preparation.html,PASS,31,80881
+market_baseline.html,PASS,38,38645
+skill_gap_analysis.html,PASS,39,45949
+career_scorecard.html,PASS,33,50039
+final_analytics.html,PASS,32,39013
+career_recommendations.html,PASS,31,36850

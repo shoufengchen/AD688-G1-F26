@@ -1,0 +1,8 @@
+instructor_requirement,status,verified_evidence,artifact
+Final analytics completed and interpreted,PASS,"Option C, six criteria and 50/30/20 weighting, score decomposition, rank agreement and bounded missingness checks",final_analytics.qmd; career_scorecard.qmd; outputs/step33_rank_robustness.csv
+Final recommendations clearly stated,PASS,Core Product/Growth and Business Data/BI search actions; three members? learning plans and portfolio evidence,career_recommendations.qmd
+Skill-gap analysis included in final site and report,PASS,"33 confirmed self-ratings, 11 competencies, 91/28 sensitivity, charts and individual priorities",skill_gap_analysis.qmd; final_report.qmd
+Final Word .docx report generated via Quarto,PASS,Root final_report.qmd uses docx YAML and 12 shared page excerpts; render succeeds; 8 tables and 8 images verified,final_report.docx; final_report.qmd; _includes/
+All project pages rendered on GitHub Pages,PASS_PREVIOUS_DEPLOYMENT,10/10 current live pages returned HTTP 200; all 10 revised pages render locally; updated version requires team manual push,_site/; GitHub Pages
+Team contributions documented,PENDING_TEAM_CONFIRMATION,"Roster confirmed; actual contributions, evidence and member confirmations must be supplied",docs/M05_TEAM_CONTRIBUTIONS.md
+References and citations formatted correctly,PASS_STRUCTURAL,Seven existing bibliography keys cited; rendered reference names checked; no unresolved citation markers; no new external source revalidation,references.bib; final_report.docx

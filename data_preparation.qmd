@@ -3,9 +3,13 @@ title: "Data Preparation"
 subtitle: "Instructor data-preparation sequence · NAICS 5132 / Product & Data Analytics"
 ---
 
+::: {.callout-note title="Method review: what still needs validation"}
+The source-matched QA establishes consistency with saved records. It does not establish that title-based screening captures every relevant role. Record-level duty checks and a stratified review of excluded titles remain recommended. Strict Full-time and exact source-coded `513210` rules also limit coverage. Reviewed experience statements mix required, preferred, domain-specific and degree-conditional routes; a strict minimum-requirement accessibility sensitivity has not yet been established.
+:::
+
 ## Current source quality audit (Step 29; active 91-record scope)
 
-All 91 records were matched to the saved original Parquet data and rechecked for exact 513210 industry code, duplicate flag and strict Full-time selection. The 91-record main population, 28 direct and 63 adjacent, supersedes all earlier direct-only analysis. Two rotational program listings and one general application are flagged as special listing types; they are source postings, not confirmed independently open vacancies. No posting is counted as verified available today.
+{{< include _includes/m05_data_scope.qmd >}}
 
 | Quality check | Combined result |
 | --- | --- |
@@ -64,7 +68,7 @@ The active restricted panel is data/interim/career_market_panel_expanded_reviewe
 
 ---
 
-## Historical data preparation and selection audit (Steps 1?28)
+## Historical data preparation and selection audit (Steps 1–28)
 
 The following sections retain original sequential evidence; prior 28-record statistics are historical direct-stratum comparisons, not the current main sample.
 

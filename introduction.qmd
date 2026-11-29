@@ -27,9 +27,7 @@ The final title and occupation filters and posting-level QA are documented in [D
 
 ## 3. Intended audience and product question
 
-Our primary audience is a graduate student or early-career applicant targeting product/data analytics roles at software publishers.
-
-**Product question:** Which Product & Data Analytics pathways in software publishing balance near-term employment signals, transferable skill development and other benefits for recent business analytics graduates, and what should applicants learn next? Adjacent pathways provide comparisons, not a broader target.
+{{< include _includes/m05_product_framing.qmd >}}
 
 ## 4. Research introduction: employer scope and dataset verification
 

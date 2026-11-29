@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - research/m03_confirmed_skill_ratings.csv
+    - outputs/m03_team/*.csv
   render:
     - index.qmd
     - introduction.qmd
