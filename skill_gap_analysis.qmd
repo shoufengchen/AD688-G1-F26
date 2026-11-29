@@ -50,7 +50,7 @@ Each group member privately completes one 11-competency form using the instructo
 
 The proposed learning target is 3 (intermediate) for all scored competencies. This is a transparent educational planning convention, not a measured employer proficiency requirement. For competency j, gap = max(0, 3 - self-rating). The demand weight is its combined posting count divided by the sum of counts across the 11 scored groups. Weighted gap = weight times gap; lower is closer to the proposed target. This index is not an employment probability. Overlapping competencies represent different learning objectives, so weights are relative priorities rather than market shares. Tableau is excluded as a separate index component to avoid direct double counting of the BI subset.
 
-**Team assessment status: intake received; confirmation and authorization pending.** The private assessment notebook validates complete ratings and explicit authorization before generating any individual gaps, respondent-subset summary or heatmap. Missing authorization is not inferred. Any public release requires separate permission and review.
+**Team assessment status: all three team members have submitted their ratings and team-analysis consent has been confirmed.** All members share the Product & Data Analytics career direction. The private preliminary analysis covers 33 ratings, 11 skill gaps, and nine individual learning priorities. One original assessment contains provisional estimates; these remain provisional. Only the method and completion status are published here; individual and team-level results remain private pending separate release approval. The private assessment notebook validates complete ratings and explicit authorization before generating any individual gaps, respondent-subset summary or heatmap. Missing authorization is not inferred. Any public release requires separate permission and review.
 
 [Blank team assessment CSV](https://github.com/shoufengchen/AD688-G1-F26/blob/main/research/step27_blank_team_skill_assessment.csv)
 
@@ -75,8 +75,8 @@ The priorities are provisional. Individual learning plans will be based on actua
 
 All charts shown above use only actual Jobs_2026 aggregate skill evidence. The private career panel and completed member assessments are excluded from the public repository.
 
-See [Career Scorecard](career_scorecard.qmd) for the six-criterion segment evaluation and segment-specific learning weights. See [Career Recommendations](career_recommendations.qmd) for a draft action plan. Individual assessments remain pending.
+See [Career Scorecard](career_scorecard.qmd) for the six-criterion segment evaluation and segment-specific learning weights. See [Career Recommendations](career_recommendations.qmd) for a draft action plan. Private individual learning recommendations have been generated; preliminary ratings should be verified before final submission.
 
 Current analytical notebook: [Market Skills](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/04_Market_Skills.ipynb).
 
-Private team assessment workflow (pending confirmation and authorization): [Team Skill Gap notebook](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/05_Team_Skill_Gap.ipynb).
+Private team assessment workflow (private preliminary analysis completed): [Team Skill Gap notebook](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/05_Team_Skill_Gap.ipynb).

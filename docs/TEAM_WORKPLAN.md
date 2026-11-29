@@ -26,10 +26,10 @@
 The current main analytical sample is 91 strict Full-time source records (28 direct, 63 adjacent); Step 29 has completed the expanded source QA. Earlier direct-only evidence is historical.
 
 ## M03 career evaluation
-- [ ] Gather consented team skill self-assessments on 1–5 scale
+- [x] Gather consented team skill self-assessments on 1–5 scale
 - [x] Extract job-market skill demands
 - [ ] Build and explain skill gap visualizations
-- [x] Draft market-based upskilling recommendations (individual plans pending)
+- [x] Draft market-based upskilling recommendations (private preliminary individual plans completed)
 
 ## M04 checkpoint
 - [x] Audit scope consistency, local links, citation keys, published pages and score calculations
@@ -38,7 +38,7 @@ The current main analytical sample is 91 strict Full-time source records (28 dir
 ## M05 final analytics and report
 - [x] Select Option C: multi-criteria segmentation/ranking
 - [x] Evaluate Option C with weight, sample, missingness and pair-order agreement; interpret market-only results
-- [x] Write market-based career recommendations and limitations (individual recommendations pending)
+- [x] Write market-based career recommendations and limitations (private preliminary individual recommendations completed)
 - [x] Create `final_report.qmd` and render working `.docx`
 - [ ] Integrate real skill-gap results, contributions, final layout review and final report release
 
@@ -55,9 +55,10 @@ Repository should contain no `.env`, API credentials, private self assessments, 
 ## Implementation format
 - [x] Convert the existing analytical implementation to 48 Jupyter notebooks with English Markdown and sequential code cells.
 - [x] Validate notebook schemas and execute the five current core notebooks on EC2; verify nine exact output hashes.
-- [ ] Complete actual consented team assessments before running the private skill-gap notebook.
+- [x] Complete consented team assessment intake and run the private skill-gap notebook.
 
 - [x] Consolidate to six primary Jupyter notebooks; run all six (team pending branch), verify nine unchanged output hashes, archive historic sources.
 
 - [x] Validate initial M03 assessment intake and build the consent-gated private respondent skill-gap workflow.
-- [ ] Confirm received ratings and authorization; execute private M03 analysis; complete remaining team submissions.
+- [x] Confirm team-analysis authorization and full three-person roster; execute private M03 preliminary analysis.
+- [ ] Confirm provisional estimates and separately authorize any public release of skill-gap results.
