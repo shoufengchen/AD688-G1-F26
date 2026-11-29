@@ -4,7 +4,7 @@
 
 ## Implemented with project data
 
-- Reproducible file: `scripts/step19_export_naics_coverage.py`.
+- Reproducible file: `archive/python/step19_export_naics_coverage.py`.
 - Source: all **20 Jobs_2026 U.S. V3 Parquet** files, scanned over `V3_EMPLOYER_NAICS_CODE` and `IS_DUPLICATE`.
 - Only summary counts were exported; no employer names, individual posting IDs or raw descriptions.
 - Chart: `NAICS 5132 Source-Coverage Funnel` using **logarithmic x-axis** because of large differences in stage size.

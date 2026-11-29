@@ -31,9 +31,9 @@ A title can appear multiple times with inconsistent or missing descriptions. The
 
 ## Saved evidence
 
-- `scripts/step21_8_private_role_viewer.py` — controlled EC2 source inspection (prints snippets privately; no text output tracked).
+- `archive/python/step21_8_private_role_viewer.py` — controlled EC2 source inspection (prints snippets privately; no text output tracked).
 - `research/step21_8_p1_review_decisions.csv` — paraphrased per-title judgments with rationale.
-- `scripts/step21_8_p1_review_summary.py` — verifies all 24 titles/41 postings and enforces missing-description treatment.
+- `archive/python/step21_8_p1_review_summary.py` — verifies all 24 titles/41 postings and enforces missing-description treatment.
 - `outputs/step21_8_p1_evidence_summary.csv` and `outputs/step21_8_p1_evidence_metadata.json` — reproducible counts.
 
 **Next instructor-sequence substep:** review P2 ambiguous business/analytics roles in the same way, then check the P3/P4 residuals and test the primary vs sensitivity rule without constructing salary statistics prematurely.

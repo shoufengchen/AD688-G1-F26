@@ -22,7 +22,7 @@ A second read-only pass over all `COMPANY_NAME` values (34,242 unique names) sea
 
 ## Files
 
-- Reproducible script: `scripts/step05_unmatched_name_audit.py`
+- Reproducible script: `archive/python/step05_unmatched_name_audit.py`
 - Candidate report: `outputs/step05_unmatched_name_candidates.csv`
 - Machine-readable summary: `outputs/step05_unmatched_name_summary.json`
 

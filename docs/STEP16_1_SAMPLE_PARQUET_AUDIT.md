@@ -4,7 +4,7 @@
 
 ## Code and environment
 
-- Script: `scripts/step16_parquet_sample_audit.py`
+- Script: `archive/python/step16_parquet_sample_audit.py`
 - EC2 Python: `/home/ubuntu/688-f26-a1-m03-a-shoufengchen/.venv/bin/python` (Python 3.12 environment with PySpark).
 - Source directory: `/home/ubuntu/Jobs_2026`.
 - Data files found: **20** Parquet parts.

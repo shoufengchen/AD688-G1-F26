@@ -82,6 +82,6 @@ Until actual consented team ratings arrive, use SQL/Python as transferable funda
 - [27-row scorecard across three sample views](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step30_career_scorecard.csv)
 - [Scenario rankings](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step30_scorecard_sensitivity.csv)
 - [99-row segment skill benchmark](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step30_segment_skill_benchmark.csv)
-- [Scorecard code and assumptions](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step30_career_scorecard.py)
+- [Scorecard code and assumptions](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step30_career_scorecard.py)
 
 This is the M03 preliminary career-evaluation logic, not the M05 final analytics deliverable. The data are a bounded 2026 snapshot. Employer concentration, title-based grouping, unverified live vacancy status, missing experience and unharmonized base/total compensation limit interpretation. The scores are not predictive probabilities. The individual and team comparison remains pending actual assessments.

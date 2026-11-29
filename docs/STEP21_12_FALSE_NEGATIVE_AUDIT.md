@@ -22,7 +22,7 @@ The internships have **not yet** been accepted: their actual job responsibilitie
 
 ## Evidence
 
-- `scripts/step21_12_false_negative_inventory.py` — reproducible search of all excluded title-frequency records.
+- `archive/python/step21_12_false_negative_inventory.py` — reproducible search of all excluded title-frequency records.
 - `outputs/step21_12_excluded_keyword_audit.csv` — title, count, original exclusion rule and review reason.
 - `outputs/step21_12_excluded_keyword_metadata.json` — reconciled totals.
 

@@ -1,14 +1,9 @@
-# Analysis pipeline — planned
+# Supporting utilities (not the primary analytical submission)
 
-To be implemented in the approved EC2 environment after verifying the actual Jobs_2026 schemas.
+The six main `.ipynb` files in [notebooks](../notebooks/README.md) are the primary analytical implementation. Three Python files remain because the validated current pipeline calls them:
 
-Proposed units:
-1. Inspect files/tables and record lineage.
-2. Verify industry and employer join keys.
-3. Validate NAICS 5132 employers (do not rely on substring names).
-4. Filter Product & Data Analytics roles with documented criteria.
-5. Normalize salary, years of experience, location, remote status, and skills.
-6. Export audit reports and public-safe aggregate tables.
-7. Compute baseline, skill-gap and final evaluation outputs.
+- `full_time_policy.py` ? shared employment filtering rules and unit tests.
+- `step22_2_full_time_cohort.py` ? exact reviewed occupational classifier used by source QA.
+- `step23_fulltime_source_qa.py` ? shared primary source QA called by subsequent stages.
 
-The website should reference reviewed results rather than executing the full Spark pipeline in GitHub Actions.
+The remaining historical Python sources and split notebooks have moved to [archive](../archive/README.md). PowerShell scripts maintain the evidence register only. Use the main notebooks for coursework analysis.

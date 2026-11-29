@@ -23,9 +23,9 @@ The R2 group contains **no directly confirmed new Product/User Data Analytics pr
 
 ## Evidence
 
-- Private source viewer: `scripts/step21_20_private_analyst_boundary_viewer.py`.
+- Private source viewer: `archive/python/step21_20_private_analyst_boundary_viewer.py`.
 - Manual classification: `research/step21_20_r2_review_decisions.csv`.
-- Validator: `scripts/step21_20_analyst_review_validator.py`.
+- Validator: `archive/python/step21_20_analyst_review_validator.py`.
 - Verified output: `outputs/step21_20_r2_review_summary.csv` and `outputs/step21_20_r2_review_summary_metadata.json`.
 
 **Next:** Review R3 remaining 40 postings, which mostly represent security/compliance/accounting/support analysts. Do not claim these are Product Analysts merely because the title contains the term Analyst.

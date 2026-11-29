@@ -28,9 +28,9 @@ The original title filter mainly recognized **Data Scientist**, missing job titl
 
 ## Files
 
-- `scripts/step21_13_private_internship_check.py` — private EC2 inspection script.
+- `archive/python/step21_13_private_internship_check.py` — private EC2 inspection script.
 - `research/step21_13_internship_role_decisions.csv` — paraphrased duty and eligibility audit.
-- `scripts/step21_13_internship_review_summary.py` — checks the six-record reconciliation.
+- `archive/python/step21_13_internship_review_summary.py` — checks the six-record reconciliation.
 - `outputs/step21_13_internship_review_summary.json` — reproducible summary.
 
 ## Next stage

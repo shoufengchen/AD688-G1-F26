@@ -7,7 +7,7 @@
 - Source population: all 2,825 postings coded `V3_EMPLOYER_NAICS_CODE == 513210` and not flagged as duplicates.
 - Input aggregation: `outputs/step21_1_naics5132_title_inventory.csv`.
 - Rules (with precedence and rationale): `research/step21_2_role_taxonomy.csv`.
-- Reproducible script: `scripts/step21_2_provisional_role_classification.py`.
+- Reproducible script: `archive/python/step21_2_provisional_role_classification.py`.
 - Results: `outputs/step21_2_preliminary_title_classification.csv` and `outputs/step21_2_preliminary_title_classification_summary.json`.
 
 ## Preliminary results — title text only

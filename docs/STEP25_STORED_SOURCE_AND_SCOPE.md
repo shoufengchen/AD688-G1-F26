@@ -33,7 +33,7 @@ The next stage is descriptive Market Baseline, starting with denominator-aware e
 
 ## Reproducibility
 
-- scripts/step25_source_evidence_audit.py
+- archive/python/step25_source_evidence_audit.py
 - outputs/step25_source_evidence_flags.csv (28 public-safe flags)
 - outputs/step25_source_evidence_summary.json
 - docs/AD688_5132_Research_Evidence_Register.xlsx (Step 25 tabs)

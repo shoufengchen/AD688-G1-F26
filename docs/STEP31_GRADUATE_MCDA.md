@@ -90,7 +90,7 @@ Adjust all six weights or select a sample view. Weights normalize by their posit
 - [Six-criterion scorecard](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step31_mcda_scorecard.csv)
 - [Weight and sample sensitivity](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step31_mcda_sensitivity.csv)
 - [Skill similarity matrix](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step31_skill_similarity.csv)
-- [Reproduction code](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step31_graduate_mcda.py)
+- [Reproduction code](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step31_graduate_mcda.py)
 - [Historical three-criterion model](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step30_career_scorecard.csv)
 
 Personal skill fit, work authorization, confirmed eligibility, graduate starting wages, future market growth and promotion outcomes cannot be established by this panel. Personal skill-gap assessment remains pending real ratings. This is the upgraded M03 prototype, not the M05 final deliverable.

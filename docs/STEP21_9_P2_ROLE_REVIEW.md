@@ -33,8 +33,8 @@ The *Business Operations Analyst* is the one new direct product-analytics **cand
 ## Files
 
 - `research/step21_9_p2_review_decisions.csv` — all 26 titles, paraphrased evidence and role boundary.
-- `scripts/step21_9_p2_review_summary.py` — validates record counts, available text and disposition totals.
+- `archive/python/step21_9_p2_review_summary.py` — validates record counts, available text and disposition totals.
 - `outputs/step21_9_p2_evidence_summary.csv` / `outputs/step21_9_p2_evidence_metadata.json` — aggregate evidence.
-- `scripts/step21_8_private_role_viewer.py` — shared private EC2 inspection mechanism (no raw output committed).
+- `archive/python/step21_8_private_role_viewer.py` — shared private EC2 inspection mechanism (no raw output committed).
 
 **Next:** P3/P4 residuals, then evaluate false-negative title exclusions. The preliminary 41/123/2661 title split remains unchanged until final inclusion rules are approved.

@@ -19,7 +19,7 @@ The classroom demonstration of data preparation, static visualization and publis
 
 ## Audit trail
 
-- Primary/adjacent initial code: `scripts/step21_23_provisional_record_level_filter.py`.
-- Exact-content repeat and salary quality: `scripts/step21_25_primary_data_quality.py`.
+- Primary/adjacent initial code: `archive/python/step21_23_provisional_record_level_filter.py`.
+- Exact-content repeat and salary quality: `archive/python/step21_25_primary_data_quality.py`.
 - Excel master: `docs/AD688_5132_Research_Evidence_Register.xlsx`.
 - This release check is archived under `docs/STEP21_28_PUBLIC_RELEASE_QA.md`.

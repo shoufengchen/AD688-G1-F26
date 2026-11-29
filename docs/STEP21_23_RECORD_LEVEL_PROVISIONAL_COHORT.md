@@ -5,7 +5,7 @@
 
 ## Reproducible dataset decision
 
-The script `scripts/step21_23_provisional_record_level_filter.py` scanned the 20 available Parquet parts and evaluated **every** job record where the V3 employer NAICS was exactly `513210` and `IS_DUPLICATE is not True`.
+The script `archive/python/step21_23_provisional_record_level_filter.py` scanned the 20 available Parquet parts and evaluated **every** job record where the V3 employer NAICS was exactly `513210` and `IS_DUPLICATE is not True`.
 
 It uses reviewed title-to-career mappings (**189** distinct title values), actual per-posting nonempty `BODY` or `HTML_DESCRIPTION_TEXT`, two conservative analytic/product duty keyword checks, and explicit seniority/internship/PhD flags. A posting lacking its own description remains **unverified**, even when another posting with the same title has been reviewed. Unreviewed titles are left out of the target sample. Outcomes are **mutually exclusive**.
 
@@ -44,7 +44,7 @@ These constraints mean a salary regression, entry-level opportunity ranking or g
 
 ## Source trace and audit design
 
-- Actual executable code: `scripts/step21_23_provisional_record_level_filter.py`.
+- Actual executable code: `archive/python/step21_23_provisional_record_level_filter.py`.
 - Aggregated by title, source reviewer and mutually exclusive status: `outputs/step21_23_record_level_cohort_qa.csv`.
 - Machine-readable verified counts and caveats: `outputs/step21_23_record_level_cohort_metadata.json`.
 - Manual duty decisions and source reviewer IDs: `research/step21_8_p1_review_decisions.csv` to `research/step21_22_generic_keyword_decisions.csv` and original core Step 21.19.

@@ -1,0 +1,46 @@
+{
+  "runs": [
+    {
+      "notebook": "01_Employer_Research.ipynb",
+      "state": "PASS_EC2",
+      "code_cells": 18
+    },
+    {
+      "notebook": "02_Data_Preparation.ipynb",
+      "state": "PASS_EC2",
+      "code_cells": 50
+    },
+    {
+      "notebook": "03_Market_Baseline.ipynb",
+      "state": "PASS_EC2",
+      "code_cells": 15
+    },
+    {
+      "notebook": "04_Market_Skills.ipynb",
+      "state": "PASS_EC2",
+      "code_cells": 5
+    },
+    {
+      "notebook": "05_Team_Skill_Gap.ipynb",
+      "state": "PASS_pending_actual_ratings",
+      "code_cells": 5
+    },
+    {
+      "notebook": "06_Final_Analytics.ipynb",
+      "state": "PASS_EC2",
+      "code_cells": 15
+    }
+  ],
+  "hashes": {
+    "step28_expanded_summary.json": "f4cb49b45263ff460d007fc6ccec2a9e094f276a79e1b96a739d3c88a31b00ab",
+    "step29_expanded_qa_summary.json": "4d0b707f601338d823f8b40165dc7cdcf222758c577e16a8e961feb49786445f",
+    "step31_mcda_scorecard.csv": "03fc50a3ebb0163d78dfde84ecad0b62ac1695b0906510724f7172da52de558d",
+    "step31_mcda_sensitivity.csv": "30a98374568d8aeb9b4dc70239403ed015baa408494456fda2f98c0dee90edac",
+    "step31_skill_similarity.csv": "b39c420a7e6cacc730cbfb3c27458609d2351c8ed11270d73cc6d45760af9ce5",
+    "step31_mcda_summary.json": "f43015635df76b4faf37ce93898a95e86ae624f8fba01aa57ad60d78e0254c41",
+    "step33_score_contributions.csv": "3aad161c2ecd5e34c7b563994434d7a8960425a9273604327d50a269e20bbad0",
+    "step33_rank_robustness.csv": "b2e4903d567b4815e3892bf512153b0c842aa65ebfcad723024e2e94c39868a1",
+    "step33_missingness_comparison.csv": "ce19dab439e00a58b00f491397d4bfdfb8858a7e5ae4ff45093a71a477c9fb9f"
+  },
+  "exact_replay": true
+}

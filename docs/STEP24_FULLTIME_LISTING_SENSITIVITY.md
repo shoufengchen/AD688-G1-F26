@@ -52,7 +52,7 @@ Of the **28** source posting records:
 | File | Purpose |
 |---|---|
 | `scripts/step23_fulltime_source_qa.py` | Private source-level work-type/job-duty, pay and repeat audit |
-| `scripts/step24_fulltime_link_salary_audit.py` | One-record-per-URL sensitivity with original salary/extracted-experience QA |
+| `archive/python/step24_fulltime_link_salary_audit.py` | One-record-per-URL sensitivity with original salary/extracted-experience QA |
 | `outputs/step24_fulltime_link_level_sensitivity.csv` | Public-safe 23-link comparison, latest-ref selection and pay-coverage flags |
 | `outputs/step24_fulltime_salary_experience_flags.csv` | 28 pseudonymous source records; valid ranges, extraction and experience evidence |
 | `outputs/step24_fulltime_link_level_summary.json` | Reconciled totals and limitations |

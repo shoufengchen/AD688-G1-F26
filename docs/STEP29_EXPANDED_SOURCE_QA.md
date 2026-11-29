@@ -54,7 +54,7 @@ All 57 structurally eligible annual USD records reconcile to stored BODY (23) or
 - [77 canonical-link audit](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_all_link_audit.csv)
 - [Repeated-text groups](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_repeat_text_groups.csv)
 - [Current expanded QA summary](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_expanded_qa_summary.json)
-- [Replay code](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step29_expanded_source_qa.py)
+- [Replay code](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step29_expanded_source_qa.py)
 
 The active restricted panel is data/interim/career_market_panel_expanded_reviewed.csv on EC2. Raw descriptions, original IDs, URLs and row-level pay are not published.
 
@@ -65,4 +65,4 @@ Re-executed on EC2 successfully after the earlier SSH timeout. The 91-record act
 
 ## Expanded skill sensitivity
 
-The earlier direct-only employer-exclusion sensitivity was rerun across all 91 records. Excluding Roblox and Strava retains 48 records and 36 covered skill lists. See [combined sensitivity](../outputs/step29_expanded_skill_sensitivity.csv) and [replay script](../scripts/step29_expanded_skill_sensitivity.py).
+The earlier direct-only employer-exclusion sensitivity was rerun across all 91 records. Excluding Roblox and Strava retains 48 records and 36 covered skill lists. See [combined sensitivity](../outputs/step29_expanded_skill_sensitivity.csv) and [replay script](../archive/python/step29_expanded_skill_sensitivity.py).

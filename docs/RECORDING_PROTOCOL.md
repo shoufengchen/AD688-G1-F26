@@ -23,7 +23,7 @@ Never invent company rankings, treat a 2022 employer directory as a 2026 hiring 
 ## Current evidence
 
 - Step 04: ten historical NAICS Association profiles from July 1, 2022; recorded in Excel and `research/employer_research_verified.csv`.
-- Step 05: employer name matching across 815,193 Jobs_2026 US V3 records; reproducible script `scripts/step05_employer_lookup.py`; results `outputs/step05_*.csv` and `.json`; seven source employers found by reviewed aliases, three not found; **manual NAICS/alias review still open**.
+- Step 05: employer name matching across 815,193 Jobs_2026 US V3 records; reproducible script `archive/python/step05_employer_lookup.py`; results `outputs/step05_*.csv` and `.json`; seven source employers found by reviewed aliases, three not found; **manual NAICS/alias review still open**.
 
 ## Updating the master workbook
 

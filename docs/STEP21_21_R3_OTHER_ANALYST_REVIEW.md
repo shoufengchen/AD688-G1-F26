@@ -27,9 +27,9 @@
 
 ## Evidence
 
-- Private EC2 viewer shared with R2: `scripts/step21_20_private_analyst_boundary_viewer.py`.
+- Private EC2 viewer shared with R2: `archive/python/step21_20_private_analyst_boundary_viewer.py`.
 - Manual title dispositions: `research/step21_21_r3_review_decisions.csv`.
-- Reconciliation script shared with R2: `scripts/step21_20_analyst_review_validator.py`.
+- Reconciliation script shared with R2: `archive/python/step21_20_analyst_review_validator.py`.
 - `outputs/step21_21_r3_review_summary.csv` and `outputs/step21_21_r3_review_summary_metadata.json`.
 
 ## Next gate

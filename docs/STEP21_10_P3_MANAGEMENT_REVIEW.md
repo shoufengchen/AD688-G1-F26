@@ -27,7 +27,7 @@
 ## Artifacts
 
 - `research/step21_10_p3_review_decisions.csv` — 22 role variants with paraphrased duty evidence and role boundary.
-- `scripts/step21_10_review_summary.py` — verifies complete title coverage and 34/30/4 counts.
+- `archive/python/step21_10_review_summary.py` — verifies complete title coverage and 34/30/4 counts.
 - `outputs/step21_10_p3_evidence_summary.csv` and `outputs/step21_10_p3_evidence_summary_metadata.json`.
 
 ## Follow-up gate

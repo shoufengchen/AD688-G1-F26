@@ -56,3 +56,5 @@ Repository should contain no `.env`, API credentials, private self assessments, 
 - [x] Convert the existing analytical implementation to 48 Jupyter notebooks with English Markdown and sequential code cells.
 - [x] Validate notebook schemas and execute the five current core notebooks on EC2; verify nine exact output hashes.
 - [ ] Complete actual consented team assessments before running the private skill-gap notebook.
+
+- [x] Consolidate to six primary Jupyter notebooks; run all six (team pending branch), verify nine unchanged output hashes, archive historic sources.

@@ -71,6 +71,8 @@ This is a bounded, employer-concentrated 2026 posting snapshot. The score does n
 - [Score contributions](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step33_score_contributions.csv)
 - [Rank agreement](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step33_rank_robustness.csv)
 - [Missingness comparisons](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step33_missingness_comparison.csv)
-- [Analysis script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step33_final_option_c.py)
+- [Analysis script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step33_final_option_c.py)
 
 See [Career Scorecard](career_scorecard.qmd) for full definitions and interactive weights, and [Career Recommendations](career_recommendations.qmd) for action steps. The market-only final analytics are complete; final submission remains pending team assessment and contribution confirmation.
+
+Current analytical notebook: [Final Analytics](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/06_Final_Analytics.ipynb).

@@ -56,9 +56,9 @@ The earlier **36 provisional primary + 95 adjacent** figures came from the **2,8
 ## Reproducibility and handoff
 
 - Work-type classification code: `scripts/full_time_policy.py`
-- Full-NAICS work-type audit: `scripts/step22_1_full_time_coverage.py`
+- Full-NAICS work-type audit: `archive/python/step22_1_full_time_coverage.py`
 - New mutually exclusive full-time career cohort: `scripts/step22_2_full_time_cohort.py`
-- Source-level primary salary/experience/reposting checks: `scripts/step22_3_full_time_primary_data_qa.py`
+- Source-level primary salary/experience/reposting checks: `archive/python/step22_3_full_time_primary_data_qa.py`
 - Aggregate evidence: `outputs/step22_1_full_time_cleaning_metadata.json`, `outputs/step22_2_full_time_record_level_cohort_metadata.json`, `outputs/step22_3_full_time_primary_data_qa_metadata.json`.
 
 No job-ad descriptions, individual identifiers or sensitive data were added to GitHub. The raw Jobs_2026 files remain on authorized EC2.

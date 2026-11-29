@@ -20,9 +20,9 @@ For example, `Researcher - Rapid Research` appears to be an adjacent product dis
 
 ## Evidence
 
-- Private EC2 viewer: `scripts/step21_22_private_generic_title_review.py` (raw snippets not committed).
+- Private EC2 viewer: `archive/python/step21_22_private_generic_title_review.py` (raw snippets not committed).
 - Title-level decisions: `research/step21_22_generic_keyword_decisions.csv`.
-- Validator: `scripts/step21_22_generic_keyword_summary.py`.
+- Validator: `archive/python/step21_22_generic_keyword_summary.py`.
 - Summary: `outputs/step21_22_generic_keyword_summary.json`.
 
 **Remaining limitation:** The engineering and broad management title families (90 + 17 keyword-flagged postings in the initial excluded set) were filtered out by explicit career-function scope rather than every job being individually read. Those groups are not silently included.

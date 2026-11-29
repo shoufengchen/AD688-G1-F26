@@ -32,11 +32,11 @@ The full dataset's NAICS coverage is limited: 135,970 / 815,193 records have non
 | Evidence | Path | Meaning |
 |---|---|---|
 | Ten historically listed employers and source dates | `research/employer_research_verified.csv` | Step 04 |
-| Reproducible employer-name lookup | `scripts/step05_employer_lookup.py` | Step 05 |
+| Reproducible employer-name lookup | `archive/python/step05_employer_lookup.py` | Step 05 |
 | Per-company name-match counts | `outputs/step05_employer_match_summary.csv` | Step 05 |
 | Original matched name variants | `outputs/step05_company_name_variants.csv` | Step 05 |
-| Further unmatched-name check | `scripts/step05_unmatched_name_audit.py` / `outputs/step05_unmatched_name_candidates.csv` | Supplementary Step 5.1 |
-| NAICS conflict checker | `scripts/step05_naics_discrepancy_audit.py` / `outputs/step05_naics_discrepancy_audit.csv` | Supplementary Step 5.2 |
+| Further unmatched-name check | `archive/python/step05_unmatched_name_audit.py` / `outputs/step05_unmatched_name_candidates.csv` | Supplementary Step 5.1 |
+| NAICS conflict checker | `archive/python/step05_naics_discrepancy_audit.py` / `outputs/step05_naics_discrepancy_audit.csv` | Supplementary Step 5.2 |
 | Excel source/workbook tracker | `docs/AD688_5132_Research_Evidence_Register.xlsx` | Ongoing |
 
 ## Decision / acceptance

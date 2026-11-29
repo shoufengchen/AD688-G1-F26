@@ -18,7 +18,7 @@ Product/Growth ranks first in the six weight scenarios for the combined and late
 
 The initial Word render could not convert SVG on Windows. The six existing SVG figures were converted on EC2 with rsvg-convert, the report source updated to use PNGs, then re-rendered with Quarto without conversion warnings. Native Word opened the 12-page draft with six tables and six inline images. Structural ZIP validation confirmed six embedded PNGs and the required section names. This is a draft; final layout review, team ratings and contributions remain pending.
 
-Run `python scripts/step33_final_option_c.py`, then `quarto render final_report.qmd --to docx` and `quarto render`. Existing report PNGs can be regenerated with `scripts/step33_report_figures.py` on authorized EC2.
+Run `python archive/python/step33_final_option_c.py`, then `quarto render final_report.qmd --to docx` and `quarto render`. Existing report PNGs can be regenerated with `archive/python/step33_report_figures.py` on authorized EC2.
 
 ## Readiness
 

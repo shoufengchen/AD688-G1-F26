@@ -37,7 +37,7 @@ These are **field coverage** counts only. Experience-year values may refer to di
 
 ## Reproducibility
 
-- `scripts/step21_25_primary_data_quality.py` — reads the source and the first-pass provisional primary titles; validates 36 records, 16 USD numeric salaries, exact-content repeat signals and alternate experience-field coverage.
+- `archive/python/step21_25_primary_data_quality.py` — reads the source and the first-pass provisional primary titles; validates 36 records, 16 USD numeric salaries, exact-content repeat signals and alternate experience-field coverage.
 - `outputs/step21_25_primary_candidate_data_qa.csv` — category-level fields.
 - `outputs/step21_25_primary_candidate_data_qa_metadata.json` — aggregate content-repeat counts, salary normalization statuses and caveats.
 

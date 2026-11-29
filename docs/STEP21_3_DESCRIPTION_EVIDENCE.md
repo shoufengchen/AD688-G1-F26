@@ -27,7 +27,7 @@ The actual textual excerpts were inspected in a temporary, private EC2 file and 
 
 ## Files
 
-- `scripts/step21_3_description_signal_audit.py`: reproducible filtered scanner.
+- `archive/python/step21_3_description_signal_audit.py`: reproducible filtered scanner.
 - `outputs/step21_3_description_signal_audit.csv`: one row per title/group; includes description availability, signals and the most common V3 SOC occupation label (no raw ad text).
 - `outputs/step21_3_description_signal_summary.json`: grouped audit results.
 

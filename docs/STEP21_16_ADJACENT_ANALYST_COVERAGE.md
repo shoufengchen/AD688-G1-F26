@@ -20,7 +20,7 @@ The **R1 set** is five title variants and eight postings: 2027 graduate Client S
 
 ## Evidence files
 
-- `scripts/step21_16_adjacent_analyst_coverage.py` — full Parquet scan, description and SOC coverage.
+- `archive/python/step21_16_adjacent_analyst_coverage.py` — full Parquet scan, description and SOC coverage.
 - `outputs/step21_16_adjacent_analyst_coverage.csv` — 57 title-level rows with exact counts and review priority.
 - `outputs/step21_16_adjacent_analyst_metadata.json` — checks and limitations.
 

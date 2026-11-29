@@ -27,9 +27,9 @@ The `V3_SOURCE_SOC_NAME` value for one User Researcher (AI Evaluations) entry sa
 
 ## Saved evidence
 
-- Private reviewer: `scripts/step21_14_private_research_review.py`.
+- Private reviewer: `archive/python/step21_14_private_research_review.py`.
 - Decision audit: `research/step21_14_user_research_decisions.csv`.
-- Reconciliation script: `scripts/step21_14_user_research_summary.py`.
+- Reconciliation script: `archive/python/step21_14_user_research_summary.py`.
 - Summary JSON: `outputs/step21_14_user_research_summary.json`.
 
 ## Next validation gate

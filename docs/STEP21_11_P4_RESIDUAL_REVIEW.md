@@ -23,7 +23,7 @@ A title such as `Product Manager (Data Platform)` operates a roadmap rather than
 
 - `research/step21_11_p4_review_decisions.csv` — rationale for all eleven titles.
 - `outputs/step21_11_p4_evidence_summary.csv` / `outputs/step21_11_p4_evidence_summary_metadata.json`.
-- `scripts/step21_10_review_summary.py` performs validation for P3/P4 without storing job-ad text.
+- `archive/python/step21_10_review_summary.py` performs validation for P3/P4 without storing job-ad text.
 
 ## Next gate
 

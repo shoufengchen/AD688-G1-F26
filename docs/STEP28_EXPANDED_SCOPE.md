@@ -71,7 +71,7 @@ For an apples-to-apples comparison across all 91 records, only 15 positive struc
 
 The cleaned expanded panel is on EC2 at data/interim/career_market_panel_expanded.csv. Public aggregate outputs and reproducible code are linked below. Historical direct-only EDA follows for comparison; do not use its smaller denominator as the current main scope.
 
-[Expanded aggregate data](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_aggregates.csv) | [Expanded audit summary](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_summary.json) | [Expanded scope script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step28_expanded_scope.py)
+[Expanded aggregate data](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_aggregates.csv) | [Expanded audit summary](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_summary.json) | [Expanded scope script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step28_expanded_scope.py)
 
 
 

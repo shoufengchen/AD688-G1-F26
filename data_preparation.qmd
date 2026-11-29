@@ -57,7 +57,7 @@ All 57 structurally eligible annual USD records reconcile to stored BODY (23) or
 - [77 canonical-link audit](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_all_link_audit.csv)
 - [Repeated-text groups](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_repeat_text_groups.csv)
 - [Current expanded QA summary](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_expanded_qa_summary.json)
-- [Replay code](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step29_expanded_source_qa.py)
+- [Replay code](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step29_expanded_source_qa.py)
 
 The active restricted panel is data/interim/career_market_panel_expanded_reviewed.csv on EC2. Raw descriptions, original IDs, URLs and row-level pay are not published.
 
@@ -111,7 +111,7 @@ Following the classroom demonstration, we reused the Parquet-loading approach fr
 
 The live **EC2 verification succeeded**: 20 Parquet parts discovered, **1,000 preview rows**, and **217 schema columns** in the chosen file. Every required field tested by this stage was present by name.
 
-The full, reproducible inspection program is [`scripts/step16_parquet_sample_audit.py`](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step16_parquet_sample_audit.py). This snippet illustrates its loading step.
+The full, reproducible inspection program is [`archive/python/step16_parquet_sample_audit.py`](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step16_parquet_sample_audit.py). This snippet illustrates its loading step.
 
 ### 4.2 PySpark code example — display only, executed separately on EC2
 
@@ -188,7 +188,7 @@ The following chart was generated on EC2, saved to **HTML / PNG / SVG**, and emb
 
 **Interpretation:** A large share of the source records lacks a usable employer industry code. Therefore a V3 `513210` filter yields an **industry-coded subset**, not a census of all software-publisher postings. The counts do **not** yet describe the number of Product & Data Analytics vacancies. Also note that "not flagged duplicate" is based on the dataset's duplicate marker, not an independently verified uniqueness guarantee.
 
-Source and reproducibility: [Python scanner and Plotly exporter](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step19_export_naics_coverage.py), [aggregated counts](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_counts.csv), [interactive HTML artifact](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage.html), and [export metadata](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_metadata.json).
+Source and reproducibility: [Python scanner and Plotly exporter](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step19_export_naics_coverage.py), [aggregated counts](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_counts.csv), [interactive HTML artifact](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage.html), and [export metadata](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/figures/naics5132_coverage_metadata.json).
 
 **Next analysis:** Define and validate the industry-and-career selection rules, then construct the actual Product & Data Analytics sample before producing salary, skill or opportunity conclusions.
 
@@ -341,7 +341,7 @@ The same link can have different salary-extraction completeness across repeated 
 
 - [Link-level sensitivity data (23 groups)](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step24_fulltime_link_level_sensitivity.csv)
 - [Salary and experience evidence flags (28 source records)](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step24_fulltime_salary_experience_flags.csv)
-- [Reproducibility script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step24_fulltime_link_salary_audit.py)
+- [Reproducibility script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step24_fulltime_link_salary_audit.py)
 - [Full methods and limitations](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP24_FULLTIME_LISTING_SENSITIVITY.md)
 
 Salary averages, unique-vacancy totals and the final career cohort remain **unverified** at this stage.
@@ -368,3 +368,5 @@ At Step 25, the historical direct-only snapshot used **28 direct records**, reta
 
 
 The cleaned posting-level panel, data dictionary and denominator-aware EDA are documented in [Market Baseline](market_baseline.qmd). The 91-row restricted panel remains on EC2; public results are aggregate only.
+
+Current analytical notebook: [Data Preparation](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/02_Data_Preparation.ipynb).

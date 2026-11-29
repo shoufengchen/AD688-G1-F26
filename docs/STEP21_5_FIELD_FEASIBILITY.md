@@ -25,7 +25,7 @@
 
 ## Artifacts and verification
 
-- `scripts/step21_5_field_feasibility.py` reruns the coverage audit on EC2 using the title-classification CSV.
+- `archive/python/step21_5_field_feasibility.py` reruns the coverage audit on EC2 using the title-classification CSV.
 - `outputs/step21_5_field_feasibility.csv` and `outputs/step21_5_field_feasibility_summary.json` contain grouped evidence, including salary normalization status.
 - Group totals reconcile to **2,825** not-flagged-duplicate NAICS 513210 postings.
 - No original job rows, salary amounts, or descriptions were included in public files.

@@ -22,9 +22,9 @@ This is distinct from the Step21.13 **Data Science Internship** false-negative c
 
 ## Audit files
 
-- Private EC2 inspection script: `scripts/step21_17_private_r1_review.py`.
+- Private EC2 inspection script: `archive/python/step21_17_private_r1_review.py`.
 - Reproduced analyst evidence classifications: `research/step21_17_r1_analyst_decisions.csv`.
-- Reconciliation and control script: `scripts/step21_17_r1_audit_summary.py`.
+- Reconciliation and control script: `archive/python/step21_17_r1_audit_summary.py`.
 - Aggregate JSON: `outputs/step21_17_r1_analyst_review_summary.json`.
 
 ## Next

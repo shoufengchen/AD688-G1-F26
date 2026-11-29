@@ -50,3 +50,7 @@ The research now has a traceable, explicitly **Full-time-only** working sample. 
 ## Disclosure
 
 This is a course research prototype, not an employment or salary guarantee. Public aggregate indicators and transparent assumptions will be reported; no personal group assessments will be published without consent.
+
+## Jupyter research notebooks
+
+The six consolidated research notebooks are the analytical implementation; see the [Notebook index](https://github.com/shoufengchen/AD688-G1-F26/tree/main/notebooks). The Quarto site presents reviewed aggregate results. Team self-assessments remain pending.

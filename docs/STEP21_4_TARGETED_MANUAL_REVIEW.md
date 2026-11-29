@@ -6,7 +6,7 @@
 
 Using the `BODY` text field, `V3_SOURCE_SOC_NAME`, and the title-level classifications, we examined responsibility-centered excerpts for **15 targeted job-title variants covering 36 postings** among the previously flagged review set. Some variants contain incomplete job-description coverage; a title's observed responsibilities must **not** be assumed to apply to every posting with the same title.
 
-- Private review script: `scripts/step21_4_private_title_review.py`.
+- Private review script: `archive/python/step21_4_private_title_review.py`.
 - Documented title-level decisions: `research/step21_4_targeted_manual_review.csv`.
 - No actual job descriptions or individual postings were committed; only paraphrased evidence and aggregated posting counts appear in the audit log.
 

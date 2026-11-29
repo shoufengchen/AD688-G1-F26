@@ -30,9 +30,9 @@ We inspected the actual `BODY` / `HTML_DESCRIPTION_TEXT` of the original **41** 
 
 ## Evidence and reproducibility
 
-- `scripts/step21_19_private_core_review.py` — EC2 viewer checking original postings privately; console text stays on EC2 under `/tmp`.
+- `archive/python/step21_19_private_core_review.py` — EC2 viewer checking original postings privately; console text stays on EC2 under `/tmp`.
 - `research/step21_19_original_core_duty_decisions.csv` — title-level qualitative judgments, with paraphrased observed duties and seniority caveats.
-- `scripts/step21_19_original_core_summary.py` — validates coverage for 25 title values / 41 postings and requires **29 described + 12 missing**, with internal group totals.
+- `archive/python/step21_19_original_core_summary.py` — validates coverage for 25 title values / 41 postings and requires **29 described + 12 missing**, with internal group totals.
 - `outputs/step21_19_original_core_duty_summary.csv` and `outputs/step21_19_original_core_duty_metadata.json` — aggregate audit.
 
 ## Next required gate

@@ -20,7 +20,7 @@ Among frequent titles are **Product Manager (27)**, **Enterprise Account Executi
 
 ## Evidence
 
-- Source code: `scripts/step21_1_naics5132_title_inventory.py`.
+- Source code: `archive/python/step21_1_naics5132_title_inventory.py`.
 - Aggregate frequency inventory: `outputs/step21_1_naics5132_title_inventory.csv`.
 - Metadata and top titles: `outputs/step21_1_naics5132_title_inventory_metadata.json`.
 
