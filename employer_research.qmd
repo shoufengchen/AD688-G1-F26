@@ -2,6 +2,10 @@
 title: "Employer Research — Instructor Step 4"
 ---
 
+::: {.callout-note title="Employer matching: review follow-up"}
+The historical employer list and source-coded industry cohort are separate sampling frames. The method review recommends documenting the evidence behind reviewed aliases, especially Square → Block, and checking normalized-name collisions. It also identified that a field labelled `same_513210_rows` used a four-digit `5132` prefix check; the six-digit definition should use exact `513210`. The reviewed employer-match result was zero under either rule, so this does not change that result. These are recorded follow-ups, not claims that the analysis code has been revised here.
+:::
+
 ## Step 4: External employer discovery — completed
 
 The instructor's classroom demonstration searches **NAICS 5416 Top 10 Employers** and then uses the employers' names to look them up in the course recruitment data. Our team applies the **same sequence** to our selected industry **NAICS 5132 — Software Publishers**.

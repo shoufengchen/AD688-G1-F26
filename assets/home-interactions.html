@@ -1,0 +1,20 @@
+<script>
+(() => {
+  const samples = {
+    direct: { name: 'Direct pathway', n: 28, skills: 23, salary: 16, mode: 12, insight: 'Product/Growth, Business Data/BI and Experimentation form the direct pathway.' },
+    adjacent: { name: 'Adjacent comparisons', n: 63, skills: 53, salary: 41, mode: 33, insight: 'Related analytics tracks offer comparisons; they are not all direct product analytics roles.' },
+    combined: { name: 'Expanded sample', n: 91, skills: 76, salary: 57, mode: 45, insight: 'The expanded descriptive view combines two distinct strata. Interpret their differences before drawing conclusions.' }
+  };
+  const buttons = document.querySelectorAll('[data-cohort]');
+  buttons.forEach(button => button.addEventListener('click', () => {
+    const sample = samples[button.dataset.cohort];
+    buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    document.getElementById('coverage-title').textContent = `${sample.name} · ${sample.n} records`;
+    for (const field of ['skills', 'salary', 'mode']) {
+      document.getElementById(`${field}-value`).textContent = `${sample[field]} / ${sample.n}`;
+      document.getElementById(`${field}-bar`).style.width = `${100 * sample[field] / sample.n}%`;
+    }
+    document.getElementById('coverage-insight').textContent = sample.insight;
+  }));
+})();
+</script>

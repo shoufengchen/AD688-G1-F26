@@ -14,31 +14,42 @@ project:
     - career_recommendations.qmd
 
 website:
-  title: "AD688 | Software Analytics Career Compass"
+  title: "Career Compass"
+  description: "Evidence for your next chapter in product and data analytics. A BU MET AD688 Group 1 research project."
   site-url: "https://shoufengchen.github.io/AD688-G1-F26/"
   page-footer:
-    center: "BU MET AD688 • Group 1 • Research prototype"
+    left: "Career Compass · BU MET AD688 · Group 1"
+    right:
+      - text: "Research scope"
+        href: introduction.qmd
+      - text: "Source & notebooks"
+        href: https://github.com/shoufengchen/AD688-G1-F26
   navbar:
-    background: primary
-    left:
+    background: light
+    collapse-below: lg
+    right:
       - href: index.qmd
         text: Home
-      - href: introduction.qmd
-        text: Scope & Rationale
-      - href: methodology.qmd
-        text: Methodology
-      - href: employer_research.qmd
-        text: Employer Research
-      - href: data_preparation.qmd
-        text: Data Preparation
-      - href: market_baseline.qmd
-        text: Market Baseline
-      - href: skill_gap_analysis.qmd
-        text: Skill Gap Analysis
-      - href: career_scorecard.qmd
-        text: Career Scorecard
-      - href: final_analytics.qmd
-        text: Final Analytics
+      - text: Research
+        menu:
+          - href: introduction.qmd
+            text: Scope & Rationale
+          - href: methodology.qmd
+            text: Methodology
+          - href: employer_research.qmd
+            text: Employer Research
+          - href: data_preparation.qmd
+            text: Data Preparation
+      - text: Findings
+        menu:
+          - href: market_baseline.qmd
+            text: Market Baseline
+          - href: skill_gap_analysis.qmd
+            text: Skills & Team Assessment
+          - href: final_analytics.qmd
+            text: Final Analytics
+      - href: career_scorecard.qmd#interactive-preference-explorer
+        text: Explore Scorecard
       - href: career_recommendations.qmd
         text: Recommendations
 
@@ -49,6 +60,7 @@ format:
       - styles/theme.scss
     toc: true
     code-copy: true
+    smooth-scroll: true
     link-external-newwindow: true
 
 bibliography: references.bib
