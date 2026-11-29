@@ -7,7 +7,7 @@ title: "Research Methodology"
 We follow the instructor's industry-first workflow, with separate external evidence collection and reproducible course-data validation.
 
 ::: {.callout-warning}
-**The expanded 91-record descriptive baseline and skill benchmark have been computed.** Stored-source salary evidence has been reconciled for 57 records; all 91 source records have completed repost and experience QA (72 have stated numeric years); actual team ratings and final career evaluation remain pending. The active scope is strictly **Full-time-only**.
+**The expanded 91-record descriptive baseline and skill benchmark have been computed.** Stored-source salary evidence has been reconciled for 57 records; all 91 source records have completed repost and experience QA (72 have stated numeric years); the six-criterion career scorecard is computed and sensitivity-tested. Actual team ratings and M05 final packaging remain pending. The active scope is strictly **Full-time-only**.
 :::
 
 ## Stage 1 — Define the scope
@@ -38,7 +38,7 @@ If the data does not contain a reliable industry field, identify a verified **em
 
 **Implemented employment filter (current):** After exact `513210` employer NAICS matching and the dataset's duplicate marker, retain only records with `JOB_TYPES = ['Full-time']` and no conflicting employment evidence or explicit fixed-term/internship/part-time title indication. Exclude missing, mixed, Contract, Internship, Temporary and Part-time types instead of inferring Full-time from the job text or remote status. This leaves **1,980** of the original **2,825** non-duplicate-flagged industry-coded records (see [Data Preparation](data_preparation.qmd)).
 
-Next, classify these **1,980 Full-time source records** using the reviewed role-duty taxonomy and posting-level job description. Current results: **28 direct Product & Data Analytics candidates** and **63 adjacent-role candidates** form the active **91-record** descriptive sample; **49 with missing descriptions** and **7 with insufficient duties evidence** remain excluded. These are *posting records*, not unique vacancies. Internship results from the earlier audit are now excluded from the active analysis.
+Next, classify these **1,980 Full-time source records** using the reviewed role-duty taxonomy and posting-level job description. Current results: **28 direct Product & Data Analytics candidates** form the core occupational stratum, with **63 adjacent-role candidates** retained only as career alternatives and comparisons, yielding the active **91-record** descriptive sample; **49 with missing descriptions** and **7 with insufficient duties evidence** remain excluded. These are *posting records*, not unique vacancies. Internship results from the earlier audit are now excluded from the active analysis.
 
 ## Stage 6 — Data quality and baseline statistics
 
@@ -48,13 +48,13 @@ Compute job-volume, pay, geography, work arrangement, experience, and employer s
 
 ## Stage 7 — Career evaluation
 
-Build a team/self skill table using a common 1–5 proficiency rubric and compare it with job-skill requirements. Choose and evaluate a final analytical track: regression, classification, or an interpreted and sensitivity-tested scorecard/ranking.
+Build a team/self skill table using a common 1–5 proficiency rubric and compare it with job-skill requirements. The selected M05 Option C is segmentation/ranking. The six-criterion [Career Scorecard](career_scorecard.qmd) uses only observed data, with the agreed 50/30/20 group weights, fixed evidence gates, sensitivity analyses and no claimed hiring probabilities. The market-only score does not incorporate individual skills. See the [draft recommendations](career_recommendations.qmd).
 
 ## Reproducibility and publication
 
 Run heavy data processing in the authorized EC2 workspace, save only reviewed public-safe aggregates and figures, and use Quarto to publish static results. Do not assume `eval: false` preserves outputs; generated figures must be explicitly saved and referenced.
 
-## Planned audit artifacts
+## Audit artifacts
 
 | Artifact | State |
 |---|---|
@@ -65,3 +65,4 @@ Run heavy data processing in the authorized EC2 workspace, save only reviewed pu
 | `outputs/step22_2_full_time_record_level_cohort_metadata.json` | Historical selection audit; 28 direct + 63 adjacent |
 | `outputs/step28_expanded_summary.json` | Expanded 91-record baseline and skill evidence |
 | `outputs/step29_expanded_qa_summary.json` | Current full source QA, experience and link sensitivity |
+| `outputs/step31_mcda_summary.json` | Current six-criterion scorecard and sensitivity |

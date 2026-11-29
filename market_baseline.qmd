@@ -5,7 +5,7 @@ subtitle: "Software Publishers | Product & Data Analytics"
 
 ## Current analysis: expanded 91-record career scope (Steps 28?29)
 
-The team has expanded the analytical scope to **91 strict Full-time source postings** within exact NAICS 513210: **28 direct Product & Data Analytics records and 63 adjacent analytics-related records**. This supersedes the former direct-only main analysis. All subsequent descriptive analysis uses the combined population, with the original direct and adjacent strata reported separately when relevant. The 1,980-record strict Full-time industry population and prior filtering rules are unchanged. The expanded snapshot covers the observed January?September 2026 career-posting dates. It is not a representative census, an independent vacancy count, or a claim that all adjacent roles have direct product duties.
+The team has expanded the analytical scope to **91 strict Full-time source postings** within exact NAICS 513210: **28 direct Product & Data Analytics records and 63 adjacent analytics-related records**. This supersedes the former direct-only main analysis. The combined population supports descriptive analysis, with the 28 direct records as the sole target occupational stratum and the 63 adjacent records as comparison alternatives; report strata separately where relevant. The 1,980-record strict Full-time industry population and prior filtering rules are unchanged. The expanded snapshot covers the observed January?September 2026 career-posting dates. It is not a representative census, an independent vacancy count, or a claim that all adjacent roles have direct product duties.
 
 ### Career segments and employers
 

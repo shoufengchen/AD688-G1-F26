@@ -1,6 +1,7 @@
 # AD688 Group 1 — Team workplan
 
 ## Confirmed scope
+- Frozen at M04: 28 direct core postings plus 63 adjacent comparison records; no new industry, individual vacancy ranker or unsupported dimensions.
 - NAICS 5132: Software Publishers
 - Career pathway: Product & Data Analytics
 - Target product: Career evaluation / job-seeker decision support
@@ -10,8 +11,8 @@
 - [x] Draft initial Quarto project and research protocol
 - [x] Create employer-research and source templates
 - [ ] Confirm team member GitHub handles and instructor access
-- [ ] Verify first local Quarto render
-- [ ] Configure and verify GitHub Pages deployment
+- [x] Verify first local Quarto render
+- [x] Configure and verify GitHub Pages deployment
 - [ ] Complete 3–5 scholarly/industry source reviews, not just citation entries
 
 ## M02 data
@@ -28,14 +29,15 @@ The current main analytical sample is 91 strict Full-time source records (28 dir
 - [ ] Gather consented team skill self-assessments on 1–5 scale
 - [x] Extract job-market skill demands
 - [ ] Build and explain skill gap visualizations
-- [ ] Document actionable upskilling recommendations
+- [x] Draft market-based upskilling recommendations (individual plans pending)
 
 ## M04 checkpoint
-- [ ] Audit scope consistency, links, calculations, references, and team contributions
+- [x] Audit scope consistency, local links, citation keys, published pages and score calculations
+- [ ] Confirm actual team ratings, individual skill-gap outputs, and team contribution/access records before declaring full M04 readiness
 
 ## M05 final analytics and report
-- [ ] Select one substantial model / segmentation / scorecard
-- [ ] Evaluate it with defensible metrics or ranking sensitivity checks
+- [x] Select Option C: multi-criteria segmentation/ranking
+- [x] Evaluate prototype with weight, sample and missingness sensitivity checks; final interpretation pending
 - [ ] Write practical career recommendations and limitations
 - [ ] Create `final_report.qmd` and render `.docx`
 

@@ -5,7 +5,7 @@ subtitle: "Market evidence and team learning priorities"
 
 ## Current expanded skill benchmark (Step 28)
 
-The active career population now contains 91 strict Full-time source postings: 28 direct and 63 adjacent. **76/91** have extracted skills (83.5%); 65/77 latest-link units have extracted skills. Each label or competency contributes at most once per posting; no missing lists are imputed. The combined benchmark is the main learning-planning input; retain the direct and adjacent columns for pathway-specific interpretation.
+The active career population now contains 91 strict Full-time source postings: 28 direct and 63 adjacent. **76/91** have extracted skills (83.5%); 65/77 latest-link units have extracted skills. Each label or competency contributes at most once per posting; no missing lists are imputed. The combined benchmark is the general learning-planning input; direct evidence is the target-pathway reference, and adjacent evidence supports comparisons of skill transfer.
 
 ![](figures/expanded_scope/skills.svg)
 
@@ -75,4 +75,4 @@ The priorities are provisional. Individual learning plans will be based on actua
 
 All charts shown above use only actual Jobs_2026 aggregate skill evidence. The private career panel and completed member assessments are excluded from the public repository.
 
-See [Career Scorecard](career_scorecard.qmd) for the preliminary segment evaluation and segment-specific learning weights. Individual assessments remain pending.
+See [Career Scorecard](career_scorecard.qmd) for the six-criterion segment evaluation and segment-specific learning weights. See [Career Recommendations](career_recommendations.qmd) for a draft action plan. Individual assessments remain pending.

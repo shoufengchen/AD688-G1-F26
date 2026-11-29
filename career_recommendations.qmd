@@ -1,0 +1,49 @@
+---
+title: "Career Recommendations"
+subtitle: "M04 checkpoint | Draft for M05 final interpretation"
+---
+
+## 1. Target and decision
+
+The target is a recent business analytics graduate pursuing Product & Data Analytics in NAICS 513210 software publishing. Adjacent analytics roles are comparison alternatives, not a new study scope. Use the [Market Baseline](market_baseline.qmd), [Skill Gap Analysis](skill_gap_analysis.qmd), and [Career Scorecard](career_scorecard.qmd) together. Recommendations below are provisional until real team self-assessments are available.
+
+## 2. Prioritize the core pathway without assuming entry eligibility
+
+Product/Growth has 21 source records, 18 canonical links, a default score of 57.9 and an observed skill-transfer proxy of 74.2. However, 16 titles have advanced markers; only two meet the short-experience/nonadvanced-title screen. A graduate should prioritize the relevant analytical skills and verify each actual advertisement's experience, duties, education and work authorization requirements rather than assuming all 21 are accessible. The recorded advertisements are historical, not confirmed current openings.
+
+Business Data/BI has five records, only one reconciled salary and two reviewed numeric-year statements. It is directly relevant to the target pathway and should remain in a graduate's search vocabulary, despite not receiving a full composite score. Missing evidence is not evidence of a poor career.
+
+Experimentation has only two records, from one employer label. Treat advanced experimentation as a longer-term specialist learning goal rather than a reliable immediate vacancy signal.
+
+## 3. Compare adjacent alternatives selectively
+
+| Adjacent comparison | Evidence and interpretation | Practical action |
+|---|---|---|
+| Data Science / Platform | 19 records; 18 advanced titles; one short-experience candidate; score 47.1 | Consider technical alternatives if the candidate develops stronger statistical modeling, data engineering and ML experience; do not infer entry readiness from high advertised salary. |
+| Risk / Security / Compliance | 12 records, five employer labels, score 46.2; the 11 general analytics competency mappings are sparse for this segment | Explore only analytics duties relevant to the graduate's background; check security, governance or certification requirements directly. |
+| Business / Marketing / Operations | 12 records, nine employer labels, one short-experience candidate; score 41.5 | Consider analytical business operations roles as alternatives, using SQL, BI and business KPI projects as evidence. |
+| Finance / Compensation | Eight records and seven reconciled salaries; one short-experience candidate | Consider analytical finance roles where existing domain knowledge and skills fit; do not treat all finance titles as Product Analytics. |
+
+Other adjacent categories remain comparison evidence in the scorecard. The score is not a personalized fit result.
+
+## 4. Proposed learning priorities
+
+| Priority | Market evidence | Proposed activity and portfolio evidence |
+|---|---|---|
+| SQL and Python | SQL 41/76 and Python 36/76 across covered records; Product/Growth 19/19 and 18/19 | Build a reproducible SQL/Python analysis with joins, windows, data checks and clear business interpretation. |
+| Data engineering | 32/76 combined; 14/19 Product/Growth | Build a documented Parquet-to-analysis pipeline with data validation and an explicit data dictionary. |
+| Product analytics and BI | Product analytics/strategy 16/76, BI/visualization 12/76 combined | Create a software-product funnel or retention dashboard and document metric definitions, decisions and limitations. |
+| Statistics and experimentation | Statistical modeling 26/76 and experimentation 18/76 combined | Design and analyze an A/B test or a reproducible simulation with uncertainty and assumptions stated. |
+| Specialist competencies | ML and causal signals are sensitive to concentrated employers | Pursue these selectively according to the chosen role and actual personal skill gaps. |
+
+The activities are proposed, not evidence of team members' current abilities. The self-assessment and individual priorities remain pending. A score of 3 is a proposed intermediate learning target, not a verified employer requirement.
+
+## 5. How to use the scorecard responsibly
+
+Use the default 50/30/20 allocation as a graduate-oriented planning preference. Compare criterion-level evidence, not just the composite. The 91-record view supports seven complete segment scores; the 77-link view supports six and the employer-exclusion view only one. These outcomes are sensitive to source concentration and missing data. Do not infer employment probability, current vacancies, graduate starting pay, future occupational growth, actual career transitions or promotions.
+
+Before applying, independently verify active vacancies, qualifications and fit. After graduation, reassess the market with newer evidence if available. The present study does not test whether recommendations improve real hiring outcomes.
+
+## 6. Pending finalization
+
+The team will integrate consented real 1?5 ratings, complete market-versus-team skill gaps, and refine individual learning recommendations before final submission. No personal results are fabricated or included in this draft. Final analytics interpretation and the Word report will follow the M05 requirements.

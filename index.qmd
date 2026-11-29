@@ -12,7 +12,7 @@ subtitle: "AD688 Group 1 | Industry-specific career evaluation prototype"
 | Dimension | Selected scope |
 |---|---|
 | Industry | **NAICS 5132 — Software Publishers** |
-| Career pathway | **Product & Data Analytics and adjacent analytics-related career alternatives** |
+| Career pathway | **Product & Data Analytics** (core); adjacent analytics roles as comparison only |
 | Intended users | Graduate students and early-career professionals |
 | Job data | Jobs_2026 V3; 20 Parquet parts examined, 513210 industry filter verified |
 | Unit of analysis | Full-time job posting with source-coded employer NAICS 513210; not assumed unique vacancies |
@@ -20,7 +20,7 @@ subtitle: "AD688 Group 1 | Industry-specific career evaluation prototype"
 
 ## Product question
 
-**Which product and data analytics opportunities in the U.S. software publishing industry best balance demand, salary, entry requirements, and skill fit for prospective applicants?**
+**Which Product & Data Analytics pathways in U.S. software publishing offer recent business analytics graduates the best balance of near-term employment signals, transferable skill development and other benefits?** Adjacent roles are comparative alternatives, not additional target industries or independent research questions.
 
 We will address four questions:
 
@@ -33,7 +33,7 @@ We will address four questions:
 
 **Define NAICS and pathway** → **Research employers** → **Verify matches in Jobs_2026** → **Clean and filter postings** → **Analyze the market** → **Assess skill gaps** → **Evaluate career opportunities** → **Recommend next steps**.
 
-The first four stages now have a traceable, explicitly **Full-time-only** working sample. The **91** career posting records are the active descriptive population, not 91 distinct job openings. The 77 canonical links are a sensitivity denominator; direct and adjacent career strata remain distinct.
+The research now has a traceable, explicitly **Full-time-only** working sample. The **91** career posting records are the active descriptive population, not 91 distinct job openings. The 77 canonical links are a sensitivity denominator; direct and adjacent career strata remain distinct.
 
 ## Explore the current site
 
@@ -43,7 +43,8 @@ The first four stages now have a traceable, explicitly **Full-time-only** workin
 - [Data Preparation](data_preparation.qmd): Full-time source cleaning, current career sample, pay/experience coverage and caveats.
 - [Market Baseline](market_baseline.qmd): Expanded 91-record descriptive analysis.
 - [Skill Gap Analysis](skill_gap_analysis.qmd): Expanded skills benchmark and pending team assessment.
-- [Career Scorecard](career_scorecard.qmd): Preliminary segment evaluation and sensitivity.
+- [Career Scorecard](career_scorecard.qmd): Graduate-first six-criterion evaluation and sensitivity.
+- [Career Recommendations](career_recommendations.qmd): Draft, evidence-based graduate actions and limitations.
 
 ## Disclosure
 

@@ -1,0 +1,17 @@
+module,requirement,status,verified_evidence,artifact,remaining_action
+M01,Selected industry and career pathway,PASS,NAICS 513210; Product & Data Analytics core; 63 adjacent comparisons only,introduction.qmd,Frozen; do not add industries or independent pathways.
+M01,"Product framing, research question and scope",PASS,Updated consistent graduate-first research question and core/adjacent distinction,index.qmd; introduction.qmd,No individual vacancy ranking.
+M01,Literature and references,PASS,7 bibliography keys; all 7 used; source reviews retained,references.bib; docs/STEP07_LITERATURE_REVIEW.md,"Citation-key check, not new external source verification."
+M01,"Team roles, GitHub handles and instructor access",PENDING,Actual contribution/access confirmations not obtained in this checkpoint,docs/TEAM_WORKPLAN.md,"Team must confirm actual names, roles, contributions and access."
+M02,Filtered and documented sample,PASS,"91 strict Full-time records; 28 direct, 63 adjacent; 77 canonical links",outputs/step29_expanded_qa_summary.json,Source records are not verified open vacancies.
+M02,Market baseline and missing-data treatment,PASS,57 reconciled pay; 72 numeric experience; 76 skills; 45 work modes; raw location limits documented,market_baseline.qmd,No unsupported state-level map or missing-field imputation.
+M03,Market competency benchmark,PASS,11 scored competencies; 76 skill-covered records,outputs/step28_expanded_competency_benchmark.csv,Target 3 is proposed learning convention.
+M03,Actual team self-assessment and skill gap,DEFERRED,Real consented 1?5 ratings have not yet been supplied; user deferred this section,skill_gap_analysis.qmd; research/step27_blank_team_skill_assessment.csv,No fabricated team ratings or heatmap; required before final submission.
+M03,Career evaluation logic and scorecard,PASS,"Six criteria, fixed 50/30/20, seven scoreable of nine in combined view",outputs/step31_mcda_summary.json,"Proxy, not hiring probability or future growth prediction."
+M03,Recommendations draft,PASS,Market-based actions for core pathway and comparative alternatives,career_recommendations.qmd,Individual learning recommendations pending actual ratings.
+M04,Model reproducibility,PASS,Four Step 31 files matched SHA-256 after EC2 replay,outputs/step32_replay_hashes.csv,Figures not included in bytewise hash comparison.
+M04,"Automated data, model and link/citation checks",PASS,18/18 unit tests passed; 7 added in Step 32,tests/test_step32_checkpoint.py,Internal links and citation keys only; not all external sites re-fetched.
+M04,Local site rendering,PASS,9/9 Quarto pages rendered; current recommendations draft linked,_quarto.yml,Latest deployment to be verified after push.
+M04,Prior public deployment,PASS,Step 31 Actions succeeded; all eight earlier pages returned HTTP 200; live MCDA explorer present,https://github.com/shoufengchen/AD688-G1-F26/actions/runs/46275009876,New Step 32 page deployment is separate.
+M04,Privacy and secret-file controls,PASS,Blank .env.example key; .env and private panel/assessment paths ignored; no tracked restricted paths found, .env.example; .gitignore,No secret values read; unrelated local .gitignore edit left untouched.
+M04,Full readiness gate,PENDING,Technical checkpoint complete; self-assessment and actual team confirmations unresolved,docs/STEP32_M04_CHECKPOINT.md,Proceed only with non-dependent M05 preparation; cannot mark full checkpoint complete.
