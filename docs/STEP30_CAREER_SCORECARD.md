@@ -1,5 +1,7 @@
 # Step 30 - M03 preliminary career evaluation
 
+> Historical three-criterion prototype. Current model: [Step 31](STEP31_GRADUATE_MCDA.md).
+
 ## 1. Decision problem
 
 The current population is 91 strict Full-time source postings (28 direct, 63 adjacent) in exact NAICS 513210, with nine descriptive career segments. The objective is to compare market signals and learning priorities, not to predict hiring probability or rank an applicant's actual eligibility. All observations come from the reviewed Step 29 panel, not simulated postings.

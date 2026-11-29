@@ -6,7 +6,7 @@ subtitle: "AD688 Group 1 | Industry-specific career evaluation prototype"
 ## Project at a glance
 
 ::: {.callout-note}
-**Research status:** Source coverage, employer checks and **strict Full-time-only** data cleaning have been completed. The industry population includes **1,980 Full-time industry-coded posting records**. The active career sample is **91 postings: 28 direct and 63 adjacent**. Expanded descriptive salary (57 stored-source matches) and market skills (76 covered records) have been validated against the stored dataset; the 91-record source QA is complete, including 72 manually reviewed experience statements. Preliminary career scorecard is computed for seven evidence-eligible segments. Actual team self-assessments and final M05 evaluation remain pending.
+**Research status:** Source coverage, employer checks and **strict Full-time-only** data cleaning have been completed. The industry population includes **1,980 Full-time industry-coded posting records**. The active career sample is **91 postings: 28 direct and 63 adjacent**. Expanded descriptive salary (57 stored-source matches) and market skills (76 covered records) have been validated against the stored dataset; the 91-record source QA is complete, including 72 manually reviewed experience statements. The graduate-first six-criterion scorecard uses 50% employment, 30% transferable-skill development proxy and 20% benefits, with seven evidence-eligible segments. Actual team self-assessments and final M05 evaluation remain pending.
 :::
 
 | Dimension | Selected scope |

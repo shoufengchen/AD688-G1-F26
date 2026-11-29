@@ -1,0 +1,97 @@
+view,scenario,family,score,rank,eligible_segments
+Combined,Default 50-30-20,Direct: Product / Growth,57.89143,1,7
+Combined,Default 50-30-20,Adjacent: Data Science / Platform,47.096993,2,7
+Combined,Default 50-30-20,Adjacent: Risk / Security / Compliance,46.171913,3,7
+Combined,Default 50-30-20,Adjacent: People / Workforce,44.48206,4,7
+Combined,Default 50-30-20,Adjacent: Business / Marketing / Operations,41.533416,5,7
+Combined,Default 50-30-20,Adjacent: Research,41.164347,6,7
+Combined,Default 50-30-20,Adjacent: Finance / Compensation,38.966804,7,7
+Combined,Accessibility emphasis,Direct: Product / Growth,50.691884,1,7
+Combined,Accessibility emphasis,Adjacent: People / Workforce,43.013806,2,7
+Combined,Accessibility emphasis,Adjacent: Data Science / Platform,40.87299,3,7
+Combined,Accessibility emphasis,Adjacent: Risk / Security / Compliance,40.76156,4,7
+Combined,Accessibility emphasis,Adjacent: Research,36.175458,5,7
+Combined,Accessibility emphasis,Adjacent: Business / Marketing / Operations,35.77584,6,7
+Combined,Accessibility emphasis,Adjacent: Finance / Compensation,34.70093,7,7
+Combined,Opportunity emphasis,Direct: Product / Growth,66.780319,1,7
+Combined,Opportunity emphasis,Adjacent: Data Science / Platform,55.827152,2,7
+Combined,Opportunity emphasis,Adjacent: Risk / Security / Compliance,50.262822,3,7
+Combined,Opportunity emphasis,Adjacent: Business / Marketing / Operations,45.624325,4,7
+Combined,Opportunity emphasis,Adjacent: People / Workforce,45.037616,5,7
+Combined,Opportunity emphasis,Adjacent: Research,43.942125,6,7
+Combined,Opportunity emphasis,Adjacent: Finance / Compensation,41.427121,7,7
+Combined,Benefits emphasis within 20%,Direct: Product / Growth,54.883861,1,7
+Combined,Benefits emphasis within 20%,Adjacent: Risk / Security / Compliance,46.731681,2,7
+Combined,Benefits emphasis within 20%,Adjacent: Data Science / Platform,44.263505,3,7
+Combined,Benefits emphasis within 20%,Adjacent: Business / Marketing / Operations,43.783416,4,7
+Combined,Benefits emphasis within 20%,Adjacent: People / Workforce,43.51006,5,7
+Combined,Benefits emphasis within 20%,Adjacent: Research,38.426847,6,7
+Combined,Benefits emphasis within 20%,Adjacent: Finance / Compensation,38.279304,7,7
+Combined,Employment 60-25-15 sensitivity,Direct: Product / Growth,56.17596,1,7
+Combined,Employment 60-25-15 sensitivity,Adjacent: Data Science / Platform,45.852989,2,7
+Combined,Employment 60-25-15 sensitivity,Adjacent: Risk / Security / Compliance,43.660579,3,7
+Combined,Employment 60-25-15 sensitivity,Adjacent: People / Workforce,43.173653,4,7
+Combined,Employment 60-25-15 sensitivity,Adjacent: Business / Marketing / Operations,40.875068,5,7
+Combined,Employment 60-25-15 sensitivity,Adjacent: Finance / Compensation,37.604777,6,7
+Combined,Employment 60-25-15 sensitivity,Adjacent: Research,36.218206,7,7
+Combined,Development 40-40-20 sensitivity,Direct: Product / Growth,60.427414,1,7
+Combined,Development 40-40-20 sensitivity,Adjacent: Risk / Security / Compliance,49.0266,2,7
+Combined,Development 40-40-20 sensitivity,Adjacent: Data Science / Platform,47.27258,3,7
+Combined,Development 40-40-20 sensitivity,Adjacent: People / Workforce,46.400905,4,7
+Combined,Development 40-40-20 sensitivity,Adjacent: Research,46.086074,5,7
+Combined,Development 40-40-20 sensitivity,Adjacent: Business / Marketing / Operations,44.637988,6,7
+Combined,Development 40-40-20 sensitivity,Adjacent: Finance / Compensation,42.252365,7,7
+Combined,Strict skill mentions >=2,Direct: Product / Growth,54.630196,1,6
+Combined,Strict skill mentions >=2,Adjacent: Data Science / Platform,44.481666,2,6
+Combined,Strict skill mentions >=2,Adjacent: People / Workforce,41.112327,3,6
+Combined,Strict skill mentions >=2,Adjacent: Business / Marketing / Operations,40.028343,4,6
+Combined,Strict skill mentions >=2,Adjacent: Research,36.46347,5,6
+Combined,Strict skill mentions >=2,Adjacent: Finance / Compensation,35.923175,6,6
+Latest link,Default 50-30-20,Direct: Product / Growth,58.703683,1,6
+Latest link,Default 50-30-20,Adjacent: Risk / Security / Compliance,46.518437,2,6
+Latest link,Default 50-30-20,Adjacent: Data Science / Platform,46.294778,3,6
+Latest link,Default 50-30-20,Adjacent: People / Workforce,44.48206,4,6
+Latest link,Default 50-30-20,Adjacent: Business / Marketing / Operations,42.732015,5,6
+Latest link,Default 50-30-20,Adjacent: Research,41.164347,6,6
+Latest link,Accessibility emphasis,Direct: Product / Growth,51.558621,1,6
+Latest link,Accessibility emphasis,Adjacent: People / Workforce,43.013806,2,6
+Latest link,Accessibility emphasis,Adjacent: Risk / Security / Compliance,41.564733,3,6
+Latest link,Accessibility emphasis,Adjacent: Data Science / Platform,39.919641,4,6
+Latest link,Accessibility emphasis,Adjacent: Business / Marketing / Operations,37.407941,5,6
+Latest link,Accessibility emphasis,Adjacent: Research,36.175458,6,6
+Latest link,Opportunity emphasis,Direct: Product / Growth,67.453683,1,6
+Latest link,Opportunity emphasis,Adjacent: Data Science / Platform,54.969992,2,6
+Latest link,Opportunity emphasis,Adjacent: Risk / Security / Compliance,50.268437,3,6
+Latest link,Opportunity emphasis,Adjacent: Business / Marketing / Operations,46.482015,4,6
+Latest link,Opportunity emphasis,Adjacent: People / Workforce,45.037616,5,6
+Latest link,Opportunity emphasis,Adjacent: Research,43.942125,6,6
+Latest link,Benefits emphasis within 20%,Direct: Product / Growth,55.854844,1,6
+Latest link,Benefits emphasis within 20%,Adjacent: Risk / Security / Compliance,46.693437,2,6
+Latest link,Benefits emphasis within 20%,Adjacent: Data Science / Platform,44.231653,3,6
+Latest link,Benefits emphasis within 20%,Adjacent: Business / Marketing / Operations,44.148682,4,6
+Latest link,Benefits emphasis within 20%,Adjacent: People / Workforce,43.51006,5,6
+Latest link,Benefits emphasis within 20%,Adjacent: Research,38.426847,6,6
+Latest link,Employment 60-25-15 sensitivity,Direct: Product / Growth,57.034742,1,6
+Latest link,Employment 60-25-15 sensitivity,Adjacent: Data Science / Platform,45.643263,2,6
+Latest link,Employment 60-25-15 sensitivity,Adjacent: Risk / Security / Compliance,44.149932,3,6
+Latest link,Employment 60-25-15 sensitivity,Adjacent: People / Workforce,43.173653,4,6
+Latest link,Employment 60-25-15 sensitivity,Adjacent: Business / Marketing / Operations,42.016649,5,6
+Latest link,Employment 60-25-15 sensitivity,Adjacent: Research,36.218206,6,6
+Latest link,Development 40-40-20 sensitivity,Direct: Product / Growth,61.182292,1,6
+Latest link,Development 40-40-20 sensitivity,Adjacent: Risk / Security / Compliance,49.248965,2,6
+Latest link,Development 40-40-20 sensitivity,Adjacent: Data Science / Platform,46.498428,3,6
+Latest link,Development 40-40-20 sensitivity,Adjacent: People / Workforce,46.400905,4,6
+Latest link,Development 40-40-20 sensitivity,Adjacent: Business / Marketing / Operations,46.158119,5,6
+Latest link,Development 40-40-20 sensitivity,Adjacent: Research,46.086074,6,6
+Latest link,Strict skill mentions >=2,Direct: Product / Growth,55.561816,1,5
+Latest link,Strict skill mentions >=2,Adjacent: Data Science / Platform,43.616611,2,5
+Latest link,Strict skill mentions >=2,Adjacent: People / Workforce,41.112327,3,5
+Latest link,Strict skill mentions >=2,Adjacent: Business / Marketing / Operations,40.653248,4,5
+Latest link,Strict skill mentions >=2,Adjacent: Research,36.46347,5,5
+Exclude Roblox and Strava,Default 50-30-20,Adjacent: Business / Marketing / Operations,38.44164,1,1
+Exclude Roblox and Strava,Accessibility emphasis,Adjacent: Business / Marketing / Operations,33.828545,1,1
+Exclude Roblox and Strava,Opportunity emphasis,Adjacent: Business / Marketing / Operations,40.346402,1,1
+Exclude Roblox and Strava,Benefits emphasis within 20%,Adjacent: Business / Marketing / Operations,39.875494,1,1
+Exclude Roblox and Strava,Employment 60-25-15 sensitivity,Adjacent: Business / Marketing / Operations,37.463929,1,1
+Exclude Roblox and Strava,Development 40-40-20 sensitivity,Adjacent: Business / Marketing / Operations,41.229057,1,1
+Exclude Roblox and Strava,Strict skill mentions >=2,Adjacent: Business / Marketing / Operations,35.228157,1,1
