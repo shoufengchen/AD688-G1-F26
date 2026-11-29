@@ -1,13 +1,12 @@
 competency,combined_count,combined_covered_n,latest_link_count,latest_link_covered_n,excluding_two_count,excluding_two_covered_n,excluding_two_all_n
-SQL,41,76,37,65,19,36,48
-Data science,39,76,34,65,9,36,48
-Python,36,76,33,65,14,36,48
-Data engineering,32,76,27,65,7,36,48
-Causal inference,26,76,22,65,1,36,48
-Statistical analysis and modeling,26,76,23,65,3,36,48
-Machine learning,21,76,18,65,1,36,48
-Experimentation and A/B testing,18,76,16,65,2,36,48
-Product analytics and strategy,16,76,12,65,10,36,48
-BI and visualization,12,76,10,65,8,36,48
-Tableau,7,76,5,65,5,36,48
-Excel,6,76,5,65,6,36,48
+SQL,41,70,37,61,19,30,38
+Data science,39,70,34,61,9,30,38
+Python,36,70,33,61,14,30,38
+Data engineering,32,70,27,61,7,30,38
+Causal inference,26,70,22,61,1,30,38
+Statistical analysis and modeling,26,70,23,61,3,30,38
+Machine learning,21,70,18,61,1,30,38
+Experimentation and A/B testing,18,70,16,61,2,30,38
+Product analytics and strategy,16,70,12,61,10,30,38
+BI and visualization,12,70,10,61,8,30,38
+Excel,6,70,5,61,6,30,38

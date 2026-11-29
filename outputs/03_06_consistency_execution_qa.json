@@ -1,0 +1,37 @@
+{
+  "verified_at_utc": "2026-11-29T23:38:49.927163+00:00",
+  "notebooks": [
+    {
+      "notebook": "03_Market_Baseline",
+      "code_cells": 16,
+      "sha256": "e7e657a57e0c39eddd472d51957b09cb38f4a3a42bb11d5e92423933bb30c763",
+      "python_errors": 0
+    },
+    {
+      "notebook": "04_Market_Skills",
+      "code_cells": 5,
+      "sha256": "01571568c1a695481f1d86b4a0a2c03a2c94c56a3e4ee9b873ca8c9aefa97d15",
+      "python_errors": 0
+    },
+    {
+      "notebook": "05_Team_Skill_Gap",
+      "code_cells": 8,
+      "sha256": "1d12f2d1234f466697c5badcfb152ac42c99361881f8588c7c0a64421899f27e",
+      "python_errors": 0
+    },
+    {
+      "notebook": "06_Final_Analytics",
+      "code_cells": 16,
+      "sha256": "e011d94029bd76a0d21d04d04d43b88e71c3c48948e4b04bc009cc32f2e5d76d",
+      "python_errors": 0
+    }
+  ],
+  "integration_checks": "passed",
+  "cohort_version": "reviewed_legacy_81_v1",
+  "retained_records": 81,
+  "regression_tests": {
+    "passed": 19,
+    "failed": 0,
+    "command": "python -m unittest discover -s tests -v"
+  }
+}

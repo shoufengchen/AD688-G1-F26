@@ -1,7 +1,6 @@
 reference_family,comparison_family,reference_lower,comparison_upper,lower_minus_upper,reference_lower_exceeds_comparison_upper
-Direct: Product / Growth,Adjacent: Data Science / Platform,57.177145,48.158169,9.018976,yes
-Direct: Product / Growth,Adjacent: Risk / Security / Compliance,57.177145,46.875377,10.301768,yes
-Direct: Product / Growth,Adjacent: People / Workforce,57.177145,48.00587,9.171275,yes
-Direct: Product / Growth,Adjacent: Business / Marketing / Operations,57.177145,45.094022,12.083123,yes
-Direct: Product / Growth,Adjacent: Research,57.177145,48.164347,9.012798,yes
-Direct: Product / Growth,Adjacent: Finance / Compensation,57.177145,41.645375,15.53177,yes
+Direct: Product / Growth,Adjacent: Data Science / Platform,56.30143,44.383702,11.917728,yes
+Direct: Product / Growth,Adjacent: Research,56.30143,52.663754,3.637676,yes
+Direct: Product / Growth,Adjacent: Business / Marketing / Operations,56.30143,43.561081,12.740349,yes
+Direct: Product / Growth,Adjacent: Finance / Compensation,56.30143,47.537348,8.764082,yes
+Direct: Product / Growth,Direct: Business Data / BI,56.30143,44.983388,11.318042,yes

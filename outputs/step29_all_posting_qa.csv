@@ -5,20 +5,11 @@ ADJ-003,Adjacent,Adjacent: Business / Marketing / Operations,ClickHouse,Senior A
 ADJ-004,Adjacent,Adjacent: Finance / Compensation,ClickHouse,Senior Finance Analyst (Product & Go-To-Market),2026-07-14,advanced_title,missing,3,range_3_to_6,,,stored_salary_field_match,1,0,0
 ADJ-005,Adjacent,Adjacent: Finance / Compensation,Clio,Senior Sales Compensation Analyst,2026-06-13,advanced_title,missing,4,compensation_operations,,,stored_salary_field_match,1,0,0
 ADJ-006,Adjacent,Adjacent: Data Science / Platform,Curve-Dental,Data Conversion Specialist,2026-09-23,not_determined_by_title,missing,1,data_role,,,excluded_structural_gate,1,0,0
-ADJ-007,Adjacent,Adjacent: Risk / Security / Compliance,Elastic,"Principal Security Compliance Analyst (Public Sector, Information Security)",2026-09-24,advanced_title,missing,5,fedramp_domain,,,excluded_structural_gate,1,0,0
-ADJ-008,Adjacent,Adjacent: Risk / Security / Compliance,Elastic,Principal Security Compliance Analyst - Public Sector - InfoSec,2026-09-11,advanced_title,zero_unverified,5,fedramp_domain,,,excluded_structural_gate,1,0,0
-ADJ-009,Adjacent,Adjacent: Risk / Security / Compliance,Elastic,"Senior Compliance Analyst (Public Sector, Information Security)",2026-06-05,advanced_title,zero_unverified,,no_explicit_general_years_reviewed,,,stored_salary_field_match,1,0,0
-ADJ-010,Adjacent,Adjacent: Risk / Security / Compliance,Everlaw,"Governance, Risk, Compliance & Trust Analyst",2026-06-30,not_determined_by_title,positive,5,grc_domain,,,excluded_structural_gate,1,1,0
-ADJ-011,Adjacent,Adjacent: Risk / Security / Compliance,Everlaw,"Governance, Risk, Compliance & Trust Analyst",2026-06-30,not_determined_by_title,positive,5,grc_domain,,,excluded_structural_gate,1,1,0
 ADJ-012,Adjacent,Adjacent: Finance / Compensation,Figma,"Data Scientist, Finance",2026-06-12,not_determined_by_title,positive,3,preferred_wording,,,excluded_structural_gate,1,1,0
 ADJ-013,Adjacent,Adjacent: Finance / Compensation,Figma,"Data Scientist, Finance",2026-06-12,not_determined_by_title,positive,3,preferred_wording,,,stored_body_text_match,1,1,0
-ADJ-014,Adjacent,Adjacent: People / Workforce,Figma,HRIS Analyst,2026-09-22,not_determined_by_title,missing,4,workday_domain_preferred_wording,,,stored_body_text_match,1,0,0
 ADJ-015,Adjacent,Adjacent: Research,Figma,Researcher - Rapid Research,2026-09-24,not_determined_by_title,missing,7,research_preferred_wording,,,stored_body_text_match,1,0,0
 ADJ-016,Adjacent,Adjacent: People / Workforce,Figma,Workforce Management Analyst,2026-06-24,not_determined_by_title,positive,2,workforce_preferred_wording,,,stored_body_text_match,1,0,0
-ADJ-017,Adjacent,Adjacent: Risk / Security / Compliance,Govworx,Information Security Analyst,2026-09-14,not_determined_by_title,missing,5,security,,,excluded_structural_gate,1,1,0
-ADJ-018,Adjacent,Adjacent: Risk / Security / Compliance,Govworx,IT Security Analyst,2026-07-27,not_determined_by_title,positive,5,security,,,stored_salary_field_match,1,1,0
 ADJ-019,Adjacent,Adjacent: Business / Marketing / Operations,Nintendo,"Principal, Insights & Analytics (PR, Social Media, Influencer Marketing)",2026-06-03,advanced_title,missing,7,business_analysis_number_in_parentheses,,,excluded_structural_gate,0,0,0
-ADJ-020,Adjacent,Adjacent: Business / Marketing / Operations,Notion,Business Systems Analyst,2026-07-17,not_determined_by_title,positive,7,business_systems,,,excluded_structural_gate,1,0,0
 ADJ-021,Adjacent,Adjacent: People / Workforce,Notion,People Analytics & Operations (Rotational Program),2026-06-13,not_determined_by_title,zero_unverified,,no_explicit_general_years_reviewed,,rotational_program_not_confirmed_fixed_term_employment,excluded_structural_gate,1,0,0
 ADJ-022,Adjacent,Adjacent: People / Workforce,Notion,"People Analytics & Operations, University Hire (Rotational Program)",2026-06-05,not_determined_by_title,zero_unverified,,no_explicit_general_years_reviewed,,rotational_program_not_confirmed_fixed_term_employment,excluded_structural_gate,1,0,0
 ADJ-023,Adjacent,Adjacent: People / Workforce,Notion,People Analytics Lead (Recruiting),2026-06-21,advanced_title,zero_unverified,,no_explicit_general_years_reviewed,,,stored_salary_field_match,1,0,0
@@ -48,17 +39,16 @@ ADJ-046,Adjacent,Adjacent: Research,Roblox,Senior User Researcher (Safety),2026-
 ADJ-047,Adjacent,Adjacent: Data Science / Platform,Roblox,"Senior/Principal Data Scientist, AVC ( Audio/Video/Communications)",2026-08-24,advanced_title,zero_unverified,6,data_scientist,,,stored_body_text_match,1,0,0
 ADJ-048,Adjacent,Adjacent: Business / Marketing / Operations,Smokeball - Legal Software,Client Success Operations Analyst,2026-06-05,not_determined_by_title,missing,2,range_2_to_3,,,stored_body_text_match,1,0,0
 ADJ-049,Adjacent,Adjacent: Business / Marketing / Operations,Sona,Revenue Operations Analyst,2026-06-10,not_determined_by_title,zero_unverified,,no_explicit_general_years_reviewed,,,stored_salary_field_match,1,0,0
-ADJ-050,Adjacent,Adjacent: Data Science / Platform,Strava,"Lead Data Scientist, Data Products",2026-08-27,advanced_title,missing,5,data_science,,,excluded_structural_gate,1,0,0
+ADJ-050,Primary,Direct: Product / Growth,Strava,"Lead Data Scientist, Data Products",2026-08-27,advanced_title,missing,5,data_science,,,excluded_structural_gate,1,0,0
 ADJ-051,Adjacent,Adjacent: Business / Marketing / Operations,Strava,Lead Marketing Analyst,2026-07-23,advanced_title,positive,5,general_5_and_channel_specific_3,,,excluded_structural_gate,1,0,0
 ADJ-052,Adjacent,Adjacent: Business / Marketing / Operations,Strava,Lead Marketing Analyst,2026-09-09,advanced_title,positive,5,general_5_and_channel_specific_3,,,excluded_structural_gate,1,0,0
-ADJ-053,Adjacent,Adjacent: Business / Marketing / Operations,Strava,Lead Marketing Analyst (Growth Marketing),2026-06-10,advanced_title,missing,5,growth_analytics,,,stored_salary_field_match,1,1,1
-ADJ-054,Adjacent,Adjacent: Business / Marketing / Operations,Strava,Lead Marketing Analyst (Growth Marketing),2026-06-11,advanced_title,missing,5,growth_analytics,,,stored_salary_field_match,1,1,1
+ADJ-053,Primary,Direct: Product / Growth,Strava,Lead Marketing Analyst (Growth Marketing),2026-06-10,advanced_title,missing,5,growth_analytics,,,stored_salary_field_match,1,1,1
+ADJ-054,Primary,Direct: Product / Growth,Strava,Lead Marketing Analyst (Growth Marketing),2026-06-11,advanced_title,missing,5,growth_analytics,,,stored_salary_field_match,1,1,1
 ADJ-055,Adjacent,Adjacent: Business / Marketing / Operations,Synthesia,Senior Sales Operations Analyst,2026-09-24,advanced_title,missing,3,range_3_to_5,,,excluded_structural_gate,1,0,0
 ADJ-056,Adjacent,Adjacent: Research,System Inc.,General Application — Research & Science,2026-06-04,not_determined_by_title,zero_unverified,,no_explicit_general_years_reviewed,,general_application_not_confirmed_open_vacancy,excluded_structural_gate,1,0,0
-ADJ-057,Adjacent,Adjacent: Business / Marketing / Operations,Tekion,Business Analyst I - OEM,2026-06-05,not_determined_by_title,zero_unverified,4,business_analysis,,,stored_body_text_match,1,1,0
-ADJ-058,Adjacent,Adjacent: Business / Marketing / Operations,Tekion Corp,Business Analyst I - OEM,2026-06-05,not_determined_by_title,zero_unverified,4,business_analysis,,,stored_body_text_match,1,1,0
+ADJ-057,Primary,Direct: Business Data / BI,Tekion,Business Analyst I - OEM,2026-06-05,not_determined_by_title,zero_unverified,4,business_analysis,,,stored_body_text_match,1,1,0
+ADJ-058,Primary,Direct: Business Data / BI,Tekion Corp,Business Analyst I - OEM,2026-06-05,not_determined_by_title,zero_unverified,4,business_analysis,,,stored_body_text_match,1,1,0
 ADJ-059,Adjacent,Adjacent: Data Science / Platform,Tendo,Senior Clinical Data Analyst (Healthcare Analytics),2026-09-14,advanced_title,missing,5,clinical_analytics,,,excluded_structural_gate,1,0,0
-ADJ-060,Adjacent,Adjacent: Risk / Security / Compliance,Uplight,GRC Analyst,2026-06-05,not_determined_by_title,positive,1,range_1_to_3,,,stored_salary_field_match,1,0,0
 ADJ-061,Adjacent,Adjacent: Finance / Compensation,Wolters Kluwer,Financial Planning Analyst,2026-07-04,not_determined_by_title,missing,1,one_to_two,,,stored_salary_field_match,1,0,0
 ADJ-062,Adjacent,Adjacent: Finance / Compensation,Wolters Kluwer,Senior Financial Analyst,2026-06-15,advanced_title,zero_unverified,,no_explicit_general_years_reviewed,,,stored_salary_field_match,1,0,0
 ADJ-063,Adjacent,Adjacent: Finance / Compensation,Wolters Kluwer,Senior Financial Planning Analyst,2026-05-13,advanced_title,missing,5,five_or_more,,,stored_salary_field_match,1,0,0
