@@ -51,3 +51,8 @@ The current main analytical sample is 91 strict Full-time source records (28 dir
 Each task moves through: **Markdown explanation → small code cell → run/check → saved output → interpretation → Git commit → page QA**.
 
 Repository should contain no `.env`, API credentials, private self assessments, or large raw data. Keep substantive edits in reviewable commits and assign owners after the group confirms its members.
+
+## Implementation format
+- [x] Convert the existing analytical implementation to 48 Jupyter notebooks with English Markdown and sequential code cells.
+- [x] Validate notebook schemas and execute the five current core notebooks on EC2; verify nine exact output hashes.
+- [ ] Complete actual consented team assessments before running the private skill-gap notebook.
