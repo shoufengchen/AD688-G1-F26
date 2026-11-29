@@ -1,6 +1,6 @@
 ---
 title: "Career Recommendations"
-subtitle: "M04 checkpoint | Draft for M05 final interpretation"
+subtitle: "M05 | Market-based recommendations; individual assessments pending"
 ---
 
 ## 1. Target and decision
@@ -46,4 +46,4 @@ Before applying, independently verify active vacancies, qualifications and fit. 
 
 ## 6. Pending finalization
 
-The team will integrate consented real 1?5 ratings, complete market-versus-team skill gaps, and refine individual learning recommendations before final submission. No personal results are fabricated or included in this draft. Final analytics interpretation and the Word report will follow the M05 requirements.
+The team will integrate consented real 1?5 ratings, complete market-versus-team skill gaps, and refine individual learning recommendations before final submission. No personal results are fabricated or included in this draft. The [Final Analytics](final_analytics.qmd) page interprets the Option C model. The Word report remains a working draft until actual assessments and contribution details are integrated.

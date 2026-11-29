@@ -37,9 +37,10 @@ The current main analytical sample is 91 strict Full-time source records (28 dir
 
 ## M05 final analytics and report
 - [x] Select Option C: multi-criteria segmentation/ranking
-- [x] Evaluate prototype with weight, sample and missingness sensitivity checks; final interpretation pending
-- [ ] Write practical career recommendations and limitations
-- [ ] Create `final_report.qmd` and render `.docx`
+- [x] Evaluate Option C with weight, sample, missingness and pair-order agreement; interpret market-only results
+- [x] Write market-based career recommendations and limitations (individual recommendations pending)
+- [x] Create `final_report.qmd` and render working `.docx`
+- [ ] Integrate real skill-gap results, contributions, final layout review and final report release
 
 ## M06 presentation
 - [ ] Deliver 10–12 minute group presentation + 3-minute Q&A

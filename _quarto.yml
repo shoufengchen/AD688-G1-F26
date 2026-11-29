@@ -10,6 +10,7 @@ project:
     - market_baseline.qmd
     - skill_gap_analysis.qmd
     - career_scorecard.qmd
+    - final_analytics.qmd
     - career_recommendations.qmd
 
 website:
@@ -36,6 +37,8 @@ website:
         text: Skill Gap Analysis
       - href: career_scorecard.qmd
         text: Career Scorecard
+      - href: final_analytics.qmd
+        text: Final Analytics
       - href: career_recommendations.qmd
         text: Recommendations
 

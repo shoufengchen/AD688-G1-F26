@@ -1,0 +1,76 @@
+---
+title: "Final Analytics"
+subtitle: "M05 | Option C - evidence and interpretation"
+---
+
+## Analytical choice and decision problem
+
+We selected the instructor's Option C (segmentation or ranking) rather than estimating a regression or classification model on a small, concentrated sample. The unit is a career segment, not an individual vacancy. The target remains Product & Data Analytics within software publishing; adjacent segments are comparisons. The 91-record source panel contains 28 direct and 63 adjacent records.
+
+The six-criterion MCDA combines observed posting links, short-experience/nonadvanced-title signals, employer-label diversity, observed competency-profile similarity, reconciled advertised pay and known work flexibility. The agreed allocation is 50% employment, 30% skill-transfer development proxy and 20% other benefits. The weights reflect a recent graduate's priorities; they are not estimated hiring effects. Accessibility (25%) receives more weight than links (15%) and employer diversity (10%) because a large market is not necessarily accessible. Skill overlap is the only supported development proxy (30%). Pay (15%) and flexibility (5%) are secondary benefits. No personal skill fit enters the market score.
+
+## Result and score decomposition
+
+| Career segment | Postings | Employment /50 | Development /30 | Benefits /20 | Total /100 |
+| --- | --- | --- | --- | --- | --- |
+| Product / Growth | 21 | 24.4 | 22.2 | 11.2 | 57.9 |
+| Data Science / Platform | 19 | 20.4 | 12.8 | 14.0 | 47.1 |
+| Risk / Security / Compliance | 12 | 17.4 | 19.0 | 9.7 | 46.2 |
+| People / Workforce | 7 | 19.9 | 17.7 | 6.9 | 44.5 |
+| Business / Marketing / Operations | 12 | 18.1 | 20.2 | 3.2 | 41.5 |
+| Research | 5 | 11.4 | 21.6 | 8.2 | 41.2 |
+| Finance / Compensation | 8 | 16.9 | 20.0 | 2.1 | 39.0 |
+| Business Data / BI | 5 | Not scored | 15.5 | Not scored | Not scored |
+| Experimentation | 2 | Not scored | Not scored | Not scored | Not scored |
+
+Partial group points are shown for unscored segments when evidence exists; they must not be summed into a substitute composite. Product/Growth scores 57.9, ahead of Data Science/Platform (47.1) and Risk/Compliance (46.2). Its 24.4 employment points include 15.0 points from observed links but only 2.8 from the accessibility signal. Its development contribution is 22.2. The two short-experience candidates among 21 postings are a more direct warning for a graduate than the composite rank. Data Science/Platform derives stronger pay points but lower skill-overlap and diversity points; 18 of its 19 titles have advanced markers. Risk/Compliance is close in total but the mapped general-analytics skills are sparse and do not cover all specialist requirements.
+
+| Criterion | Product/Growth | Data Science/Platform | Risk/Compliance |
+| --- | --- | --- | --- |
+| Accessibility | 11.1 | 7.1 | 9.1 |
+| Opportunity | 100.0 | 94.4 | 50.0 |
+| Diversity | 66.2 | 44.3 | 76.4 |
+| Transferability | 74.2 | 42.5 | 63.4 |
+| Compensation | 71.3 | 83.9 | 45.9 |
+| Flexibility | 11.1 | 27.3 | 57.1 |
+
+![](figures/graduate_mcda/scorecard.svg){fig-alt="Weighted contributions to the seven complete career-segment scores" width=100%}
+
+Business Data/BI and Experimentation are core segments, but lack the minimum evidence for a complete score. The model is a decision aid, not a reason to discard them.
+
+## Evaluation of ranking performance
+
+We assess reproducibility, consistency and sensitivity rather than prediction accuracy: no verified hiring-outcome labels exist. The four Step 31 data outputs were reproduced byte-for-byte on authorized EC2, and the M04 test suite passed all 18 tests. All scores can be reconstructed from the documented variables and weights. No ROC, RMSE or out-of-sample hiring accuracy is claimed.
+
+Pair-order agreement compares the order of each unordered pair of segments ranked in both a sensitivity scenario and the combined default. The denominator is the number of common pairs, not all nine segments; a single eligible segment provides no comparison. The measure is descriptive agreement, not a confidence interval or predictive metric.
+
+| Scenario | Combined common n | Agreement | Latest-link common n | Agreement |
+| --- | --- | --- | --- | --- |
+| Default 50-30-20 | 7 | 100.0% | 6 | 93.3% |
+| Accessibility emphasis | 7 | 85.7% | 6 | 80.0% |
+| Opportunity emphasis | 7 | 95.2% | 6 | 93.3% |
+| Benefits emphasis within 20% | 7 | 90.5% | 6 | 86.7% |
+| Employment 60-25-15 sensitivity | 7 | 95.2% | 6 | 100.0% |
+| Development 40-40-20 sensitivity | 7 | 90.5% | 6 | 93.3% |
+| Strict skill mentions >=2 | 6 | 100.0% | 5 | 100.0% |
+
+Product/Growth is first in all six predefined weight scenarios in both the combined and latest-link views and also under the stricter skill-mention rule. The latest-link default reverses the second and third places, with 93.3% pair-order agreement across six common segments. The combined weight-only scenarios preserve 85.7% to 95.2% of pair orders relative to the default (excluding the identical default). The stricter two-mention rule preserves the ordering of six common segments but reduces coverage; this is not evidence of stability for the missing segment.
+
+Employer exclusion is more consequential: removing Roblox and Strava leaves 48 records but only one scoreable segment, so no meaningful ranking agreement is defined. This is a coverage failure under the fixed gates, not an alternative winner. The limited missingness bounds (varying unknown experience and work-mode assumptions only) leave Product/Growth's lower score of 57.2 above every other scoreable segment's upper bound (largest upper bound 48.2). These bounds hold pay, skills, links and diversity fixed and do not capture all sources of uncertainty.
+
+![](figures/graduate_mcda/missingness.svg){fig-alt="Limited sensitivity ranges for unknown experience and work mode" width=100%}
+
+## Decision implications and limitations
+
+Prioritize searching Product/Growth and Business Data/BI roles within the core pathway, checking each actual advertisement for entry eligibility and current vacancy status. Treat Data Science and other adjacent roles as comparison options depending on the applicant's domain and technical skills. Do not infer that high scores correspond to easy hiring. Use SQL/Python and reproducible data-pipeline projects as transferable learning priorities, then specialize in product metrics, BI or experimentation. Actual individual skill-gap recommendations require real team self-ratings and remain pending.
+
+This is a bounded, employer-concentrated 2026 posting snapshot. The score does not establish graduate salary, future market growth, causal returns to skills, promotions, job authorization, or personal hiring probability. The 11 mapped skills omit some specialist requirements; cosine is symmetric profile overlap, not observed occupational mobility. Full scoring gates are analyst-selected minimums, not statistical reliability thresholds. The sample is not representative of all U.S. software publishers.
+
+## Reproducible artifacts
+
+- [Score contributions](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step33_score_contributions.csv)
+- [Rank agreement](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step33_rank_robustness.csv)
+- [Missingness comparisons](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step33_missingness_comparison.csv)
+- [Analysis script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/step33_final_option_c.py)
+
+See [Career Scorecard](career_scorecard.qmd) for full definitions and interactive weights, and [Career Recommendations](career_recommendations.qmd) for action steps. The market-only final analytics are complete; final submission remains pending team assessment and contribution confirmation.

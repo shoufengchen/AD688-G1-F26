@@ -104,3 +104,5 @@ Never commit `.env`, API keys, credentials, private student assessments, or bulk
 **Step 31 - Graduate-first MCDA (current):** six evidence-derived criteria, 50/30/20 group allocation, 91/77/48 sample views, fixed evidence gates, cosine skill-transfer proxy, missing-field bounds and interactive preferences. Step 30 is historical. No future growth, promotion or hiring prediction.
 
 **Step 32 - M04 technical checkpoint:** frozen core/adjacent scope, 18 passing tests, four exact EC2 output hashes, and market-based recommendations draft. Full readiness remains pending actual consented team assessments and contribution/access confirmation. See [checkpoint](docs/STEP32_M04_CHECKPOINT.md).
+
+**Step 33 - M05 final market analytics and report draft:** Option C decomposition, pair-order agreement, limited unknown-data comparisons and English Quarto Word working report. See [Final Analytics](final_analytics.qmd) and [research record](docs/STEP33_M05_FINAL_ANALYTICS.md). Final submission remains pending actual team assessments and confirmed contributions.
