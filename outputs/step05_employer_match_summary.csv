@@ -1,11 +1,11 @@
 source_employer,matched_name_variants,raw_matched_rows,distinct_job_ids,not_flagged_duplicate_rows,v3_naics_breakdown,source_profile_naics_2022,profile_date,match_method,review_note
-Microsoft Corporation,Microsoft,1296,1296,1283,541512:1289; (missing):7,513210,2022-07-01,exact name or pre-reviewed alias (no fuzzy matches),Current V3 NAICS may differ from historical external profile
-Vmware Inc,,0,0,0,(no matches),513210,2022-07-01,exact name or pre-reviewed alias (no fuzzy matches),Parent Broadcom NOT automatically matched
-Oracle Corporation,Oracle,60,60,44,(missing):60,513210,2022-07-01,exact name or pre-reviewed alias (no fuzzy matches),Current V3 NAICS may differ from historical external profile
-Intuit Inc,Intuit,15,15,3,(missing):15,513210,2022-07-01,exact name or pre-reviewed alias (no fuzzy matches),Current V3 NAICS may differ from historical external profile
-Salesforce Inc,Salesforce,101,101,85,541512:101,513210,2022-07-01,exact name or pre-reviewed alias (no fuzzy matches),Current V3 NAICS may differ from historical external profile
-Activision Blizzard Inc,,0,0,0,(no matches),513210,2022-07-01,exact name or pre-reviewed alias (no fuzzy matches),Parent Microsoft NOT automatically counted; avoid double counting
-Block Inc,Square; Block,307,307,276,(missing):293; 522320:14,513210,2022-07-01,exact name or pre-reviewed alias (no fuzzy matches),"Square brand exact alias, manual entity check before sample inclusion"
-Global Payments Inc,Global Payments Inc.,8,8,3,(missing):8,513210,2022-07-01,exact name or pre-reviewed alias (no fuzzy matches),Current V3 NAICS may differ from historical external profile
-Adobe Inc,Adobe,348,348,346,(missing):348,513210,2022-07-01,exact name or pre-reviewed alias (no fuzzy matches),Current V3 NAICS may differ from historical external profile
-Zillow Group Inc,,0,0,0,(no matches),513210,2022-07-01,exact name or pre-reviewed alias (no fuzzy matches),Current V3 NAICS may differ from historical external profile
+Microsoft Corporation,Microsoft,1296,1296,1283,541512:1289; (missing):7,513210,2022-07-01,normalized exact name or predefined alias; no fuzzy matches,Current V3 NAICS may differ from historical external profile
+Vmware Inc,,0,0,0,(no matches),513210,2022-07-01,normalized exact name or predefined alias; no fuzzy matches,Parent Broadcom NOT automatically matched
+Oracle Corporation,Oracle,60,60,44,(missing):60,513210,2022-07-01,normalized exact name or predefined alias; no fuzzy matches,Current V3 NAICS may differ from historical external profile
+Intuit Inc,Intuit,15,15,3,(missing):15,513210,2022-07-01,normalized exact name or predefined alias; no fuzzy matches,Current V3 NAICS may differ from historical external profile
+Salesforce Inc,Salesforce,101,101,85,541512:101,513210,2022-07-01,normalized exact name or predefined alias; no fuzzy matches,Current V3 NAICS may differ from historical external profile
+Activision Blizzard Inc,,0,0,0,(no matches),513210,2022-07-01,normalized exact name or predefined alias; no fuzzy matches,Parent Microsoft NOT automatically counted; avoid double counting
+Block Inc,Square; Block,307,307,276,(missing):293; 522320:14,513210,2022-07-01,normalized exact name or predefined alias; no fuzzy matches,"Square brand exact alias, manual entity check before sample inclusion"
+Global Payments Inc,Global Payments Inc.,8,8,3,(missing):8,513210,2022-07-01,normalized exact name or predefined alias; no fuzzy matches,Current V3 NAICS may differ from historical external profile
+Adobe Inc,Adobe,348,348,346,(missing):348,513210,2022-07-01,normalized exact name or predefined alias; no fuzzy matches,Current V3 NAICS may differ from historical external profile
+Zillow Group Inc,,0,0,0,(no matches),513210,2022-07-01,normalized exact name or predefined alias; no fuzzy matches,Current V3 NAICS may differ from historical external profile

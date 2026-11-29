@@ -1,9 +1,9 @@
 source_employer,dataset_company_name,matched_rows,verification
-Microsoft Corporation,Microsoft,1296,exact reviewed alias; check ownership/current NAICS
-Oracle Corporation,Oracle,60,exact reviewed alias; check ownership/current NAICS
-Intuit Inc,Intuit,15,exact reviewed alias; check ownership/current NAICS
-Salesforce Inc,Salesforce,101,exact reviewed alias; check ownership/current NAICS
-Block Inc,Block,293,exact reviewed alias; check ownership/current NAICS
-Block Inc,Square,14,exact reviewed alias; check ownership/current NAICS
-Global Payments Inc,Global Payments Inc.,8,exact reviewed alias; check ownership/current NAICS
-Adobe Inc,Adobe,348,exact reviewed alias; check ownership/current NAICS
+Microsoft Corporation,Microsoft,1296,normalized name/predefined alias match; entity identity and current NAICS require verification
+Oracle Corporation,Oracle,60,normalized name/predefined alias match; entity identity and current NAICS require verification
+Intuit Inc,Intuit,15,normalized name/predefined alias match; entity identity and current NAICS require verification
+Salesforce Inc,Salesforce,101,normalized name/predefined alias match; entity identity and current NAICS require verification
+Block Inc,Block,293,normalized name/predefined alias match; entity identity and current NAICS require verification
+Block Inc,Square,14,normalized name/predefined alias match; entity identity and current NAICS require verification
+Global Payments Inc,Global Payments Inc.,8,normalized name/predefined alias match; entity identity and current NAICS require verification
+Adobe Inc,Adobe,348,normalized name/predefined alias match; entity identity and current NAICS require verification

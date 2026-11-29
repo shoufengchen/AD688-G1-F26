@@ -118,7 +118,7 @@ overall=Counter()
 work_type_counts=Counter()
 not_duplicate_flagged=0
 all_ids=set()
-for batch in dataset.scanner(columns=fields,filter=ds.field("V3_EMPLOYER_NAICS_CODE")=="513210",batch_size=2048).to_batches():
+for batch in dataset.scanner(batch_readahead=1,fragment_readahead=1,use_threads=False,columns=fields,filter=ds.field("V3_EMPLOYER_NAICS_CODE")=="513210",batch_size=256).to_batches():
     d=batch.to_pydict()
     for i,rawtitle in enumerate(d["TITLE_RAW"]):
         if d["IS_DUPLICATE"][i] is True:continue

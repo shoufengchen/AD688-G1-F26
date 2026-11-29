@@ -1,0 +1,23 @@
+{
+  "review_type": "AI-assisted stored-description review; no independent second reviewer",
+  "reviewed_records": 151,
+  "overall_decisions": {
+    "direct": 33,
+    "adjacent": 52,
+    "exclude": 58,
+    "insufficient_evidence": 8
+  },
+  "legacy_panel_decisions": {
+    "direct": 33,
+    "adjacent": 48,
+    "exclude": 10
+  },
+  "excluded_sample_decisions": {
+    "exclude": 48,
+    "adjacent": 4,
+    "insufficient_evidence": 8
+  },
+  "legacy_panel_records": 91,
+  "adjacent_promoted_to_direct": 5,
+  "policy": "The 91-record panel remains a legacy reproducibility view with review labels. Reconcile proposed removals, stratum changes and new candidates before updating downstream results. The sample reviews 60 of 1791 unreviewed exclusions, not complete recall. General applications and rotational listings are not verified vacancies."
+}

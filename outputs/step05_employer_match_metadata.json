@@ -2,7 +2,7 @@
   "jobs_2026_source": "Oct 19 2026 US V3 as described in README",
   "source_parquet_parts": 20,
   "source_rows_seen": 815193,
-  "employer_search_type": "ten source-listed employers; exact name or reviewed aliases only",
+  "employer_search_type": "ten historical employer names; normalized exact names or predefined aliases only",
   "matching_employers": 7,
   "unmatched_employers": [
     "Vmware Inc",

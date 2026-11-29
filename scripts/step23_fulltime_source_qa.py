@@ -50,7 +50,7 @@ def advanced(t):
         return "advanced_title"
     return "not_determined_by_title"
 records=[]
-for b in dataset.scanner(columns=fields,filter=ds.field("V3_EMPLOYER_NAICS_CODE")=="513210",batch_size=1024).to_batches():
+for b in dataset.scanner(batch_readahead=1,fragment_readahead=1,use_threads=False,columns=fields,filter=ds.field("V3_EMPLOYER_NAICS_CODE")=="513210",batch_size=256).to_batches():
     d=b.to_pydict()
     for i,t in enumerate(d["TITLE_RAW"]):
         if d["IS_DUPLICATE"][i] is True:continue

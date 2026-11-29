@@ -1,16 +1,20 @@
 {
-  "step": "Instructor Step 5 / Supplementary NAICS evidence audit",
-  "profiles_source": "NAICS Association, date of report 2022-07-01",
+  "step": "Historical employer shortlist / source NAICS reconciliation",
+  "project_naics_group": "5132",
+  "corresponding_us_naics_2022": "513210",
+  "industry": "Software Publishers",
+  "classification_note": "5132 is the NAICS 2022 four-digit industry group. 513210 is its corresponding U.S. six-digit industry. Source codes are retained as recorded.",
+  "profiles_source": "NAICS Association",
+  "historical_profile_date": "2022-07-01",
   "matched_employers": 7,
   "not_matched_employers": 3,
   "totals": {
     "raw_rows": 2135,
     "nonduplicate_rows": 2040,
-    "same_513210_rows": 0,
+    "same_5132_rows": 0,
     "other_code_rows": 1404,
     "missing_naics_rows": 731
   },
-  "important_conclusion": "No Jobs_2026 V3 5132 codes among these 10 externally listed historical employer names under current reviewed matching. Does not imply that none of these companies are software publishers.",
-  "separate_issue": "The NAICS-coded 5132 cohort is an additional dataset analysis, not a replacement for the teacher-mandated top-10 employer name search.",
-  "next": "Complete any defensible legal-entity alias review, then summarize Step 5 findings before moving to teacher Step 6 (Research Introduction)."
+  "scope_note": "These counts describe matches to ten historical employer names, not the full software-publishing industry sample.",
+  "interpretation_note": "Missing or conflicting source NAICS does not establish an employer's actual industry classification. The historical shortlist is not a current hiring ranking."
 }
