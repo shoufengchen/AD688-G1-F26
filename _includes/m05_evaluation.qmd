@@ -1,0 +1,17 @@
+We assess reproducibility, consistency and sensitivity rather than prediction accuracy: no verified hiring-outcome labels exist. The four Step 31 data outputs were reproduced byte-for-byte on authorized EC2, and the M04 test suite passed all 18 tests. All scores can be reconstructed from the documented variables and weights. No ROC, RMSE or out-of-sample hiring accuracy is claimed.
+
+Pair-order agreement compares the order of each unordered pair of segments ranked in both a sensitivity scenario and the combined default. The denominator is the number of common pairs, not all nine segments; a single eligible segment provides no comparison. The measure is descriptive agreement, not a confidence interval or predictive metric.
+
+| Scenario | Combined common n | Agreement | Latest-link common n | Agreement |
+| --- | --- | --- | --- | --- |
+| Default 50-30-20 | 7 | 100.0% | 6 | 93.3% |
+| Accessibility emphasis | 7 | 85.7% | 6 | 80.0% |
+| Opportunity emphasis | 7 | 95.2% | 6 | 93.3% |
+| Benefits emphasis within 20% | 7 | 90.5% | 6 | 86.7% |
+| Employment 60-25-15 sensitivity | 7 | 95.2% | 6 | 100.0% |
+| Development 40-40-20 sensitivity | 7 | 90.5% | 6 | 93.3% |
+| Strict skill mentions >=2 | 6 | 100.0% | 5 | 100.0% |
+
+Product/Growth is first in all six predefined weight scenarios in both the combined and latest-link views and also under the stricter skill-mention rule. The latest-link default reverses the second and third places, with 93.3% pair-order agreement across six common segments. The combined weight-only scenarios preserve 85.7% to 95.2% of pair orders relative to the default (excluding the identical default). The stricter two-mention rule preserves the ordering of six common segments but reduces coverage; this is not evidence of stability for the missing segment.
+
+Employer exclusion is more consequential: removing Roblox and Strava leaves 48 records but only one scoreable segment, so no meaningful ranking agreement is defined. This is a coverage failure under the fixed gates, not an alternative winner. The limited missingness bounds (varying unknown experience and work-mode assumptions only) leave Product/Growth's lower score of 57.2 above every other scoreable segment's upper bound (largest upper bound 48.2). These bounds hold pay, skills, links and diversity fixed and do not capture all sources of uncertainty.

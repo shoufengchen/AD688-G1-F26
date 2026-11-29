@@ -1,0 +1,1 @@
+The fallback location labels appear in 63 records; 28 lack a usable label. These are raw or harmonized location mentions, including compound and regional labels (e.g., California and combined CA/New York), not verified cities/states. No state map or regional wage comparison is supported.

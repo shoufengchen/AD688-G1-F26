@@ -1,0 +1,5 @@
+| Member | Core-priority learning plan | Evidence of completion |
+| --- | --- | --- |
+| A | SQL joins, CTEs and window functions; Spark data pipeline; product funnel/retention metrics | Tested SQL queries, a validated Parquet pipeline and a KPI notebook. |
+| B | SQL analytical queries; data engineering; causal reasoning | Reproducible pipeline, SQL case and an experiment-design memo explaining confounding. |
+| C | Python analysis; statistical inference/model diagnostics; machine learning | Independent Python notebook, evaluated baseline model, and interpretation of uncertainty. |

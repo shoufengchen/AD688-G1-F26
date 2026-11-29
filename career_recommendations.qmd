@@ -30,17 +30,9 @@ Other adjacent categories remain comparison evidence in the scorecard. The score
 
 The 91-record combined and 28-record core benchmarks agree on SQL, data engineering and machine learning as the three largest team learning priorities. Core weighting moves product analytics above Python. Treat SQL and engineering as foundational; develop ML through a small evaluated model where relevant, while emphasizing product metrics and decision communication in the shared portfolio.
 
-| Member | Combined top 3 | Core top 3 |
-| --- | --- | --- |
-| A | SQL; Data engineering; Machine learning | SQL; Data engineering; Product analytics |
-| B | SQL; Data engineering; Causal inference | SQL; Data engineering; Causal inference |
-| C | Python; Statistical modeling; Machine learning | Python; Statistical modeling; Machine learning |
+{{< include _includes/m05_member_priorities.qmd >}}
 
-| Member | Core-priority learning plan | Evidence of completion |
-| --- | --- | --- |
-| A | SQL joins, CTEs and window functions; Spark data pipeline; product funnel/retention metrics | Tested SQL queries, a validated Parquet pipeline and a KPI notebook. |
-| B | SQL analytical queries; data engineering; causal reasoning | Reproducible pipeline, SQL case and an experiment-design memo explaining confounding. |
-| C | Python analysis; statistical inference/model diagnostics; machine learning | Independent Python notebook, evaluated baseline model, and interpretation of uncertainty. |
+{{< include _includes/m05_member_plan.qmd >}}
 
 ### Shared portfolio project
 

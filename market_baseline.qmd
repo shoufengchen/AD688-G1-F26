@@ -49,11 +49,11 @@ The combined median is $216,000, lower than the narrower direct snapshot. Exclud
 
 ![](figures/expanded_scope/arrangement.svg)
 
-31 onsite, 11 hybrid, 3 remote, and 46 unknown. Unknown is not imputed to onsite.
+{{< include _includes/m05_arrangement.qmd >}}
 
 ![](figures/expanded_scope/locations.svg)
 
-The fallback location labels appear in 63 records; 28 lack a usable label. These are raw or harmonized location mentions, including compound and regional labels (e.g., California and combined CA/New York), not verified cities/states. No state map or regional wage comparison is supported.
+{{< include _includes/m05_location.qmd >}}
 
 ![](figures/expanded_scope/experience.svg)
 

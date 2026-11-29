@@ -1,0 +1,5 @@
+| Member | Combined top 3 | Core top 3 |
+| --- | --- | --- |
+| A | SQL; Data engineering; Machine learning | SQL; Data engineering; Product analytics |
+| B | SQL; Data engineering; Causal inference | SQL; Data engineering; Causal inference |
+| C | Python; Statistical modeling; Machine learning | Python; Statistical modeling; Machine learning |

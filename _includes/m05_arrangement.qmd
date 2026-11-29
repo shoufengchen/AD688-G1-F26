@@ -1,0 +1,1 @@
+31 onsite, 11 hybrid, 3 remote, and 46 unknown. Unknown is not imputed to onsite.

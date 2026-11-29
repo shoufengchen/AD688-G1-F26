@@ -1,0 +1,24 @@
+{
+  "module": "M05",
+  "base": "5ba9d81 plus local M04 checkpoint",
+  "research_scope": "unchanged; 91 combined / 28 direct",
+  "shared_includes": 12,
+  "pages_rendered": 10,
+  "local_relative_resource_references": 332,
+  "missing_resources": 0,
+  "regression_tests_passed": 18,
+  "docx_tables": 8,
+  "docx_figure_placements": 8,
+  "unchanged_protected_files": 176,
+  "author_names_verified": true,
+  "reference_markers_rendered": true,
+  "manual_confirmations_pending": [
+    "actual team contributions",
+    "instructor access",
+    "standup facilitator/date",
+    "manual publication and final submission"
+  ],
+  "notes": "Structural Word validation, no new external literature retrieval; full visual layout review of regenerated report not yet completed.",
+  "previous_live_pages_http_200": 10,
+  "live_revision": "5ba9d81; newly prepared local updates not published"
+}
