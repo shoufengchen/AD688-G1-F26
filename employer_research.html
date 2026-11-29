@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Employer Research — Instructor Step 4 – AD688 | Software Analytics Career Compass</title>
+<title>Employer Research — Instructor Step 4 – Career Compass</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -74,6 +74,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
 
 
 </head>
@@ -86,49 +87,63 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">AD688 | Software Analytics Career Compass</span>
+    <span class="navbar-title">Career Compass</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="./index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./introduction.html"> 
-<span class="menu-text">Scope &amp; Rationale</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Research</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-research">    
+        <li>
+    <a class="dropdown-item" href="./introduction.html">
+ <span class="dropdown-text">Scope &amp; Rationale</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./methodology.html"> 
-<span class="menu-text">Methodology</span></a>
+        <li>
+    <a class="dropdown-item" href="./methodology.html">
+ <span class="dropdown-text">Methodology</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="./employer_research.html" aria-current="page"> 
-<span class="menu-text">Employer Research</span></a>
+        <li>
+    <a class="dropdown-item" href="./employer_research.html">
+ <span class="dropdown-text">Employer Research</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./data_preparation.html"> 
-<span class="menu-text">Data Preparation</span></a>
+        <li>
+    <a class="dropdown-item" href="./data_preparation.html">
+ <span class="dropdown-text">Data Preparation</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./market_baseline.html"> 
-<span class="menu-text">Market Baseline</span></a>
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-findings" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Findings</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-findings">    
+        <li>
+    <a class="dropdown-item" href="./market_baseline.html">
+ <span class="dropdown-text">Market Baseline</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./skill_gap_analysis.html"> 
-<span class="menu-text">Skill Gap Analysis</span></a>
+        <li>
+    <a class="dropdown-item" href="./skill_gap_analysis.html">
+ <span class="dropdown-text">Skills &amp; Team Assessment</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./career_scorecard.html"> 
-<span class="menu-text">Career Scorecard</span></a>
+        <li>
+    <a class="dropdown-item" href="./final_analytics.html">
+ <span class="dropdown-text">Final Analytics</span></a>
   </li>  
+    </ul>
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="./final_analytics.html"> 
-<span class="menu-text">Final Analytics</span></a>
+    <a class="nav-link" href="./career_scorecard.html#interactive-preference-explorer"> 
+<span class="menu-text">Explore Scorecard</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./career_recommendations.html"> 
@@ -803,13 +818,24 @@ Warning
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>Career Compass · BU MET AD688 · Group 1</p>
+</div>   
     <div class="nav-footer-center">
-<p>BU MET AD688 • Group 1 • Research prototype</p>
-</div>
-    <div class="nav-footer-right">
       &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="./introduction.html">
+<p>Research scope</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/shoufengchen/AD688-G1-F26">
+<p>Source &amp; notebooks</p>
+</a>
+  </li>  
+</ul>
     </div>
   </div>
 </footer>
@@ -817,4 +843,5 @@ Warning
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
