@@ -7,7 +7,7 @@ subtitle: "M03 | Graduate-first evidence-based MCDA"
 
 Which software-publishing analytics pathways balance immediate employability and transferable skill development for recent business analytics graduates? The current population is 91 reviewed strict Full-time source postings (28 direct, 63 adjacent) in NAICS 513210. The 77 canonical links are not verified vacancies. This model supersedes the three-criterion prototype. The 28 direct postings define the target pathway; the 63 adjacent postings provide comparisons, not independent target pathways. The team selected **50% employment feasibility, 30% development proxy, 20% other benefits**. Only criteria supported by our dataset enter the model.
 
-## 2. Six criteria (0?100)
+## 2. Six criteria (0–100)
 
 {{< include _includes/m05_scorecard_criteria.qmd >}}
 
@@ -28,8 +28,8 @@ A composite requires at least five source records and three reviewed numeric exp
 | Business / Marketing / Operations | 12 | 9.1 | 50.0 | 83.3 | 67.3 | 5.0 | 50.0 | 41.5 |
 | Research | 5 | 0.0 | 27.8 | 72.0 | 72.0 | 54.8 | 0.0 | 41.2 |
 | Finance / Compensation | 8 | 14.3 | 38.9 | 75.0 | 66.7 | 13.8 | 0.0 | 39.0 |
-| Business Data / BI | 5 | ? | 22.2 | 72.0 | 51.8 | ? | 100.0 | ? |
-| Experimentation | 2 | ? | 5.6 | 0.0 | ? | ? | ? | ? |
+| Business Data / BI | 5 | — | 22.2 | 72.0 | 51.8 | — | 100.0 | — |
+| Experimentation | 2 | — | 5.6 | 0.0 | — | — | — | — |
 
 ![](figures/graduate_mcda/scorecard.svg)
 
@@ -70,7 +70,7 @@ The first four scenarios retain 50/30/20; the last two test alternative allocati
 | --- | --- | --- | --- | --- |
 | Combined | 7 | Product / Growth (57.9) | Data Science / Platform (47.1) | Risk / Security / Compliance (46.2) |
 | Latest link | 6 | Product / Growth (58.7) | Risk / Security / Compliance (46.5) | Data Science / Platform (46.3) |
-| Exclude Roblox and Strava | 1 | Business / Marketing / Operations (38.4) | ? | ? |
+| Exclude Roblox and Strava | 1 | Business / Marketing / Operations (38.4) | — | — |
 
 The strict two-mention test leaves six scoreable combined segments. Excluding Roblox and Strava leaves only one segment meeting all six evidence criteria, so there is no meaningful comparative ranking in that view. Different scoreable populations must not be treated as equivalent.
 
@@ -78,12 +78,12 @@ The strict two-mention test leaves six scoreable combined segments. Excluding Ro
 
 The displayed ranges vary only unknown accessibility and flexible-mode assumptions, holding other criteria fixed; they are not confidence intervals. Accessibility lower bound uses known short/nonadvanced records over all postings; upper additionally includes unknown-years/nonadvanced records. Flexibility lower/upper assign none/all unknown modes to flexible. No actual graduate eligibility, future growth, wage growth or advancement is inferred.
 
-## 6. Interactive preference explorer
+## 6. Interactive preference explorer {#interactive-preference-explorer}
 
 Adjust all six weights or select a sample view. Weights normalize by their positive total; the agreed default is 50/30/20. An all-zero selection produces no ranking. Fixed evidence gates remain in effect even with zero weight on a criterion. No individual data is used.
 
 ```{=html}
-<div id="mcda-explorer" style="border:1px solid #b4c3cc;padding:1rem;border-radius:8px">
+<div id="mcda-explorer">
 <label for="mcda-view"><strong>Sample view</strong></label>
 <select id="mcda-view" class="form-select mb-3"><option>Combined</option><option>Latest link</option><option>Exclude Roblox and Strava</option></select>
 <div id="mcda-sliders"></div>
