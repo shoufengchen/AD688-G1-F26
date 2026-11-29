@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Data Preparation – AD688 | Software Analytics Career Compass</title>
+<title>Data Preparation – Career Compass</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -81,7 +81,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-ede5420abe7d996caac3397952b53657.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-957f9445a19def1f543334e9baebb87f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -109,6 +109,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     "search-label": "Search"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
 
 
 </head>
@@ -121,49 +122,63 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">AD688 | Software Analytics Career Compass</span>
+    <span class="navbar-title">Career Compass</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="./index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./introduction.html"> 
-<span class="menu-text">Scope &amp; Rationale</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Research</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-research">    
+        <li>
+    <a class="dropdown-item" href="./introduction.html">
+ <span class="dropdown-text">Scope &amp; Rationale</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./methodology.html"> 
-<span class="menu-text">Methodology</span></a>
+        <li>
+    <a class="dropdown-item" href="./methodology.html">
+ <span class="dropdown-text">Methodology</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./employer_research.html"> 
-<span class="menu-text">Employer Research</span></a>
+        <li>
+    <a class="dropdown-item" href="./employer_research.html">
+ <span class="dropdown-text">Employer Research</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="./data_preparation.html" aria-current="page"> 
-<span class="menu-text">Data Preparation</span></a>
+        <li>
+    <a class="dropdown-item" href="./data_preparation.html">
+ <span class="dropdown-text">Data Preparation</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./market_baseline.html"> 
-<span class="menu-text">Market Baseline</span></a>
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-findings" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Findings</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-findings">    
+        <li>
+    <a class="dropdown-item" href="./market_baseline.html">
+ <span class="dropdown-text">Market Baseline</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./skill_gap_analysis.html"> 
-<span class="menu-text">Skill Gap Analysis</span></a>
+        <li>
+    <a class="dropdown-item" href="./skill_gap_analysis.html">
+ <span class="dropdown-text">Skills &amp; Team Assessment</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./career_scorecard.html"> 
-<span class="menu-text">Career Scorecard</span></a>
+        <li>
+    <a class="dropdown-item" href="./final_analytics.html">
+ <span class="dropdown-text">Final Analytics</span></a>
   </li>  
+    </ul>
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="./final_analytics.html"> 
-<span class="menu-text">Final Analytics</span></a>
+    <a class="nav-link" href="./career_scorecard.html#interactive-preference-explorer"> 
+<span class="menu-text">Explore Scorecard</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./career_recommendations.html"> 
@@ -192,7 +207,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#salary-source-sensitivity" id="toc-salary-source-sensitivity" class="nav-link" data-scroll-target="#salary-source-sensitivity">Salary-source sensitivity</a></li>
   <li><a href="#reproduction-and-current-evidence" id="toc-reproduction-and-current-evidence" class="nav-link" data-scroll-target="#reproduction-and-current-evidence">Reproduction and current evidence</a></li>
   </ul></li>
-  <li><a href="#historical-data-preparation-and-selection-audit-steps-128" id="toc-historical-data-preparation-and-selection-audit-steps-128" class="nav-link" data-scroll-target="#historical-data-preparation-and-selection-audit-steps-128">Historical data preparation and selection audit (Steps 1?28)</a></li>
+  <li><a href="#historical-data-preparation-and-selection-audit-steps-128" id="toc-historical-data-preparation-and-selection-audit-steps-128" class="nav-link" data-scroll-target="#historical-data-preparation-and-selection-audit-steps-128">Historical data preparation and selection audit (Steps 1–28)</a></li>
   <li><a href="#research-purpose" id="toc-research-purpose" class="nav-link" data-scroll-target="#research-purpose">Research purpose</a></li>
   <li><a href="#data-provenance-and-current-scope" id="toc-data-provenance-and-current-scope" class="nav-link" data-scroll-target="#data-provenance-and-current-scope">1. Data provenance and current scope</a></li>
   <li><a href="#data-processing-plan" id="toc-data-processing-plan" class="nav-link" data-scroll-target="#data-processing-plan">2. Data processing plan</a></li>
@@ -245,6 +260,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Method review: what still needs validation
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The source-matched QA establishes consistency with saved records. It does not establish that title-based screening captures every relevant role. Record-level duty checks and a stratified review of excluded titles remain recommended. Strict Full-time and exact source-coded <code>513210</code> rules also limit coverage. Reviewed experience statements mix required, preferred, domain-specific and degree-conditional routes; a strict minimum-requirement accessibility sensitivity has not yet been established.</p>
+</div>
+</div>
 <section id="current-source-quality-audit-step-29-active-91-record-scope" class="level2">
 <h2 class="anchored" data-anchor-id="current-source-quality-audit-step-29-active-91-record-scope">Current source quality audit (Step 29; active 91-record scope)</h2>
 <p>All 91 records were matched to the saved original Parquet data and rechecked for exact 513210 industry code, duplicate flag and strict Full-time selection. The 91-record main population, 28 direct and 63 adjacent, supersedes all earlier direct-only analysis. Two rotational program listings and one general application are flagged as special listing types; they are source postings, not confirmed independently open vacancies. No posting is counted as verified available today.</p>
@@ -453,7 +481,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 </section>
 <section id="historical-data-preparation-and-selection-audit-steps-128" class="level2">
-<h2 class="anchored" data-anchor-id="historical-data-preparation-and-selection-audit-steps-128">Historical data preparation and selection audit (Steps 1?28)</h2>
+<h2 class="anchored" data-anchor-id="historical-data-preparation-and-selection-audit-steps-128">Historical data preparation and selection audit (Steps 1–28)</h2>
 <p>The following sections retain original sequential evidence; prior 28-record statistics are historical direct-stratum comparisons, not the current main sample.</p>
 </section>
 <section id="research-purpose" class="level2">
@@ -1565,13 +1593,24 @@ Important
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>Career Compass · BU MET AD688 · Group 1</p>
+</div>   
     <div class="nav-footer-center">
-<p>BU MET AD688 • Group 1 • Research prototype</p>
-</div>
-    <div class="nav-footer-right">
       &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="./introduction.html">
+<p>Research scope</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/shoufengchen/AD688-G1-F26">
+<p>Source &amp; notebooks</p>
+</a>
+  </li>  
+</ul>
     </div>
   </div>
 </footer>
@@ -1579,4 +1618,5 @@ Important
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

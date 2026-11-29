@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Skill Gap Analysis – AD688 | Software Analytics Career Compass</title>
+<title>Skill Gap Analysis – Career Compass</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-ede5420abe7d996caac3397952b53657.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-957f9445a19def1f543334e9baebb87f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -74,6 +74,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
 
 
 </head>
@@ -86,49 +87,63 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">AD688 | Software Analytics Career Compass</span>
+    <span class="navbar-title">Career Compass</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="./index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./introduction.html"> 
-<span class="menu-text">Scope &amp; Rationale</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Research</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-research">    
+        <li>
+    <a class="dropdown-item" href="./introduction.html">
+ <span class="dropdown-text">Scope &amp; Rationale</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./methodology.html"> 
-<span class="menu-text">Methodology</span></a>
+        <li>
+    <a class="dropdown-item" href="./methodology.html">
+ <span class="dropdown-text">Methodology</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./employer_research.html"> 
-<span class="menu-text">Employer Research</span></a>
+        <li>
+    <a class="dropdown-item" href="./employer_research.html">
+ <span class="dropdown-text">Employer Research</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./data_preparation.html"> 
-<span class="menu-text">Data Preparation</span></a>
+        <li>
+    <a class="dropdown-item" href="./data_preparation.html">
+ <span class="dropdown-text">Data Preparation</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./market_baseline.html"> 
-<span class="menu-text">Market Baseline</span></a>
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-findings" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Findings</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-findings">    
+        <li>
+    <a class="dropdown-item" href="./market_baseline.html">
+ <span class="dropdown-text">Market Baseline</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="./skill_gap_analysis.html" aria-current="page"> 
-<span class="menu-text">Skill Gap Analysis</span></a>
+        <li>
+    <a class="dropdown-item" href="./skill_gap_analysis.html">
+ <span class="dropdown-text">Skills &amp; Team Assessment</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./career_scorecard.html"> 
-<span class="menu-text">Career Scorecard</span></a>
+        <li>
+    <a class="dropdown-item" href="./final_analytics.html">
+ <span class="dropdown-text">Final Analytics</span></a>
   </li>  
+    </ul>
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="./final_analytics.html"> 
-<span class="menu-text">Final Analytics</span></a>
+    <a class="nav-link" href="./career_scorecard.html#interactive-preference-explorer"> 
+<span class="menu-text">Explore Scorecard</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./career_recommendations.html"> 
@@ -155,7 +170,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#expanded-sensitivity-to-employer-and-link-concentration" id="toc-expanded-sensitivity-to-employer-and-link-concentration" class="nav-link" data-scroll-target="#expanded-sensitivity-to-employer-and-link-concentration">Expanded sensitivity to employer and link concentration</a></li>
   <li><a href="#direct-stratum-historical-evidence" id="toc-direct-stratum-historical-evidence" class="nav-link" data-scroll-target="#direct-stratum-historical-evidence">Direct-stratum historical evidence</a></li>
   <li><a href="#team-self-assessment-protocol" id="toc-team-self-assessment-protocol" class="nav-link" data-scroll-target="#team-self-assessment-protocol">4. Team self-assessment protocol</a></li>
-  <li><a href="#proposed-learning-plan-before-individual-assessment" id="toc-proposed-learning-plan-before-individual-assessment" class="nav-link" data-scroll-target="#proposed-learning-plan-before-individual-assessment">5. Proposed learning plan (before individual assessment)</a></li>
+  <li><a href="#public-market-based-learning-plan" id="toc-public-market-based-learning-plan" class="nav-link" data-scroll-target="#public-market-based-learning-plan">5. Public market-based learning plan</a></li>
   <li><a href="#reproduction" id="toc-reproduction" class="nav-link" data-scroll-target="#reproduction">6. Reproduction</a></li>
   </ul>
 </nav>
@@ -292,7 +307,7 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 <p>SQL (41/76), Data Science (39/76), Python (36/76), and Data Engineering (32/76) lead the combined competency counts. Statistical analysis and causal inference each appear in 26 covered records. SQL and Python remain strong direct-career signals; the larger adjacent cohort contains more varied specialties and dilutes direct product-specific frequencies. The combined benchmark covers a broader career search rather than an identical occupational market.</p>
-<p>The 11 scored learning competencies retain a proposed intermediate target of 3. The active weighted gap now uses <strong>combined competency counts</strong>, normalized across the 11 scored groups; the direct-only benchmark remains an alternative for direct-career planning. Tableau is still a BI subset and not separately weighted. Assessment intake is underway; confirmed and consented results remain pending.</p>
+<p>The 11 scored learning competencies retain a proposed intermediate target of 3. The active weighted gap now uses <strong>combined competency counts</strong>, normalized across the 11 scored groups; the direct-only benchmark remains an alternative for direct-career planning. Tableau is still a BI subset and not separately weighted. Private preliminary analysis of all three members is complete; provisional estimates require confirmation and results remain private.</p>
 <p><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_competency_benchmark.csv">Expanded skill benchmark</a> | <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_raw_skills.csv">Expanded raw skill labels</a></p>
 <hr>
 </section>
@@ -313,8 +328,8 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Team assessment status: all three team members have submitted their ratings and team-analysis consent has been confirmed.</strong> All members share the Product &amp; Data Analytics career direction. The private preliminary analysis covers 33 ratings, 11 skill gaps, and nine individual learning priorities. One original assessment contains provisional estimates; these remain provisional. Only the method and completion status are published here; individual and team-level results remain private pending separate release approval. The private assessment notebook validates complete ratings and explicit authorization before generating any individual gaps, respondent-subset summary or heatmap. Missing authorization is not inferred. Any public release requires separate permission and review.</p>
 <p><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/research/step27_blank_team_skill_assessment.csv">Blank team assessment CSV</a></p>
 </section>
-<section id="proposed-learning-plan-before-individual-assessment" class="level2">
-<h2 class="anchored" data-anchor-id="proposed-learning-plan-before-individual-assessment">5. Proposed learning plan (before individual assessment)</h2>
+<section id="public-market-based-learning-plan" class="level2">
+<h2 class="anchored" data-anchor-id="public-market-based-learning-plan">5. Public market-based learning plan</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -356,7 +371,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>The priorities are provisional. Individual learning plans will be based on actual self-assessments rather than assumed deficits.</p>
+<p>These public priorities are based on market evidence. Private preliminary individual plans have been generated from actual self-assessments; they are not reproduced here.</p>
 </section>
 <section id="reproduction" class="level2">
 <h2 class="anchored" data-anchor-id="reproduction">6. Reproduction</h2>
@@ -879,13 +894,24 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>Career Compass · BU MET AD688 · Group 1</p>
+</div>   
     <div class="nav-footer-center">
-<p>BU MET AD688 • Group 1 • Research prototype</p>
-</div>
-    <div class="nav-footer-right">
       &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="./introduction.html">
+<p>Research scope</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/shoufengchen/AD688-G1-F26">
+<p>Source &amp; notebooks</p>
+</a>
+  </li>  
+</ul>
     </div>
   </div>
 </footer>
@@ -893,4 +919,5 @@ ul.task-list li input[type="checkbox"] {
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
