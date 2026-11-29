@@ -62,7 +62,7 @@ Employer exclusion is more consequential: removing Roblox and Strava leaves 48 r
 
 ## Decision implications and limitations
 
-Prioritize searching Product/Growth and Business Data/BI roles within the core pathway, checking each actual advertisement for entry eligibility and current vacancy status. Treat Data Science and other adjacent roles as comparison options depending on the applicant's domain and technical skills. Do not infer that high scores correspond to easy hiring. Use SQL/Python and reproducible data-pipeline projects as transferable learning priorities, then specialize in product metrics, BI or experimentation. Actual individual skill-gap recommendations require real team self-ratings and remain pending.
+Prioritize searching Product/Growth and Business Data/BI roles within the core pathway, checking each actual advertisement for entry eligibility and current vacancy status. Treat Data Science and other adjacent roles as comparison options depending on the applicant's domain and technical skills. Do not infer that high scores correspond to easy hiring. Use SQL/Python and reproducible data-pipeline projects as transferable learning priorities, then specialize in product metrics, BI or experimentation. Private preliminary individual learning recommendations have now been generated from real team self-ratings; provisional estimates require final confirmation and results are not published here.
 
 This is a bounded, employer-concentrated 2026 posting snapshot. The score does not establish graduate salary, future market growth, causal returns to skills, promotions, job authorization, or personal hiring probability. The 11 mapped skills omit some specialist requirements; cosine is symmetric profile overlap, not observed occupational mobility. Full scoring gates are analyst-selected minimums, not statistical reliability thresholds. The sample is not representative of all U.S. software publishers.
 
@@ -73,6 +73,6 @@ This is a bounded, employer-concentrated 2026 posting snapshot. The score does n
 - [Missingness comparisons](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step33_missingness_comparison.csv)
 - [Analysis script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step33_final_option_c.py)
 
-See [Career Scorecard](career_scorecard.qmd) for full definitions and interactive weights, and [Career Recommendations](career_recommendations.qmd) for action steps. The market-only final analytics are complete; final submission remains pending team assessment and contribution confirmation.
+See [Career Scorecard](career_scorecard.qmd) for full definitions and interactive weights, and [Career Recommendations](career_recommendations.qmd) for action steps. The market-only final analytics are complete; final submission remains pending final assessment review and contribution confirmation.
 
 Current analytical notebook: [Final Analytics](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/06_Final_Analytics.ipynb).

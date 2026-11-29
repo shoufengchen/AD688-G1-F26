@@ -1,11 +1,11 @@
 ---
 title: "Career Recommendations"
-subtitle: "M05 | Market-based recommendations; individual assessments pending"
+subtitle: "M05 | Market recommendations and private preliminary team analysis"
 ---
 
 ## 1. Target and decision
 
-The target is a recent business analytics graduate pursuing Product & Data Analytics in NAICS 513210 software publishing. Adjacent analytics roles are comparison alternatives, not a new study scope. Use the [Market Baseline](market_baseline.qmd), [Skill Gap Analysis](skill_gap_analysis.qmd), and [Career Scorecard](career_scorecard.qmd) together. Recommendations below are provisional until real team self-assessments are available.
+The target is a recent business analytics graduate pursuing Product & Data Analytics in NAICS 513210 software publishing. Adjacent analytics roles are comparison alternatives, not a new study scope. Use the [Market Baseline](market_baseline.qmd), [Skill Gap Analysis](skill_gap_analysis.qmd), and [Career Scorecard](career_scorecard.qmd) together. These public recommendations use market evidence. The three-member private preliminary skill-gap analysis is complete; its personal results are not published here.
 
 ## 2. Prioritize the core pathway without assuming entry eligibility
 
@@ -36,7 +36,7 @@ Other adjacent categories remain comparison evidence in the scorecard. The score
 | Statistics and experimentation | Statistical modeling 26/76 and experimentation 18/76 combined | Design and analyze an A/B test or a reproducible simulation with uncertainty and assumptions stated. |
 | Specialist competencies | ML and causal signals are sensitive to concentrated employers | Pursue these selectively according to the chosen role and actual personal skill gaps. |
 
-The activities are proposed, not evidence of team members' current abilities. The self-assessment and individual priorities remain pending. A score of 3 is a proposed intermediate learning target, not a verified employer requirement.
+The activities are proposed, not evidence of team members' current abilities. Private preliminary individual priorities have been generated; provisional estimates still require confirmation. A score of 3 is a proposed intermediate learning target, not a verified employer requirement.
 
 ## 5. How to use the scorecard responsibly
 
@@ -46,4 +46,4 @@ Before applying, independently verify active vacancies, qualifications and fit. 
 
 ## 6. Pending finalization
 
-The team will integrate consented real 1–5 ratings, complete market-versus-team skill gaps, and refine individual learning recommendations before final submission. No personal results are fabricated or included in this draft. The [Final Analytics](final_analytics.qmd) page interprets the Option C model. The Word report remains a working draft until actual assessments and contribution details are integrated.
+The team has completed private preliminary analysis of the three members’ real 1–5 ratings. Final confirmation of provisional estimates, any approved integration into the report and contribution details remain outstanding. Personal results are not included on this public website. The [Final Analytics](final_analytics.qmd) page interprets the Option C model. The Word report remains a working draft until the final assessment review and contribution details are integrated.

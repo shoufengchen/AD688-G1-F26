@@ -89,7 +89,7 @@ The strict two-mention test leaves six scoreable combined segments. Excluding Ro
 
 The displayed ranges vary only unknown accessibility and flexible-mode assumptions, holding other criteria fixed; they are not confidence intervals. Accessibility lower bound uses known short/nonadvanced records over all postings; upper additionally includes unknown-years/nonadvanced records. Flexibility lower/upper assign none/all unknown modes to flexible. No actual graduate eligibility, future growth, wage growth or advancement is inferred.
 
-## Interactive preference explorer {#interactive-preference-explorer}
+## 6. Interactive preference explorer {#interactive-preference-explorer}
 
 Adjust all six weights or select a sample view. Weights normalize by their positive total; the agreed default is 50/30/20. An all-zero selection produces no ranking. Fixed evidence gates remain in effect even with zero weight on a criterion. No individual data is used.
 
@@ -140,6 +140,6 @@ view.addEventListener('change',render);el('mcda-reset').addEventListener('click'
 - [Reproduction code](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step31_graduate_mcda.py)
 - [Historical three-criterion model](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step30_career_scorecard.csv)
 
-Personal skill fit, work authorization, confirmed eligibility, graduate starting wages, future market growth and promotion outcomes cannot be established by this panel. Personal skill-gap assessment remains pending real ratings. This is the upgraded M03 prototype, with Option C final market interpretation documented in [Final Analytics](final_analytics.qmd). See the [draft recommendations](career_recommendations.qmd).
+Personal skill fit, work authorization, confirmed eligibility, graduate starting wages, future market growth and promotion outcomes cannot be established by this panel. The three-member private preliminary skill-gap analysis is complete; provisional estimates require confirmation and personal results remain private. This is the upgraded M03 prototype, with Option C final market interpretation documented in [Final Analytics](final_analytics.qmd). See the [draft recommendations](career_recommendations.qmd).
 
 Current analytical notebook: [Final Analytics](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/06_Final_Analytics.ipynb).

@@ -86,7 +86,7 @@ format:
     <div class="limits-grid">
       <article><h3>Concentration matters.</h3><p>Roblox and Strava account for 43 of 91 records. Removing them leaves only one scoreable segment, so a meaningful comparative ranking is unavailable.</p></article>
       <article><h3>Pay needs context.</h3><p>The combined advertised midpoint median is $216k across 57 eligible records; excluding those two employers yields $156k across 24. Neither is a graduate starting salary.</p></article>
-      <article><h3>Personal fit comes next.</h3><p>Real team skill self-assessments are still pending. The market analysis supports provisional actions; personal gaps and recommendations await actual ratings.</p></article>
+      <article><h3>Personal results stay private.</h3><p>All three members have completed a private preliminary skill-gap analysis. One assessment includes provisional estimates. This public site shares market evidence and completion status; personal results remain private.</p></article>
     </div>
   </section>
   <section class="closing-section" aria-labelledby="next-heading">
