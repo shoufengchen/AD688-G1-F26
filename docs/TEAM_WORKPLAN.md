@@ -28,13 +28,14 @@ The current main analytical sample is 91 strict Full-time source records (28 dir
 ## M03 career evaluation
 - [x] Gather consented team skill self-assessments on 1–5 scale
 - [x] Extract job-market skill demands
-- [ ] Build and explain skill gap visualizations
+- [x] Build and explain skill gap visualizations
 - [x] Draft market-based upskilling recommendations (confirmed individual plans completed)
 
 ## M04 checkpoint
 - [x] Audit scope consistency, local links, citation keys, published pages and score calculations
 - [x] Confirm actual team ratings and individual skill-gap outputs.
-- [ ] Confirm team contribution/access records before declaring full M04 readiness
+- [x] Complete M04 Steps 1?3 research readiness review and prepare standup (Step 39).
+- [ ] Confirm actual team contribution/access records and standup facilitator before submission.
 
 ## M05 final analytics and report
 - [x] Select Option C: multi-criteria segmentation/ranking
@@ -52,12 +53,12 @@ The current main analytical sample is 91 strict Full-time source records (28 dir
 ## Workflow
 Each task moves through: **Markdown explanation → small code cell → run/check → saved output → interpretation → Git commit → page QA**.
 
-Repository should contain no `.env`, API credentials, private self assessments, or large raw data. Keep substantive edits in reviewable commits and assign owners after the group confirms its members.
+Repository should contain no `.env`, API credentials, original self-assessment forms and personal notes, or large raw data. Keep substantive edits in reviewable commits and assign owners after the group confirms its members.
 
 ## Implementation format
 - [x] Convert the existing analytical implementation to 48 Jupyter notebooks with English Markdown and sequential code cells.
 - [x] Validate notebook schemas and execute the five current core notebooks on EC2; verify nine exact output hashes.
-- [x] Complete consented team assessment intake and run the private skill-gap notebook.
+- [x] Complete consented team assessment intake and run the confirmed skill-gap notebook.
 
 - [x] Consolidate to six primary Jupyter notebooks; run all six (team pending branch), verify nine unchanged output hashes, archive historic sources.
 
@@ -66,3 +67,5 @@ Repository should contain no `.env`, API credentials, private self assessments, 
 - [x] Coordinator confirmed all ratings unchanged and approved publication of pseudonymous skill-analysis results.
 
 - [x] Complete combined/core sensitivity, individual learning plans, notebook results, website and report integration; coordinator confirmed scores, public release permission and report layout.
+
+Current M04 review: [Step 39](STEP39_M04_FINAL_CHECKPOINT.md). The prior Step 32 checkpoint is historical; its deferred assessment is resolved by Steps 37?38.

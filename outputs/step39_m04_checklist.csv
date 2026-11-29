@@ -1,0 +1,14 @@
+step,instructor_requirement,status,evidence,artifact,remaining_caution
+M01,Career pathway selected and documented,PASS,Product & Data Analytics only; adjacent roles comparisons,introduction.qmd,Retain scope
+M01,NAICS or SIC industry code selected and justified,PASS,"NAICS 5132, exact source-coded 513210; industry rationale and Census reference",introduction.qmd; methodology.qmd,Retain exact code
+M01,Project question clearly stated,PASS,"Graduate-oriented employment, skill development and benefits question",index.qmd; introduction.qmd,No individual vacancy ranking
+M01,Initial website structure and rationale page complete,PASS,"Home, rationale, methodology and ordered navigation",_quarto.yml; index.qmd; introduction.qmd,Preserve teammate design
+M01,Literature review and references added,PASS,"Six background sections, seven reference keys used",introduction.qmd; references.bib,"Citation-key check, not new external source verification"
+M02,Filtered dataset created for selected pathway and industry,PASS,"3036 exact code, 2825 not duplicate-flagged, 1980 strict Full-time; 91 selected = 28 core + 63 adjacent",outputs/step22_1_full_time_cleaning_metadata.json; outputs/step22_2_full_time_record_level_cohort_metadata.json,Restricted rows on EC2
+M02,Cleaning pipeline documented,PASS,"Source and employment policy, duty screening, source QA, denominators, exclusions",data_preparation.qmd; methodology.qmd,Earlier provisional counts labeled historical
+M02,Market baseline page complete,PASS,"57 pay, 72 numeric experience, 76 skills, 63 location labels, 45 known work arrangements",market_baseline.qmd; outputs/step29_expanded_qa_summary.json,No imputation; posting snapshot
+M02,"Salary, location, experience, and remote patterns visualized",PASS,"Salary, raw location labels, reviewed experience and arrangement figures exist; state map unsupported",figures/expanded_scope/; figures/expanded_qa/reviewed_experience.svg,Do not infer geography or current vacancies
+M03,Skill-gap analysis completed,PASS,"3 confirmed members, 33 ratings; independently recomputed team and individual weighted gaps under both views",notebooks/05_Team_Skill_Gap.ipynb; outputs/m03_team/core_pathway_sensitivity.csv,Self-report; target 3 convention
+M03,Benchmark table or scorecard completed,PASS,11 competencies; fixed six-factor 50/30/20 model; 7 of 9 segments scoreable,skill_gap_analysis.qmd; career_scorecard.qmd; outputs/step31_mcda_scorecard.csv,Market score distinct from skill fit
+M03,Recommendations draft added,PASS,Core-specific personal priorities and shared portfolio plan,career_recommendations.qmd,"Proposed activities, not completed training"
+M03,Website structure is readable and logically organized,PASS,"Ten-page navigation follows scope, data, baseline, skills, scorecard and recommendations; verify local HTML in render QA",_quarto.yml; index.qmd,Full responsive visual review remains team QA
