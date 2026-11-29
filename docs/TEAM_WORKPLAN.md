@@ -29,18 +29,20 @@ The current main analytical sample is 91 strict Full-time source records (28 dir
 - [x] Gather consented team skill self-assessments on 1–5 scale
 - [x] Extract job-market skill demands
 - [ ] Build and explain skill gap visualizations
-- [x] Draft market-based upskilling recommendations (private preliminary individual plans completed)
+- [x] Draft market-based upskilling recommendations (confirmed individual plans completed)
 
 ## M04 checkpoint
 - [x] Audit scope consistency, local links, citation keys, published pages and score calculations
-- [ ] Confirm actual team ratings, individual skill-gap outputs, and team contribution/access records before declaring full M04 readiness
+- [x] Confirm actual team ratings and individual skill-gap outputs.
+- [ ] Confirm team contribution/access records before declaring full M04 readiness
 
 ## M05 final analytics and report
 - [x] Select Option C: multi-criteria segmentation/ranking
 - [x] Evaluate Option C with weight, sample, missingness and pair-order agreement; interpret market-only results
-- [x] Write market-based career recommendations and limitations (private preliminary individual recommendations completed)
+- [x] Write market-based career recommendations and limitations (confirmed individual recommendations completed)
 - [x] Create `final_report.qmd` and render working `.docx`
-- [ ] Integrate real skill-gap results, contributions, final layout review and final report release
+- [x] Integrate confirmed skill-gap results and coordinator-approved report layout.
+- [ ] Confirm contributions and final report release
 
 ## M06 presentation
 - [ ] Deliver 10–12 minute group presentation + 3-minute Q&A
@@ -60,5 +62,7 @@ Repository should contain no `.env`, API credentials, private self assessments, 
 - [x] Consolidate to six primary Jupyter notebooks; run all six (team pending branch), verify nine unchanged output hashes, archive historic sources.
 
 - [x] Validate initial M03 assessment intake and build the consent-gated private respondent skill-gap workflow.
-- [x] Confirm team-analysis authorization and full three-person roster; execute private M03 preliminary analysis.
-- [ ] Confirm provisional estimates and separately authorize any public release of skill-gap results.
+- [x] Confirm full three-person roster and execute M03 team analysis.
+- [x] Coordinator confirmed all ratings unchanged and approved publication of pseudonymous skill-analysis results.
+
+- [x] Complete combined/core sensitivity, individual learning plans, notebook results, website and report integration; coordinator confirmed scores, public release permission and report layout.

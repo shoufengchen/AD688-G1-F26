@@ -226,3 +226,5 @@ __marimo__/
 /data/interim/
 *.parquet
 *.zip
+
+**/*.quarto_ipynb

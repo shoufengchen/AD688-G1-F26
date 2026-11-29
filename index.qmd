@@ -1,99 +1,56 @@
 ---
-title: "Product & Data Analytics Career Compass"
-pagetitle: "Career Compass | Product & Data Analytics"
-description: "Explore 91 software-publishing analytics posting records, compare direct and adjacent pathways, and build a graduate-focused learning plan."
-page-layout: full
-toc: false
-title-block-banner: false
-format:
-  html:
-    include-after-body: assets/home-interactions.html
+title: "Product & Data Analytics Careers in Software Publishing"
+subtitle: "AD688 Group 1 | Industry-specific career evaluation prototype"
 ---
 
-```{=html}
-<div class="compass-home">
-  <section class="compass-hero" aria-labelledby="hero-heading">
-    <p class="eyebrow">Software publishing · Product & Data Analytics</p>
-    <h1 id="hero-heading">A clearer path to<br>your next chapter.</h1>
-    <p class="hero-description">Explore the evidence behind analytics careers.<br>Find the skills, pathways and questions that matter next.</p>
-    <div class="hero-actions">
-      <a class="compass-button" href="#research">Explore the research</a>
-      <a class="quiet-link" href="career_scorecard.html#interactive-preference-explorer">Try the career scorecard</a>
-    </div>
-  </section>
-  <div class="image-ribbon" aria-label="Workplaces and architecture, illustrative photography">
-    <figure class="ribbon-tall"><img src="assets/images/architecture.jpg" alt="Looking up through the geometry of a glass office tower" width="900" height="1200" fetchpriority="high"><figcaption>New perspectives.</figcaption></figure>
-    <figure class="ribbon-low"><img src="assets/images/workspace.jpg" alt="An open workspace filled with natural light" width="900" height="650"><figcaption>Practical skills.</figcaption></figure>
-    <figure class="ribbon-tall"><img src="assets/images/perspective.jpg" alt="Clean lines of contemporary architecture against the sky" width="900" height="1200"><figcaption>Clearer direction.</figcaption></figure>
-    <figure class="ribbon-low"><img src="assets/images/collaboration.jpg" alt="A shared office environment for collaborative work" width="900" height="650"><figcaption>Your next chapter.</figcaption></figure>
-  </div>
-  <section class="intro-section section-space" id="research" aria-labelledby="research-heading">
-    <p class="eyebrow">The question behind the research</p>
-    <h2 id="research-heading">Where can an analytics<br>graduate go from here?</h2>
-    <p>We study Product & Data Analytics careers within U.S. software publishing. Our aim: help recent business analytics graduates compare observed employment signals, transferable skills and other benefits—with the evidence and its limits in view.</p>
-    <a class="text-link" href="introduction.html">Read our scope & rationale</a>
-  </section>
-  <section class="snapshot-section" aria-labelledby="snapshot-heading">
-    <div class="section-topline"><h2 id="snapshot-heading">The research snapshot</h2><p>Jobs_2026 V3 · Source-coded NAICS 513210<br>Strict Full-time · Observed Jan–Sep 2026</p></div>
-    <div class="snapshot-metrics">
-      <div><span class="metric-number">91</span><h3>Posting records</h3><p>The expanded descriptive sample.</p></div>
-      <div><span class="metric-number">28</span><h3>Direct pathway records</h3><p>Our Product & Data Analytics focus.</p></div>
-      <div><span class="metric-number">63</span><h3>Adjacent comparisons</h3><p>Related tracks, interpreted separately.</p></div>
-    </div>
-    <p class="snapshot-note">These are source posting records, not 91 verified independent vacancies. The 77 canonical links provide a separate sensitivity view.</p>
-    <a class="text-link" href="data_preparation.html">See how the sample was built</a>
-  </section>
-  <section class="research-section section-space" aria-labelledby="chapters-heading">
-    <div class="section-topline"><h2 id="chapters-heading">From evidence<br>to opportunity.</h2><p>Explore the study at your own pace,<br>from source data to practical decisions.</p></div>
-    <div class="research-grid">
-      <article><div class="chapter-art art-market" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="eyebrow">Understand the landscape</p><h3>Market & opportunities</h3><p>Compare career segments, advertised pay and work arrangements, with direct and adjacent evidence side by side.</p><a class="text-link" href="market_baseline.html">Explore market findings</a></article>
-      <article><div class="chapter-art art-skills" aria-hidden="true"><span>SQL</span><span>Python</span><span>Statistics</span><span>Product</span><span>BI</span><span>Experiments</span></div><p class="eyebrow">Build your foundation</p><h3>Skills & learning</h3><p>Start with observed skill demand. Use the team assessment workflow to turn real self-ratings into learning priorities.</p><a class="text-link" href="skill_gap_analysis.html">Explore the skills benchmark</a></article>
-      <article><div class="chapter-art art-score" aria-hidden="true"><span>50</span><span>30</span><span>20</span></div><p class="eyebrow">Make a considered choice</p><h3>Career evaluation</h3><p>Explore six evidence-based criteria. Adjust the weights and sample view to see how segment scores change.</p><a class="text-link" href="career_scorecard.html#interactive-preference-explorer">Open the interactive scorecard</a></article>
-    </div>
-  </section>
-  <section class="evidence-section section-space" aria-labelledby="evidence-heading">
-    <div class="evidence-copy"><p class="eyebrow">Keep the target pathway in view</p><h2 id="evidence-heading">A broader sample.<br>A clear distinction.</h2><p>The direct pathway is the occupational focus. Adjacent roles add comparison evidence; combining them changes the market picture.</p><p>Switch views to compare field coverage. Missing values remain missing.</p><a class="text-link" href="market_baseline.html#coverage">View the full coverage audit</a></div>
-    <div class="evidence-panel">
-      <div class="sample-tabs" role="group" aria-label="Select evidence sample">
-        <button type="button" data-cohort="direct" aria-pressed="true">Direct</button>
-        <button type="button" data-cohort="adjacent" aria-pressed="false">Adjacent</button>
-        <button type="button" data-cohort="combined" aria-pressed="false">Combined</button>
-      </div>
-      <div id="coverage-result" aria-live="polite" aria-atomic="true">
-        <h3 id="coverage-title">Direct pathway · 28 records</h3>
-        <div class="coverage-row"><div><span>Extracted skills</span><strong id="skills-value">23 / 28</strong></div><div class="coverage-track"><span id="skills-bar" style="width:82.14%"></span></div></div>
-        <div class="coverage-row"><div><span>Reconciled annual USD pay</span><strong id="salary-value">16 / 28</strong></div><div class="coverage-track"><span id="salary-bar" style="width:57.14%"></span></div></div>
-        <div class="coverage-row"><div><span>Known work arrangement</span><strong id="mode-value">12 / 28</strong></div><div class="coverage-track"><span id="mode-bar" style="width:42.86%"></span></div></div>
-        <p id="coverage-insight">Product/Growth, Business Data/BI and Experimentation form the direct pathway.</p>
-      </div>
-      <p class="panel-footnote">Pay coverage means reconciliation to stored source text; it does not establish equivalent compensation definitions or graduate starting pay.</p>
-      <noscript><p>Adjacent: skills 53/63, pay 41/63, known arrangement 33/63. Combined: skills 76/91, pay 57/91, known arrangement 45/91.</p></noscript>
-    </div>
-  </section>
-  <section class="decision-section section-space" aria-labelledby="decision-heading">
-    <p class="eyebrow">A graduate-first planning preference</p>
-    <h2 id="decision-heading">Employment first.<br>Room to develop.</h2>
-    <div class="weight-grid">
-      <div><span>50%</span><h3>Employment signals</h3><p>Short-experience signals, observed links and employer diversity.</p></div>
-      <div><span>30%</span><h3>Skill development proxy</h3><p>Overlap across observed competency profiles, measured by cosine similarity.</p></div>
-      <div><span>20%</span><h3>Other benefits</h3><p>Advertised compensation and flexibility among known work modes.</p></div>
-    </div>
-    <p class="decision-note">The score compares career segments. Individual fit, hiring probability and future career growth are not measured.</p>
-    <a class="compass-button" href="career_scorecard.html">Understand the scoring model</a>
-  </section>
-  <section class="limits-section section-space" aria-labelledby="limits-heading">
-    <div class="section-topline"><h2 id="limits-heading">Good decisions start<br>with honest limits.</h2><a class="text-link" href="final_analytics.html">Read the final analysis</a></div>
-    <div class="limits-grid">
-      <article><h3>Concentration matters.</h3><p>Roblox and Strava account for 43 of 91 records. Removing them leaves only one scoreable segment, so a meaningful comparative ranking is unavailable.</p></article>
-      <article><h3>Pay needs context.</h3><p>The combined advertised midpoint median is $216k across 57 eligible records; excluding those two employers yields $156k across 24. Neither is a graduate starting salary.</p></article>
-      <article><h3>Personal results stay private.</h3><p>All three members have completed a private preliminary skill-gap analysis. One assessment includes provisional estimates. This public site shares market evidence and completion status; personal results remain private.</p></article>
-    </div>
-  </section>
-  <section class="closing-section" aria-labelledby="next-heading">
-    <p class="eyebrow">Turn evidence into your next step</p><h2 id="next-heading">Build a plan.<br>Keep asking better questions.</h2>
-    <p>Start with SQL and Python, then build projects around the duties of your target role. Check each actual advertisement for qualifications and current availability.</p>
-    <a class="compass-button" href="career_recommendations.html">Explore our recommendations</a>
-    <div class="closing-meta"><span>BU MET AD688 · Group 1 · Research prototype</span><a href="https://github.com/shoufengchen/AD688-G1-F26/tree/main/notebooks">Explore the six notebooks</a></div>
-  </section>
-</div>
-```
+## Project at a glance
+
+::: {.callout-note}
+**Research status:** Source coverage, employer checks and **strict Full-time-only** data cleaning have been completed. The industry population includes **1,980 Full-time industry-coded posting records**. The active career sample is **91 postings: 28 direct and 63 adjacent**. Expanded descriptive salary (57 stored-source matches) and market skills (76 covered records) have been validated against the stored dataset; the 91-record source QA is complete, including 72 manually reviewed experience statements. The graduate-first six-criterion scorecard uses 50% employment, 30% transferable-skill development proxy and 20% benefits, with seven evidence-eligible segments. The M05 market-only Option C analysis is complete; the confirmed three-member M03 analysis is integrated. Results are approved for publication; final contribution review remains outstanding.
+:::
+
+| Dimension | Selected scope |
+|---|---|
+| Industry | **NAICS 5132 — Software Publishers** |
+| Career pathway | **Product & Data Analytics** (core); adjacent analytics roles as comparison only |
+| Intended users | Graduate students and early-career professionals |
+| Job data | Jobs_2026 V3; 20 Parquet parts examined, 513210 industry filter verified |
+| Unit of analysis | Full-time job posting with source-coded employer NAICS 513210; not assumed unique vacancies |
+| Final decision support | Opportunities, skill gaps, readiness, and recommendations |
+
+## Product question
+
+**Which Product & Data Analytics pathways in U.S. software publishing offer recent business analytics graduates the best balance of near-term employment signals, transferable skill development and other benefits?** Adjacent roles are comparative alternatives, not additional target industries or independent research questions.
+
+We will address four questions:
+
+1. **Market:** What job opportunities and compensation patterns are visible in our validated industry-career sample?
+2. **Skills:** Which technical and business skills are requested most often?
+3. **Fit:** How does a student or group skill profile compare with advertised job requirements?
+4. **Decision support:** Which roles or segments appear more accessible and worthwhile, and why?
+
+## Research workflow
+
+**Define NAICS and pathway** → **Research employers** → **Verify matches in Jobs_2026** → **Clean and filter postings** → **Analyze the market** → **Assess skill gaps** → **Evaluate career opportunities** → **Recommend next steps**.
+
+The research now has a traceable, explicitly **Full-time-only** working sample. The **91** career posting records are the active descriptive population, not 91 distinct job openings. The 77 canonical links are a sensitivity denominator; direct and adjacent career strata remain distinct.
+
+## Explore the current site
+
+- [Scope & Rationale](introduction.qmd): Industry definition, target users, and preliminary background.
+- [Methodology](methodology.qmd): How to audit and select a defensible Jobs_2026 sample.
+- [Employer Research](employer_research.qmd): Employer research and matching limitations.
+- [Data Preparation](data_preparation.qmd): Full-time source cleaning, current career sample, pay/experience coverage and caveats.
+- [Market Baseline](market_baseline.qmd): Expanded 91-record descriptive analysis.
+- [Skill Gap Analysis](skill_gap_analysis.qmd): Expanded skills benchmark and confirmed three-member skill-gap results.
+- [Career Scorecard](career_scorecard.qmd): Graduate-first six-criterion evaluation and sensitivity.
+- [Final Analytics](final_analytics.qmd): Option C score decomposition, rank agreement and limitations.
+- [Career Recommendations](career_recommendations.qmd): Draft, evidence-based graduate actions and limitations.
+
+## Disclosure
+
+This is a course research prototype, not an employment or salary guarantee. Public aggregate indicators and approved pseudonymous skill-analysis results are reported with transparent assumptions.
+
+## Jupyter research notebooks
+
+The six consolidated research notebooks are the analytical implementation; see the [Notebook index](https://github.com/shoufengchen/AD688-G1-F26/tree/main/notebooks). The Quarto site presents reviewed aggregate results. Three-member confirmed assessments are integrated.

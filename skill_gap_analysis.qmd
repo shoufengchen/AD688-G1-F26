@@ -26,7 +26,7 @@ The active career population now contains 91 strict Full-time source postings: 2
 
 SQL (41/76), Data Science (39/76), Python (36/76), and Data Engineering (32/76) lead the combined competency counts. Statistical analysis and causal inference each appear in 26 covered records. SQL and Python remain strong direct-career signals; the larger adjacent cohort contains more varied specialties and dilutes direct product-specific frequencies. The combined benchmark covers a broader career search rather than an identical occupational market.
 
-The 11 scored learning competencies retain a proposed intermediate target of 3. The active weighted gap now uses **combined competency counts**, normalized across the 11 scored groups; the direct-only benchmark remains an alternative for direct-career planning. Tableau is still a BI subset and not separately weighted. Private preliminary analysis of all three members is complete; provisional estimates require confirmation and results remain private.
+The 11 scored learning competencies retain a proposed intermediate target of 3. The active weighted gap now uses **combined competency counts**, normalized across the 11 scored groups; the direct-only benchmark remains an alternative for direct-career planning. Tableau is still a BI subset and not separately weighted. The three-member skill-gap analysis is complete, with all 33 submitted ratings confirmed unchanged.
 
 [Expanded skill benchmark](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_competency_benchmark.csv) | [Expanded raw skill labels](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_raw_skills.csv)
 
@@ -44,39 +44,88 @@ The combined benchmark has 76 covered records. The latest-link sensitivity has 6
 
 The earlier direct-only analysis remains reproducible in [Step 27 outputs](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step27_skill_summary.json). It is not the main analysis.
 
-## 4. Team self-assessment protocol
+## 4. Team self-assessment and gap calculation
 
-Each group member privately completes one 11-competency form using the instructor's scale: 1 Beginner, 2 Basic knowledge, 3 Intermediate, 4 Advanced, 5 Expert. Use a pseudonymous member ID and a short example of coursework or a project for each score. Only actual, consented ratings may be used. Missing scores are not zero.
+**Confirmed team results.** The project coordinator approved publication of the pseudonymous skill-analysis results.
 
-The proposed learning target is 3 (intermediate) for all scored competencies. This is a transparent educational planning convention, not a measured employer proficiency requirement. For competency j, gap = max(0, 3 - self-rating). The demand weight is its combined posting count divided by the sum of counts across the 11 scored groups. Weighted gap = weight times gap; lower is closer to the proposed target. This index is not an employment probability. Overlapping competencies represent different learning objectives, so weights are relative priorities rather than market shares. Tableau is excluded as a separate index component to avoid direct double counting of the BI subset.
+All three group members submitted 11 ratings on the 1?5 scale and share the Product & Data Analytics career target. Team-analysis consent was recorded for all three; the project coordinator confirmed all submitted ratings without modification and approved publication of the skill-analysis results. Members are identified only as A, B and C. The same 33 ratings are used in both market views. The target of 3 represents an educational planning convention, not a verified employer proficiency threshold. The mean positive gap is calculated for each skill before weighting, so higher ratings do not cancel a teammate's below-target rating.
 
-**Team assessment status: all three team members have submitted their ratings and team-analysis consent has been confirmed.** All members share the Product & Data Analytics career direction. The private preliminary analysis covers 33 ratings, 11 skill gaps, and nine individual learning priorities. One original assessment contains provisional estimates; these remain provisional. Only the method and completion status are published here; individual and team-level results remain private pending separate release approval. The private assessment notebook validates complete ratings and explicit authorization before generating any individual gaps, respondent-subset summary or heatmap. Missing authorization is not inferred. Any public release requires separate permission and review.
+The combined benchmark uses 91 selected postings, 76 with extracted skills; the direct-core benchmark uses 28 postings, 23 with extracted skills. For each view, the demand weight is the competency's mention count divided by the sum of the 11 competency counts. Tableau is included in BI, not counted separately. Thus the combined and core denominators are sums of overlapping competency mentions, not posting counts. Positive gap = max(0, 3 ? rating); team priority = mean positive gap ? normalized demand weight. Zero positive gaps receive no priority rank; ties share a rank.
 
-[Blank team assessment CSV](https://github.com/shoufengchen/AD688-G1-F26/blob/main/research/step27_blank_team_skill_assessment.csv)
+SQL and data engineering are first and second in both views, supporting a common foundation for the three members. Machine learning remains third, but its weighted gap falls from 0.0769 to 0.0602 when adjacent occupations are removed. Product analytics rises from fifth (0.0391) to fourth (0.0501), overtaking Python in the direct-core view. Statistical modeling and causal inference tie in the combined view; the core view places statistical modeling sixth and causal inference seventh. The largest common shortfall is machine learning (all three rate it 2), while SQL and data engineering each have two members below target. Python has a mean of 3.00 but one member below target; the mean alone conceals that learning need.
 
-## 5. Public market-based learning plan
+For product-oriented recruiting, prioritize a portfolio that joins product event data with SQL, builds a validated data pipeline, defines funnel/retention metrics, and communicates a reproducible decision analysis. Keep machine learning as a targeted learning goal rather than assuming every product analyst role requires advanced ML. Python, statistics and causal reasoning support different individual needs. All three report at least intermediate proficiency in data science, BI, experimentation and Excel; these are self-reported strengths to demonstrate in projects, not proof of employer readiness.
 
-| Priority | Learning activity | Evidence of completion |
-|---|---|---|
-| SQL and Python | Practice joins, window functions, data cleaning and reproducible analysis | One tested notebook and SQL query set |
-| Product analytics and BI | Define funnels, retention and conversion metrics; build a dashboard | Product KPI dashboard with a written interpretation |
-| Statistical methods and experimentation | Review confidence intervals, experimental design, A/B testing and causal assumptions | Experiment proposal and reproducible analysis |
-| Data engineering | Build a small Parquet-to-analytical-table pipeline with quality checks | Validated pipeline and data dictionary |
-| Specialist methods | Study causal inference or machine learning according to the target role | Role-specific case study and limitations |
+The top three priorities agree under the two tested weight sets, but the core sample is small and nested within the combined sample. This is a scope sensitivity check, not an independent validation or evidence of sector-wide stability. Extracted skill labels are incomplete and employer-concentrated; neither a mention nor its absence establishes required proficiency. A higher learning-priority score is not a hiring probability or measured return on training. The market-only six-criterion career scorecard remains unchanged. Verify individual job requirements, experience, education, authorization and vacancy status separately; advanced titles and limited short-experience records remain material constraints.
 
-These public priorities are based on market evidence. Private preliminary individual plans have been generated from actual self-assessments; they are not reproduced here.
+| Skill | Combined mentions / covered | Core mentions / covered | Combined weight | Core weight |
+| --- | --- | --- | --- | --- |
+| SQL | 41/76 | 21/23 | 15.0% | 15.8% |
+| Data engineering | 32/76 | 16/23 | 11.7% | 12.0% |
+| Machine learning | 21/76 | 8/23 | 7.7% | 6.0% |
+| Python | 36/76 | 19/23 | 13.2% | 14.3% |
+| Product analytics | 16/76 | 10/23 | 5.9% | 7.5% |
+| Causal inference | 26/76 | 12/23 | 9.5% | 9.0% |
+| Statistical modeling | 26/76 | 14/23 | 9.5% | 10.5% |
+| BI / visualization | 12/76 | 6/23 | 4.4% | 4.5% |
+| Data science | 39/76 | 18/23 | 14.3% | 13.5% |
+| Excel | 6/76 | 1/23 | 2.2% | 0.8% |
+| Experimentation / A/B testing | 18/76 | 8/23 | 6.6% | 6.0% |
+
+### Team proficiency and market-weighted gaps
+
+| Competency | Mean rating | Below 3 (of 3) | Combined gap | Core gap | Combined rank | Core rank |
+| --- | --- | --- | --- | --- | --- | --- |
+| SQL | 2.33 | 2 | 0.1001 | 0.1053 | 1 | 1 |
+| Data engineering | 2.33 | 2 | 0.0781 | 0.0802 | 2 | 2 |
+| Machine learning | 2.00 | 3 | 0.0769 | 0.0602 | 3 | 3 |
+| Python | 3.00 | 1 | 0.0440 | 0.0476 | 4 | 5 |
+| Product analytics | 2.67 | 2 | 0.0391 | 0.0501 | 5 | 4 |
+| Causal inference | 3.00 | 1 | 0.0317 | 0.0301 | 6 | 7 |
+| Statistical modeling | 3.33 | 1 | 0.0317 | 0.0351 | 6 | 6 |
+| BI / visualization | 3.00 | 0 | 0.0000 | 0.0000 | ? | ? |
+| Data science | 3.67 | 0 | 0.0000 | 0.0000 | ? | ? |
+| Excel | 3.67 | 0 | 0.0000 | 0.0000 | ? | ? |
+| Experimentation / A/B testing | 3.00 | 0 | 0.0000 | 0.0000 | ? | ? |
+
+![](figures/m03_team/team_skill_heatmap.png){fig-alt="Pseudonymous team proficiency heatmap, three members and eleven skills" width=100%}
+
+![](figures/m03_team/core_pathway_sensitivity.png){fig-alt="Combined and core learning-priority comparison" width=100%}
+
+## 5. Individual priorities and practical interpretation
+
+| Member | Combined top 3 | Core top 3 |
+| --- | --- | --- |
+| A | SQL; Data engineering; Machine learning | SQL; Data engineering; Product analytics |
+| B | SQL; Data engineering; Causal inference | SQL; Data engineering; Causal inference |
+| C | Python; Statistical modeling; Machine learning | Python; Statistical modeling; Machine learning |
+
+| Member | Core-priority learning plan | Evidence of completion |
+| --- | --- | --- |
+| A | SQL joins, CTEs and window functions; Spark data pipeline; product funnel/retention metrics | Tested SQL queries, a validated Parquet pipeline and a KPI notebook. |
+| B | SQL analytical queries; data engineering; causal reasoning | Reproducible pipeline, SQL case and an experiment-design memo explaining confounding. |
+| C | Python analysis; statistical inference/model diagnostics; machine learning | Independent Python notebook, evaluated baseline model, and interpretation of uncertainty. |
+
+Member A changes from machine learning to product analytics in the core top three; B and C retain their combined top-three priorities. These are proposed learning activities, not evidence of completed training. See [Career Recommendations](career_recommendations.qmd) for implementation.
 
 ## 6. Reproduction
 
 - [Raw extracted skill frequencies](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_raw_skills.csv)
 - [Competency mapping and benchmark](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_competency_benchmark.csv)
 - [Market skills analysis script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step28_expanded_scope.py)
-- [Private team gap calculation script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step27_team_skill_gap.py)
+- [Historical team gap calculation script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step27_team_skill_gap.py)
 
-All charts shown above use only actual Jobs_2026 aggregate skill evidence. The private career panel and completed member assessments are excluded from the public repository.
+The market charts use Jobs_2026 aggregate evidence. The assessment charts and tables use confirmed, consented self-ratings and are approved for publication with pseudonymous identifiers. Original forms and personal notes are not released.
 
-See [Career Scorecard](career_scorecard.qmd) for the six-criterion segment evaluation and segment-specific learning weights. See [Career Recommendations](career_recommendations.qmd) for a draft action plan. Private individual learning recommendations have been generated; preliminary ratings should be verified before final submission.
+See [Career Scorecard](career_scorecard.qmd) for the six-criterion segment evaluation and segment-specific learning weights. See [Career Recommendations](career_recommendations.qmd) for a draft action plan. Individual learning recommendations have been generated from confirmed ratings.
 
 Current analytical notebook: [Market Skills](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/04_Market_Skills.ipynb).
 
-Private team assessment workflow (private preliminary analysis completed): [Team Skill Gap notebook](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/05_Team_Skill_Gap.ipynb).
+Completed team assessment workflow: [Team Skill Gap notebook](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/05_Team_Skill_Gap.ipynb).
+
+### Approved analysis outputs
+
+- [Confirmed pseudonymous ratings](research/m03_confirmed_skill_ratings.csv)
+- [Team core-pathway comparison](outputs/m03_team/core_pathway_sensitivity.csv)
+- [Individual core-pathway comparison](outputs/m03_team/individual_core_sensitivity.csv)
+- [Individual learning recommendations](outputs/m03_team/learning_recommendations.csv)

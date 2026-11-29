@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - research/m03_confirmed_skill_ratings.csv
+    - outputs/m03_team/*.csv
   render:
     - index.qmd
     - introduction.qmd
@@ -14,42 +17,31 @@ project:
     - career_recommendations.qmd
 
 website:
-  title: "Career Compass"
-  description: "Evidence for your next chapter in product and data analytics. A BU MET AD688 Group 1 research project."
+  title: "AD688 | Software Analytics Career Compass"
   site-url: "https://shoufengchen.github.io/AD688-G1-F26/"
   page-footer:
-    left: "Career Compass · BU MET AD688 · Group 1"
-    right:
-      - text: "Research scope"
-        href: introduction.qmd
-      - text: "Source & notebooks"
-        href: https://github.com/shoufengchen/AD688-G1-F26
+    center: "BU MET AD688 • Group 1 • Research prototype"
   navbar:
-    background: light
-    collapse-below: lg
-    right:
+    background: primary
+    left:
       - href: index.qmd
         text: Home
-      - text: Research
-        menu:
-          - href: introduction.qmd
-            text: Scope & Rationale
-          - href: methodology.qmd
-            text: Methodology
-          - href: employer_research.qmd
-            text: Employer Research
-          - href: data_preparation.qmd
-            text: Data Preparation
-      - text: Findings
-        menu:
-          - href: market_baseline.qmd
-            text: Market Baseline
-          - href: skill_gap_analysis.qmd
-            text: Skills & Team Assessment
-          - href: final_analytics.qmd
-            text: Final Analytics
-      - href: career_scorecard.qmd#interactive-preference-explorer
-        text: Explore Scorecard
+      - href: introduction.qmd
+        text: Scope & Rationale
+      - href: methodology.qmd
+        text: Methodology
+      - href: employer_research.qmd
+        text: Employer Research
+      - href: data_preparation.qmd
+        text: Data Preparation
+      - href: market_baseline.qmd
+        text: Market Baseline
+      - href: skill_gap_analysis.qmd
+        text: Skill Gap Analysis
+      - href: career_scorecard.qmd
+        text: Career Scorecard
+      - href: final_analytics.qmd
+        text: Final Analytics
       - href: career_recommendations.qmd
         text: Recommendations
 
@@ -60,7 +52,6 @@ format:
       - styles/theme.scss
     toc: true
     code-copy: true
-    smooth-scroll: true
     link-external-newwindow: true
 
 bibliography: references.bib

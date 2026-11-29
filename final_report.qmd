@@ -1,7 +1,7 @@
 ---
 title: "Graduate-Oriented Career Evaluation in Software Publishing"
-subtitle: "AD688 Group 1 | Working draft - team skill assessment pending"
-author: "Group 1"
+subtitle: "AD688 Group 1 | Confirmed team assessments integrated"
+author: "Ethan Meng, Shoufeng Chen, Annabella Xu"
 format:
   docx:
     toc: true
@@ -15,7 +15,7 @@ execute:
 
 # Executive summary
 
-This research evaluates Product & Data Analytics opportunities in the software publishing industry for recent business analytics graduates. The source-coded industry is 2022 NAICS 513210 (Software Publishers). We analyze 91 strict Full-time records: 28 direct core records and 63 adjacent comparison records. Product/Growth leads the six-factor market score (57.9), but only two of its 21 postings meet our short-experience/nonadvanced-title screen. This limits the immediate employability interpretation. All ranking results are descriptive and sensitive to employer concentration. Team self-assessment is deferred; this is an incomplete working report, not a submission-ready final.
+This research evaluates Product & Data Analytics opportunities in the software publishing industry for recent business analytics graduates. The source-coded industry is 2022 NAICS 513210 (Software Publishers). We analyze 91 strict Full-time records: 28 direct core records and 63 adjacent comparison records. Product/Growth leads the six-factor market score (57.9), but only two of its 21 postings meet our short-experience/nonadvanced-title screen. This limits the immediate employability interpretation. All ranking results are descriptive and sensitive to employer concentration. All three members submitted self-assessments. Combined and direct-core weighting agree on SQL, data engineering and machine learning as the top three learning priorities; product analytics moves above Python under core weighting. All 33 self-ratings are confirmed unchanged and the pseudonymous results are approved for publication.
 
 # 1. Product framing and literature
 
@@ -60,9 +60,39 @@ Of 91 records, 76 have extracted skills (23 direct and 53 adjacent). SQL appears
 
 ![](figures/report/skills.png){fig-alt="Combined skill benchmark with direct and adjacent comparisons" width=100%}
 
-The team's planned 1?5 rubric follows instructor instructions (Beginner, Basic knowledge, Intermediate, Advanced, Expert). Target 3 is a proposed learning convention, not an employer requirement. For each competency, positive gap = max(0, 3 ? rating), weighted by observed competency count divided by the sum of the 11 scored counts. The segment-specific benchmark can support targeted learning.
+All three group members submitted 11 ratings on the 1?5 scale and share the Product & Data Analytics career target. Team-analysis consent was recorded for all three; the project coordinator confirmed all submitted ratings without modification and approved publication of the skill-analysis results. Members are identified only as A, B and C. The same 33 ratings are used in both market views. The target of 3 represents an educational planning convention, not a verified employer proficiency threshold. The mean positive gap is calculated for each skill before weighting, so higher ratings do not cancel a teammate's below-target rating.
 
-**Required team results pending:** Actual consented member ratings have not yet been provided. No member matrix, team heatmap, calculated gaps or individual conclusions are included. Insert verified team comparison and personalized learning recommendations after receiving the completed self-assessments. Missing ratings must not be zero or invented.
+The combined benchmark uses 91 selected postings, 76 with extracted skills; the direct-core benchmark uses 28 postings, 23 with extracted skills. For each view, the demand weight is the competency's mention count divided by the sum of the 11 competency counts. Tableau is included in BI, not counted separately. Thus the combined and core denominators are sums of overlapping competency mentions, not posting counts. Positive gap = max(0, 3 ? rating); team priority = mean positive gap ? normalized demand weight. Zero positive gaps receive no priority rank; ties share a rank.
+
+SQL and data engineering are first and second in both views, supporting a common foundation for the three members. Machine learning remains third, but its weighted gap falls from 0.0769 to 0.0602 when adjacent occupations are removed. Product analytics rises from fifth (0.0391) to fourth (0.0501), overtaking Python in the direct-core view. Statistical modeling and causal inference tie in the combined view; the core view places statistical modeling sixth and causal inference seventh. The largest common shortfall is machine learning (all three rate it 2), while SQL and data engineering each have two members below target. Python has a mean of 3.00 but one member below target; the mean alone conceals that learning need.
+
+For product-oriented recruiting, prioritize a portfolio that joins product event data with SQL, builds a validated data pipeline, defines funnel/retention metrics, and communicates a reproducible decision analysis. Keep machine learning as a targeted learning goal rather than assuming every product analyst role requires advanced ML. Python, statistics and causal reasoning support different individual needs. All three report at least intermediate proficiency in data science, BI, experimentation and Excel; these are self-reported strengths to demonstrate in projects, not proof of employer readiness.
+
+The top three priorities agree under the two tested weight sets, but the core sample is small and nested within the combined sample. This is a scope sensitivity check, not an independent validation or evidence of sector-wide stability. Extracted skill labels are incomplete and employer-concentrated; neither a mention nor its absence establishes required proficiency. A higher learning-priority score is not a hiring probability or measured return on training. The market-only six-criterion career scorecard remains unchanged. Verify individual job requirements, experience, education, authorization and vacancy status separately; advanced titles and limited short-experience records remain material constraints.
+
+| Competency | Mean rating | Below 3 (of 3) | Combined gap | Core gap | Combined rank | Core rank |
+| --- | --- | --- | --- | --- | --- | --- |
+| SQL | 2.33 | 2 | 0.1001 | 0.1053 | 1 | 1 |
+| Data engineering | 2.33 | 2 | 0.0781 | 0.0802 | 2 | 2 |
+| Machine learning | 2.00 | 3 | 0.0769 | 0.0602 | 3 | 3 |
+| Python | 3.00 | 1 | 0.0440 | 0.0476 | 4 | 5 |
+| Product analytics | 2.67 | 2 | 0.0391 | 0.0501 | 5 | 4 |
+| Causal inference | 3.00 | 1 | 0.0317 | 0.0301 | 6 | 7 |
+| Statistical modeling | 3.33 | 1 | 0.0317 | 0.0351 | 6 | 6 |
+| BI / visualization | 3.00 | 0 | 0.0000 | 0.0000 | ? | ? |
+| Data science | 3.67 | 0 | 0.0000 | 0.0000 | ? | ? |
+| Excel | 3.67 | 0 | 0.0000 | 0.0000 | ? | ? |
+| Experimentation / A/B testing | 3.00 | 0 | 0.0000 | 0.0000 | ? | ? |
+
+![](figures/m03_team/team_skill_heatmap.png){fig-alt="Team proficiency heatmap" width=100%}
+
+![](figures/m03_team/core_pathway_sensitivity.png){fig-alt="Combined and core learning priorities" width=100%}
+
+| Member | Combined top 3 | Core top 3 |
+| --- | --- | --- |
+| A | SQL; Data engineering; Machine learning | SQL; Data engineering; Product analytics |
+| B | SQL; Data engineering; Causal inference | SQL; Data engineering; Causal inference |
+| C | Python; Statistical modeling; Machine learning | Python; Statistical modeling; Machine learning |
 
 # 5. Final analytics
 The scoring equation is:
@@ -139,7 +169,7 @@ Employer exclusion is more consequential: removing Roblox and Strava leaves 48 r
 
 ## 5.4 Decision implications
 
-Prioritize searching Product/Growth and Business Data/BI roles within the core pathway, checking each actual advertisement for entry eligibility and current vacancy status. Treat Data Science and other adjacent roles as comparison options depending on the applicant's domain and technical skills. Do not infer that high scores correspond to easy hiring. Use SQL/Python and reproducible data-pipeline projects as transferable learning priorities, then specialize in product metrics, BI or experimentation. Actual individual skill-gap recommendations require real team self-ratings and remain pending.
+Prioritize searching Product/Growth and Business Data/BI roles within the core pathway, checking each actual advertisement for entry eligibility and current vacancy status. Treat Data Science and other adjacent roles as comparison options depending on the applicant's domain and technical skills. Do not infer that high scores correspond to easy hiring. Use SQL/Python and reproducible data-pipeline projects as transferable learning priorities, then specialize in product metrics, BI or experimentation. The confirmed skill-gap analysis informs learning priorities without altering the market-only scorecard.
 
 This is a bounded, employer-concentrated 2026 posting snapshot. The score does not establish graduate salary, future market growth, causal returns to skills, promotions, job authorization, or personal hiring probability. The 11 mapped skills omit some specialist requirements; cosine is symmetric profile overlap, not observed occupational mobility. Full scoring gates are analyst-selected minimums, not statistical reliability thresholds. The sample is not representative of all U.S. software publishers.
 
@@ -147,21 +177,20 @@ This is a bounded, employer-concentrated 2026 posting snapshot. The score does n
 
 Prioritize the core Product/Growth and Business Data/BI search vocabulary while checking real qualifications and currently open listings. Do not equate high score with entry eligibility. Advanced experimentation is a potential specialist goal rather than a supported entry-level market ranking. Data science/platform, business operations, risk/compliance and finance analytics can be explored as comparative alternatives when duties and domain knowledge match.
 
-| Learning priority | Proposed action and evidence |
-|---|---|
-| SQL and Python | Build a reproducible analytical workflow using joins, windows and business interpretation. |
-| Data engineering | Document and validate a Parquet-to-analysis pipeline. |
-| Product and BI | Build a funnel or retention dashboard with metric definitions and decision implications. |
-| Statistics and experimentation | Design and evaluate an A/B test, reporting uncertainty and assumptions. |
-| Specialist skills | Tailor causal inference, ML or domain-specific learning to the target role and actual gaps. |
+| Member | Core-priority learning plan | Evidence of completion |
+| --- | --- | --- |
+| A | SQL joins, CTEs and window functions; Spark data pipeline; product funnel/retention metrics | Tested SQL queries, a validated Parquet pipeline and a KPI notebook. |
+| B | SQL analytical queries; data engineering; causal reasoning | Reproducible pipeline, SQL case and an experiment-design memo explaining confounding. |
+| C | Python analysis; statistical inference/model diagnostics; machine learning | Independent Python notebook, evaluated baseline model, and interpretation of uncertainty. |
 
-Individual advice will be refined using real self-assessments. Independently verify work authorization, required experience, education and job availability before applying.
+
+The proposed individual plans use confirmed self-ratings and core-pathway demand weights. Independently verify work authorization, required experience, education and job availability before applying.
 
 # 7. Limitations and next steps
 
 The sample is small, concentrated, bounded in time and not a random or representative sample. Link deduplication is a sensitivity analysis, not vacancy verification. Source employer labels are not fully consolidated. Skill extraction may omit job requirements; the 11 competencies omit specialist domains. Career transferability is an overlap proxy, not longitudinal mobility. Advertised salary is not graduate starting compensation, and missing work mode or geography cannot be inferred. The model is a preference-weighted decision aid and has no verified hiring outcome labels. No claim of forecast accuracy, promotion or actual hiring success is justified.
 
-**Submission status:** Working draft. Actual team self-assessments and comparative skill-gap results, confirmed team contributions and instructor access remain pending. Complete them before final submission. The final report should be regenerated from this Quarto source after those updates and visually reviewed.
+**Submission status:** M03 skill-gap analysis is complete. All ratings are confirmed unchanged, pseudonymous results are approved for publication, and the coordinator accepted the report layout. Confirm actual team contributions and instructor access before final submission.
 
 # References
 

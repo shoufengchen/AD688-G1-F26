@@ -3,24 +3,20 @@ title: "Career Evaluation Scorecard"
 subtitle: "M03 | Graduate-first evidence-based MCDA"
 ---
 
-::: {.callout-note title="A comparison of career segments"}
-This is a market-evidence planning tool, not a score for a specific job or an individual's fit. Accessibility uses a short-experience/title proxy; the reviewed statements do not consistently separate required, preferred and degree-conditional experience. A stricter requirement-only sensitivity remains recommended. Use direct roles as the target-pathway reference and adjacent segments as alternatives to examine.
-:::
-
 ## 1. Objective and scope
 
 Which software-publishing analytics pathways balance immediate employability and transferable skill development for recent business analytics graduates? The current population is 91 reviewed strict Full-time source postings (28 direct, 63 adjacent) in NAICS 513210. The 77 canonical links are not verified vacancies. This model supersedes the three-criterion prototype. The 28 direct postings define the target pathway; the 63 adjacent postings provide comparisons, not independent target pathways. The team selected **50% employment feasibility, 30% development proxy, 20% other benefits**. Only criteria supported by our dataset enter the model.
 
-## 2. Six criteria (0–100)
+## 2. Six criteria (0?100)
 
 | Goal | Criterion | Weight | Formula |
 |---|---|---:|---|
-| Employment | A: Accessibility | 25% | 100 × short relevant years (1–2) AND no advanced title marker / reviewed numeric-year records |
-| Employment | O: Observed opportunities | 15% | 100 × distinct canonical links / 18 (fixed full-panel maximum) |
-| Employment | D: Employer diversity | 10% | 100 × (1 − HHI); HHI = sum of squared employer-label posting shares |
-| Development proxy | T: Skill transferability | 30% | 100 × mean cosine similarity to other eligible full-panel career skill profiles |
-| Benefits | S: Compensation | 15% | clip(100 × (median reconciled annual USD midpoint − 100,000) / 200,000, 0, 100) |
-| Benefits | F: Work flexibility | 5% | 100 × remote or hybrid / known work arrangement |
+| Employment | A: Accessibility | 25% | 100 ? short relevant years (1?2) AND no advanced title marker / reviewed numeric-year records |
+| Employment | O: Observed opportunities | 15% | 100 ? distinct canonical links / 18 (fixed full-panel maximum) |
+| Employment | D: Employer diversity | 10% | 100 ? (1 ? HHI); HHI = sum of squared employer-label posting shares |
+| Development proxy | T: Skill transferability | 30% | 100 ? mean cosine similarity to other eligible full-panel career skill profiles |
+| Benefits | S: Compensation | 15% | clip(100 ? (median reconciled annual USD midpoint ? 100,000) / 200,000, 0, 100) |
+| Benefits | F: Work flexibility | 5% | 100 ? remote or hybrid / known work arrangement |
 
 **Score = 0.25A + 0.15O + 0.10D + 0.30T + 0.15S + 0.05F.**
 
@@ -39,8 +35,8 @@ A composite requires at least five source records and three reviewed numeric exp
 | Business / Marketing / Operations | 12 | 9.1 | 50.0 | 83.3 | 67.3 | 5.0 | 50.0 | 41.5 |
 | Research | 5 | 0.0 | 27.8 | 72.0 | 72.0 | 54.8 | 0.0 | 41.2 |
 | Finance / Compensation | 8 | 14.3 | 38.9 | 75.0 | 66.7 | 13.8 | 0.0 | 39.0 |
-| Business Data / BI | 5 | — | 22.2 | 72.0 | 51.8 | — | 100.0 | — |
-| Experimentation | 2 | — | 5.6 | 0.0 | — | — | — | — |
+| Business Data / BI | 5 | ? | 22.2 | 72.0 | 51.8 | ? | 100.0 | ? |
+| Experimentation | 2 | ? | 5.6 | 0.0 | ? | ? | ? | ? |
 
 ![](figures/graduate_mcda/scorecard.svg)
 
@@ -81,7 +77,7 @@ The first four scenarios retain 50/30/20; the last two test alternative allocati
 | --- | --- | --- | --- | --- |
 | Combined | 7 | Product / Growth (57.9) | Data Science / Platform (47.1) | Risk / Security / Compliance (46.2) |
 | Latest link | 6 | Product / Growth (58.7) | Risk / Security / Compliance (46.5) | Data Science / Platform (46.3) |
-| Exclude Roblox and Strava | 1 | Business / Marketing / Operations (38.4) | — | — |
+| Exclude Roblox and Strava | 1 | Business / Marketing / Operations (38.4) | ? | ? |
 
 The strict two-mention test leaves six scoreable combined segments. Excluding Roblox and Strava leaves only one segment meeting all six evidence criteria, so there is no meaningful comparative ranking in that view. Different scoreable populations must not be treated as equivalent.
 
@@ -89,12 +85,12 @@ The strict two-mention test leaves six scoreable combined segments. Excluding Ro
 
 The displayed ranges vary only unknown accessibility and flexible-mode assumptions, holding other criteria fixed; they are not confidence intervals. Accessibility lower bound uses known short/nonadvanced records over all postings; upper additionally includes unknown-years/nonadvanced records. Flexibility lower/upper assign none/all unknown modes to flexible. No actual graduate eligibility, future growth, wage growth or advancement is inferred.
 
-## 6. Interactive preference explorer {#interactive-preference-explorer}
+## 6. Interactive preference explorer
 
 Adjust all six weights or select a sample view. Weights normalize by their positive total; the agreed default is 50/30/20. An all-zero selection produces no ranking. Fixed evidence gates remain in effect even with zero weight on a criterion. No individual data is used.
 
 ```{=html}
-<div id="mcda-explorer">
+<div id="mcda-explorer" style="border:1px solid #b4c3cc;padding:1rem;border-radius:8px">
 <label for="mcda-view"><strong>Sample view</strong></label>
 <select id="mcda-view" class="form-select mb-3"><option>Combined</option><option>Latest link</option><option>Exclude Roblox and Strava</option></select>
 <div id="mcda-sliders"></div>
@@ -117,7 +113,7 @@ const controls=labels.map((name,i)=>{
 });
 function render(){
  const raw=controls.map(x=>Number(x.input.value)),total=raw.reduce((a,b)=>a+b,0);
- controls.forEach((x,i)=>x.output.textContent=raw[i]+' / '+(total?(100*raw[i]/total).toFixed(1)+'%':'—'));
+ controls.forEach((x,i)=>x.output.textContent=raw[i]+' / '+(total?(100*raw[i]/total).toFixed(1)+'%':'?'));
  ranks.replaceChildren();
  if(!total){summary.textContent='Choose at least one positive weight.';note.textContent='No ranking.';return;}
  const w=raw.map(x=>x/total);
@@ -140,6 +136,6 @@ view.addEventListener('change',render);el('mcda-reset').addEventListener('click'
 - [Reproduction code](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step31_graduate_mcda.py)
 - [Historical three-criterion model](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step30_career_scorecard.csv)
 
-Personal skill fit, work authorization, confirmed eligibility, graduate starting wages, future market growth and promotion outcomes cannot be established by this panel. The three-member private preliminary skill-gap analysis is complete; provisional estimates require confirmation and personal results remain private. This is the upgraded M03 prototype, with Option C final market interpretation documented in [Final Analytics](final_analytics.qmd). See the [draft recommendations](career_recommendations.qmd).
+Personal skill fit, work authorization, confirmed eligibility, graduate starting wages, future market growth and promotion outcomes cannot be established by this panel. The confirmed team skill-gap analysis is completed and documented separately; it does not enter the market-only score. This is the upgraded M03 prototype, with Option C final market interpretation documented in [Final Analytics](final_analytics.qmd). See the [draft recommendations](career_recommendations.qmd).
 
 Current analytical notebook: [Final Analytics](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/06_Final_Analytics.ipynb).
