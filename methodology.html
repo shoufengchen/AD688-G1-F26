@@ -126,6 +126,10 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./career_scorecard.html"> 
 <span class="menu-text">Career Scorecard</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./career_recommendations.html"> 
+<span class="menu-text">Recommendations</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -152,7 +156,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#stage-6-data-quality-and-baseline-statistics" id="toc-stage-6-data-quality-and-baseline-statistics" class="nav-link" data-scroll-target="#stage-6-data-quality-and-baseline-statistics">Stage 6 — Data quality and baseline statistics</a></li>
   <li><a href="#stage-7-career-evaluation" id="toc-stage-7-career-evaluation" class="nav-link" data-scroll-target="#stage-7-career-evaluation">Stage 7 — Career evaluation</a></li>
   <li><a href="#reproducibility-and-publication" id="toc-reproducibility-and-publication" class="nav-link" data-scroll-target="#reproducibility-and-publication">Reproducibility and publication</a></li>
-  <li><a href="#planned-audit-artifacts" id="toc-planned-audit-artifacts" class="nav-link" data-scroll-target="#planned-audit-artifacts">Planned audit artifacts</a></li>
+  <li><a href="#audit-artifacts" id="toc-audit-artifacts" class="nav-link" data-scroll-target="#audit-artifacts">Audit artifacts</a></li>
   </ul>
 </nav>
     </div>
@@ -191,7 +195,7 @@ Warning
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>The expanded 91-record descriptive baseline and skill benchmark have been computed.</strong> Stored-source salary evidence has been reconciled for 57 records; all 91 source records have completed repost and experience QA (72 have stated numeric years); actual team ratings and final career evaluation remain pending. The active scope is strictly <strong>Full-time-only</strong>.</p>
+<p><strong>The expanded 91-record descriptive baseline and skill benchmark have been computed.</strong> Stored-source salary evidence has been reconciled for 57 records; all 91 source records have completed repost and experience QA (72 have stated numeric years); the six-criterion career scorecard is computed and sensitivity-tested. Actual team ratings and M05 final packaging remain pending. The active scope is strictly <strong>Full-time-only</strong>.</p>
 </div>
 </div>
 </section>
@@ -218,7 +222,7 @@ Warning
 <p>If a trusted NAICS value is present, use it to build the primary industry-wide sample, then audit externally identified employers as an additional check.</p>
 <p>If the data does not contain a reliable industry field, identify a verified <strong>employer-based sample</strong>, explicitly label its limited coverage, and avoid generalizing to every NAICS 5132 employer.</p>
 <p><strong>Implemented employment filter (current):</strong> After exact <code>513210</code> employer NAICS matching and the dataset’s duplicate marker, retain only records with <code>JOB_TYPES = ['Full-time']</code> and no conflicting employment evidence or explicit fixed-term/internship/part-time title indication. Exclude missing, mixed, Contract, Internship, Temporary and Part-time types instead of inferring Full-time from the job text or remote status. This leaves <strong>1,980</strong> of the original <strong>2,825</strong> non-duplicate-flagged industry-coded records (see <a href="./data_preparation.html">Data Preparation</a>).</p>
-<p>Next, classify these <strong>1,980 Full-time source records</strong> using the reviewed role-duty taxonomy and posting-level job description. Current results: <strong>28 direct Product &amp; Data Analytics candidates</strong> and <strong>63 adjacent-role candidates</strong> form the active <strong>91-record</strong> descriptive sample; <strong>49 with missing descriptions</strong> and <strong>7 with insufficient duties evidence</strong> remain excluded. These are <em>posting records</em>, not unique vacancies. Internship results from the earlier audit are now excluded from the active analysis.</p>
+<p>Next, classify these <strong>1,980 Full-time source records</strong> using the reviewed role-duty taxonomy and posting-level job description. Current results: <strong>28 direct Product &amp; Data Analytics candidates</strong> form the core occupational stratum, with <strong>63 adjacent-role candidates</strong> retained only as career alternatives and comparisons, yielding the active <strong>91-record</strong> descriptive sample; <strong>49 with missing descriptions</strong> and <strong>7 with insufficient duties evidence</strong> remain excluded. These are <em>posting records</em>, not unique vacancies. Internship results from the earlier audit are now excluded from the active analysis.</p>
 </section>
 <section id="stage-6-data-quality-and-baseline-statistics" class="level2">
 <h2 class="anchored" data-anchor-id="stage-6-data-quality-and-baseline-statistics">Stage 6 — Data quality and baseline statistics</h2>
@@ -227,14 +231,14 @@ Warning
 </section>
 <section id="stage-7-career-evaluation" class="level2">
 <h2 class="anchored" data-anchor-id="stage-7-career-evaluation">Stage 7 — Career evaluation</h2>
-<p>Build a team/self skill table using a common 1–5 proficiency rubric and compare it with job-skill requirements. Choose and evaluate a final analytical track: regression, classification, or an interpreted and sensitivity-tested scorecard/ranking.</p>
+<p>Build a team/self skill table using a common 1–5 proficiency rubric and compare it with job-skill requirements. The selected M05 Option C is segmentation/ranking. The six-criterion <a href="./career_scorecard.html">Career Scorecard</a> uses only observed data, with the agreed 50/30/20 group weights, fixed evidence gates, sensitivity analyses and no claimed hiring probabilities. The market-only score does not incorporate individual skills. See the <a href="./career_recommendations.html">draft recommendations</a>.</p>
 </section>
 <section id="reproducibility-and-publication" class="level2">
 <h2 class="anchored" data-anchor-id="reproducibility-and-publication">Reproducibility and publication</h2>
 <p>Run heavy data processing in the authorized EC2 workspace, save only reviewed public-safe aggregates and figures, and use Quarto to publish static results. Do not assume <code>eval: false</code> preserves outputs; generated figures must be explicitly saved and referenced.</p>
 </section>
-<section id="planned-audit-artifacts" class="level2">
-<h2 class="anchored" data-anchor-id="planned-audit-artifacts">Planned audit artifacts</h2>
+<section id="audit-artifacts" class="level2">
+<h2 class="anchored" data-anchor-id="audit-artifacts">Audit artifacts</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -274,6 +278,10 @@ Warning
 <tr class="odd">
 <td><code>outputs/step29_expanded_qa_summary.json</code></td>
 <td>Current full source QA, experience and link sensitivity</td>
+</tr>
+<tr class="even">
+<td><code>outputs/step31_mcda_summary.json</code></td>
+<td>Current six-criterion scorecard and sensitivity</td>
 </tr>
 </tbody>
 </table>
