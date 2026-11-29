@@ -26,7 +26,7 @@ The active career population now contains 91 strict Full-time source postings: 2
 
 SQL (41/76), Data Science (39/76), Python (36/76), and Data Engineering (32/76) lead the combined competency counts. Statistical analysis and causal inference each appear in 26 covered records. SQL and Python remain strong direct-career signals; the larger adjacent cohort contains more varied specialties and dilutes direct product-specific frequencies. The combined benchmark covers a broader career search rather than an identical occupational market.
 
-The 11 scored learning competencies retain a proposed intermediate target of 3. The active weighted gap now uses **combined competency counts**, normalized across the 11 scored groups; the direct-only benchmark remains an alternative for direct-career planning. Tableau is still a BI subset and not separately weighted. Actual team self-assessments remain pending; no ratings are fabricated.
+The 11 scored learning competencies retain a proposed intermediate target of 3. The active weighted gap now uses **combined competency counts**, normalized across the 11 scored groups; the direct-only benchmark remains an alternative for direct-career planning. Tableau is still a BI subset and not separately weighted. Assessment intake is underway; confirmed and consented results remain pending.
 
 [Expanded skill benchmark](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_competency_benchmark.csv) | [Expanded raw skill labels](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_raw_skills.csv)
 
@@ -50,7 +50,7 @@ Each group member privately completes one 11-competency form using the instructo
 
 The proposed learning target is 3 (intermediate) for all scored competencies. This is a transparent educational planning convention, not a measured employer proficiency requirement. For competency j, gap = max(0, 3 - self-rating). The demand weight is its combined posting count divided by the sum of counts across the 11 scored groups. Weighted gap = weight times gap; lower is closer to the proposed target. This index is not an employment probability. Overlapping competencies represent different learning objectives, so weights are relative priorities rather than market shares. Tableau is excluded as a separate index component to avoid direct double counting of the BI subset.
 
-**Team assessment status: pending real member submissions.** No individual ratings, aggregate team gaps or heatmap have been invented. The reproducible script validates complete consented input and generates a private gap table and heatmap. Any publication of team results requires consent and a separate review.
+**Team assessment status: intake received; confirmation and authorization pending.** The private assessment notebook validates complete ratings and explicit authorization before generating any individual gaps, respondent-subset summary or heatmap. Missing authorization is not inferred. Any public release requires separate permission and review.
 
 [Blank team assessment CSV](https://github.com/shoufengchen/AD688-G1-F26/blob/main/research/step27_blank_team_skill_assessment.csv)
 
@@ -79,4 +79,4 @@ See [Career Scorecard](career_scorecard.qmd) for the six-criterion segment evalu
 
 Current analytical notebook: [Market Skills](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/04_Market_Skills.ipynb).
 
-Private team assessment workflow (pending actual ratings): [Team Skill Gap notebook](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/05_Team_Skill_Gap.ipynb).
+Private team assessment workflow (pending confirmation and authorization): [Team Skill Gap notebook](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/05_Team_Skill_Gap.ipynb).

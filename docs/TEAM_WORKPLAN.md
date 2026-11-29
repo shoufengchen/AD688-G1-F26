@@ -58,3 +58,6 @@ Repository should contain no `.env`, API credentials, private self assessments, 
 - [ ] Complete actual consented team assessments before running the private skill-gap notebook.
 
 - [x] Consolidate to six primary Jupyter notebooks; run all six (team pending branch), verify nine unchanged output hashes, archive historic sources.
+
+- [x] Validate initial M03 assessment intake and build the consent-gated private respondent skill-gap workflow.
+- [ ] Confirm received ratings and authorization; execute private M03 analysis; complete remaining team submissions.
