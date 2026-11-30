@@ -34,7 +34,7 @@ The 91-record combined and 28-record core benchmarks agree on SQL, data engineer
 
 {{< include _includes/m05_member_plan.qmd >}}
 
-### Shared portfolio project {#shared-portfolio-project}
+### 4.1 Shared portfolio project {#shared-portfolio-project}
 
 Build a product-event analytics pipeline: validate data and document a dictionary, use SQL for funnel and retention measures, create a reproducible Python analysis, assess an experiment or model with appropriate uncertainty and limitations, and deliver a concise dashboard. Assign learning tasks based on actual gaps and use peer review to turn self-ratings into demonstrable evidence. The proposed activities are not claims of work already completed.
 

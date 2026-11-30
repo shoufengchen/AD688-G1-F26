@@ -45,14 +45,14 @@ Supporting evidence: [Step 4 employer profiles](employer_research.qmd) and the r
 
 ## 6. Literature and industry background {#literature-and-industry-background}
 
-### Industry classification {#industry-boundary-u.s.-census-bureau-2022}
+### 6.1 Industry classification {#industry-boundary-u.s.-census-bureau-2022}
 
 The NAICS reference gives the operational definition needed to delimit our sample. It also warns against combining software publishers (513210) with web hosting or data infrastructure providers (518210) simply because both offer digital products [@census_naics_513210].
 
 **Use in this study:** Industry inclusion/exclusion rules.  
 **Limit:** The classification alone does not verify a specific company or its hiring activity.
 
-### Software publishing employment outlook {#industry-level-labor-outlook-bls-monthly-labor-review-2026}
+### 6.2 Software publishing employment outlook {#industry-level-labor-outlook-bls-monthly-labor-review-2026}
 
 The U.S. Bureau of Labor Statistics projects **software-publishing employment** from **645.7 thousand in 2024** to **770.3 thousand in 2034**, an estimated **19.3% increase** in its 2024–2034 projections [@bls_industry_projections_2026].
 
@@ -61,28 +61,28 @@ This is a **national industry forecast**, not an observed 2026 hiring count, and
 **Use in this study:** A source-backed rationale for investigating the software-publishing labor market.  
 **Limit:** Cannot establish salary levels, vacancies, or hiring growth in our Jobs_2026 sample.
 
-### Experimentation careers {#experimentation-careers-in-software-organizations-stotz-et-al.-2026}
+### 6.3 Experimentation careers {#experimentation-careers-in-software-organizations-stotz-et-al.-2026}
 
 Stotz, Anderson, and Drews analyzed nearly **1,800 job advertisements from 2022–2025** involving experimentation roles, grouped into several families, including **Data & Analytics** and **Product**. Their study emphasizes the cross-functional nature of experimentation and variation in skill needs [@stotz_experimentation_2026].
 
 **Use in this study:** Motivates distinguishing product-oriented analytical roles from generic software engineering jobs and measuring skill demand.  
 **Limit:** The study uses a specialized job board, not a verified NAICS 5132 sample; its figures must not be reused as statistics for our dataset.
 
-### Occupational outlook {#occupational-outlook-bls-2026}
+### 6.4 Occupational outlook {#occupational-outlook-bls-2026}
 
 BLS provides career descriptions, preparation expectations, and national outlook context for **Data Scientists** [@bls_data_scientists_2026] and **Market Research Analysts** [@bls_market_research_2026]. These adjacent occupations inform our role/skill taxonomy without defining our product-analytics pathway by themselves.
 
 **Use in this study:** Context for technical, analytical, and communication competencies.  
 **Limit:** Neither occupational category is identical to our chosen pathway or specific NAICS industry.
 
-### AI and employment projections {#ai-and-information-technology-context-bls-2026}
+### 6.5 AI and employment projections {#ai-and-information-technology-context-bls-2026}
 
 BLS reports how AI and broader information technology developments relate to employment projections [@bls_ai_it_2026].
 
 **Use in this study:** General explanation for exploring analytics skills alongside AI-related job requirements.  
 **Limit:** This is not evidence of how frequently an AI skill appears in our software-publisher postings.
 
-### Product experimentation methods {#product-experimentation-methodology---kohavi-et-al.-2009}
+### 6.6 Product experimentation methods {#product-experimentation-methodology---kohavi-et-al.-2009}
 
 Controlled online experiments provide a methodological foundation for measuring the effects of product changes on users [@kohavi_controlled_experiments_2009]. This supports our selection of product experimentation and causal evaluation as possible skill categories, but the article is **not** evidence for the number of analytics jobs within NAICS 5132.
 
