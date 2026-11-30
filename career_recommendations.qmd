@@ -46,6 +46,6 @@ Before applying, independently verify active vacancies, qualifications and fit. 
 
 ## 6. Team contributions {#remaining-review}
 
-Shoufeng Chen presented the project scope, posting selection, and salary comparison. Ethan Meng presented market skill demand, team self-assessments, and learning priorities. Annabella Xu presented the career scorecard and job-search recommendations and aligned the website and report figures. All three contributed to the analysis, including work completed together on one computer.
+Shoufeng Chen focused on cleaning the posting data and presented the sample selection and salary findings. Ethan Meng focused on the Word report and notebooks 04–06, which cover market skills, team skill gaps, and final analytics. Annabella Xu focused on the website, checked that its figures and conclusions agreed with the notebooks and report, and presented the scorecard and recommendations. All three worked together on parts of the analysis, sometimes on one computer.
 
 [View the contributions and supporting evidence on GitHub](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/M05_TEAM_CONTRIBUTIONS.md).
