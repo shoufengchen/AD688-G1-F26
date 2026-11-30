@@ -1,6 +1,6 @@
 ---
-title: "Product & Data Analytics Career Compass"
-pagetitle: "Career Compass | Product & Data Analytics"
+title: "Evaluating Personal Job Market Prospects in 2026"
+pagetitle: "Evaluating Personal Job Market Prospects in 2026"
 description: "Explore 81 reviewed software-publishing analytics posting records, compare direct and adjacent pathways, and build a graduate-focused learning plan."
 page-layout: full
 toc: false
@@ -14,7 +14,7 @@ format:
 <div class="compass-home">
   <section class="compass-hero" aria-labelledby="hero-heading">
     <p class="eyebrow">Software publishing · Product & Data Analytics</p>
-    <h1 id="hero-heading">A clearer path to<br>your next chapter.</h1>
+    <h1 id="hero-heading">Evaluating Personal Job Market Prospects in 2026</h1>
     <p class="hero-description">Explore the evidence behind analytics careers.<br>Find the skills, pathways and questions that matter next.</p>
     <div class="hero-actions">
       <a class="compass-button" href="#research">Explore the research</a>

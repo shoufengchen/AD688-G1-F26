@@ -1,4 +1,4 @@
-# AD688 Group 1 — Product & Data Analytics Career Compass
+# AD688 Group 1 — Evaluating Personal Job Market Prospects in 2026
 
 **Course:** BU MET AD688 — Big Data and Cloud Analytics for Business  
 **Industry:** 2022 NAICS **5132 — Software Publishers**  

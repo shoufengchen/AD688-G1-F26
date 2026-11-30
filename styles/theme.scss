@@ -20,7 +20,7 @@ a { text-underline-offset: .22em; }
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #5b65aa; outline-offset: 4px; }
 .navbar { padding: 1.3rem 2.2rem; border-bottom: 1px solid #ededee; background: #fff !important; }
 .navbar > .container-fluid { max-width: 1440px; margin: auto; }
-.navbar-brand { font-size: 1.1rem; font-weight: 500; letter-spacing: -.04em; }
+.navbar-brand { white-space: normal; line-height: 1.2; font-size: 1.1rem; font-weight: 500; letter-spacing: -.04em; }
 .navbar-nav { gap: .65rem; }
 .navbar .nav-link { font-size: .9rem; color: #181818; }
 .navbar .nav-link:hover { text-decoration: underline; }
@@ -62,6 +62,7 @@ body:has(.compass-home) main.content { margin: 0; padding: 0; grid-column: scree
 .compass-home p { line-height: 1.6; }
 .compass-home .eyebrow { font-size: .875rem; letter-spacing: .02em; margin-bottom: 1.5rem; color: #555b65; }
 .compass-hero { text-align: center; padding: 5.5rem 1.5rem 4.8rem; }
+.compass-hero h1 { text-wrap: balance; }
 .hero-description { font-size: 1.125rem; line-height: 1.55 !important; margin: 0 auto 2rem; max-width: 42rem; }
 .hero-actions { display: flex; align-items: center; justify-content: center; gap: 1.8rem; }
 .compass-button { display: inline-flex; align-items: center; justify-content: center; border: 1px solid #181818; border-radius: 5rem; padding: .85rem 1.65rem; color: #181818; text-decoration: none; font-size: 1rem; min-height: 3rem; transition: background .15s, color .15s; }
@@ -138,6 +139,7 @@ body:has(.compass-home) main.content { margin: 0; padding: 0; grid-column: scree
 @media (max-width: 991px) {
   main table { display: block; max-width: 100%; overflow-x: auto; }
   .navbar { padding: 1rem 1.25rem; }
+  .navbar-brand-container { max-width: calc(100% - 5rem); }
   .navbar-nav { padding-top: 1rem; }
   .section-space { padding: 4.5rem 2rem; }
   .snapshot-section { padding: 3rem 2rem; }
