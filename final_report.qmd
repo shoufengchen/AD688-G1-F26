@@ -124,7 +124,7 @@ The proposed individual plans use confirmed self-ratings and core-pathway demand
 
 The sample is small, concentrated, bounded in time and not a random or representative sample. Link deduplication is a sensitivity analysis, not vacancy verification. Source employer labels are not fully consolidated. Skill extraction may omit job requirements; the 11 competencies omit specialist domains. Career transferability is an overlap proxy, not longitudinal mobility. Advertised salary is not graduate starting compensation, and missing work mode or geography cannot be inferred. The model is a preference-weighted decision aid and has no verified hiring outcome labels. No claim of forecast accuracy, promotion or actual hiring success is justified.
 
-**Submission status:** The research, confirmed skill-gap analysis, and Option C evaluation are complete. Team contribution statements and instructor access must be confirmed before submission. The current report shares curated content from the corresponding Quarto pages; figures are embedded as static PNGs.
+**Team contributions.** Shoufeng Chen presented the project scope, posting selection, and salary comparison. Ethan Meng presented market skill demand, team self-assessments, and learning priorities. Annabella Xu presented the career scorecard and job-search recommendations and aligned the website and report figures. All three contributed to the analysis, including work completed together on one computer.
 
 # References
 
