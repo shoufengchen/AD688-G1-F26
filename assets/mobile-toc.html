@@ -7,7 +7,7 @@
   // Use Quarto's rendered outline so nested links and legacy fragments stay in sync.
   const list = outline.cloneNode(true);
   list.querySelectorAll('[id]').forEach(item => item.removeAttribute('id'));
-  list.querySelectorAll('[class]').forEach(item => item.removeAttribute('class'));
+  list.querySelectorAll('ul[class], li[class], a[class]').forEach(item => item.removeAttribute('class'));
   const menu = document.createElement('details');
   menu.className = 'mobile-toc';
   const summary = document.createElement('summary');
@@ -17,31 +17,5 @@
   nav.append(list);
   menu.append(summary, nav);
   header.after(menu);
-
-  // Keep each section number beside the first line of its title at any width.
-  const titles = document.querySelectorAll(
-    '#TOC a, .mobile-toc a, main section > h2.anchored, main section > h3.anchored'
-  );
-  for (const title of titles) {
-    const first = title.firstChild;
-    if (first?.nodeType !== Node.TEXT_NODE) continue;
-    const prefix = first.textContent.match(/^\d+(?:\.\d+)*\.?\s+/);
-    if (!prefix) continue;
-    const label = first.splitText(prefix[0].length);
-    const group = document.createElement('span');
-    group.className = 'numbered-title';
-    const number = document.createElement('span');
-    number.append(first.cloneNode());
-    const words = document.createElement('span');
-    first.replaceWith(group);
-    // Leave Quarto's permalink outside the title text.
-    let part = label;
-    while (part && !part.classList?.contains('anchorjs-link')) {
-      const next = part.nextSibling;
-      words.append(part);
-      part = next;
-    }
-    group.append(number, words);
-  }
 })();
 </script>
