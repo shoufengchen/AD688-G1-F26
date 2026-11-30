@@ -203,9 +203,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul>
   <li><a href="#current-source-quality-audit-step-29-active-91-record-scope" id="toc-current-source-quality-audit-step-29-active-91-record-scope" class="nav-link active" data-scroll-target="#current-source-quality-audit-step-29-active-91-record-scope">1. Source quality audit</a>
   <ul class="collapse">
-  <li><a href="#experience-source-review-and-seniority" id="toc-experience-source-review-and-seniority" class="nav-link" data-scroll-target="#experience-source-review-and-seniority">Experience and seniority</a></li>
-  <li><a href="#salary-source-sensitivity" id="toc-salary-source-sensitivity" class="nav-link" data-scroll-target="#salary-source-sensitivity">Salary sources</a></li>
-  <li><a href="#reproduction-and-current-evidence" id="toc-reproduction-and-current-evidence" class="nav-link" data-scroll-target="#reproduction-and-current-evidence">Audit evidence</a></li>
+  <li><a href="#experience-source-review-and-seniority" id="toc-experience-source-review-and-seniority" class="nav-link" data-scroll-target="#experience-source-review-and-seniority">1.1 Experience and seniority</a></li>
+  <li><a href="#salary-source-sensitivity" id="toc-salary-source-sensitivity" class="nav-link" data-scroll-target="#salary-source-sensitivity">1.2 Salary sources</a></li>
+  <li><a href="#reproduction-and-current-evidence" id="toc-reproduction-and-current-evidence" class="nav-link" data-scroll-target="#reproduction-and-current-evidence">1.3 Audit evidence</a></li>
   </ul></li>
   <li><a href="#historical-data-preparation-and-selection-audit-steps-128" id="toc-historical-data-preparation-and-selection-audit-steps-128" class="nav-link" data-scroll-target="#historical-data-preparation-and-selection-audit-steps-128">2. Selection history</a></li>
   <li><a href="#research-purpose" id="toc-research-purpose" class="nav-link" data-scroll-target="#research-purpose">3. Research purpose</a></li>
@@ -214,25 +214,25 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#prior-evidence-not-yet-the-final-sample" id="toc-prior-evidence-not-yet-the-final-sample" class="nav-link" data-scroll-target="#prior-evidence-not-yet-the-final-sample">6. Preliminary employer evidence</a></li>
   <li><a href="#first-parquet-preview-executed-on-ec2" id="toc-first-parquet-preview-executed-on-ec2" class="nav-link" data-scroll-target="#first-parquet-preview-executed-on-ec2">7. Parquet preview on EC2</a>
   <ul class="collapse">
-  <li><a href="#research-explanation-markdown" id="toc-research-explanation-markdown" class="nav-link" data-scroll-target="#research-explanation-markdown">Preview design</a></li>
-  <li><a href="#pyspark-code-example-display-only-executed-separately-on-ec2" id="toc-pyspark-code-example-display-only-executed-separately-on-ec2" class="nav-link" data-scroll-target="#pyspark-code-example-display-only-executed-separately-on-ec2">PySpark example</a></li>
-  <li><a href="#verified-field-coverage-first-file-preview-only" id="toc-verified-field-coverage-first-file-preview-only" class="nav-link" data-scroll-target="#verified-field-coverage-first-file-preview-only">Field coverage in the first file</a></li>
-  <li><a href="#next-analytical-gate" id="toc-next-analytical-gate" class="nav-link" data-scroll-target="#next-analytical-gate">Next validation check</a></li>
+  <li><a href="#research-explanation-markdown" id="toc-research-explanation-markdown" class="nav-link" data-scroll-target="#research-explanation-markdown">7.1 Preview design</a></li>
+  <li><a href="#pyspark-code-example-display-only-executed-separately-on-ec2" id="toc-pyspark-code-example-display-only-executed-separately-on-ec2" class="nav-link" data-scroll-target="#pyspark-code-example-display-only-executed-separately-on-ec2">7.2 PySpark example</a></li>
+  <li><a href="#verified-field-coverage-first-file-preview-only" id="toc-verified-field-coverage-first-file-preview-only" class="nav-link" data-scroll-target="#verified-field-coverage-first-file-preview-only">7.3 Field coverage in the first file</a></li>
+  <li><a href="#next-analytical-gate" id="toc-next-analytical-gate" class="nav-link" data-scroll-target="#next-analytical-gate">7.4 Next validation check</a></li>
   </ul></li>
   <li><a href="#full-source-naics-code-coverage-data-preparation-diagnostic" id="toc-full-source-naics-code-coverage-data-preparation-diagnostic" class="nav-link" data-scroll-target="#full-source-naics-code-coverage-data-preparation-diagnostic">8. Industry code coverage</a></li>
   <li><a href="#preliminary-career-role-inclusion-audit-not-final-market-demand" id="toc-preliminary-career-role-inclusion-audit-not-final-market-demand" class="nav-link" data-scroll-target="#preliminary-career-role-inclusion-audit-not-final-market-demand">9. Preliminary role selection</a>
   <ul class="collapse">
-  <li><a href="#evidence-availability-limits" id="toc-evidence-availability-limits" class="nav-link" data-scroll-target="#evidence-availability-limits">Evidence limits</a></li>
+  <li><a href="#evidence-availability-limits" id="toc-evidence-availability-limits" class="nav-link" data-scroll-target="#evidence-availability-limits">9.1 Evidence limits</a></li>
   </ul></li>
   <li><a href="#current-analytical-scope-full-time-employment-only" id="toc-current-analytical-scope-full-time-employment-only" class="nav-link" data-scroll-target="#current-analytical-scope-full-time-employment-only">10. Full-time sample selection</a>
   <ul class="collapse">
-  <li><a href="#verified-employment-type-cleaning" id="toc-verified-employment-type-cleaning" class="nav-link" data-scroll-target="#verified-employment-type-cleaning">Employment type cleaning</a></li>
-  <li><a href="#recomputed-full-time-career-pathway" id="toc-recomputed-full-time-career-pathway" class="nav-link" data-scroll-target="#recomputed-full-time-career-pathway">Full-time career pathways</a></li>
-  <li><a href="#data-quality-salary-and-skill-limitations" id="toc-data-quality-salary-and-skill-limitations" class="nav-link" data-scroll-target="#data-quality-salary-and-skill-limitations">Data quality and field coverage</a></li>
-  <li><a href="#executable-evidence-and-team-workbook" id="toc-executable-evidence-and-team-workbook" class="nav-link" data-scroll-target="#executable-evidence-and-team-workbook">Scripts and team workbook</a></li>
-  <li><a href="#source-level-reposting-and-qualification-qa-step-23" id="toc-source-level-reposting-and-qualification-qa-step-23" class="nav-link" data-scroll-target="#source-level-reposting-and-qualification-qa-step-23">Reposts and qualifications</a></li>
-  <li><a href="#listing-link-sensitivity-and-experience-interpretation" id="toc-listing-link-sensitivity-and-experience-interpretation" class="nav-link" data-scroll-target="#listing-link-sensitivity-and-experience-interpretation">Listing links and experience</a></li>
-  <li><a href="#stored-salary-source-and-experience-evidence-step-25" id="toc-stored-salary-source-and-experience-evidence-step-25" class="nav-link" data-scroll-target="#stored-salary-source-and-experience-evidence-step-25">Salary and experience evidence</a></li>
+  <li><a href="#verified-employment-type-cleaning" id="toc-verified-employment-type-cleaning" class="nav-link" data-scroll-target="#verified-employment-type-cleaning">10.1 Employment type cleaning</a></li>
+  <li><a href="#recomputed-full-time-career-pathway" id="toc-recomputed-full-time-career-pathway" class="nav-link" data-scroll-target="#recomputed-full-time-career-pathway">10.2 Full-time career pathways</a></li>
+  <li><a href="#data-quality-salary-and-skill-limitations" id="toc-data-quality-salary-and-skill-limitations" class="nav-link" data-scroll-target="#data-quality-salary-and-skill-limitations">10.3 Data quality and field coverage</a></li>
+  <li><a href="#executable-evidence-and-team-workbook" id="toc-executable-evidence-and-team-workbook" class="nav-link" data-scroll-target="#executable-evidence-and-team-workbook">10.4 Scripts and team workbook</a></li>
+  <li><a href="#source-level-reposting-and-qualification-qa-step-23" id="toc-source-level-reposting-and-qualification-qa-step-23" class="nav-link" data-scroll-target="#source-level-reposting-and-qualification-qa-step-23">10.5 Reposts and qualifications</a></li>
+  <li><a href="#listing-link-sensitivity-and-experience-interpretation" id="toc-listing-link-sensitivity-and-experience-interpretation" class="nav-link" data-scroll-target="#listing-link-sensitivity-and-experience-interpretation">10.6 Listing links and experience</a></li>
+  <li><a href="#stored-salary-source-and-experience-evidence-step-25" id="toc-stored-salary-source-and-experience-evidence-step-25" class="nav-link" data-scroll-target="#stored-salary-source-and-experience-evidence-step-25">10.7 Salary and experience evidence</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -329,7 +329,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </table>
 <p>The exact-content signature includes normalized employer, title and description. Reused links and repeated descriptions are not automatically deleted. No canonical link spans both career strata and no reconciled salary ranges conflict within a link. A latest-link sensitivity keeps one record per canonical URL (date and stable source ID tie-break); one missing URL remains in the main analysis only.</p>
 <section id="experience-source-review-and-seniority" class="level3">
-<h3 class="anchored" data-anchor-id="experience-source-review-and-seniority">Experience and seniority</h3>
+<h3 class="anchored" data-anchor-id="experience-source-review-and-seniority">1.1 Experience and seniority</h3>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -423,7 +423,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>The 72 reviewed numeric statements include 50 adjacent and 22 direct records; 64/91 state at least three years or a range lower bound of three years or more. They include preferred, domain-specific and degree-conditional statements. Three adjacent records have a 10-year ordinary route or six with a PhD, and one has a four-year ordinary route or two with a PhD. The direct conditional master’s route remains marked. Do not treat the 19 unknown statements or the 25 unverified structured zeros as entry-level. The structured fields alone contain only 15 positive values and 51 missing values. Advanced title markers appear in 59 records; the remaining 32 do not establish entry-level eligibility. Required education is not reliably separated in the source.</p>
 </section>
 <section id="salary-source-sensitivity" class="level3">
-<h3 class="anchored" data-anchor-id="salary-source-sensitivity">Salary sources</h3>
+<h3 class="anchored" data-anchor-id="salary-source-sensitivity">1.2 Salary sources</h3>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -469,7 +469,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>All 57 structurally eligible annual USD records reconcile to stored BODY (23) or structured SALARIES text (34); 34 are excluded by the structural gate. Matching stored text does not establish live employer validity or equivalent base/total compensation. The latest-link and any-evidence link checks preserve different explicit selection rules. The 24-record employer-exclusion result demonstrates remaining concentration.</p>
 </section>
 <section id="reproduction-and-current-evidence" class="level3">
-<h3 class="anchored" data-anchor-id="reproduction-and-current-evidence">Audit evidence</h3>
+<h3 class="anchored" data-anchor-id="reproduction-and-current-evidence">1.3 Audit evidence</h3>
 <ul>
 <li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_all_posting_qa.csv">91-record posting QA flags</a></li>
 <li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_all_link_audit.csv">77 canonical-link audit</a></li>
@@ -559,13 +559,13 @@ Note
 <section id="first-parquet-preview-executed-on-ec2" class="level2">
 <h2 class="anchored" data-anchor-id="first-parquet-preview-executed-on-ec2">7. Parquet preview on EC2</h2>
 <section id="research-explanation-markdown" class="level3">
-<h3 class="anchored" data-anchor-id="research-explanation-markdown">Preview design</h3>
+<h3 class="anchored" data-anchor-id="research-explanation-markdown">7.1 Preview design</h3>
 <p>Following the classroom demonstration, we reused the Parquet-loading approach from the earlier M02 assignment. We first examined <strong>one Parquet file</strong> (<code>jobs_2026_part_00001.parquet</code>), selected <strong>up to 1,000 rows</strong> with Spark, and checked the schema and the presence of job-related fields.</p>
 <p>The live <strong>EC2 verification succeeded</strong>: 20 Parquet parts discovered, <strong>1,000 preview rows</strong>, and <strong>217 schema columns</strong> in the chosen file. Every required field tested by this stage was present by name.</p>
 <p>The full, reproducible inspection program is <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step16_parquet_sample_audit.py"><code>archive/python/step16_parquet_sample_audit.py</code></a>. This snippet illustrates its loading step.</p>
 </section>
 <section id="pyspark-code-example-display-only-executed-separately-on-ec2" class="level3">
-<h3 class="anchored" data-anchor-id="pyspark-code-example-display-only-executed-separately-on-ec2">PySpark example</h3>
+<h3 class="anchored" data-anchor-id="pyspark-code-example-display-only-executed-separately-on-ec2">7.2 PySpark example</h3>
 <p>The snippet is deliberately shown as an ordinary Markdown python code fence. An executable Quarto {python} chunk—even with eval: false—may initialize a Jupyter kernel during rendering. The script above is actually executed on EC2, and the static outputs are saved before publication.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: first-parquet-preview</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co">#| eval: false</span></span>
@@ -599,7 +599,7 @@ Note
 <span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>spark.stop()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="verified-field-coverage-first-file-preview-only" class="level3">
-<h3 class="anchored" data-anchor-id="verified-field-coverage-first-file-preview-only">Field coverage in the first file</h3>
+<h3 class="anchored" data-anchor-id="verified-field-coverage-first-file-preview-only">7.3 Field coverage in the first file</h3>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -646,7 +646,7 @@ Note
 <p>The <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step16_sample_schema.csv">full static schema CSV</a>, <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step16_sample_field_coverage.csv">field coverage CSV</a>, and <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step16_sample_metadata.json">execution metadata</a> are tracked separately in GitHub.</p>
 </section>
 <section id="next-analytical-gate" class="level3">
-<h3 class="anchored" data-anchor-id="next-analytical-gate">Next validation check</h3>
+<h3 class="anchored" data-anchor-id="next-analytical-gate">7.4 Next validation check</h3>
 <p>Only after the schema check will we define the <strong>full industry filter (NAICS 5132)</strong> and the <strong>Product &amp; Data Analytics career filter</strong>. We will not draw population-wide inferences from these 1,000 preview rows.</p>
 </section>
 </section>
@@ -721,7 +721,7 @@ Note
 </table>
 <p>These categories sum to <strong>2,825</strong>. They are a <strong>title-rule audit</strong>, not a verified census of all Product &amp; Data Analytics job opportunities.</p>
 <section id="evidence-availability-limits" class="level3">
-<h3 class="anchored" data-anchor-id="evidence-availability-limits">Evidence limits</h3>
+<h3 class="anchored" data-anchor-id="evidence-availability-limits">9.1 Evidence limits</h3>
 <p>Within the 41 provisional core records, 29 have a numeric USD salary, 25 have a nonempty skill-name field, and none has an extracted numeric <code>REQUIRED_EXPERIENCE_MIN_YEARS</code>. This does <strong>not</strong> mean the roles require no work experience; other fields and original descriptions must be examined.</p>
 <p>The title audit also found that some Data Scientist roles not identifiable as product analytics from their title alone describe user experiments, feature evaluation or engagement measurement. These are held for explicit review instead of being silently added to the core.</p>
 <p><strong>Reproducibility and evidence:</strong></p>
@@ -739,7 +739,7 @@ Note
 <h2 class="anchored" data-anchor-id="current-analytical-scope-full-time-employment-only">10. Full-time sample selection</h2>
 <p>The earlier <em>title-only</em> and <em>pre-employment-filter</em> estimates in Sections 5–6 are historical quality checks. <strong>This section now defines the active working population:</strong> explicit, non-conflicting <strong>Full-time</strong> roles within employer NAICS <code>513210</code>, excluding internships, part-time jobs, contracts, temporary/fixed-term openings, mixed employment types and postings with unknown job types.</p>
 <section id="verified-employment-type-cleaning" class="level3">
-<h3 class="anchored" data-anchor-id="verified-employment-type-cleaning">Employment type cleaning</h3>
+<h3 class="anchored" data-anchor-id="verified-employment-type-cleaning">10.1 Employment type cleaning</h3>
 <p>All counts below were computed by scanning <strong>all 20 Jobs_2026 V3 Parquet parts</strong> on EC2. The work arrangement is read from <code>JOB_TYPES</code> and corroborated, where populated, by <code>WORK_TYPE_EVIDENCE</code> — not from <code>REMOTE_TYPES</code>.</p>
 <table class="caption-top table">
 <colgroup>
@@ -786,7 +786,7 @@ Note
 <p>A source <code>JOB_TYPES = ['Full-time']</code> value occurs in <strong>1,982</strong> records, but two fixed-term conflicts are removed. <strong>No missing or ambiguous work type is imputed as Full-time.</strong></p>
 </section>
 <section id="recomputed-full-time-career-pathway" class="level3">
-<h3 class="anchored" data-anchor-id="recomputed-full-time-career-pathway">Full-time career pathways</h3>
+<h3 class="anchored" data-anchor-id="recomputed-full-time-career-pathway">10.2 Full-time career pathways</h3>
 <p>After applying the employment rule, the reviewed role-duty taxonomy and per-posting job-description evidence are applied in order. Every one of the 1,980 retained postings receives <strong>one</strong> provisional role classification:</p>
 <table class="caption-top table">
 <colgroup>
@@ -857,7 +857,7 @@ Warning
 </div>
 </section>
 <section id="data-quality-salary-and-skill-limitations" class="level3">
-<h3 class="anchored" data-anchor-id="data-quality-salary-and-skill-limitations">Data quality and field coverage</h3>
+<h3 class="anchored" data-anchor-id="data-quality-salary-and-skill-limitations">10.3 Data quality and field coverage</h3>
 <p>A source-level follow-up audit of the <strong>28 Full-time primary candidates</strong> found:</p>
 <ul>
 <li><strong>23</strong> job-title strings and <strong>10</strong> employer-name values.</li>
@@ -869,7 +869,7 @@ Warning
 <p>Salary modeling and generalized job-market claims are <strong>not</strong> run at this stage. The remaining tasks are cross-posting deduplication, evidence validation and a formal Primary vs Sensitivity cohort freeze.</p>
 </section>
 <section id="executable-evidence-and-team-workbook" class="level3">
-<h3 class="anchored" data-anchor-id="executable-evidence-and-team-workbook">Scripts and team workbook</h3>
+<h3 class="anchored" data-anchor-id="executable-evidence-and-team-workbook">10.4 Scripts and team workbook</h3>
 <p>All full-time filters and aggregate outputs are reproducible and intentionally exclude raw job descriptions and personal details from the public repository.</p>
 <ul>
 <li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/scripts/full_time_policy.py">Full-time work-type policy</a></li>
@@ -881,7 +881,7 @@ Warning
 </ul>
 </section>
 <section id="source-level-reposting-and-qualification-qa-step-23" class="level3">
-<h3 class="anchored" data-anchor-id="source-level-reposting-and-qualification-qa-step-23">Reposts and qualifications</h3>
+<h3 class="anchored" data-anchor-id="source-level-reposting-and-qualification-qa-step-23">10.5 Reposts and qualifications</h3>
 <p>Step 23 examined reposting and qualification evidence.</p>
 <p>An additional full-data scan reconstructed the <strong>28 strictly Full-time provisional primary posting records</strong> and checked canonical job URLs, publication dates, exact ad text, pay-normalization status and alternative experience evidence.</p>
 <table class="caption-top table">
@@ -961,7 +961,7 @@ Warning
 <p><strong>Next gate:</strong> validate the original salary ranges and repeated listings before freezing any unique-opening count or computing salary summaries.</p>
 </section>
 <section id="listing-link-sensitivity-and-experience-interpretation" class="level3">
-<h3 class="anchored" data-anchor-id="listing-link-sensitivity-and-experience-interpretation">Listing links and experience</h3>
+<h3 class="anchored" data-anchor-id="listing-link-sensitivity-and-experience-interpretation">10.6 Listing links and experience</h3>
 <p>We additionally compared the <strong>28 strictly Full-time provisional primary posting records</strong> with their canonical job links, rather than assuming each source posting is an independent job vacancy. The source scan returns <strong>23 distinct links</strong>; four links are repeated across <strong>nine</strong> source postings.</p>
 <table class="caption-top table">
 <colgroup>
@@ -1036,7 +1036,7 @@ Important
 <p>Salary averages, unique-vacancy totals and the final career cohort remain <strong>unverified</strong> at this stage.</p>
 </section>
 <section id="stored-salary-source-and-experience-evidence-step-25" class="level3">
-<h3 class="anchored" data-anchor-id="stored-salary-source-and-experience-evidence-step-25">Salary and experience evidence</h3>
+<h3 class="anchored" data-anchor-id="stored-salary-source-and-experience-evidence-step-25">10.7 Salary and experience evidence</h3>
 <p>The EC2 audit reconciled all 16 structurally eligible annual USD records to text stored in the dataset: four to the original advertisement BODY and twelve to the original SALARIES text. This is stored-source reconciliation, not independent verification of a live employer advertisement or a comparable base-pay distribution.</p>
 <table class="caption-top table">
 <colgroup>
