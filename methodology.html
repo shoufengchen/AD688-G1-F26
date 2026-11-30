@@ -214,7 +214,7 @@ Warning
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>The expanded 91-record descriptive baseline and skill benchmark have been computed.</strong> Stored-source salary evidence has been reconciled for 57 records; all 91 source records have completed repost and experience QA (72 have stated numeric years); the six-criterion career scorecard is computed and sensitivity-tested. All three members have submitted ratings; the confirmed team skill-gap and core-pathway sensitivity are integrated. Pseudonymous results are approved for publication. The active scope is strictly <strong>Full-time-only</strong>.</p>
+<p>The current main sample is <strong>81 reviewed posting records: 33 direct and 48 adjacent</strong>. It is an AI-assisted reviewed subset of the historical 91-record title/duty screen, not a complete industry population. Review excluded 10 historical records and promoted 5 retained records to direct roles. Four sampled additional adjacent candidates remain pending and are not included. Exact source-coded NAICS 513210 and strict Full-time filters are unchanged. Records and canonical links are not verified independent vacancies.</p>
 </div>
 </div>
 </section>
@@ -241,12 +241,12 @@ Warning
 <p>If a trusted NAICS value is present, use it to build the primary industry-wide sample, then audit externally identified employers as an additional check.</p>
 <p>If the data does not contain a reliable industry field, identify a verified <strong>employer-based sample</strong>, explicitly label its limited coverage, and avoid generalizing to every NAICS 5132 employer.</p>
 <p><strong>Implemented employment filter (current):</strong> After exact <code>513210</code> employer NAICS matching and the dataset’s duplicate marker, retain only records with <code>JOB_TYPES = ['Full-time']</code> and no conflicting employment evidence or explicit fixed-term/internship/part-time title indication. Exclude missing, mixed, Contract, Internship, Temporary and Part-time types instead of inferring Full-time from the job text or remote status. This leaves <strong>1,980</strong> of the original <strong>2,825</strong> non-duplicate-flagged industry-coded records (see <a href="./data_preparation.html">Data Preparation</a>).</p>
-<p>Next, classify these <strong>1,980 Full-time source records</strong> using the reviewed role-duty taxonomy and posting-level job description. Current results: <strong>28 direct Product &amp; Data Analytics candidates</strong> form the core occupational stratum, with <strong>63 adjacent-role candidates</strong> retained only as career alternatives and comparisons, yielding the active <strong>91-record</strong> descriptive sample; <strong>49 with missing descriptions</strong> and <strong>7 with insufficient duties evidence</strong> remain excluded. These are <em>posting records</em>, not unique vacancies. Internship results from the earlier audit are now excluded from the active analysis.</p>
+<p>The original role screen selected 91 candidates (28 direct, 63 adjacent) from the 1,980-record Full-time industry pool. Subsequent record-level duty review excluded ten and promoted five retained records to direct, yielding 81 reviewed records: 33 direct and 48 adjacent. Four additional sampled candidates remain pending and are not included. The review is an AI-assisted audit of the historical subset, not an exhaustive new industry screen.</p>
 </section>
 <section id="stage-6-data-quality-and-baseline-statistics" class="level2">
 <h2 class="anchored" data-anchor-id="stage-6-data-quality-and-baseline-statistics">Stage 6 — Data quality and baseline statistics</h2>
 <p>Document duplicate handling, salary-period normalization, missing values, location definitions, remote/onsite encoding, experience and education categorization, and skill extraction.</p>
-<p>Compute job-volume, pay, geography, work arrangement, experience, and employer summaries from the 91-record expanded sample using explicit field-specific denominators. Use 77 canonical links only for sensitivity; do not infer missing geography or experience.</p>
+<p>Compute all current summaries from the reviewed 81-record cohort with field-specific denominators: 70 skill-covered records, 53 reconciled annual USD salaries and 69 canonical links for sensitivity. Do not infer missing geography or experience.</p>
 </section>
 <section id="stage-7-career-evaluation" class="level2">
 <h2 class="anchored" data-anchor-id="stage-7-career-evaluation">Stage 7 — Career evaluation</h2>
@@ -292,7 +292,7 @@ Warning
 </tr>
 <tr class="even">
 <td><code>outputs/step28_expanded_summary.json</code></td>
-<td>Expanded 91-record baseline and skill evidence</td>
+<td>Current reviewed 81-record baseline and skill evidence</td>
 </tr>
 <tr class="odd">
 <td><code>outputs/step29_expanded_qa_summary.json</code></td>

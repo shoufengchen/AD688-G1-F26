@@ -1,33 +1,33 @@
 member_id,competency,rating,positive_gap,combined_weighted_gap,combined_rank,core_weighted_gap,core_rank
-A,SQL,2,1,0.15018315018315018,1,0.15789473684210525,1
+A,SQL,2,1,0.15018315018315018,1,0.16129032258064516,1
 A,Data science,4,0,0.0,,0.0,
 A,Python,4,0,0.0,,0.0,
-A,Data engineering,2,1,0.11721611721611722,2,0.12030075187969924,2
+A,Data engineering,2,1,0.11721611721611722,2,0.12258064516129032,2
 A,Causal inference,3,0,0.0,,0.0,
 A,Statistical analysis and modeling,4,0,0.0,,0.0,
-A,Machine learning,2,1,0.07692307692307693,3,0.06015037593984962,4
+A,Machine learning,2,1,0.07692307692307693,3,0.05806451612903226,4
 A,Experimentation and A/B testing,3,0,0.0,,0.0,
-A,Product analytics and strategy,2,1,0.05860805860805861,4,0.07518796992481203,3
+A,Product analytics and strategy,2,1,0.05860805860805861,4,0.07741935483870968,3
 A,BI and visualization,3,0,0.0,,0.0,
 A,Excel,3,0,0.0,,0.0,
-B,SQL,2,1,0.15018315018315018,1,0.15789473684210525,1
+B,SQL,2,1,0.15018315018315018,1,0.16129032258064516,1
 B,Data science,3,0,0.0,,0.0,
 B,Python,3,0,0.0,,0.0,
-B,Data engineering,2,1,0.11721611721611722,2,0.12030075187969924,2
-B,Causal inference,2,1,0.09523809523809523,3,0.09022556390977443,3
+B,Data engineering,2,1,0.11721611721611722,2,0.12258064516129032,2
+B,Causal inference,2,1,0.09523809523809523,3,0.08387096774193549,3
 B,Statistical analysis and modeling,4,0,0.0,,0.0,
-B,Machine learning,2,1,0.07692307692307693,4,0.06015037593984962,5
+B,Machine learning,2,1,0.07692307692307693,4,0.05806451612903226,5
 B,Experimentation and A/B testing,3,0,0.0,,0.0,
-B,Product analytics and strategy,2,1,0.05860805860805861,5,0.07518796992481203,4
+B,Product analytics and strategy,2,1,0.05860805860805861,5,0.07741935483870968,4
 B,BI and visualization,3,0,0.0,,0.0,
 B,Excel,4,0,0.0,,0.0,
 C,SQL,3,0,0.0,,0.0,
 C,Data science,4,0,0.0,,0.0,
-C,Python,2,1,0.13186813186813187,1,0.14285714285714285,1
+C,Python,2,1,0.13186813186813187,1,0.13548387096774195,1
 C,Data engineering,3,0,0.0,,0.0,
 C,Causal inference,4,0,0.0,,0.0,
-C,Statistical analysis and modeling,2,1,0.09523809523809523,2,0.10526315789473684,2
-C,Machine learning,2,1,0.07692307692307693,3,0.06015037593984962,3
+C,Statistical analysis and modeling,2,1,0.09523809523809523,2,0.09032258064516129,2
+C,Machine learning,2,1,0.07692307692307693,3,0.05806451612903226,3
 C,Experimentation and A/B testing,3,0,0.0,,0.0,
 C,Product analytics and strategy,4,0,0.0,,0.0,
 C,BI and visualization,3,0,0.0,,0.0,
