@@ -1,0 +1,57 @@
+## Current reviewed source quality audit
+
+{{< include _includes/reviewed_scope.qmd >}}
+
+The underlying industry screen retained 1,980 strict Full-time records; it is not the occupational sample. The original 91-record screen is historical. Review reconciles retained and excluded decisions at record level; the pending four additional candidates are excluded from this version.
+
+| Quality check | Reviewed result |
+| --- | --- |
+| distinct exact content signatures | 74 |
+| repeat text groups | 7 |
+| records in repeat text groups | 14 |
+| canonical links | 69 |
+| missing link records | 1 |
+| reused link groups | 10 |
+| records in reused link groups | 21 |
+| excess link records | 11 |
+| cross cohort links | 0 |
+| salary conflicting link groups | 0 |
+
+Exact signatures normalize employer, title and description. Reused links and repeated descriptions are flagged, not automatically deleted. One missing URL remains in the posting analysis only. Latest-link results select one record per canonical URL; links are not verified vacancies.
+
+### Experience and salary-source coverage
+
+| Stated years / lower bound | Combined (81) | Direct (33) | Adjacent (48) | Latest link (69) |
+| --- | --- | --- | --- | --- |
+| 1 | 3 | 1 | 2 | 3 |
+| 2 | 4 | 2 | 2 | 4 |
+| 3 | 7 | 2 | 5 | 6 |
+| 4 | 14 | 4 | 10 | 12 |
+| 5 | 23 | 16 | 7 | 19 |
+| 6 | 3 | 0 | 3 | 3 |
+| 7 | 3 | 0 | 3 | 2 |
+| 8 | 3 | 2 | 1 | 3 |
+| 10 | 3 | 0 | 3 | 2 |
+| Unknown | 18 | 6 | 12 | 15 |
+
+63 numeric statements include conditional/preferred/domain context; 56 state at least three years or a lower bound of three. 18 unknown statements and 23 unverified zeros do not establish entry eligibility. Required education remains unseparated.
+
+| Salary sensitivity | Eligible n | Median USD | Mean USD |
+| --- | --- | --- | --- |
+| combined | 53 | 241,340.00 | 219,319.43 |
+| latest link | 47 | 235,000.00 | 215,352.61 |
+| any nonconflicting link | 49 | 241,340.00 | 219,497.40 |
+| excluding roblox strava | 20 | 156,000.00 | 155,355.00 |
+| combined body only | 22 | 242,525.00 | 229,378.64 |
+
+Reconciliation verifies consistency with saved text, not live vacancy status or compensation comparability. Two rotational programs and one general application remain flagged special listing types.
+
+### Reproducible public evidence
+
+- [Reviewed cohort manifest](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/reviewed_cohort_manifest.json)
+- [Posting QA flags](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_all_posting_qa.csv)
+- [Canonical-link audit](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_all_link_audit.csv)
+- [Source QA summary](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_expanded_qa_summary.json)
+- [Executed notebook consistency checks](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/03_06_consistency_execution_qa.json)
+
+Private job descriptions, source identifiers and the EC2 analytical panel are not published. Public aggregate results and audited code provide the evidence here.

@@ -1,10 +1,6 @@
 <script>
 (() => {
-  const samples = {
-    direct: { name: 'Direct pathway', n: 28, skills: 23, salary: 16, mode: 12, insight: 'Product/Growth, Business Data/BI and Experimentation form the direct pathway.' },
-    adjacent: { name: 'Adjacent comparisons', n: 63, skills: 53, salary: 41, mode: 33, insight: 'Related analytics tracks offer comparisons; they are not all direct product analytics roles.' },
-    combined: { name: 'Expanded sample', n: 91, skills: 76, salary: 57, mode: 45, insight: 'The expanded descriptive view combines two distinct strata. Interpret their differences before drawing conclusions.' }
-  };
+  const samples = {"direct": {"name": "Direct pathway", "n": 33, "skills": 28, "salary": 20, "mode": 13, "insight": "Product/Growth, Business Data/BI and Experimentation form the direct pathway."}, "adjacent": {"name": "Adjacent comparisons", "n": 48, "skills": 42, "salary": 33, "mode": 26, "insight": "Related analytics tracks offer comparisons; they are not all direct product analytics roles."}, "combined": {"name": "Reviewed sample", "n": 81, "skills": 70, "salary": 53, "mode": 39, "insight": "The reviewed descriptive view combines distinct direct and adjacent strata. Historical 91-record screening counts are not current denominators."}};
   const buttons = document.querySelectorAll('[data-cohort]');
   buttons.forEach(button => button.addEventListener('click', () => {
     const sample = samples[button.dataset.cohort];

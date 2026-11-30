@@ -11,9 +11,9 @@ subtitle: "M05 | Option C - evidence and interpretation"
 
 {{< include _includes/m05_score_results.qmd >}}
 
-![](figures/graduate_mcda/scorecard.svg){fig-alt="Weighted contributions to the seven complete career-segment scores" width=100%}
+![](figures/graduate_mcda/scorecard.svg){fig-alt="Weighted contributions to the six complete reviewed career-segment scores" width=100%}
 
-Business Data/BI and Experimentation are core segments, but lack the minimum evidence for a complete score. The model is a decision aid, not a reason to discard them.
+Business Data/BI is directly relevant and now meets the composite gates. Experimentation remains unscored; People/Workforce and Risk/Compliance also fail current evidence gates. The model is a decision aid, not a reason to discard unscored careers.
 
 ## Evaluation of ranking performance
 

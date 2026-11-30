@@ -1,134 +1,60 @@
 ---
 title: "Career Evaluation Scorecard"
-subtitle: "M03 | Graduate-first evidence-based MCDA"
+subtitle: "Reviewed cohort | Graduate-first evidence-based MCDA"
 ---
 
-## 1. Objective and scope
+## Objective and scope
 
-Which software-publishing analytics pathways balance immediate employability and transferable skill development for recent business analytics graduates? The current population is 91 reviewed strict Full-time source postings (28 direct, 63 adjacent) in NAICS 513210. The 77 canonical links are not verified vacancies. This model supersedes the three-criterion prototype. The 28 direct postings define the target pathway; the 63 adjacent postings provide comparisons, not independent target pathways. The team selected **50% employment feasibility, 30% development proxy, 20% other benefits**. Only criteria supported by our dataset enter the model.
+{{< include _includes/reviewed_scope.qmd >}}
 
-## 2. Six criteria (0–100)
+This compares career segments, not individual jobs or personal fit. The default allocation is 50% employment signals, 30% observed skill-transfer proxy and 20% benefits. The actual hiring outcome, graduate pay and future promotion are not measured.
+
+## Six criteria
 
 {{< include _includes/m05_scorecard_criteria.qmd >}}
 
 **Score = 0.25A + 0.15O + 0.10D + 0.30T + 0.15S + 0.05F.**
 
-These are descriptive proxies, not hiring probabilities. Only eight records meet the short-experience/title screen; some years are preferred, domain-specific or degree-conditional. They span eight links and eight employer labels, and five have reconciled pay. Overall opportunities include senior roles. Employer diversity uses source labels, not consolidated corporate parents. Compensation measures advertised all-career pay, not graduate starting pay. Flexibility is conditional on known modes, not a personal preference. The weights and pay anchors are analyst-selected planning choices.
+The accessibility denominator is all segment records. Preferred/ideal statements and degree-conditional alternative routes do not establish ordinary-route short-required experience. Unknown is not entry-level. The opportunity anchor is 20 canonical links from the reviewed full panel; it is fixed across views. This differs from the historical known-years denominator and 18-link anchor.
 
-A composite requires at least five source records and three reviewed numeric experience, salary, work-mode and skill-covered records, plus a nonzero mapped skill vector. Missing dimensions are blank, not zero; there is no reweighting over missing criteria. These are descriptive minimum gates, not statistical confidence guarantees.
+A composite requires at least five records and three qualifying experience, salary, work-mode and skill-covered records, plus a nonzero mapped skill vector. Missing criteria stay missing; there is no reweighting around missing evidence. These minimum gates do not guarantee statistical reliability.
 
-## 3. Current scorecard
+## Current scorecard
 
-| Career segment | n | A | O | D | T | S | F | Score |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Product / Growth | 21 | 11.1 | 100.0 | 66.2 | 74.2 | 71.3 | 11.1 | 57.9 |
-| Data Science / Platform | 19 | 7.1 | 94.4 | 44.3 | 42.5 | 83.9 | 27.3 | 47.1 |
-| Risk / Security / Compliance | 12 | 9.1 | 50.0 | 76.4 | 63.4 | 45.9 | 57.1 | 46.2 |
-| People / Workforce | 7 | 33.3 | 38.9 | 57.1 | 59.0 | 39.4 | 20.0 | 44.5 |
-| Business / Marketing / Operations | 12 | 9.1 | 50.0 | 83.3 | 67.3 | 5.0 | 50.0 | 41.5 |
-| Research | 5 | 0.0 | 27.8 | 72.0 | 72.0 | 54.8 | 0.0 | 41.2 |
-| Finance / Compensation | 8 | 14.3 | 38.9 | 75.0 | 66.7 | 13.8 | 0.0 | 39.0 |
-| Business Data / BI | 5 | — | 22.2 | 72.0 | 51.8 | — | 100.0 | — |
-| Experimentation | 2 | — | 5.6 | 0.0 | — | — | — | — |
+{{< include _includes/reviewed_score_table.qmd >}}
 
-![](figures/graduate_mcda/scorecard.svg)
+![](figures/graduate_mcda/scorecard.svg){fig-alt="Reviewed six-criterion segment contributions" width=100%}
 
-Product/Growth leads under the default (57.9), followed by Data Science/Platform (47.1) and Risk/Compliance (46.2). The first two have only two and one short-experience candidates, respectively. Business Data/BI and Experimentation remain visible but unscored.
+Product/Growth leads at **56.9**, followed by Data Science/Platform (42.6) and Research (40.7). Business Data/BI is now scoreable (34.3). People/Workforce, Risk/Compliance and Experimentation lack sufficient evidence for a composite. Absence of a score is not evidence of a poor career.
 
-| Segment | Years n | Short n | Links | Employer labels | Skills n | Pay n | Mode n |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Product / Growth | 18 | 2 | 18 | 6 | 19 | 13 | 9 |
-| Data Science / Platform | 14 | 1 | 17 | 6 | 16 | 14 | 11 |
-| Risk / Security / Compliance | 11 | 1 | 9 | 5 | 9 | 6 | 7 |
-| People / Workforce | 3 | 1 | 7 | 3 | 5 | 4 | 5 |
-| Business / Marketing / Operations | 11 | 1 | 9 | 9 | 11 | 7 | 4 |
-| Research | 4 | 0 | 5 | 4 | 4 | 3 | 3 |
-| Finance / Compensation | 7 | 1 | 7 | 5 | 8 | 7 | 3 |
-| Business Data / BI | 2 | 1 | 4 | 4 | 3 | 1 | 3 |
-| Experimentation | 2 | 0 | 1 | 1 | 1 | 2 | 0 |
+{{< include _includes/reviewed_score_coverage.qmd >}}
 
-## 4. Skill transferability
+## Skill transferability
 
-Each segment is represented by frequencies of 11 mapped competencies among skill-covered postings. Tableau is included under BI, not separately weighted. Cosine similarity is the dot product divided by the product of Euclidean norms. The score is the average of comparisons with other nonzero full-panel profiles having at least three covered records; self comparisons are excluded. Eight reference segments qualify under the one-mention rule. Full-panel reference profiles are fixed across sample views. The stricter two-mention test zeroes counts below two and rebuilds the reference profiles. Missing similarity is not zero. This is observed skill overlap, not actual occupational transitions, future growth or promotion.
+Eleven competency frequencies represent each segment. Cosine similarity measures observed profile overlap, not actual career transitions or future growth. Eight fixed full-panel reference profiles qualify under the one-mention rule; seven under the stricter two-mention rule. Self comparisons are excluded. Tableau is a BI subset rather than a separately weighted skill. Missing similarity is not zero.
 
-![](figures/graduate_mcda/skill_similarity.svg)
+![](figures/graduate_mcda/skill_similarity.svg){fig-alt="Reviewed competency-profile cosine similarity" width=100%}
 
-## 5. Sensitivity
+## Weight and sample sensitivity
 
-| Scenario | A | O | D | T | S | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| Default 50-30-20 | 25% | 15% | 10% | 30% | 15% | 5% |
-| Accessibility emphasis | 35% | 10% | 5% | 30% | 15% | 5% |
-| Opportunity emphasis | 15% | 25% | 10% | 30% | 15% | 5% |
-| Benefits emphasis within 20% | 25% | 15% | 10% | 30% | 10% | 10% |
-| Employment 60-25-15 sensitivity | 30% | 20% | 10% | 25% | 10% | 5% |
-| Development 40-40-20 sensitivity | 20% | 12% | 8% | 40% | 15% | 5% |
+{{< include _includes/reviewed_weight_scenarios.qmd >}}
 
-The first four scenarios retain 50/30/20; the last two test alternative allocations, not a replacement default.
+{{< include _includes/reviewed_score_views.qmd >}}
 
-| View | Scoreable segments | First | Second | Third |
-| --- | --- | --- | --- | --- |
-| Combined | 7 | Product / Growth (57.9) | Data Science / Platform (47.1) | Risk / Security / Compliance (46.2) |
-| Latest link | 6 | Product / Growth (58.7) | Risk / Security / Compliance (46.5) | Data Science / Platform (46.3) |
-| Exclude Roblox and Strava | 1 | Business / Marketing / Operations (38.4) | — | — |
+The first four weighting scenarios retain 50/30/20. The final two are sensitivity scenarios. Six combined, three latest-link and one employer-exclusion segment qualify; those populations cannot be treated as equivalent. A single eligible segment provides no meaningful comparative ranking.
 
-The strict two-mention test leaves six scoreable combined segments. Excluding Roblox and Strava leaves only one segment meeting all six evidence criteria, so there is no meaningful comparative ranking in that view. Different scoreable populations must not be treated as equivalent.
+![](figures/graduate_mcda/missingness.svg){fig-alt="Limited unknown-experience and work-mode bounds" width=100%}
 
-![](figures/graduate_mcda/missingness.svg)
+## Interactive preference explorer {#interactive-preference-explorer}
 
-The displayed ranges vary only unknown accessibility and flexible-mode assumptions, holding other criteria fixed; they are not confidence intervals. Accessibility lower bound uses known short/nonadvanced records over all postings; upper additionally includes unknown-years/nonadvanced records. Flexibility lower/upper assign none/all unknown modes to flexible. No actual graduate eligibility, future growth, wage growth or advancement is inferred.
+Select a sample view or adjust six nonnegative weights. Weights normalize by their positive total. Evidence gates stay fixed, even when a criterion's weight is zero; all-zero weights produce no ranking. This tool uses reviewed public aggregate evidence and no personal skill ratings.
 
-## 6. Interactive preference explorer {#interactive-preference-explorer}
+{{< include _includes/reviewed_score_explorer.qmd >}}
 
-Adjust all six weights or select a sample view. Weights normalize by their positive total; the agreed default is 50/30/20. An all-zero selection produces no ranking. Fixed evidence gates remain in effect even with zero weight on a criterion. No individual data is used.
+## Reproducibility and limitations
 
-```{=html}
-<div id="mcda-explorer">
-<label for="mcda-view"><strong>Sample view</strong></label>
-<select id="mcda-view" class="form-select mb-3"><option>Combined</option><option>Latest link</option><option>Exclude Roblox and Strava</option></select>
-<div id="mcda-sliders"></div>
-<button type="button" id="mcda-reset" class="btn btn-outline-primary btn-sm my-2">Reset to 50/30/20</button>
-<p id="mcda-summary" aria-live="polite"></p>
-<div style="overflow-x:auto"><table class="table table-sm"><thead><tr><th>Career segment</th><th>Records</th><th>Score</th></tr></thead><tbody id="mcda-ranks"></tbody></table></div>
-<p id="mcda-note" aria-live="polite"></p>
-<noscript>JavaScript is disabled. Use the static scorecard above.</noscript>
-</div>
-<script>
-(() => {
-const data=[{"view":"Combined","family":"Adjacent: Business / Marketing / Operations","records":12,"status":"eligible","values":[9.090909,50.0,83.333333,67.25785,5.0,50.0]},{"view":"Combined","family":"Adjacent: Data Science / Platform","records":19,"status":"eligible","values":[7.142857,94.444444,44.32133,42.524894,83.9425,27.272727]},{"view":"Combined","family":"Adjacent: Finance / Compensation","records":8,"status":"eligible","values":[14.285714,38.888889,75.0,66.665139,13.75,0.0]},{"view":"Combined","family":"Adjacent: People / Workforce","records":7,"status":"eligible","values":[33.333333,38.888889,57.142857,58.950359,39.44,20.0]},{"view":"Combined","family":"Adjacent: Research","records":5,"status":"eligible","values":[0.0,27.777778,72.0,71.950601,54.75,0.0]},{"view":"Combined","family":"Adjacent: Risk / Security / Compliance","records":12,"status":"eligible","values":[9.090909,50.0,76.388889,63.370098,45.9475,57.142857]},{"view":"Combined","family":"Direct: Business Data / BI","records":5,"status":"insufficient_accessibility; insufficient_compensation","values":[null,22.222222,72.0,51.810713,null,100.0]},{"view":"Combined","family":"Direct: Experimentation","records":2,"status":"fewer_than_5_postings; insufficient_accessibility; insufficient_transferability; insufficient_compensation; insufficient_flexibility","values":[null,5.555556,0.0,null,null,null]},{"view":"Combined","family":"Direct: Product / Growth","records":21,"status":"eligible","values":[11.111111,100.0,66.213152,74.158022,71.2625,11.111111]},{"view":"Latest link","family":"Adjacent: Business / Marketing / Operations","records":9,"status":"eligible","values":[12.5,50.0,81.481481,71.807335,5.0,33.333333]},{"view":"Latest link","family":"Adjacent: Data Science / Platform","records":17,"status":"eligible","values":[7.692308,94.444444,48.442907,43.904563,71.2625,30.0]},{"view":"Latest link","family":"Adjacent: Finance / Compensation","records":7,"status":"insufficient_flexibility","values":[16.666667,38.888889,73.469388,63.857567,13.75,null]},{"view":"Latest link","family":"Adjacent: People / Workforce","records":7,"status":"eligible","values":[33.333333,38.888889,57.142857,58.950359,39.44,20.0]},{"view":"Latest link","family":"Adjacent: Research","records":5,"status":"eligible","values":[0.0,27.777778,72.0,71.950601,54.75,0.0]},{"view":"Latest link","family":"Adjacent: Risk / Security / Compliance","records":9,"status":"eligible","values":[12.5,50.0,74.074074,63.370098,46.5,50.0]},{"view":"Latest link","family":"Direct: Business Data / BI","records":4,"status":"fewer_than_5_postings; insufficient_accessibility; insufficient_compensation","values":[null,22.222222,75.0,51.810713,null,100.0]},{"view":"Latest link","family":"Direct: Experimentation","records":1,"status":"fewer_than_5_postings; insufficient_accessibility; insufficient_transferability; insufficient_compensation; insufficient_flexibility","values":[null,5.555556,0.0,null,null,null]},{"view":"Latest link","family":"Direct: Product / Growth","records":18,"status":"eligible","values":[12.5,100.0,67.901235,74.61633,71.2625,14.285714]},{"view":"Exclude Roblox and Strava","family":"Adjacent: Business / Marketing / Operations","records":8,"status":"eligible","values":[14.285714,33.333333,87.5,62.517025,4.65625,33.333333]},{"view":"Exclude Roblox and Strava","family":"Adjacent: Data Science / Platform","records":4,"status":"fewer_than_5_postings; insufficient_transferability; insufficient_compensation; insufficient_flexibility","values":[25.0,22.222222,75.0,null,null,null]},{"view":"Exclude Roblox and Strava","family":"Adjacent: Finance / Compensation","records":7,"status":"insufficient_flexibility","values":[16.666667,33.333333,69.387755,63.262324,11.25,null]},{"view":"Exclude Roblox and Strava","family":"Adjacent: People / Workforce","records":6,"status":"insufficient_accessibility","values":[null,33.333333,44.444444,58.950359,35.5,0.0]},{"view":"Exclude Roblox and Strava","family":"Adjacent: Research","records":4,"status":"fewer_than_5_postings; insufficient_compensation","values":[0.0,22.222222,62.5,68.758005,null,0.0]},{"view":"Exclude Roblox and Strava","family":"Adjacent: Risk / Security / Compliance","records":8,"status":"insufficient_transferability","values":[14.285714,33.333333,71.875,null,22.5,100.0]},{"view":"Exclude Roblox and Strava","family":"Direct: Business Data / BI","records":5,"status":"insufficient_accessibility; insufficient_compensation","values":[null,22.222222,72.0,51.810713,null,100.0]},{"view":"Exclude Roblox and Strava","family":"Direct: Experimentation","records":0,"status":"fewer_than_5_postings; insufficient_accessibility; insufficient_opportunity; insufficient_diversity; insufficient_transferability; insufficient_compensation; insufficient_flexibility","values":[null,null,null,null,null,null]},{"view":"Exclude Roblox and Strava","family":"Direct: Product / Growth","records":6,"status":"insufficient_compensation; insufficient_flexibility","values":[33.333333,27.777778,66.666667,69.885665,null,null]}];
-const defaults=[25,15,10,30,15,5], labels=['Accessibility','Observed opportunities','Employer diversity','Skill transferability','Compensation','Work flexibility'];
-const el=id=>document.getElementById(id), view=el('mcda-view'), ranks=el('mcda-ranks'), summary=el('mcda-summary'), note=el('mcda-note');
-const controls=labels.map((name,i)=>{
- const row=document.createElement('div'),label=document.createElement('label'),output=document.createElement('strong'),input=document.createElement('input');
- row.className='mb-2';label.htmlFor='mcda-w-'+i;label.textContent=name+' ';label.append(output);
- input.type='range';input.min='0';input.max='100';input.step='1';input.value=defaults[i];input.id='mcda-w-'+i;input.className='form-range';
- row.append(label,input);el('mcda-sliders').append(row);input.addEventListener('input',render);return {input,output};
-});
-function render(){
- const raw=controls.map(x=>Number(x.input.value)),total=raw.reduce((a,b)=>a+b,0);
- controls.forEach((x,i)=>x.output.textContent=raw[i]+' / '+(total?(100*raw[i]/total).toFixed(1)+'%':'?'));
- ranks.replaceChildren();
- if(!total){summary.textContent='Choose at least one positive weight.';note.textContent='No ranking.';return;}
- const w=raw.map(x=>x/total);
- summary.textContent='Normalized group weights: Employment '+(100*(w[0]+w[1]+w[2])).toFixed(1)+'%, Development '+(100*w[3]).toFixed(1)+'%, Benefits '+(100*(w[4]+w[5])).toFixed(1)+'%.';
- const result=data.filter(x=>x.view===view.value).map(x=>({...x,score:x.status==='eligible'?x.values.reduce((s,v,i)=>s+v*w[i],0):null})).sort((a,b)=>(b.score??-1)-(a.score??-1)||a.family.localeCompare(b.family));
- result.forEach(x=>{const tr=document.createElement('tr');[x.family,String(x.records),x.score===null?'Not scored':x.score.toFixed(1)].forEach(v=>{const td=document.createElement('td');td.textContent=v;tr.append(td)});ranks.append(tr)});
- const n=result.filter(x=>x.score!==null).length;note.textContent=n+' of '+result.length+' segments pass the evidence gate. '+(n<2?'No meaningful comparative ranking in this view.':'Descriptive scores, not hiring probabilities.');
-}
-view.addEventListener('change',render);el('mcda-reset').addEventListener('click',()=>{controls.forEach((x,i)=>x.input.value=defaults[i]);view.value='Combined';render()});render();
-})();
-</script>
-```
+- [Current scorecard](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step31_mcda_scorecard.csv)
+- [Current scenario results](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step31_mcda_sensitivity.csv)
+- [06 Final Analytics notebook](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/06_Final_Analytics.ipynb)
 
-
-## 7. Reproducibility and limitations
-
-- [Six-criterion scorecard](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step31_mcda_scorecard.csv)
-- [Weight and sample sensitivity](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step31_mcda_sensitivity.csv)
-- [Skill similarity matrix](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step31_skill_similarity.csv)
-- [Reproduction code](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step31_graduate_mcda.py)
-- [Historical three-criterion model](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step30_career_scorecard.csv)
-
-Personal skill fit, work authorization, confirmed eligibility, graduate starting wages, future market growth and promotion outcomes cannot be established by this panel. The confirmed team skill-gap analysis is completed and documented separately; it does not enter the market-only score. This is the upgraded M03 prototype, with Option C final market interpretation documented in [Final Analytics](final_analytics.qmd). See the [draft recommendations](career_recommendations.qmd).
-
-Current analytical notebook: [Final Analytics](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/06_Final_Analytics.ipynb).
+Compensation measures source-reconciled advertised all-career pay, not graduate starting pay. Employer labels are not consolidated corporate parents. Flexibility is conditional on known arrangements. Read [Final Analytics](final_analytics.qmd) for interpretation and [Recommendations](career_recommendations.qmd) for actions.

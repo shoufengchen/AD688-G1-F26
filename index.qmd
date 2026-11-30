@@ -1,7 +1,7 @@
 ---
 title: "Product & Data Analytics Career Compass"
 pagetitle: "Career Compass | Product & Data Analytics"
-description: "Explore 91 software-publishing analytics posting records, compare direct and adjacent pathways, and build a graduate-focused learning plan."
+description: "Explore 81 reviewed software-publishing analytics posting records, compare direct and adjacent pathways, and build a graduate-focused learning plan."
 page-layout: full
 toc: false
 title-block-banner: false
@@ -33,16 +33,7 @@ format:
     <p>We study Product & Data Analytics careers within U.S. software publishing. Our aim: help recent business analytics graduates compare observed employment signals, transferable skills and other benefits—with the evidence and its limits in view.</p>
     <a class="text-link" href="introduction.html">Read our scope & rationale</a>
   </section>
-  <section class="snapshot-section" aria-labelledby="snapshot-heading">
-    <div class="section-topline"><h2 id="snapshot-heading">The research snapshot</h2><p>Jobs_2026 V3 · Source-coded NAICS 513210<br>Strict Full-time · Observed Jan–Sep 2026</p></div>
-    <div class="snapshot-metrics">
-      <div><span class="metric-number">91</span><h3>Posting records</h3><p>The expanded descriptive sample.</p></div>
-      <div><span class="metric-number">28</span><h3>Direct pathway records</h3><p>Our Product & Data Analytics focus.</p></div>
-      <div><span class="metric-number">63</span><h3>Adjacent comparisons</h3><p>Related tracks, interpreted separately.</p></div>
-    </div>
-    <p class="snapshot-note">These are source posting records, not 91 verified independent vacancies. The 77 canonical links provide a separate sensitivity view.</p>
-    <a class="text-link" href="data_preparation.html">See how the sample was built</a>
-  </section>
+  {{< include _includes/reviewed_home_snapshot.html >}}
   <section class="research-section section-space" aria-labelledby="chapters-heading">
     <div class="section-topline"><h2 id="chapters-heading">From evidence<br>to opportunity.</h2><p>Explore the study at your own pace,<br>from source data to practical decisions.</p></div>
     <div class="research-grid">
@@ -59,15 +50,9 @@ format:
         <button type="button" data-cohort="adjacent" aria-pressed="false">Adjacent</button>
         <button type="button" data-cohort="combined" aria-pressed="false">Combined</button>
       </div>
-      <div id="coverage-result" aria-live="polite" aria-atomic="true">
-        <h3 id="coverage-title">Direct pathway · 28 records</h3>
-        <div class="coverage-row"><div><span>Extracted skills</span><strong id="skills-value">23 / 28</strong></div><div class="coverage-track"><span id="skills-bar" style="width:82.14%"></span></div></div>
-        <div class="coverage-row"><div><span>Reconciled annual USD pay</span><strong id="salary-value">16 / 28</strong></div><div class="coverage-track"><span id="salary-bar" style="width:57.14%"></span></div></div>
-        <div class="coverage-row"><div><span>Known work arrangement</span><strong id="mode-value">12 / 28</strong></div><div class="coverage-track"><span id="mode-bar" style="width:42.86%"></span></div></div>
-        <p id="coverage-insight">Product/Growth, Business Data/BI and Experimentation form the direct pathway.</p>
-      </div>
+      {{< include _includes/reviewed_home_coverage.html >}}
       <p class="panel-footnote">Pay coverage means reconciliation to stored source text; it does not establish equivalent compensation definitions or graduate starting pay.</p>
-      <noscript><p>Adjacent: skills 53/63, pay 41/63, known arrangement 33/63. Combined: skills 76/91, pay 57/91, known arrangement 45/91.</p></noscript>
+      <noscript><p>Adjacent: skills 42/48, pay 33/48, known arrangement 26/48. Combined: skills 70/81, pay 53/81, known arrangement 39/81.</p></noscript>
     </div>
   </section>
   {{< include _includes/home_team_summary.html >}}
@@ -84,11 +69,7 @@ format:
   </section>
   <section class="limits-section section-space" aria-labelledby="limits-heading">
     <div class="section-topline"><h2 id="limits-heading">Good decisions start<br>with honest limits.</h2><a class="text-link" href="final_analytics.html">Read the final analysis</a></div>
-    <div class="limits-grid">
-      <article><h3>Concentration matters.</h3><p>Roblox and Strava account for 43 of 91 records. Removing them leaves only one scoreable segment, so a meaningful comparative ranking is unavailable.</p></article>
-      <article><h3>Pay needs context.</h3><p>The combined advertised midpoint median is $216k across 57 eligible records; excluding those two employers yields $156k across 24. Neither is a graduate starting salary.</p></article>
-      <article><h3>Self-ratings need context.</h3><p>All 33 ratings from three members are confirmed and approved for pseudonymous publication. Skill gaps guide learning; self-reported proficiency does not establish hiring readiness.</p></article>
-    </div>
+    {{< include _includes/reviewed_home_limits.html >}}
   </section>
   <section class="closing-section" aria-labelledby="next-heading">
     <p class="eyebrow">Turn evidence into your next step</p><h2 id="next-heading">Build a plan.<br>Keep asking better questions.</h2>
