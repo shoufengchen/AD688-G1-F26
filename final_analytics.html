@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-16ea7f640ffef759184d14b7578fca9b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-aa3e5a26c05e0eea39b7cde2c12c2a2f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -166,11 +166,11 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#analytical-choice-and-decision-problem" id="toc-analytical-choice-and-decision-problem" class="nav-link active" data-scroll-target="#analytical-choice-and-decision-problem">Analytical choice and decision problem</a></li>
-  <li><a href="#result-and-score-decomposition" id="toc-result-and-score-decomposition" class="nav-link" data-scroll-target="#result-and-score-decomposition">Result and score decomposition</a></li>
-  <li><a href="#evaluation-of-ranking-performance" id="toc-evaluation-of-ranking-performance" class="nav-link" data-scroll-target="#evaluation-of-ranking-performance">Evaluation of ranking performance</a></li>
-  <li><a href="#decision-implications-and-limitations" id="toc-decision-implications-and-limitations" class="nav-link" data-scroll-target="#decision-implications-and-limitations">Decision implications and limitations</a></li>
-  <li><a href="#reproducible-artifacts" id="toc-reproducible-artifacts" class="nav-link" data-scroll-target="#reproducible-artifacts">Reproducible artifacts</a></li>
+  <li><a href="#analytical-choice-and-decision-problem" id="toc-analytical-choice-and-decision-problem" class="nav-link active" data-scroll-target="#analytical-choice-and-decision-problem">1. Career ranking method</a></li>
+  <li><a href="#result-and-score-decomposition" id="toc-result-and-score-decomposition" class="nav-link" data-scroll-target="#result-and-score-decomposition">2. Results and score breakdown</a></li>
+  <li><a href="#evaluation-of-ranking-performance" id="toc-evaluation-of-ranking-performance" class="nav-link" data-scroll-target="#evaluation-of-ranking-performance">3. Ranking sensitivity</a></li>
+  <li><a href="#decision-implications-and-limitations" id="toc-decision-implications-and-limitations" class="nav-link" data-scroll-target="#decision-implications-and-limitations">4. Implications and limitations</a></li>
+  <li><a href="#reproducible-artifacts" id="toc-reproducible-artifacts" class="nav-link" data-scroll-target="#reproducible-artifacts">5. Analysis files</a></li>
   </ul>
 </nav>
     </div>
@@ -198,12 +198,12 @@ ul.task-list li input[type="checkbox"] {
 
 
 <section id="analytical-choice-and-decision-problem" class="level2">
-<h2 class="anchored" data-anchor-id="analytical-choice-and-decision-problem">Analytical choice and decision problem</h2>
+<h2 class="anchored" data-anchor-id="analytical-choice-and-decision-problem">1. Career ranking method</h2>
 <p>We selected the instructor’s Option C (segmentation or ranking) rather than estimating a regression or classification model on a small, concentrated sample. The unit is a career segment, not an individual vacancy. The target remains Product &amp; Data Analytics within software publishing; adjacent segments are comparisons. The 91-record source panel contains 28 direct and 63 adjacent records.</p>
 <p>The six-criterion MCDA combines observed posting links, short-experience/nonadvanced-title signals, employer-label diversity, observed competency-profile similarity, reconciled advertised pay and known work flexibility. The agreed allocation is 50% employment, 30% skill-transfer development proxy and 20% other benefits. The weights reflect a recent graduate’s priorities; they are not estimated hiring effects. Accessibility (25%) receives more weight than links (15%) and employer diversity (10%) because a large market is not necessarily accessible. Skill overlap is the only supported development proxy (30%). Pay (15%) and flexibility (5%) are secondary benefits. No personal skill fit enters the market score.</p>
 </section>
 <section id="result-and-score-decomposition" class="level2">
-<h2 class="anchored" data-anchor-id="result-and-score-decomposition">Result and score decomposition</h2>
+<h2 class="anchored" data-anchor-id="result-and-score-decomposition">2. Results and score breakdown</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 16%">
@@ -351,7 +351,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Business Data/BI and Experimentation are core segments, but lack the minimum evidence for a complete score. The model is a decision aid, not a reason to discard them.</p>
 </section>
 <section id="evaluation-of-ranking-performance" class="level2">
-<h2 class="anchored" data-anchor-id="evaluation-of-ranking-performance">Evaluation of ranking performance</h2>
+<h2 class="anchored" data-anchor-id="evaluation-of-ranking-performance">3. Ranking sensitivity</h2>
 <p>We assess reproducibility, consistency and sensitivity rather than prediction accuracy: no verified hiring-outcome labels exist. The four Step 31 data outputs were reproduced byte-for-byte on authorized EC2, and the M04 test suite passed all 18 tests. All scores can be reconstructed from the documented variables and weights. No ROC, RMSE or out-of-sample hiring accuracy is claimed.</p>
 <p>Pair-order agreement compares the order of each unordered pair of segments ranked in both a sensitivity scenario and the combined default. The denominator is the number of common pairs, not all nine segments; a single eligible segment provides no comparison. The measure is descriptive agreement, not a confidence interval or predictive metric.</p>
 <table class="caption-top table">
@@ -428,12 +428,12 @@ ul.task-list li input[type="checkbox"] {
 <p><img src="figures/graduate_mcda/missingness.svg" class="img-fluid" style="width:100.0%" alt="Limited sensitivity ranges for unknown experience and work mode"></p>
 </section>
 <section id="decision-implications-and-limitations" class="level2">
-<h2 class="anchored" data-anchor-id="decision-implications-and-limitations">Decision implications and limitations</h2>
+<h2 class="anchored" data-anchor-id="decision-implications-and-limitations">4. Implications and limitations</h2>
 <p>Prioritize searching Product/Growth and Business Data/BI roles within the core pathway, checking each actual advertisement for entry eligibility and current vacancy status. Treat Data Science and other adjacent roles as comparison options depending on the applicant’s domain and technical skills. Do not infer that high scores correspond to easy hiring. Use SQL/Python and reproducible data-pipeline projects as transferable learning priorities, then specialize in product metrics, BI or experimentation. The confirmed individual skill-gap results now inform learning priorities; they do not enter the market-only score.</p>
 <p>This is a bounded, employer-concentrated 2026 posting snapshot. The score does not establish graduate salary, future market growth, causal returns to skills, promotions, job authorization, or personal hiring probability. The 11 mapped skills omit some specialist requirements; cosine is symmetric profile overlap, not observed occupational mobility. Full scoring gates are analyst-selected minimums, not statistical reliability thresholds. The sample is not representative of all U.S. software publishers.</p>
 </section>
 <section id="reproducible-artifacts" class="level2">
-<h2 class="anchored" data-anchor-id="reproducible-artifacts">Reproducible artifacts</h2>
+<h2 class="anchored" data-anchor-id="reproducible-artifacts">5. Analysis files</h2>
 <ul>
 <li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step33_score_contributions.csv">Score contributions</a></li>
 <li><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step33_rank_robustness.csv">Rank agreement</a></li>
@@ -447,6 +447,27 @@ ul.task-list li input[type="checkbox"] {
 </section>
 
 </main> <!-- /main -->
+<script>
+(() => {
+  const outline = document.querySelector('#TOC > ul');
+  const header = document.querySelector('main > header');
+  if (!outline || !header) return;
+
+  // Use Quarto's rendered outline so nested links and legacy fragments stay in sync.
+  const list = outline.cloneNode(true);
+  list.querySelectorAll('[id]').forEach(item => item.removeAttribute('id'));
+  list.querySelectorAll('[class]').forEach(item => item.removeAttribute('class'));
+  const menu = document.createElement('details');
+  menu.className = 'mobile-toc';
+  const summary = document.createElement('summary');
+  summary.textContent = 'On this page';
+  const nav = document.createElement('nav');
+  nav.setAttribute('aria-label', 'On this page');
+  nav.append(list);
+  menu.append(summary, nav);
+  header.after(menu);
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

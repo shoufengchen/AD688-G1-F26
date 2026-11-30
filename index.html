@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-16ea7f640ffef759184d14b7578fca9b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-aa3e5a26c05e0eea39b7cde2c12c2a2f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -282,6 +282,27 @@ ul.task-list li input[type="checkbox"] {
 
 
 </main> <!-- /main -->
+<script>
+(() => {
+  const outline = document.querySelector('#TOC > ul');
+  const header = document.querySelector('main > header');
+  if (!outline || !header) return;
+
+  // Use Quarto's rendered outline so nested links and legacy fragments stay in sync.
+  const list = outline.cloneNode(true);
+  list.querySelectorAll('[id]').forEach(item => item.removeAttribute('id'));
+  list.querySelectorAll('[class]').forEach(item => item.removeAttribute('class'));
+  const menu = document.createElement('details');
+  menu.className = 'mobile-toc';
+  const summary = document.createElement('summary');
+  summary.textContent = 'On this page';
+  const nav = document.createElement('nav');
+  nav.setAttribute('aria-label', 'On this page');
+  nav.append(list);
+  menu.append(summary, nav);
+  header.after(menu);
+})();
+</script>
 <script>
 (() => {
   const samples = {"direct": {"name": "Direct pathway", "insight": "Product/Growth, Business Data/BI and Experimentation form the direct pathway.", "n": 28, "skills": 23, "salary": 16, "mode": 12}, "adjacent": {"name": "Adjacent comparisons", "insight": "Related analytics tracks offer comparisons.", "n": 63, "skills": 53, "salary": 41, "mode": 33}, "combined": {"name": "Expanded sample", "insight": "The expanded sample combines direct and adjacent posting records.", "n": 91, "skills": 76, "salary": 57, "mode": 45}};

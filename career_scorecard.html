@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-16ea7f640ffef759184d14b7578fca9b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-aa3e5a26c05e0eea39b7cde2c12c2a2f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -167,10 +167,10 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#objective-and-scope" id="toc-objective-and-scope" class="nav-link active" data-scroll-target="#objective-and-scope">1. Objective and scope</a></li>
-  <li><a href="#six-criteria-0100" id="toc-six-criteria-0100" class="nav-link" data-scroll-target="#six-criteria-0100">2. Six criteria (0–100)</a></li>
-  <li><a href="#current-scorecard" id="toc-current-scorecard" class="nav-link" data-scroll-target="#current-scorecard">3. Current scorecard</a></li>
+  <li><a href="#six-criteria-0100" id="toc-six-criteria-0100" class="nav-link" data-scroll-target="#six-criteria-0100">2. Scoring criteria</a></li>
+  <li><a href="#current-scorecard" id="toc-current-scorecard" class="nav-link" data-scroll-target="#current-scorecard">3. Career scores</a></li>
   <li><a href="#skill-transferability" id="toc-skill-transferability" class="nav-link" data-scroll-target="#skill-transferability">4. Skill transferability</a></li>
-  <li><a href="#sensitivity" id="toc-sensitivity" class="nav-link" data-scroll-target="#sensitivity">5. Sensitivity</a></li>
+  <li><a href="#sensitivity" id="toc-sensitivity" class="nav-link" data-scroll-target="#sensitivity">5. Sensitivity analysis</a></li>
   <li><a href="#interactive-preference-explorer" id="toc-interactive-preference-explorer" class="nav-link" data-scroll-target="#interactive-preference-explorer">6. Interactive preference explorer</a></li>
   <li><a href="#reproducibility-and-limitations" id="toc-reproducibility-and-limitations" class="nav-link" data-scroll-target="#reproducibility-and-limitations">7. Reproducibility and limitations</a></li>
   </ul>
@@ -204,7 +204,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Which software-publishing analytics pathways balance immediate employability and transferable skill development for recent business analytics graduates? The current population is 91 reviewed strict Full-time source postings (28 direct, 63 adjacent) in NAICS 513210. The 77 canonical links are not verified vacancies. This model supersedes the three-criterion prototype. The 28 direct postings define the target pathway; the 63 adjacent postings provide comparisons, not independent target pathways. The team selected <strong>50% employment feasibility, 30% development proxy, 20% other benefits</strong>. Only criteria supported by our dataset enter the model.</p>
 </section>
 <section id="six-criteria-0100" class="level2">
-<h2 class="anchored" data-anchor-id="six-criteria-0100">2. Six criteria (0–100)</h2>
+<h2 class="anchored" data-anchor-id="six-criteria-0100">2. Scoring criteria</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 23%">
@@ -264,7 +264,7 @@ ul.task-list li input[type="checkbox"] {
 <p>A composite requires at least five source records and three reviewed numeric experience, salary, work-mode and skill-covered records, plus a nonzero mapped skill vector. Missing dimensions are blank, not zero; there is no reweighting over missing criteria. These are descriptive minimum gates, not statistical confidence guarantees.</p>
 </section>
 <section id="current-scorecard" class="level2">
-<h2 class="anchored" data-anchor-id="current-scorecard">3. Current scorecard</h2>
+<h2 class="anchored" data-anchor-id="current-scorecard">3. Career scores</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 11%">
@@ -517,7 +517,7 @@ ul.task-list li input[type="checkbox"] {
 <p><img src="figures/graduate_mcda/skill_similarity.svg" class="img-fluid"></p>
 </section>
 <section id="sensitivity" class="level2">
-<h2 class="anchored" data-anchor-id="sensitivity">5. Sensitivity</h2>
+<h2 class="anchored" data-anchor-id="sensitivity">5. Sensitivity analysis</h2>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -700,6 +700,27 @@ view.addEventListener('change',render);el('mcda-reset').addEventListener('click'
 </section>
 
 </main> <!-- /main -->
+<script>
+(() => {
+  const outline = document.querySelector('#TOC > ul');
+  const header = document.querySelector('main > header');
+  if (!outline || !header) return;
+
+  // Use Quarto's rendered outline so nested links and legacy fragments stay in sync.
+  const list = outline.cloneNode(true);
+  list.querySelectorAll('[id]').forEach(item => item.removeAttribute('id'));
+  list.querySelectorAll('[class]').forEach(item => item.removeAttribute('class'));
+  const menu = document.createElement('details');
+  menu.className = 'mobile-toc';
+  const summary = document.createElement('summary');
+  summary.textContent = 'On this page';
+  const nav = document.createElement('nav');
+  nav.setAttribute('aria-label', 'On this page');
+  nav.append(list);
+  menu.append(summary, nav);
+  header.after(menu);
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
