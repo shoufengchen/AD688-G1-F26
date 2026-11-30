@@ -1,0 +1,21 @@
+<script>
+(() => {
+  const outline = document.querySelector('#TOC > ul');
+  const header = document.querySelector('main > header');
+  if (!outline || !header) return;
+
+  // Use Quarto's rendered outline so nested links and legacy fragments stay in sync.
+  const list = outline.cloneNode(true);
+  list.querySelectorAll('[id]').forEach(item => item.removeAttribute('id'));
+  list.querySelectorAll('[class]').forEach(item => item.removeAttribute('class'));
+  const menu = document.createElement('details');
+  menu.className = 'mobile-toc';
+  const summary = document.createElement('summary');
+  summary.textContent = 'On this page';
+  const nav = document.createElement('nav');
+  nav.setAttribute('aria-label', 'On this page');
+  nav.append(list);
+  menu.append(summary, nav);
+  header.after(menu);
+})();
+</script>

@@ -41,6 +41,16 @@ thead { border-bottom: 1px solid #181818; }
 div.callout { border-radius: 0; }
 div.callout-note { border-left-color: #6977a9; }
 #TOC { font-size: .875rem; }
+.mobile-toc { display: none; }
+@media (max-width: 991.98px) {
+  main:has(.mobile-toc) { min-width: 0; overflow-wrap: anywhere; }
+  main:has(.mobile-toc) table { display: block; max-width: 100%; overflow-x: auto; }
+  .mobile-toc { display: block; border-block: 1px solid #d6d7db; margin: 0 0 1.5rem; }
+  .mobile-toc summary { padding: .75rem 0; cursor: pointer; font-weight: 500; }
+  .mobile-toc ul { list-style: none; margin: 0 0 .75rem; padding: 0; }
+  .mobile-toc ul ul { padding-left: 1.25rem; }
+  .mobile-toc a { display: block; padding: .35rem 0; }
+}
 #mcda-explorer { background: #f6f6fa; border: 1px solid #c8cbd7; padding: clamp(1rem, 3vw, 2rem); margin: 1.5rem 0; }
 #mcda-sliders { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem 2rem; margin-top: 1.5rem; }
 #mcda-sliders label { display: block; font-size: .9rem; }

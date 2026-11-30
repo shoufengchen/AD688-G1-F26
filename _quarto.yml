@@ -63,6 +63,7 @@ format:
     theme:
       - cosmo
       - styles/theme.scss
+    include-after-body: assets/mobile-toc.html
     toc: true
     code-copy: true
     smooth-scroll: true
