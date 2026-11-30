@@ -1,1 +1,1 @@
-The reviewed sample contains 29 onsite, 7 hybrid, 3 remote and 42 unknown work arrangements. Unknown is not imputed to onsite.
+31 onsite, 11 hybrid, 3 remote, and 46 unknown. Unknown is not imputed to onsite.

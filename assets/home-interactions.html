@@ -1,6 +1,6 @@
 <script>
 (() => {
-  const samples = {"direct": {"name": "Direct pathway", "n": 33, "skills": 28, "salary": 20, "mode": 13, "insight": "Product/Growth, Business Data/BI and Experimentation form the direct pathway."}, "adjacent": {"name": "Adjacent comparisons", "n": 48, "skills": 42, "salary": 33, "mode": 26, "insight": "Related analytics tracks offer comparisons; they are not all direct product analytics roles."}, "combined": {"name": "Reviewed sample", "n": 81, "skills": 70, "salary": 53, "mode": 39, "insight": "The reviewed descriptive view combines distinct direct and adjacent strata. Historical 91-record screening counts are not current denominators."}};
+  const samples = {"direct": {"name": "Direct pathway", "insight": "Product/Growth, Business Data/BI and Experimentation form the direct pathway.", "n": 28, "skills": 23, "salary": 16, "mode": 12}, "adjacent": {"name": "Adjacent comparisons", "insight": "Related analytics tracks offer comparisons.", "n": 63, "skills": 53, "salary": 41, "mode": 33}, "combined": {"name": "Expanded sample", "insight": "The expanded sample combines direct and adjacent posting records.", "n": 91, "skills": 76, "salary": 57, "mode": 45}};
   const buttons = document.querySelectorAll('[data-cohort]');
   buttons.forEach(button => button.addEventListener('click', () => {
     const sample = samples[button.dataset.cohort];

@@ -2,7 +2,7 @@ project:
   type: website
   output-dir: _site
   pre-render:
-    - python3 scripts/refresh_reviewed_site.py
+    - python3 scripts/refresh_expanded_site.py
   resources:
     - research/m03_confirmed_skill_ratings.csv
     - outputs/m03_team/*.csv

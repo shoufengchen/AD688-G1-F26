@@ -1,3 +1,5 @@
+> Historical QA for the superseded 81-record site. The current website uses the restored 91-record outputs and scripts/refresh_expanded_site.py.
+
 # Reviewed-cohort website consistency
 
 Analysis baseline: `b4cd5cd` on `merge/ec2-02-review-20261129`; website integration branch: `codex/reviewed-cohort-site`. Date: 2026-11-29.

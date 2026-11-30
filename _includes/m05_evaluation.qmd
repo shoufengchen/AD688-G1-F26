@@ -1,27 +1,17 @@
-The executed notebook QA reports 19 regression tests passed and zero Python errors in notebooks 03–06. This supports reproducibility of the reviewed pipeline, not predictive hiring accuracy. Pair-order agreement in the current output is **within each sample view**, comparing a scenario with that view’s default; it is not combined-versus-link agreement.
+We assess reproducibility, consistency and sensitivity rather than prediction accuracy: no verified hiring-outcome labels exist. The four Step 31 data outputs were reproduced byte-for-byte on authorized EC2, and the M04 test suite passed all 18 tests. All scores can be reconstructed from the documented variables and weights. No ROC, RMSE or out-of-sample hiring accuracy is claimed.
 
-| View | Scenario | Scoreable | Common with view default | Comparable pairs | Agreement |
-| --- | --- | --- | --- | --- | --- |
-| Combined | Default 50-30-20 | 6 | 6 | 15 | 100.0% |
-| Combined | Accessibility emphasis | 6 | 6 | 15 | 100.0% |
-| Combined | Opportunity emphasis | 6 | 6 | 15 | 100.0% |
-| Combined | Benefits emphasis within 20% | 6 | 6 | 15 | 73.3% |
-| Combined | Employment 60-25-15 sensitivity | 6 | 6 | 15 | 86.7% |
-| Combined | Development 40-40-20 sensitivity | 6 | 6 | 15 | 93.3% |
-| Combined | Strict skill mentions >=2 | 6 | 6 | 15 | 93.3% |
-| Latest link | Default 50-30-20 | 3 | 3 | 3 | 100.0% |
-| Latest link | Accessibility emphasis | 3 | 3 | 3 | 100.0% |
-| Latest link | Opportunity emphasis | 3 | 3 | 3 | 100.0% |
-| Latest link | Benefits emphasis within 20% | 3 | 3 | 3 | 100.0% |
-| Latest link | Employment 60-25-15 sensitivity | 3 | 3 | 3 | 100.0% |
-| Latest link | Development 40-40-20 sensitivity | 3 | 3 | 3 | 66.7% |
-| Latest link | Strict skill mentions >=2 | 3 | 3 | 3 | 100.0% |
-| Exclude Roblox and Strava | Default 50-30-20 | 1 | 1 | 0 | Not defined |
-| Exclude Roblox and Strava | Accessibility emphasis | 1 | 1 | 0 | Not defined |
-| Exclude Roblox and Strava | Opportunity emphasis | 1 | 1 | 0 | Not defined |
-| Exclude Roblox and Strava | Benefits emphasis within 20% | 1 | 1 | 0 | Not defined |
-| Exclude Roblox and Strava | Employment 60-25-15 sensitivity | 1 | 1 | 0 | Not defined |
-| Exclude Roblox and Strava | Development 40-40-20 sensitivity | 1 | 1 | 0 | Not defined |
-| Exclude Roblox and Strava | Strict skill mentions >=2 | 1 | 1 | 0 | Not defined |
+Pair-order agreement compares the order of each unordered pair of segments ranked in both a sensitivity scenario and the combined default. The denominator is the number of common pairs, not all nine segments; a single eligible segment provides no comparison. The measure is descriptive agreement, not a confidence interval or predictive metric.
 
-Product/Growth leads all tested combined and latest-link scenarios. The combined view has 6 scoreable segments and the latest-link view 3; their populations are not interchangeable. Employer exclusion leaves 1 scoreable segment, so no meaningful pair-order comparison exists. Missingness bounds vary only unknown experience and work mode, holding all other inputs fixed; they are not confidence intervals.
+| Scenario | Combined common n | Agreement | Latest-link common n | Agreement |
+| --- | --- | --- | --- | --- |
+| Default 50-30-20 | 7 | 100.0% | 6 | 93.3% |
+| Accessibility emphasis | 7 | 85.7% | 6 | 80.0% |
+| Opportunity emphasis | 7 | 95.2% | 6 | 93.3% |
+| Benefits emphasis within 20% | 7 | 90.5% | 6 | 86.7% |
+| Employment 60-25-15 sensitivity | 7 | 95.2% | 6 | 100.0% |
+| Development 40-40-20 sensitivity | 7 | 90.5% | 6 | 93.3% |
+| Strict skill mentions >=2 | 6 | 100.0% | 5 | 100.0% |
+
+Product/Growth is first in all six predefined weight scenarios in both the combined and latest-link views and also under the stricter skill-mention rule. The latest-link default reverses the second and third places, with 93.3% pair-order agreement across six common segments. The combined weight-only scenarios preserve 85.7% to 95.2% of pair orders relative to the default (excluding the identical default). The stricter two-mention rule preserves the ordering of six common segments but reduces coverage; this is not evidence of stability for the missing segment.
+
+Employer exclusion is more consequential: removing Roblox and Strava leaves 48 records but only one scoreable segment, so no meaningful ranking agreement is defined. This is a coverage failure under the fixed gates, not an alternative winner. The limited missingness bounds (varying unknown experience and work-mode assumptions only) leave Product/Growth's lower score of 57.2 above every other scoreable segment's upper bound (largest upper bound 48.2). These bounds hold pay, skills, links and diversity fixed and do not capture all sources of uncertainty.

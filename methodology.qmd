@@ -7,7 +7,7 @@ title: "Research Methodology"
 We follow the instructor's industry-first workflow, with separate external evidence collection and reproducible course-data validation.
 
 ::: {.callout-warning}
-{{< include _includes/reviewed_scope.qmd >}}
+**The expanded 91-record descriptive baseline and skill benchmark have been computed.** Stored-source salary evidence has been reconciled for 57 records; all 91 source records have completed repost and experience QA (72 have stated numeric years); the six-criterion career scorecard is computed and sensitivity-tested. All three members have submitted ratings; the confirmed team skill-gap and core-pathway sensitivity are integrated. Pseudonymous results are approved for publication. The active scope is strictly **Full-time-only**.
 :::
 
 ## Stage 1 — Define the scope
@@ -38,13 +38,13 @@ If the data does not contain a reliable industry field, identify a verified **em
 
 **Implemented employment filter (current):** After exact `513210` employer NAICS matching and the dataset's duplicate marker, retain only records with `JOB_TYPES = ['Full-time']` and no conflicting employment evidence or explicit fixed-term/internship/part-time title indication. Exclude missing, mixed, Contract, Internship, Temporary and Part-time types instead of inferring Full-time from the job text or remote status. This leaves **1,980** of the original **2,825** non-duplicate-flagged industry-coded records (see [Data Preparation](data_preparation.qmd)).
 
-The original role screen selected 91 candidates (28 direct, 63 adjacent) from the 1,980-record Full-time industry pool. Subsequent record-level duty review excluded ten and promoted five retained records to direct, yielding 81 reviewed records: 33 direct and 48 adjacent. Four additional sampled candidates remain pending and are not included. The review is an AI-assisted audit of the historical subset, not an exhaustive new industry screen.
+Next, classify these **1,980 Full-time source records** using the reviewed role-duty taxonomy and posting-level job description. Current results: **28 direct Product & Data Analytics candidates** form the core occupational stratum, with **63 adjacent-role candidates** retained only as career alternatives and comparisons, yielding the active **91-record** descriptive sample; **49 with missing descriptions** and **7 with insufficient duties evidence** remain excluded. These are *posting records*, not unique vacancies. Internship results from the earlier audit are now excluded from the active analysis.
 
 ## Stage 6 — Data quality and baseline statistics
 
 Document duplicate handling, salary-period normalization, missing values, location definitions, remote/onsite encoding, experience and education categorization, and skill extraction.
 
-Compute all current summaries from the reviewed 81-record cohort with field-specific denominators: 70 skill-covered records, 53 reconciled annual USD salaries and 69 canonical links for sensitivity. Do not infer missing geography or experience.
+Compute job-volume, pay, geography, work arrangement, experience, and employer summaries from the 91-record expanded sample using explicit field-specific denominators. Use 77 canonical links only for sensitivity; do not infer missing geography or experience.
 
 ## Stage 7 — Career evaluation
 
@@ -63,6 +63,6 @@ Run heavy data processing in the authorized EC2 workspace. Publish only reviewed
 | `research/employer_match_audit.csv` | Earlier employer-match workflow; see master research evidence register |
 | `outputs/step22_1_full_time_cleaning_metadata.json` | Verified Full-time work-type distribution |
 | `outputs/step22_2_full_time_record_level_cohort_metadata.json` | Historical selection audit; 28 direct + 63 adjacent |
-| `outputs/step28_expanded_summary.json` | Current reviewed 81-record baseline and skill evidence |
+| `outputs/step28_expanded_summary.json` | Expanded 91-record baseline and skill evidence |
 | `outputs/step29_expanded_qa_summary.json` | Current full source QA, experience and link sensitivity |
 | `outputs/step31_mcda_summary.json` | Current six-criterion scorecard and sensitivity |

@@ -1,42 +1,103 @@
 ---
 title: "Skill Gap Analysis"
-subtitle: "Reviewed market evidence and confirmed team learning priorities"
+subtitle: "Market evidence and team learning priorities"
 ---
 
-## Current reviewed skill benchmark
+## Current expanded skill benchmark (Step 28) {#current-reviewed-skill-benchmark}
 
-{{< include _includes/reviewed_skills.qmd >}}
+The active career population now contains 91 strict Full-time source postings: 28 direct and 63 adjacent. **76/91** have extracted skills (83.5%); 65/77 latest-link units have extracted skills. Each label or competency contributes at most once per posting; no missing lists are imputed. The combined benchmark is the general learning-planning input; direct evidence is the target-pathway reference, and adjacent evidence supports comparisons of skill transfer.
 
-## Team self-assessment and gap calculation
+![](figures/expanded_scope/skills.svg)
+
+| Competency | Combined count (76 covered) | Direct count (23 covered) | Adjacent count (53 covered) | Latest links (65 covered) |
+| --- | --- | --- | --- | --- |
+| SQL | 41 | 21 | 20 | 37 |
+| Data science | 39 | 18 | 21 | 34 |
+| Python | 36 | 19 | 17 | 33 |
+| Data engineering | 32 | 16 | 16 | 27 |
+| Causal inference | 26 | 12 | 14 | 22 |
+| Statistical analysis and modeling | 26 | 14 | 12 | 23 |
+| Machine learning | 21 | 8 | 13 | 18 |
+| Experimentation and A/B testing | 18 | 8 | 10 | 16 |
+| Product analytics and strategy | 16 | 10 | 6 | 12 |
+| BI and visualization | 12 | 6 | 6 | 10 |
+| Tableau | 7 | 2 | 5 | 5 |
+| Excel | 6 | 1 | 5 | 5 |
+
+SQL (41/76), Data Science (39/76), Python (36/76), and Data Engineering (32/76) lead the combined competency counts. Statistical analysis and causal inference each appear in 26 covered records. SQL and Python remain strong direct-career signals; the larger adjacent cohort contains more varied specialties and dilutes direct product-specific frequencies. The combined benchmark covers a broader career search rather than an identical occupational market.
+
+The 11 scored learning competencies retain a proposed intermediate target of 3. The active weighted gap now uses **combined competency counts**, normalized across the 11 scored groups; the direct-only benchmark remains an alternative for direct-career planning. Tableau is still a BI subset and not separately weighted. The three-member skill-gap analysis is complete, with all 33 submitted ratings confirmed unchanged.
+
+[Expanded skill benchmark](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_competency_benchmark.csv) | [Expanded raw skill labels](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_raw_skills.csv)
+
+---
+
+## Expanded sensitivity to employer and link concentration
+
+![](figures/expanded_qa/skill_sensitivity.svg)
+
+The combined benchmark has 76 covered records. The latest-link sensitivity has 65, and excluding Roblox and Strava leaves 48 records of which 36 have skill labels. SQL appears in 19/36 and Python in 14/36; product analytics/strategy appears in 10/36 and BI/visualization in 8/36. Causal inference and machine learning each appear in 1/36. These differences support retaining distinct career tracks and treating specialist signals as employer-sensitive, not using missing labels as negative evidence.
+
+[Expanded skill sensitivity table](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_expanded_skill_sensitivity.csv)
+
+## Direct-stratum historical evidence
+
+The earlier direct-only analysis remains reproducible in [Step 27 outputs](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step27_skill_summary.json). It is not the main analysis.
+
+## 4. Team self-assessment and gap calculation
+
+**Confirmed team results.** The project coordinator approved publication of the pseudonymous skill-analysis results.
 
 {{< include _includes/m05_skill_interpretation.qmd >}}
 
-{{< include _includes/reviewed_team_weights.qmd >}}
+| Skill | Combined mentions / covered | Core mentions / covered | Combined weight | Core weight |
+| --- | --- | --- | --- | --- |
+| SQL | 41/76 | 21/23 | 15.0% | 15.8% |
+| Data engineering | 32/76 | 16/23 | 11.7% | 12.0% |
+| Machine learning | 21/76 | 8/23 | 7.7% | 6.0% |
+| Python | 36/76 | 19/23 | 13.2% | 14.3% |
+| Product analytics | 16/76 | 10/23 | 5.9% | 7.5% |
+| Causal inference | 26/76 | 12/23 | 9.5% | 9.0% |
+| Statistical modeling | 26/76 | 14/23 | 9.5% | 10.5% |
+| BI / visualization | 12/76 | 6/23 | 4.4% | 4.5% |
+| Data science | 39/76 | 18/23 | 14.3% | 13.5% |
+| Excel | 6/76 | 1/23 | 2.2% | 0.8% |
+| Experimentation / A/B testing | 18/76 | 8/23 | 6.6% | 6.0% |
 
-### Team proficiency and market-weighted gaps {#team-proficiency-and-market-weighted-gaps}
+### Team proficiency and market-weighted gaps
 
 {{< include _includes/m05_team_gap_table.qmd >}}
 
-![](figures/m03_team/team_skill_heatmap.png){fig-alt="Confirmed self-ratings of three pseudonymous members across eleven competencies" width=100%}
+![](figures/m03_team/team_skill_heatmap.png){fig-alt="Pseudonymous team proficiency heatmap, three members and eleven skills" width=100%}
 
-![](figures/m03_team/core_pathway_sensitivity.png){fig-alt="Reviewed combined versus direct-pathway learning priorities" width=100%}
+![](figures/m03_team/core_pathway_sensitivity.png){fig-alt="Combined and core learning-priority comparison" width=100%}
 
-## Individual priorities and practical interpretation
+## 5. Individual priorities and practical interpretation
 
 {{< include _includes/m05_member_priorities.qmd >}}
 
 {{< include _includes/m05_member_plan.qmd >}}
 
-These proposed activities are not claims of completed training. The self-ratings, target of 3 and market mention weights guide learning, not hiring eligibility. Original forms and personal notes remain private. The coordinator approved pseudonymous results for publication.
+Member A changes from machine learning to product analytics in the core top three; B and C retain their combined top-three priorities. These are proposed learning activities, not evidence of completed training. See [Career Recommendations](career_recommendations.qmd) for implementation.
 
-## Reproducible evidence
+## 6. Reproduction
 
-- [Reviewed market benchmark](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_competency_benchmark.csv)
+- [Raw extracted skill frequencies](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_raw_skills.csv)
+- [Competency mapping and benchmark](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_competency_benchmark.csv)
+- [Market skills analysis script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step28_expanded_scope.py)
+- [Historical team gap calculation script](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step27_team_skill_gap.py)
+
+The market charts use Jobs_2026 aggregate evidence. The assessment charts and tables use confirmed, consented self-ratings and are approved for publication with pseudonymous identifiers. Original forms and personal notes are not released.
+
+See [Career Scorecard](career_scorecard.qmd) for the six-criterion segment evaluation and segment-specific learning weights. See [Career Recommendations](career_recommendations.qmd) for a draft action plan. Individual learning recommendations have been generated from confirmed ratings.
+
+Current analytical notebook: [Market Skills](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/04_Market_Skills.ipynb).
+
+Completed team assessment workflow: [Team Skill Gap notebook](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/05_Team_Skill_Gap.ipynb).
+
+### Approved analysis outputs
+
 - [Confirmed pseudonymous ratings](research/m03_confirmed_skill_ratings.csv)
-- [Team pathway sensitivity](outputs/m03_team/core_pathway_sensitivity.csv)
-- [Individual pathway sensitivity](outputs/m03_team/individual_core_sensitivity.csv)
+- [Team core-pathway comparison](outputs/m03_team/core_pathway_sensitivity.csv)
+- [Individual core-pathway comparison](outputs/m03_team/individual_core_sensitivity.csv)
 - [Individual learning recommendations](outputs/m03_team/learning_recommendations.csv)
-- [04 Market Skills notebook](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/04_Market_Skills.ipynb)
-- [05 Team Skill Gap notebook](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/05_Team_Skill_Gap.ipynb)
-
-See [Career Scorecard](career_scorecard.qmd) for the separate market-only model and [Recommendations](career_recommendations.qmd) for practical actions.

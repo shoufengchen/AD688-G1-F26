@@ -52,11 +52,12 @@ def main():
  for got,want in zip(payload,source):
   assert got['view']==want['view'] and got['family']==want['family'] and got['records']==int(want['records']) and got['status']==want['status']
   assert got['values']==[float(want[d]) if want[d] else None for d in dims]
- forbidden=[r'43 of 91',r'\$216k',r'76\s*/\s*91',r'77 canonical',r'57\.9',r'seven complete career',r'91-record main population',r'only one reconciled salary']
- for path,page in pages.items():
+ assert len(pages)==10 and home.count('class="result-card"')==4
+ for page in pages.values():
   active=' '.join(' '.join(page.text).split())
-  for pattern in forbidden:assert not re.search(pattern,active),(path.name,pattern)
- assert '$241,340' in home and '43 of 81' in home
- assert 'reviewed_home_snapshot.html' not in home and 'team-results-heading' in home
- print('Homepage coverage, all',len(payload),'interactive score rows, active-page denominators and historical separation passed.')
+  for pattern in [r'81 reviewed posting',r'81-record main',r'70\s*/\s*81',r'69 canonical links',r'43 of 81']:
+   assert not re.search(pattern,active),(pattern,active[:100])
+ for phrase in ['28 Direct','63 Adjacent','23 of 28','21/23','19/23','0.1053','0.0802','0.0602','57.9','47.1','46.2','77 canonical links']:
+  assert phrase in home,phrase
+ print('Restored cohort, four homepage charts and all',len(payload),'interactive score rows passed.')
 if __name__=='__main__':main()

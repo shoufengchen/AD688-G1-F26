@@ -1,4 +1,4 @@
-"""Build the homepage charts from the reviewed public tables."""
+"""Build the homepage charts from the expanded-sample public tables."""
 from html import escape
 
 
@@ -23,7 +23,7 @@ def render(coverage, benchmark, priorities, ranked):
     direct = coverage['Direct']['n']
     adjacent = coverage['Adjacent']['n']
     covered = coverage['Direct']['skills']
-    cohort = (f'<strong class="result-total">{total}</strong><span>reviewed records</span>'
+    cohort = (f'<strong class="result-total">{total}</strong><span>posting records</span>'
               f'<div class="result-stack" style="grid-template-columns:{direct}fr {adjacent}fr">'
               f'<b>{direct} Direct</b><b>{adjacent} Adjacent</b></div>')
     skills = sorted(benchmark, key=lambda r: int(r['direct_count']), reverse=True)[:4]
@@ -45,7 +45,7 @@ def render(coverage, benchmark, priorities, ranked):
                          f"{float(r['default_score']):.1f}") for r in ranked[:3])
     scores += '<div class="result-axis"><span>0</span><span>50</span><span>100</span></div>'
     cards = [
-        card('The reviewed sample', 'data_preparation.html', 'Direct and adjacent career paths.',
+        card('The posting sample', 'data_preparation.html', 'Direct and adjacent career paths.',
              cohort, 'Explore the sample'),
         card('Most-mentioned skills', 'skill_gap_analysis.html#current-reviewed-skill-benchmark',
              f'{covered} of {direct} direct records have skill labels.', skill_plot, 'Explore market skills'),

@@ -4,7 +4,7 @@ title: "Industry Scope & Research Rationale"
 
 ## Updated operational career scope
 
-The sole target pathway remains Product & Data Analytics within software publishing (exact NAICS 513210). The main reviewed sample contains 81 records: 33 direct and 48 adjacent comparisons. The historical 91-record screen is the starting pool, not the active denominator. Ten records were excluded and five retained records promoted to direct. Four sampled additional adjacent candidates remain pending and outside the sample. See [Market Baseline](market_baseline.qmd).
+The sole target pathway remains Product & Data Analytics within software publishing (exact NAICS 513210). The 28 direct records are the core occupational stratum; 63 adjacent records are comparison alternatives for skill transfer and graduate career exploration. The 91-record combined panel is retained for all expanded analyses, with strata explicitly distinguished. The broader sample supports career exploration but not claims that adjacent security, finance, workforce, or research roles have identical duties. See [Market Baseline](market_baseline.qmd).
 
 ## 1. Selected industry
 
@@ -98,7 +98,7 @@ Controlled online experiments provide a methodological foundation for measuring 
 
 External top-employer lists are starting points for discovery, not independently sufficient proof that the employers are still classified under 5132. Where the course dataset lacks reliable NAICS codes, any verified-company analysis must be described as a **limited employer-based sample**, not a census of the full industry.
 
-All current salary, skill-frequency and model statistics use the reviewed 81-record cohort (33 direct, 48 adjacent). The historical employer-name lookup and historical 91-record screen are separate sampling stages.
+Although initial source tables and employer names have now been inspected, all salary, skill-frequency and model statistics use the validated 91-record NAICS 513210 panel, with 28 direct and 63 adjacent comparison records separated where appropriate. The employer-name lookup itself is not that sample.
 
 ## References
 

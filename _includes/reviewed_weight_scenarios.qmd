@@ -1,8 +1,0 @@
-| Scenario | A | O | D | T | S | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| Default 50-30-20 | 25% | 15% | 10% | 30% | 15% | 5% |
-| Accessibility emphasis | 35% | 10% | 5% | 30% | 15% | 5% |
-| Opportunity emphasis | 15% | 25% | 10% | 30% | 15% | 5% |
-| Benefits emphasis within 20% | 25% | 15% | 10% | 30% | 10% | 10% |
-| Employment 60-25-15 sensitivity | 30% | 20% | 10% | 25% | 10% | 5% |
-| Development 40-40-20 sensitivity | 20% | 12% | 8% | 40% | 15% | 5% |

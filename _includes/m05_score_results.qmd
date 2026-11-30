@@ -1,13 +1,22 @@
-| Career segment | Records | Employment /50 | Development /30 | Benefits /20 | Total /100 |
+| Career segment | Postings | Employment /50 | Development /30 | Benefits /20 | Total /100 |
 | --- | --- | --- | --- | --- | --- |
-| Product / Growth | 24 | 22.9 | 22.3 | 11.7 | 56.9 |
-| Data Science / Platform | 18 | 17.2 | 11.8 | 13.6 | 42.6 |
-| Research | 5 | 10.9 | 21.5 | 8.2 | 40.7 |
-| Business / Marketing / Operations | 7 | 16.2 | 18.7 | 4.1 | 39.0 |
-| Finance / Compensation | 8 | 15.9 | 20.2 | 2.1 | 38.2 |
-| Business Data / BI | 7 | 11.9 | 16.7 | 5.7 | 34.3 |
-| People / Workforce | 6 | — | 17.4 | 7.8 | — |
-| Risk / Security / Compliance | 4 | 2.2 | 19.1 | 11.1 | — |
-| Experimentation | 2 | — | — | — | — |
+| Product / Growth | 21 | 24.4 | 22.2 | 11.2 | 57.9 |
+| Data Science / Platform | 19 | 20.4 | 12.8 | 14.0 | 47.1 |
+| Risk / Security / Compliance | 12 | 17.4 | 19.0 | 9.7 | 46.2 |
+| People / Workforce | 7 | 19.9 | 17.7 | 6.9 | 44.5 |
+| Business / Marketing / Operations | 12 | 18.1 | 20.2 | 3.2 | 41.5 |
+| Research | 5 | 11.4 | 21.6 | 8.2 | 41.2 |
+| Finance / Compensation | 8 | 16.9 | 20.0 | 2.1 | 39.0 |
+| Business Data / BI | 5 | Not scored | 15.5 | Not scored | Not scored |
+| Experimentation | 2 | Not scored | Not scored | Not scored | Not scored |
 
-Product/Growth leads at 56.9, followed by Data Science/Platform (42.6) and Research (40.7). Product/Growth contains 24 records and only one strict short-experience/nonadvanced-title candidate. Its employment contribution is 22.9, of which 1.0 comes from accessibility and 15.0 from links. A high composite does not imply easy entry. Business Data/BI now has sufficient evidence for a score (34.3); People/Workforce, Risk/Compliance and Experimentation remain unscored. Partial group contributions are not substitute composite scores.
+Partial group points are shown for unscored segments when evidence exists; they must not be summed into a substitute composite. Product/Growth scores 57.9, ahead of Data Science/Platform (47.1) and Risk/Compliance (46.2). Its 24.4 employment points include 15.0 points from observed links but only 2.8 from the accessibility signal. Its development contribution is 22.2. The two short-experience candidates among 21 postings are a more direct warning for a graduate than the composite rank. Data Science/Platform derives stronger pay points but lower skill-overlap and diversity points; 18 of its 19 titles have advanced markers. Risk/Compliance is close in total but the mapped general-analytics skills are sparse and do not cover all specialist requirements.
+
+| Criterion | Product/Growth | Data Science/Platform | Risk/Compliance |
+| --- | --- | --- | --- |
+| Accessibility | 11.1 | 7.1 | 9.1 |
+| Opportunity | 100.0 | 94.4 | 50.0 |
+| Diversity | 66.2 | 44.3 | 76.4 |
+| Transferability | 74.2 | 42.5 | 63.4 |
+| Compensation | 71.3 | 83.9 | 45.9 |
+| Flexibility | 11.1 | 27.3 | 57.1 |
