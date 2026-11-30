@@ -3,6 +3,7 @@
 import csv,json,re,math
 from pathlib import Path
 from html import escape
+import home_result_charts
 import refresh_site_tables
 R=Path(__file__).resolve().parents[1]
 def js(name):return json.loads((R/name).read_text())
@@ -212,5 +213,6 @@ Excluding Roblox and Strava leaves {mc['views']['Exclude Roblox and Strava']} re
  inc('m05_skill_interpretation.qmd',f"All three members submitted 11 ratings on the 1–5 scale; all 33 are confirmed unchanged and approved for pseudonymous publication. Original forms and personal notes remain private. Target 3 is a proposed intermediate learning convention, not a measured employer threshold. Positive gap = max(0, 3 − rating), averaged before weighting so stronger ratings do not cancel a teammate’s gap.\n\nThe reviewed combined benchmark uses {n} postings, {skills} with labels; the direct benchmark uses {direct} postings, {cv['Direct']['skills']} with labels. Weights divide each competency’s count by the sum across the 11 scored competencies, not by posting counts. Tableau remains inside BI. The same self-ratings are used in both views.\n\nSQL, data engineering and machine learning remain the three largest team priorities under both market weight sets. Product analytics moves above Python in the direct view. These results are scope sensitivity, not independent validation or hiring probability. See the tables below for exact current gaps and weights.")
  # Short public scope/weight explanation with exact learning counts.
  teamrows=rows('outputs/m03_team/core_pathway_sensitivity.csv');inc('reviewed_team_weights.qmd',table(['Skill',f'Combined mentions / {skills}',f'Direct mentions / {cv["Direct"]["skills"]}','Combined weight','Direct weight'],[[r['competency'],r['combined_mentions'],r['core_mentions'],f"{100*float(r['combined_weight']):.1f}%",f"{100*float(r['core_weight']):.1f}%"] for r in teamrows]))
+ inc('reviewed_home_charts.html',home_result_charts.render(cv,bench,teamrows,eligible))
  print(f'Reviewed website evidence refreshed: {n} records, {direct}/{adj} strata, {skills} skills, {links} links; {counts} scoreable segments.')
 if __name__=='__main__':main()

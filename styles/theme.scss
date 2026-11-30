@@ -68,13 +68,28 @@ body:has(.compass-home) main.content { margin: 0; padding: 0; grid-column: scree
 .compass-button { display: inline-flex; align-items: center; justify-content: center; border: 1px solid #181818; border-radius: 5rem; padding: .85rem 1.65rem; color: #181818; text-decoration: none; font-size: 1rem; min-height: 3rem; transition: background .15s, color .15s; }
 .compass-button:hover { background: #181818; color: #fff; }
 .quiet-link { color: #181818; font-size: .9rem; }
-.image-ribbon { padding: 0 2.2rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2rem; align-items: end; }
-.image-ribbon figure { position: relative; margin: 0; overflow: hidden; background: #e5e7ef; }
-.image-ribbon .ribbon-tall { height: 25rem; }
-.image-ribbon .ribbon-low { height: 17rem; }
-.image-ribbon img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.35); }
-.image-ribbon figure:first-child img { object-position: 45% center; }
-.image-ribbon figcaption { position: absolute; bottom: 0; left: 0; right: 0; margin: 0; padding: 2.5rem 1rem 1rem; background: linear-gradient(transparent, #0009); color: #fff; font-size: .9rem; }
+.result-grid { --accent: #504781; --light: #c5bfdf; display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); grid-auto-rows: 1fr; gap: 1rem; padding: 0 clamp(1rem,3vw,2.2rem); }
+.result-card { display: flex; flex-direction: column; min-width: 0; padding: 1.2rem; border: 1px solid #d6d3df; background: white; color: #252333; text-decoration: none; }
+.result-card:hover, .result-card:focus-visible { border-color: var(--accent); color: #252333; }
+.result-card:focus-visible { outline: 2px solid var(--accent); }
+.result-card h2 { font-size: 1.45rem; letter-spacing: -.035em; margin: 0 0 .65rem; }
+.result-card p { font-size: .95rem; margin: 0 0 1.25rem; }
+.result-plot { font-size: .9rem; font-variant-numeric: tabular-nums; }
+.result-total { display: block; font-size: 3.7rem; line-height: 1; font-weight: 500; letter-spacing: -.06em; }
+.result-stack { display: grid; margin-top: 1.1rem; }
+.result-stack b { padding: .75rem 0; text-align: center; font-size: .85rem; }
+.result-stack b:first-child, .result-track i { background: var(--accent); color: white; }
+.result-stack b:last-child, .result-track.light i { background: var(--light); }
+.result-label, .result-axis, .result-key { display: flex; justify-content: space-between; gap: .4rem; }
+.result-label:not(:first-child), .result-skill { margin-top: .65rem; }
+.result-track { margin-top: .18rem; height: .45rem; background: #f0eef5; }
+.result-track i { display: block; height: 100%; }
+.result-axis { border-top: 1px solid #aaa5b7; margin-top: .5rem; font-size: .8rem; }
+.result-key { justify-content: flex-start; gap: 1rem; font-size: .85rem; }
+.result-key span::before { content: ''; display: inline-block; width: .65rem; height: .65rem; margin-right: .35rem; background: var(--accent); }
+.result-key span:last-child::before { background: var(--light); }
+.result-pair { display: grid; grid-template-columns: 1fr 4em; align-items: center; gap: .6rem; text-align: right; }
+.result-action { padding-top: 1.25rem; margin-top: auto; color: var(--accent); font-size: .9rem; text-decoration: underline; text-underline-offset: .2em; }
 .section-space { padding: 6.5rem 4.5rem; }
 .intro-section { max-width: 800px; margin: 0 auto; text-align: center; padding-top: 7rem; padding-bottom: 7rem; }
 .intro-section > p:not(.eyebrow) { max-width: 570px; margin: 0 auto 1.5rem; }
@@ -143,9 +158,6 @@ body:has(.compass-home) main.content { margin: 0; padding: 0; grid-column: scree
   .navbar-nav { padding-top: 1rem; }
   .section-space { padding: 4.5rem 2rem; }
   .snapshot-section { padding: 3rem 2rem; }
-  .image-ribbon { padding: 0 1.25rem; gap: .75rem; }
-  .image-ribbon .ribbon-tall { height: 20rem; }
-  .image-ribbon .ribbon-low { height: 14rem; }
   .evidence-section { gap: 2rem; }
   .evidence-panel { padding: 1.2rem; }
   .research-grid, .weight-grid, .limits-grid { gap: 1.5rem; }
@@ -158,12 +170,6 @@ body:has(.compass-home) main.content { margin: 0; padding: 0; grid-column: scree
   .compass-home h1 { font-size: 2.8rem; }
   .hero-description { font-size: 1rem; }
   .hero-actions { flex-direction: column; gap: 1.2rem; }
-  .image-ribbon { grid-template-columns: 1fr 1fr; gap: .65rem; }
-  .image-ribbon .ribbon-tall { height: 16rem; }
-  .image-ribbon .ribbon-low { height: 12rem; }
-  .image-ribbon figure:nth-child(3) { height: 12rem; }
-  .image-ribbon figure:nth-child(4) { height: 16rem; }
-  .image-ribbon figcaption { font-size: .875rem; padding-left: .75rem; }
   .section-space { padding: 4rem 1.25rem; }
   .section-topline { display: block; }
   .section-topline > p, .section-topline > a { display: block; margin-top: 1.5rem; }

@@ -21,12 +21,7 @@ format:
       <a class="quiet-link" href="career_scorecard.html#interactive-preference-explorer">Try the career scorecard</a>
     </div>
   </section>
-  <div class="image-ribbon" aria-label="Workplaces and architecture, illustrative photography">
-    <figure class="ribbon-tall"><img src="assets/images/architecture.jpg" alt="Looking up through the geometry of a glass office tower" width="900" height="1200" fetchpriority="high"><figcaption>New perspectives.</figcaption></figure>
-    <figure class="ribbon-low"><img src="assets/images/workspace.jpg" alt="An open workspace filled with natural light" width="900" height="650"><figcaption>Practical skills.</figcaption></figure>
-    <figure class="ribbon-tall"><img src="assets/images/perspective.jpg" alt="Clean lines of contemporary architecture against the sky" width="900" height="1200"><figcaption>Clearer direction.</figcaption></figure>
-    <figure class="ribbon-low"><img src="assets/images/collaboration.jpg" alt="A shared office environment for collaborative work" width="900" height="650"><figcaption>Your next chapter.</figcaption></figure>
-  </div>
+  {{< include _includes/reviewed_home_charts.html >}}
   <section class="intro-section section-space" id="research" aria-labelledby="research-heading">
     <p class="eyebrow">The question behind the research</p>
     <h2 id="research-heading">Where can an analytics<br>graduate go from here?</h2>
