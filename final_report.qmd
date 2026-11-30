@@ -103,6 +103,8 @@ Business Data/BI and Experimentation are core segments, but lack the minimum evi
 
 ![](figures/report/missingness.png){fig-alt="Limited sensitivity ranges for unknown experience and work mode" width=100%}
 
+*Dots show default scores. Accessibility uses postings with reviewed numeric experience, and flexibility uses postings with a known work mode. Bars use all postings in each segment for both denominators and vary the assumptions about missing data.*
+
 ## 5.4 Decision implications
 
 Prioritize searching Product/Growth and Business Data/BI roles within the core pathway, checking each actual advertisement for entry eligibility and current vacancy status. Treat Data Science and other adjacent roles as comparison options depending on the applicant's domain and technical skills. Do not infer that high scores correspond to easy hiring. Use SQL/Python and reproducible data-pipeline projects as transferable learning priorities, then specialize in product metrics, BI or experimentation. The confirmed skill-gap analysis informs learning priorities without altering the market-only scorecard.
