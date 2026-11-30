@@ -40,6 +40,13 @@ thead { border-bottom: 1px solid #181818; }
 .quarto-figure img { max-width: 100%; }
 div.callout { border-radius: 0; }
 div.callout-note { border-left-color: #6977a9; }
+.numbered-title {
+  display: inline-grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: .28em;
+  max-width: 100%;
+  vertical-align: top;
+}
 #TOC { font-size: .875rem; }
 .mobile-toc { display: none; }
 @media (max-width: 991.98px) {
