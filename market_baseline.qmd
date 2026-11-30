@@ -3,11 +3,11 @@ title: "Market Baseline"
 subtitle: "Software Publishers | Product & Data Analytics"
 ---
 
-## Current analysis: direct pathway and expanded comparisons
+## 1. Market baseline {#current-analysis-direct-pathway-and-expanded-comparisons}
 
 The team has expanded the analytical scope to **91 strict Full-time source postings** within exact NAICS 513210: **28 direct Product & Data Analytics records and 63 adjacent analytics-related records**. This is the expanded descriptive view; the direct stratum remains the reference for target-pathway conclusions. The combined population supports descriptive analysis, with the 28 direct records as the sole target occupational stratum and the 63 adjacent records as comparison alternatives; report strata separately where relevant. The 1,980-record strict Full-time industry population and prior filtering rules are unchanged. The expanded snapshot covers the observed January–September 2026 career-posting dates. It is not a representative census, an independent vacancy count, or a claim that all adjacent roles have direct product duties.
 
-### Career segments and employers
+### Career segments and employers {#career-segments-and-employers}
 
 | Career segment | Posting records |
 | --- | --- |
@@ -27,7 +27,7 @@ The team has expanded the analytical scope to **91 strict Full-time source posti
 
 There are 29 employer-name values (aliases are not consolidated). Roblox (32) and Strava (11) remain concentrated: 43/91 records. Adjacent groups are transparent title-based descriptive buckets; risk/security, finance and people analytics are exploratory alternative career tracks, not direct Product Analytics.
 
-### Salary evidence and sensitivity
+### Salary evidence {#salary-evidence-and-sensitivity}
 
 The adjacent records underwent the same stored BODY/SALARIES text reconciliation as direct postings. All 41 structurally eligible adjacent salaries reconcile, giving **57 eligible records** (23 BODY matches, 34 structured SALARIES matches). The remaining 34 are excluded without imputation. This is advertised annual USD midpoint evidence, not live employer confirmation or actual wages.
 
@@ -45,7 +45,7 @@ The adjacent records underwent the same stored BODY/SALARIES text reconciliation
 
 The combined median is $216,000, lower than the narrower direct snapshot. Excluding Roblox and Strava yields $156,000 with 24 eligible records; employer and role composition still matter. There are 77 canonical link groups among 90 records with a usable URL; one has no link and is retained in the posting-level analysis only. Latest-link salary results are a sensitivity view, not verified distinct vacancies.
 
-### Work arrangement, location and experience
+### Work arrangements, location and experience {#work-arrangement-location-and-experience}
 
 ![](figures/expanded_scope/arrangement.svg)
 
@@ -82,7 +82,7 @@ For an apples-to-apples comparison across all 91 records, only 15 positive struc
 
 Observed June counts are 34, July 19 and September 17; the source snapshot is not evidence of seasonal demand.
 
-### Coverage
+### Field coverage {#coverage}
 
 | Field / evidence | Combined (91) | Direct (28) | Adjacent (63) |
 | --- | --- | --- | --- |
@@ -101,7 +101,7 @@ The active reviewed expanded panel is on EC2 at data/interim/career_market_panel
 
 ---
 
-## Historical comparison
+## 2. Historical comparison {#historical-comparison}
 
 The prior direct-only baseline is archived in [Step 26 aggregate data](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step26_market_baseline_summary.json). Direct and adjacent subgroup comparisons are included in the active tables above.
 

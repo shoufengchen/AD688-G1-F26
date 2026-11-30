@@ -3,11 +3,11 @@ title: "Final Analytics"
 subtitle: "M05 | Option C - evidence and interpretation"
 ---
 
-## Analytical choice and decision problem
+## 1. Career ranking method {#analytical-choice-and-decision-problem}
 
 {{< include _includes/m05_option_c_logic.qmd >}}
 
-## Result and score decomposition
+## 2. Results and score breakdown {#result-and-score-decomposition}
 
 {{< include _includes/m05_score_results.qmd >}}
 
@@ -15,19 +15,19 @@ subtitle: "M05 | Option C - evidence and interpretation"
 
 Business Data/BI and Experimentation are core segments, but lack the minimum evidence for a complete score. The model is a decision aid, not a reason to discard them.
 
-## Evaluation of ranking performance
+## 3. Ranking sensitivity {#evaluation-of-ranking-performance}
 
 {{< include _includes/m05_evaluation.qmd >}}
 
 ![](figures/graduate_mcda/missingness.svg){fig-alt="Limited sensitivity ranges for unknown experience and work mode" width=100%}
 
-## Decision implications and limitations
+## 4. Implications and limitations {#decision-implications-and-limitations}
 
 Prioritize searching Product/Growth and Business Data/BI roles within the core pathway, checking each actual advertisement for entry eligibility and current vacancy status. Treat Data Science and other adjacent roles as comparison options depending on the applicant's domain and technical skills. Do not infer that high scores correspond to easy hiring. Use SQL/Python and reproducible data-pipeline projects as transferable learning priorities, then specialize in product metrics, BI or experimentation. The confirmed individual skill-gap results now inform learning priorities; they do not enter the market-only score.
 
 This is a bounded, employer-concentrated 2026 posting snapshot. The score does not establish graduate salary, future market growth, causal returns to skills, promotions, job authorization, or personal hiring probability. The 11 mapped skills omit some specialist requirements; cosine is symmetric profile overlap, not observed occupational mobility. Full scoring gates are analyst-selected minimums, not statistical reliability thresholds. The sample is not representative of all U.S. software publishers.
 
-## Reproducible artifacts
+## 5. Analysis files {#reproducible-artifacts}
 
 - [Score contributions](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step33_score_contributions.csv)
 - [Rank agreement](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step33_rank_robustness.csv)

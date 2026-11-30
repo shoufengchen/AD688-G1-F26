@@ -7,7 +7,9 @@ subtitle: "Instructor data-preparation sequence · NAICS 5132 / Product & Data A
 The source-matched QA establishes consistency with saved records. It does not establish that title-based screening captures every relevant role. Record-level duty checks and a stratified review of excluded titles remain recommended. Strict Full-time and exact source-coded `513210` rules also limit coverage. Reviewed experience statements mix required, preferred, domain-specific and degree-conditional routes; a strict minimum-requirement accessibility sensitivity has not yet been established.
 :::
 
-## Current source quality audit (Step 29; active 91-record scope)
+## 1. Source quality audit {#current-source-quality-audit-step-29-active-91-record-scope}
+
+Step 29 audits the 91-record sample.
 
 {{< include _includes/m05_data_scope.qmd >}}
 
@@ -26,7 +28,7 @@ The source-matched QA establishes consistency with saved records. It does not es
 
 The exact-content signature includes normalized employer, title and description. Reused links and repeated descriptions are not automatically deleted. No canonical link spans both career strata and no reconciled salary ranges conflict within a link. A latest-link sensitivity keeps one record per canonical URL (date and stable source ID tie-break); one missing URL remains in the main analysis only.
 
-### Experience source review and seniority
+### Experience and seniority {#experience-source-review-and-seniority}
 
 | Experience years / lower bound | Combined (91) | Direct (28) | Adjacent (63) | Latest link (77) |
 | --- | --- | --- | --- | --- |
@@ -43,7 +45,7 @@ The exact-content signature includes normalized employer, title and description.
 
 The 72 reviewed numeric statements include 50 adjacent and 22 direct records; 64/91 state at least three years or a range lower bound of three years or more. They include preferred, domain-specific and degree-conditional statements. Three adjacent records have a 10-year ordinary route or six with a PhD, and one has a four-year ordinary route or two with a PhD. The direct conditional master's route remains marked. Do not treat the 19 unknown statements or the 25 unverified structured zeros as entry-level. The structured fields alone contain only 15 positive values and 51 missing values. Advanced title markers appear in 59 records; the remaining 32 do not establish entry-level eligibility. Required education is not reliably separated in the source.
 
-### Salary-source sensitivity
+### Salary sources {#salary-source-sensitivity}
 
 | Sensitivity unit | Eligible records | Median USD | Mean USD |
 | --- | --- | --- | --- |
@@ -55,7 +57,7 @@ The 72 reviewed numeric statements include 50 adjacent and 22 direct records; 64
 
 All 57 structurally eligible annual USD records reconcile to stored BODY (23) or structured SALARIES text (34); 34 are excluded by the structural gate. Matching stored text does not establish live employer validity or equivalent base/total compensation. The latest-link and any-evidence link checks preserve different explicit selection rules. The 24-record employer-exclusion result demonstrates remaining concentration.
 
-### Reproduction and current evidence
+### Audit evidence {#reproduction-and-current-evidence}
 
 - [91-record posting QA flags](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_all_posting_qa.csv)
 - [77 canonical-link audit](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_all_link_audit.csv)
@@ -68,11 +70,11 @@ The active restricted panel is data/interim/career_market_panel_expanded_reviewe
 
 ---
 
-## Historical data preparation and selection audit (Steps 1–28)
+## 2. Selection history {#historical-data-preparation-and-selection-audit-steps-128}
 
-The following sections retain original sequential evidence; prior 28-record statistics are historical direct-stratum comparisons, not the current main sample.
+The following sections document Steps 1–28; prior 28-record statistics are historical direct-stratum comparisons, not the current main sample.
 
-## Research purpose
+## 3. Research purpose {#research-purpose}
 
 This page documents how the course **Jobs_2026** data will be inspected, connected to the selected **NAICS 5132 — Software Publishers** industry, and filtered to **Product & Data Analytics** job postings before any market analysis.
 
@@ -82,7 +84,7 @@ The instructor's demonstrated order is: create this QMD page, add it to the site
 **Historical initial status:** the employer-name audit preceded the final sample selection. Refer to the current Step 29 summary above for validated descriptive counts.
 :::
 
-## 1. Data provenance and current scope
+## 4. Data sources and scope {#data-provenance-and-current-scope}
 
 | Item | Verified scope |
 |---|---|
@@ -93,7 +95,7 @@ The instructor's demonstrated order is: create this QMD page, add it to the site
 | Career pathway | Product & Data Analytics |
 | External employer research | Ten directory-listed employers; see [Employer Research](employer_research.qmd) |
 
-## 2. Data processing plan
+## 5. Processing plan {#data-processing-plan}
 
 1. Inspect the prior M02/AD688 Parquet preparation code and adapt it to this project.
 2. Verify the file locations and required schema fields in the EC2 environment.
@@ -103,13 +105,13 @@ The instructor's demonstrated order is: create this QMD page, add it to the site
 6. Run the reproducible full-sample processing workflow only after the rules are checked.
 7. Export reviewed, public-safe aggregate tables and figures for this Quarto website.
 
-## 3. Prior evidence — not yet the final sample
+## 6. Preliminary employer evidence {#prior-evidence-not-yet-the-final-sample}
 
 The teacher's employer-name lookup is documented in the [project repository](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP05_ACCEPTANCE.md). Historical directory labels and the Jobs_2026 V3 employer NAICS codes do not always match. Those discrepancies will be resolved or explicitly retained as limitations, not silently overwritten.
 
-## 4. First Parquet preview — executed on EC2
+## 7. Parquet preview on EC2 {#first-parquet-preview-executed-on-ec2}
 
-### 4.1 Research explanation (Markdown)
+### Preview design {#research-explanation-markdown}
 
 Following the classroom demonstration, we reused the Parquet-loading approach from the earlier M02 assignment. We first examined **one Parquet file** (`jobs_2026_part_00001.parquet`), selected **up to 1,000 rows** with Spark, and checked the schema and the presence of job-related fields.
 
@@ -117,7 +119,7 @@ The live **EC2 verification succeeded**: 20 Parquet parts discovered, **1,000 pr
 
 The full, reproducible inspection program is [`archive/python/step16_parquet_sample_audit.py`](https://github.com/shoufengchen/AD688-G1-F26/blob/main/archive/python/step16_parquet_sample_audit.py). This snippet illustrates its loading step.
 
-### 4.2 PySpark code example — display only, executed separately on EC2
+### PySpark example {#pyspark-code-example-display-only-executed-separately-on-ec2}
 
 The snippet is deliberately shown as an ordinary Markdown python code fence. An executable Quarto {python} chunk—even with eval: false—may initialize a Jupyter kernel during rendering. The script above is actually executed on EC2, and the static outputs are saved before publication.
 
@@ -154,7 +156,7 @@ print("Preview records:", jobs_preview.count())
 spark.stop()
 ```
 
-### 4.3 Verified field coverage — *first-file preview only*
+### Field coverage in the first file {#verified-field-coverage-first-file-preview-only}
 
 | Field | Non-null out of 1,000 preview records |
 |---|---:|
@@ -171,11 +173,11 @@ The records above represent **the first 1,000 rows from the first Parquet part**
 
 The [full static schema CSV](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step16_sample_schema.csv), [field coverage CSV](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step16_sample_field_coverage.csv), and [execution metadata](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step16_sample_metadata.json) are tracked separately in GitHub.
 
-### 4.4 Next analytical gate
+### Next validation check {#next-analytical-gate}
 
 Only after the schema check will we define the **full industry filter (NAICS 5132)** and the **Product & Data Analytics career filter**. We will not draw population-wide inferences from these 1,000 preview rows.
 
-## 5. Full-source NAICS code coverage — data-preparation diagnostic
+## 8. Industry code coverage {#full-source-naics-code-coverage-data-preparation-diagnostic}
 
 Unlike the earlier first-file preview, this check scans **all 20 Jobs_2026 Parquet parts** to understand how frequently the employer's four-/six-digit NAICS classification is present. It still does **not** filter for the Product & Data Analytics career pathway.
 
@@ -196,8 +198,7 @@ Source and reproducibility: [Python scanner and Plotly exporter](https://github.
 
 **Next analysis:** Define and validate the industry-and-career selection rules, then construct the actual Product & Data Analytics sample before producing salary, skill or opportunity conclusions.
 
-
-## 6. Preliminary career-role inclusion audit — not final market demand
+## 9. Preliminary role selection {#preliminary-career-role-inclusion-audit-not-final-market-demand}
 
 After confirming the employer NAICS 513210 subset, we inspected the actual job-title inventory, defined a precedence-based occupation rule list, and used the available `BODY` and SOC occupation fields to audit ambiguous titles.
 
@@ -210,7 +211,7 @@ After confirming the employer NAICS 513210 subset, we inspected the actual job-t
 
 These categories sum to **2,825**. They are a **title-rule audit**, not a verified census of all Product & Data Analytics job opportunities.
 
-### Evidence availability limits
+### Evidence limits {#evidence-availability-limits}
 
 Within the 41 provisional core records, 29 have a numeric USD salary, 25 have a nonempty skill-name field, and none has an extracted numeric `REQUIRED_EXPERIENCE_MIN_YEARS`. This does **not** mean the roles require no work experience; other fields and original descriptions must be examined.
 
@@ -226,12 +227,11 @@ The title audit also found that some Data Scientist roles not identifiable as pr
 
 **Current gate:** Finalize a defensible career inclusion rule and explicitly separate any adjacent-role sensitivity sample before beginning Market Baseline statistics and salary modeling.
 
-
-## 7. Current analytical scope — Full-time employment only
+## 10. Full-time sample selection {#current-analytical-scope-full-time-employment-only}
 
 The earlier *title-only* and *pre-employment-filter* estimates in Sections 5–6 are historical quality checks. **This section now defines the active working population:** explicit, non-conflicting **Full-time** roles within employer NAICS `513210`, excluding internships, part-time jobs, contracts, temporary/fixed-term openings, mixed employment types and postings with unknown job types.
 
-### 7.1 Verified employment-type cleaning
+### Employment type cleaning {#verified-employment-type-cleaning}
 
 All counts below were computed by scanning **all 20 Jobs_2026 V3 Parquet parts** on EC2. The work arrangement is read from `JOB_TYPES` and corroborated, where populated, by `WORK_TYPE_EVIDENCE` — not from `REMOTE_TYPES`.
 
@@ -247,7 +247,7 @@ All counts below were computed by scanning **all 20 Jobs_2026 V3 Parquet parts**
 
 A source `JOB_TYPES = ['Full-time']` value occurs in **1,982** records, but two fixed-term conflicts are removed. **No missing or ambiguous work type is imputed as Full-time.**
 
-### 7.2 Recomputed Full-time career pathway
+### Full-time career pathways {#recomputed-full-time-career-pathway}
 
 After applying the employment rule, the reviewed role-duty taxonomy and per-posting job-description evidence are applied in order. Every one of the 1,980 retained postings receives **one** provisional role classification:
 
@@ -268,7 +268,7 @@ After applying the employment rule, the reviewed role-duty taxonomy and per-post
 **Do not confuse these with confirmed openings.** The **28 primary** records are provisional Full-time job-posting candidates, not 28 verified distinct vacancies or 28 entry-level positions. Some contain Senior/Lead or otherwise advanced requirements. The earlier **36 primary / 95 adjacent** estimates from **2,825 records** were **before** the Full-time-only cleaning and are now superseded.
 :::
 
-### 7.3 Data quality, salary and skill limitations
+### Data quality and field coverage {#data-quality-salary-and-skill-limitations}
 
 A source-level follow-up audit of the **28 Full-time primary candidates** found:
 
@@ -280,7 +280,7 @@ A source-level follow-up audit of the **28 Full-time primary candidates** found:
 
 Salary modeling and generalized job-market claims are **not** run at this stage. The remaining tasks are cross-posting deduplication, evidence validation and a formal Primary vs Sensitivity cohort freeze.
 
-### 7.4 Executable evidence and team workbook
+### Scripts and team workbook {#executable-evidence-and-team-workbook}
 
 All full-time filters and aggregate outputs are reproducible and intentionally exclude raw job descriptions and personal details from the public repository.
 
@@ -291,7 +291,9 @@ All full-time filters and aggregate outputs are reproducible and intentionally e
 - [Full-time primary posting/salary/reposting QA](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step22_3_full_time_primary_data_qa_metadata.json)
 - [Master Excel research evidence register](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/AD688_5132_Research_Evidence_Register.xlsx)
 
-### 7.5 Source-level reposting and qualification QA (Step 23)
+### Reposts and qualifications {#source-level-reposting-and-qualification-qa-step-23}
+
+Step 23 examined reposting and qualification evidence.
 
 An additional full-data scan reconstructed the **28 strictly Full-time provisional primary posting records** and checked canonical job URLs, publication dates, exact ad text, pay-normalization status and alternative experience evidence.
 
@@ -321,7 +323,7 @@ The audit retains all 28 source records as provisional pending posting-level ded
 
 **Next gate:** validate the original salary ranges and repeated listings before freezing any unique-opening count or computing salary summaries.
 
-### 7.6 Listing-link sensitivity and experience interpretation
+### Listing links and experience {#listing-link-sensitivity-and-experience-interpretation}
 
 We additionally compared the **28 strictly Full-time provisional primary posting records** with their canonical job links, rather than assuming each source posting is an independent job vacancy. The source scan returns **23 distinct links**; four links are repeated across **nine** source postings.
 
@@ -350,7 +352,7 @@ The same link can have different salary-extraction completeness across repeated 
 
 Salary averages, unique-vacancy totals and the final career cohort remain **unverified** at this stage.
 
-### 7.7 Stored salary-source and experience evidence (Step 25)
+### Salary and experience evidence {#stored-salary-source-and-experience-evidence-step-25}
 
 The EC2 audit reconciled all 16 structurally eligible annual USD records to text stored in the dataset: four to the original advertisement BODY and twelve to the original SALARIES text. This is stored-source reconciliation, not independent verification of a live employer advertisement or a comparable base-pay distribution.
 

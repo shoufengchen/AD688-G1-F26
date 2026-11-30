@@ -2,17 +2,17 @@
 title: "Industry Scope & Research Rationale"
 ---
 
-## Updated operational career scope
+## 1. Career scope {#updated-operational-career-scope}
 
 The sole target pathway remains Product & Data Analytics within software publishing (exact NAICS 513210). The 28 direct records are the core occupational stratum; 63 adjacent records are comparison alternatives for skill transfer and graduate career exploration. The 91-record combined panel is retained for all expanded analyses, with strata explicitly distinguished. The broader sample supports career exploration but not claims that adjacent security, finance, workforce, or research roles have identical duties. See [Market Baseline](market_baseline.qmd).
 
-## 1. Selected industry
+## 2. Industry definition {#selected-industry}
 
 We select **2022 NAICS 5132 — Software Publishers**. The U.S. Census Bureau defines the corresponding U.S. six-digit industry **513210** as establishments primarily engaged in software publishing [@census_naics_513210]. The classification distinguishes software publishing from contracted computing infrastructure and web-hosting activities classified in **518210**.
 
 We must verify employer classification rather than assume that every technology, social media, or cloud company belongs to 5132.
 
-## 2. Selected career pathway
+## 3. Career pathway {#selected-career-pathway}
 
 Our **single target pathway** is **Product & Data Analytics**: roles that interpret product performance, customer/business data, experiments, and software-product decisions.
 
@@ -25,11 +25,11 @@ Candidate title search terms, **subject to validation against Jobs_2026**, inclu
 
 The final title and occupation filters and posting-level QA are documented in [Data Preparation](data_preparation.qmd). Data Scientist will be considered only if the role's duties are relevant to this defined pathway.
 
-## 3. Intended audience and product question
+## 4. Audience and research purpose {#intended-audience-and-product-question}
 
 {{< include _includes/m05_product_framing.qmd >}}
 
-## 4. Research introduction: employer scope and dataset verification
+## 5. Employer and dataset verification {#research-introduction-employer-scope-and-dataset-verification}
 
 Following the course demonstration, we started with an externally sourced list of **ten historical Software Publishers employers**, then searched those names in the Jobs_2026 dataset using exact normalized names and reviewed aliases.
 
@@ -42,16 +42,17 @@ A second validation found that **none** of the 2,135 employer-name-matched recor
 Accordingly, the team uses the external list as an employer-identity audit, preserves unmatched and conflicting evidence, and has separately implemented industry and career inclusion rules for market statistics.
 
 Supporting evidence: [Step 4 employer profiles](employer_research.qmd) and the reproducible [Step 5 acceptance record](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/STEP05_ACCEPTANCE.md).
-## 5. Literature and industry background
 
-### 5.1 Industry boundary — U.S. Census Bureau (2022)
+## 6. Literature and industry background {#literature-and-industry-background}
+
+### Industry classification {#industry-boundary-u.s.-census-bureau-2022}
 
 The NAICS reference gives the operational definition needed to delimit our sample. It also warns against combining software publishers (513210) with web hosting or data infrastructure providers (518210) simply because both offer digital products [@census_naics_513210].
 
 **Use in this study:** Industry inclusion/exclusion rules.  
 **Limit:** The classification alone does not verify a specific company or its hiring activity.
 
-### 5.2 Industry-level labor outlook — BLS Monthly Labor Review (2026)
+### Software publishing employment outlook {#industry-level-labor-outlook-bls-monthly-labor-review-2026}
 
 The U.S. Bureau of Labor Statistics projects **software-publishing employment** from **645.7 thousand in 2024** to **770.3 thousand in 2034**, an estimated **19.3% increase** in its 2024–2034 projections [@bls_industry_projections_2026].
 
@@ -60,47 +61,48 @@ This is a **national industry forecast**, not an observed 2026 hiring count, and
 **Use in this study:** A source-backed rationale for investigating the software-publishing labor market.  
 **Limit:** Cannot establish salary levels, vacancies, or hiring growth in our Jobs_2026 sample.
 
-### 5.3 Experimentation careers in software organizations — Stotz et al. (2026)
+### Experimentation careers {#experimentation-careers-in-software-organizations-stotz-et-al.-2026}
 
 Stotz, Anderson, and Drews analyzed nearly **1,800 job advertisements from 2022–2025** involving experimentation roles, grouped into several families, including **Data & Analytics** and **Product**. Their study emphasizes the cross-functional nature of experimentation and variation in skill needs [@stotz_experimentation_2026].
 
 **Use in this study:** Motivates distinguishing product-oriented analytical roles from generic software engineering jobs and measuring skill demand.  
 **Limit:** The study uses a specialized job board, not a verified NAICS 5132 sample; its figures must not be reused as statistics for our dataset.
 
-### 5.4 Occupational outlook — BLS (2026)
+### Occupational outlook {#occupational-outlook-bls-2026}
 
 BLS provides career descriptions, preparation expectations, and national outlook context for **Data Scientists** [@bls_data_scientists_2026] and **Market Research Analysts** [@bls_market_research_2026]. These adjacent occupations inform our role/skill taxonomy without defining our product-analytics pathway by themselves.
 
 **Use in this study:** Context for technical, analytical, and communication competencies.  
 **Limit:** Neither occupational category is identical to our chosen pathway or specific NAICS industry.
 
-### 5.5 AI and information technology context — BLS (2026)
+### AI and employment projections {#ai-and-information-technology-context-bls-2026}
 
 BLS reports how AI and broader information technology developments relate to employment projections [@bls_ai_it_2026].
 
 **Use in this study:** General explanation for exploring analytics skills alongside AI-related job requirements.  
 **Limit:** This is not evidence of how frequently an AI skill appears in our software-publisher postings.
 
-### 5.6 Product experimentation methodology - Kohavi et al. (2009)
+### Product experimentation methods {#product-experimentation-methodology---kohavi-et-al.-2009}
 
 Controlled online experiments provide a methodological foundation for measuring the effects of product changes on users [@kohavi_controlled_experiments_2009]. This supports our selection of product experimentation and causal evaluation as possible skill categories, but the article is **not** evidence for the number of analytics jobs within NAICS 5132.
 
 **Use in this study:** Conceptual definition of A/B testing as a Product Analytics competency.  
 **Limit:** A methods article, not current job-posting data.
-## 6. Research questions
+
+## 7. Research questions {#research-questions}
 
 1. Which Product & Data Analytics roles are present within a verified NAICS 5132 employer sample?
 2. How do posting counts, reported compensation, experience, geography, and remote-work requirements vary?
 3. Which competencies appear most frequently, and how do they compare with student/team profiles?
 4. What structured opportunity evaluation can help an applicant prioritize roles and learning goals?
 
-## 7. Research ethics and methodological constraints
+## 8. Ethics and limitations {#research-ethics-and-methodological-constraints}
 
 External top-employer lists are starting points for discovery, not independently sufficient proof that the employers are still classified under 5132. Where the course dataset lacks reliable NAICS codes, any verified-company analysis must be described as a **limited employer-based sample**, not a census of the full industry.
 
 Although initial source tables and employer names have now been inspected, all salary, skill-frequency and model statistics use the validated 91-record NAICS 513210 panel, with 28 direct and 63 adjacent comparison records separated where appropriate. The employer-name lookup itself is not that sample.
 
-## References
+## References {#references}
 
 ::: {#refs}
 :::

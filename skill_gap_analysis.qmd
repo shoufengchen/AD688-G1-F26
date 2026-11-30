@@ -3,9 +3,9 @@ title: "Skill Gap Analysis"
 subtitle: "Market evidence and team learning priorities"
 ---
 
-## Current expanded skill benchmark (Step 28) {#current-reviewed-skill-benchmark}
+## 1. Market skill benchmark {#current-reviewed-skill-benchmark}
 
-The active career population now contains 91 strict Full-time source postings: 28 direct and 63 adjacent. **76/91** have extracted skills (83.5%); 65/77 latest-link units have extracted skills. Each label or competency contributes at most once per posting; no missing lists are imputed. The combined benchmark is the general learning-planning input; direct evidence is the target-pathway reference, and adjacent evidence supports comparisons of skill transfer.
+The Step 28 skill benchmark covers 91 strict Full-time source postings: 28 direct and 63 adjacent. **76/91** have extracted skills (83.5%); 65/77 latest-link units have extracted skills. Each label or competency contributes at most once per posting; no missing lists are imputed. The combined benchmark is the general learning-planning input; direct evidence is the target-pathway reference, and adjacent evidence supports comparisons of skill transfer.
 
 ![](figures/expanded_scope/skills.svg)
 
@@ -32,7 +32,7 @@ The 11 scored learning competencies retain a proposed intermediate target of 3. 
 
 ---
 
-## Expanded sensitivity to employer and link concentration
+## 2. Employer and link sensitivity {#expanded-sensitivity-to-employer-and-link-concentration}
 
 ![](figures/expanded_qa/skill_sensitivity.svg)
 
@@ -40,11 +40,11 @@ The combined benchmark has 76 covered records. The latest-link sensitivity has 6
 
 [Expanded skill sensitivity table](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step29_expanded_skill_sensitivity.csv)
 
-## Direct-stratum historical evidence
+## 3. Historical direct-pathway benchmark {#direct-stratum-historical-evidence}
 
 The earlier direct-only analysis remains reproducible in [Step 27 outputs](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step27_skill_summary.json). It is not the main analysis.
 
-## 4. Team self-assessment and gap calculation
+## 4. Team assessment and skill gaps {#team-self-assessment-and-gap-calculation}
 
 **Confirmed team results.** The project coordinator approved publication of the pseudonymous skill-analysis results.
 
@@ -64,7 +64,7 @@ The earlier direct-only analysis remains reproducible in [Step 27 outputs](https
 | Excel | 6/76 | 1/23 | 2.2% | 0.8% |
 | Experimentation / A/B testing | 18/76 | 8/23 | 6.6% | 6.0% |
 
-### Team proficiency and market-weighted gaps
+### Team proficiency and weighted gaps {#team-proficiency-and-market-weighted-gaps}
 
 {{< include _includes/m05_team_gap_table.qmd >}}
 
@@ -72,7 +72,7 @@ The earlier direct-only analysis remains reproducible in [Step 27 outputs](https
 
 ![](figures/m03_team/core_pathway_sensitivity.png){fig-alt="Combined and core learning-priority comparison" width=100%}
 
-## 5. Individual priorities and practical interpretation
+## 5. Individual learning priorities {#individual-priorities-and-practical-interpretation}
 
 {{< include _includes/m05_member_priorities.qmd >}}
 
@@ -80,7 +80,7 @@ The earlier direct-only analysis remains reproducible in [Step 27 outputs](https
 
 Member A changes from machine learning to product analytics in the core top three; B and C retain their combined top-three priorities. These are proposed learning activities, not evidence of completed training. See [Career Recommendations](career_recommendations.qmd) for implementation.
 
-## 6. Reproduction
+## 6. Reproducing the analysis {#reproduction}
 
 - [Raw extracted skill frequencies](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_raw_skills.csv)
 - [Competency mapping and benchmark](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_competency_benchmark.csv)
@@ -95,7 +95,7 @@ Current analytical notebook: [Market Skills](https://github.com/shoufengchen/AD6
 
 Completed team assessment workflow: [Team Skill Gap notebook](https://github.com/shoufengchen/AD688-G1-F26/blob/main/notebooks/05_Team_Skill_Gap.ipynb).
 
-### Approved analysis outputs
+### Approved analysis outputs {#approved-analysis-outputs}
 
 - [Confirmed pseudonymous ratings](research/m03_confirmed_skill_ratings.csv)
 - [Team core-pathway comparison](outputs/m03_team/core_pathway_sensitivity.csv)

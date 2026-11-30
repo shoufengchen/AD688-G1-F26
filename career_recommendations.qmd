@@ -3,11 +3,11 @@ title: "Career Recommendations"
 subtitle: "M05 | Confirmed team skill-gap results"
 ---
 
-## 1. Target and decision
+## 1. Career objective {#target-and-decision}
 
 The target is a recent business analytics graduate pursuing Product & Data Analytics in NAICS 513210 software publishing. Adjacent analytics roles are comparison alternatives, not a new study scope. Use the [Market Baseline](market_baseline.qmd), [Skill Gap Analysis](skill_gap_analysis.qmd), and [Career Scorecard](career_scorecard.qmd) together. Recommendations incorporate the three-member confirmed self-assessment and the core-pathway sensitivity analysis. The pseudonymous results are approved for publication.
 
-## 2. Prioritize the core pathway without assuming entry eligibility
+## 2. Direct career pathways {#prioritize-the-core-pathway-without-assuming-entry-eligibility}
 
 Product/Growth has 21 source records, 18 canonical links, a default score of 57.9 and an observed skill-transfer proxy of 74.2. However, 16 titles have advanced markers; only two meet the short-experience/nonadvanced-title screen. A graduate should prioritize the relevant analytical skills and verify each actual advertisement's experience, duties, education and work authorization requirements rather than assuming all 21 are accessible. The recorded advertisements are historical, not confirmed current openings.
 
@@ -15,7 +15,7 @@ Business Data/BI has five records, only one reconciled salary and two reviewed n
 
 Experimentation has only two records, from one employer label. Treat advanced experimentation as a longer-term specialist learning goal rather than a reliable immediate vacancy signal.
 
-## 3. Compare adjacent alternatives selectively
+## 3. Adjacent career pathways {#compare-adjacent-alternatives-selectively}
 
 | Adjacent comparison | Evidence and interpretation | Practical action |
 |---|---|---|
@@ -26,7 +26,7 @@ Experimentation has only two records, from one employer label. Treat advanced ex
 
 Other adjacent categories remain comparison evidence in the scorecard. The score is not a personalized fit result.
 
-## 4. Evidence-based learning priorities
+## 4. Learning priorities {#evidence-based-learning-priorities}
 
 The 91-record combined and 28-record core benchmarks agree on SQL, data engineering and machine learning as the three largest team learning priorities. Core weighting moves product analytics above Python. Treat SQL and engineering as foundational; develop ML through a small evaluated model where relevant, while emphasizing product metrics and decision communication in the shared portfolio.
 
@@ -34,16 +34,16 @@ The 91-record combined and 28-record core benchmarks agree on SQL, data engineer
 
 {{< include _includes/m05_member_plan.qmd >}}
 
-### Shared portfolio project
+### Shared portfolio project {#shared-portfolio-project}
 
 Build a product-event analytics pipeline: validate data and document a dictionary, use SQL for funnel and retention measures, create a reproducible Python analysis, assess an experiment or model with appropriate uncertainty and limitations, and deliver a concise dashboard. Assign learning tasks based on actual gaps and use peer review to turn self-ratings into demonstrable evidence. The proposed activities are not claims of work already completed.
 
-## 5. How to use the scorecard responsibly
+## 5. Using the scorecard {#how-to-use-the-scorecard-responsibly}
 
 Use the default 50/30/20 allocation as a graduate-oriented planning preference. Compare criterion-level evidence, not just the composite. The 91-record view supports seven complete segment scores; the 77-link view supports six and the employer-exclusion view only one. These outcomes are sensitive to source concentration and missing data. Do not infer employment probability, current vacancies, graduate starting pay, future occupational growth, actual career transitions or promotions.
 
 Before applying, independently verify active vacancies, qualifications and fit. After graduation, reassess the market with newer evidence if available. The present study does not test whether recommendations improve real hiring outcomes.
 
-## 6. Remaining review
+## 6. Remaining review {#remaining-review}
 
 The confirmed M03 analysis is integrated. The coordinator confirmed all self-ratings without modification, approved publication of the skill-analysis results, and accepted the report layout. Verify actual team contributions before submission. The market scorecard is not changed by the skill-gap analysis; it describes opportunities, not personal fit or hiring success.

@@ -1,14 +1,14 @@
 ---
-title: "Employer Research — Instructor Step 4"
+title: "Employer Research"
 ---
 
 ::: {.callout-note title="Employer matching: review follow-up"}
 The historical employer list and source-coded industry cohort are separate sampling frames. The method review recommends documenting the evidence behind reviewed aliases, especially Square → Block, and checking normalized-name collisions. It also identified that a field labelled `same_513210_rows` used a four-digit `5132` prefix check; the six-digit definition should use exact `513210`. The reviewed employer-match result was zero under either rule, so this does not change that result. These are recorded follow-ups, not claims that the analysis code has been revised here.
 :::
 
-## Step 4: External employer discovery — completed
+## 1. Employer discovery {#step-4-external-employer-discovery-completed}
 
-The instructor's classroom demonstration searches **NAICS 5416 Top 10 Employers** and then uses the employers' names to look them up in the course recruitment data. Our team applies the **same sequence** to our selected industry **NAICS 5132 — Software Publishers**.
+In course Step 4, the instructor's classroom demonstration searches **NAICS 5416 Top 10 Employers** and then uses the employers' names to look them up in the course recruitment data. Our team applies the **same sequence** to our selected industry **NAICS 5132 — Software Publishers**.
 
 **External source:** [NAICS Association — 5132 Software Publishers, Top Businesses by Annual Sales](https://www.naics.com/naics-code-description/?v=2022&code=5132). Its [2022 U.S. six-digit definition](https://www.naics.com/naics-code-description/?v=2022&code=513210) is **513210 Software Publishers**.
 
@@ -16,7 +16,7 @@ The instructor's classroom demonstration searches **NAICS 5416 Top 10 Employers*
 The list is **not a verified 2026 Top 10 Employers-by-hiring ranking**. The site labels these entries "Top Businesses by Annual Sales"; the ten linked company reports are dated **July 1, 2022**. The order shown below reproduces the displayed company list, **not numeric ranks**. The companies' historic sales and employee counts must not be presented as current figures or used to rank 2026 employment.
 :::
 
-## 10 employers identified and individually checked
+## 2. Employer profiles {#employers-identified-and-individually-checked}
 
 | Employer in external industry list | Historical 513210 profile | Current name/ownership considerations |
 |---|---|---|
@@ -33,19 +33,21 @@ The list is **not a verified 2026 Top 10 Employers-by-hiring ranking**. The site
 
 **Verification performed:** Each of the 10 linked profiles explicitly records `NAICS 1: 513210 Software Publishers`, and each shows a historical `Date of Report: 2022-07-01`. These are **third-party historical classifications**, not current primary records. Source URLs and historical profile values are preserved in the accompanying CSV for auditability.
 
-## Extra checks (do not replace instructor steps)
+## 3. Additional source checks {#extra-checks-do-not-replace-instructor-steps}
 
 - Another industry directory, [Veridion / True NAICS](https://true-naics.com/naics/513210/companies), also shows software-publishing firms, but its list is not an independently verified ranking of ten employers.
 - 2026 software-company **revenue rankings** are a different sampling frame from a NAICS 5132 employer list. We do not mix these metrics.
 - A firm can be missing, assigned another NAICS code, or grouped under a parent in Jobs_2026. We will document discrepancies rather than silently overriding either dataset.
 
-## Next — Step 5 only after Step 4
+## 4. Matching employers to postings {#next-step-5-only-after-step-4}
+
+Course Step 5 uses the employer list from Step 4.
 
 Follow the teacher's exact demonstration: **search each of the ten Employer Names in Jobs_2026** and count matching records. Use current company names, explicitly reviewed aliases, and independently examine ambiguous names. Record source company name, match method, raw and distinct posting counts, dataset NAICS code, job-title relevance, and any exceptions.
 
 Only after this employer-name comparison will we decide on final inclusion/exclusion rules and the Product & Data Analytics slice. **No market-baseline figures are part of Step 4**.
 
-## Audit file
+## 5. Employer audit file {#audit-file}
 
 [Downloadable CSV of ten external company profiles](research/employer_research_verified.csv). The file is the source trail, **not** a current 2026 employer ranking.
 
