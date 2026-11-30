@@ -1,27 +1,30 @@
 label,combined_count,direct_count,adjacent_count,latest_link_count
-SQL (Programming Language),41,25,16,37
-Data Science,39,22,17,34
-Python (Programming Language),36,21,15,33
-Causal Inference,26,13,13,22
-Data Engineering,21,9,12,16
-Machine Learning,21,9,12,18
+SQL (Programming Language),41,21,20,37
+Data Science,39,18,21,34
+Python (Programming Language),36,19,17,33
+Causal Inference,26,12,14,22
+Data Engineering,21,7,14,16
+Machine Learning,21,8,13,18
 Statistical Modeling,15,6,9,12
-Analytics,14,3,11,11
-Computer Science,12,7,5,11
+Analytics,14,1,13,11
+Computer Science,12,5,7,11
 Roblox,12,2,10,10
-Experimentation,9,5,4,8
+Experimentation,9,4,5,8
 Product Engineering,9,7,2,7
-A/B Testing,8,5,3,7
+A/B Testing,8,3,5,7
 Deep Learning,7,3,4,6
 Financial Data,7,0,7,6
-Tableau (Business Intelligence Software),7,5,2,5
-Data Processing,6,6,0,6
+Tableau (Business Intelligence Software),7,2,5,5
+Data Processing,6,5,1,6
 Leadership,6,2,4,6
 Microsoft Excel,6,1,5,5
-Writing,6,5,1,6
-Finance,5,3,2,5
+Writing,6,4,2,6
+Finance,5,2,3,5
 Marketing,5,5,0,5
+Operations,5,1,4,4
 Product Strategy,5,5,0,3
+Risk Management,5,0,5,3
+AI Agents,4,1,3,4
 Big Data,4,4,0,4
 Data Infrastructure,4,2,2,4
 Data Modeling,4,0,4,4
@@ -29,9 +32,11 @@ Data Pipelines,4,2,2,4
 Financial Planning,4,0,4,4
 Information Architecture,4,4,0,2
 Prioritization,4,0,4,3
+Research,4,1,3,3
 Statistical Analysis,4,4,0,4
-AI Agents,3,1,2,3
+Tooling,4,1,3,3
 Analytical Skills,3,1,2,3
+Automation,3,0,3,2
 Business Intelligence,3,3,0,3
 Business Metrics,3,1,2,2
 Business Operations,3,0,3,3
@@ -40,30 +45,36 @@ Data Quality,3,1,2,3
 Data Storytelling,3,0,3,3
 Data Visualization,3,2,1,3
 Experimental Design,3,2,1,3
+FedRAMP,3,0,3,2
 Google Sheets,3,0,3,3
-Product Analytics,3,3,0,2
+Governance,3,0,3,2
+IT Security,3,0,3,1
+Product Analytics,3,1,2,2
 Raw Data,3,2,1,3
 Revenue Operations,3,0,3,3
+Sales,3,1,2,3
+Salesforce,3,0,3,3
 Scripting,3,2,1,3
 Security Governance,3,0,3,2
 Statistics,3,0,3,3
-Tooling,3,1,2,3
 Trend Analysis,3,0,3,3
 Verbal Communication Skills,3,0,3,2
 AI Research,2,0,2,2
 Ad Hoc Analysis,2,1,1,1
 Anthropology,2,0,2,2
-Automation,2,0,2,1
-Automotive Industry,2,2,0,1
+Automotive Industry,2,0,2,1
 Behavioral Science,2,0,2,2
 Brainstorming,2,0,2,1
 Brand Marketing,2,0,2,2
-Business Analysis,2,2,0,1
+Business Analysis,2,0,2,1
 Business Decisions,2,1,1,2
 Business Results,2,2,0,2
 Capacity Planning,2,1,1,2
+Childbirth,2,0,2,2
+Collaboration,2,0,2,2
+Communication,2,0,2,2
 Cross-Functional Collaboration,2,0,2,2
-Customer Engagement,2,2,0,1
+Customer Engagement,2,0,2,1
 Data Collection,2,0,2,2
 Data Integrity,2,1,1,1
 Domain Knowledge,2,1,1,2
@@ -73,23 +84,22 @@ Financial Forecasting,2,0,2,2
 Financial Modeling,2,0,2,2
 Financial Systems,2,0,2,1
 Innovation,2,0,2,1
+Investigation Management,2,0,2,1
 Investor Relations,2,0,2,1
+Learning Development,2,0,2,1
 Lifecycle Management,2,0,2,1
+Logistics,2,0,2,1
 Memory Management,2,0,2,2
+Mental Health,2,0,2,1
 Metaverse,2,0,2,1
 Operational Efficiency,2,1,1,2
-Operations,2,1,1,2
 People Analytics,2,0,2,2
 Programming Languages,2,1,1,2
 Quantitative Modeling,2,0,2,2
-Reference Data,2,2,0,1
+Reference Data,2,0,2,1
 Report Analysis,2,0,2,2
-Research,2,1,1,2
 Revenue Recognition,2,0,2,1
-Risk Management,2,0,2,1
-Sales,2,1,1,2
 Sales Operations,2,0,2,2
-Salesforce,2,0,2,2
 Security Policies,2,0,2,1
 Statistical Inference,2,2,0,2
 Storytelling,2,1,1,2
@@ -107,6 +117,7 @@ Applied Mathematics,1,1,0,1
 Applied Research,1,0,1,1
 Biomedical Informatics,1,0,1,1
 Brand Awareness,1,0,1,1
+Business Continuity And Disaster Recovery,1,0,1,0
 Business Intelligence Tools,1,1,0,1
 Business Logic,1,0,1,1
 Business Mathematics,1,1,0,1
@@ -114,17 +125,17 @@ Business Objectives,1,0,1,0
 Business Planning,1,0,1,1
 Business Problems,1,0,1,1
 Business Statistics,1,0,1,1
+Business Systems,1,0,1,1
 Calibration,1,0,1,1
+Change Management,1,0,1,1
 ChatGPT,1,0,1,1
 Checklists,1,0,1,1
-Childbirth,1,0,1,1
 Client Services,1,0,1,1
-Collaboration,1,0,1,1
-Communication,1,0,1,1
 Complex Adaptive Systems,1,0,1,1
 Construction,1,0,1,1
 Constructive Feedback,1,0,1,1
 Core Audio,1,0,1,1
+Criminal Justice,1,0,1,0
 Customer Support,1,0,1,1
 Data Access,1,0,1,1
 Data Dictionary,1,0,1,0
@@ -136,7 +147,9 @@ Data Wrangling,1,1,0,1
 Database Analysis,1,0,1,1
 Databricks,1,1,0,1
 Dataset,1,1,0,1
+Decision Making,1,0,1,1
 Digital Forensics,1,0,1,1
+Disabilities,1,0,1,1
 Economic Research,1,0,1,1
 Economics,1,0,1,1
 Expense Management,1,0,1,1
@@ -149,7 +162,9 @@ Go-to-Market Strategy,1,1,0,1
 Graph Theory,1,0,1,1
 Human-In-The-Loop,1,0,1,1
 Hygiene,1,1,0,1
+IT Sales,1,0,1,0
 Ideation,1,0,1,1
+Incident Response,1,0,1,1
 Industry Standards,1,0,1,1
 Influencer Marketing,1,0,1,0
 Internal Controls,1,0,1,1
@@ -173,13 +188,15 @@ Operating Systems,1,0,1,1
 Operational Excellence,1,0,1,1
 Operations Research,1,1,0,1
 Partnership Act,1,0,1,1
+Penetration Testing,1,0,1,0
 Performance Improvement,1,0,1,1
 Physics,1,0,1,1
 Plan Execution,1,0,1,1
+Policy Management,1,0,1,1
 Process Management,1,1,0,1
 Product Design,1,0,1,1
 Product Management,1,1,0,1
-Product Marketing,1,1,0,1
+Product Marketing,1,0,1,1
 Product Support,1,0,1,1
 Prompt Engineering,1,0,1,1
 Psychology,1,0,1,1
@@ -187,19 +204,26 @@ Quality Assurance,1,1,0,1
 Query Performance,1,1,0,1
 Regression Analysis,1,1,0,1
 Reliability,1,0,1,1
-Scalability,1,1,0,1
+Requirements Analysis,1,0,1,1
+Scalability,1,0,1,1
 Scenario Analysis,1,0,1,1
 Scenario Planning,1,0,1,1
+Security Analysis,1,0,1,0
+Security Controls,1,0,1,1
+Security Systems,1,0,1,0
 Semantic Web,1,0,1,1
 Service Improvement,1,0,1,1
 Social Media,1,0,1,1
 Social Media Content,1,0,1,0
 Sociology,1,0,1,1
+Software Development,1,0,1,0
+Software Solutions,1,0,1,1
+Software Systems,1,0,1,0
 Stakeholder Management,1,0,1,1
 Statistical Methods,1,1,0,1
 Statistical Programming,1,1,0,1
 Strong Work Ethic,1,1,0,1
-Surfacing,1,1,0,1
+Surfacing,1,0,1,1
 Surveys,1,0,1,1
 Systems Automation,1,0,1,1
 Technical Communication,1,0,1,1

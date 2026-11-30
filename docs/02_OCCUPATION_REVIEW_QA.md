@@ -19,7 +19,7 @@ The four newly identified adjacent candidates concern Sales Operations, Customer
 
 ## Outstanding analytical work
 
-The subsequent 03–06 consistency revision applies the ten exclusions and five direct/adjacent changes within the historical panel, producing an 81-record reviewed legacy subset. Four sampled additional adjacent candidates remain pending. See `docs/03_06_CONSISTENCY_QA.md` for the effective-cohort policy and validation. Do not interpret the 85 retained candidates across the reviewed subset as a complete final market population. The downstream scorecard revision is explicitly documented in the consistency QA and execution receipt.
+Reconcile proposed exclusions, direct/adjacent changes and new candidates; then regenerate the final panel, salary/experience coding, skill benchmarks and 03-06 outputs together. Do not interpret the 85 retained candidates across the reviewed subset as a complete final market population. No downstream scorecard has been silently revised.
 
 ## Explicit duty-based rubric
 

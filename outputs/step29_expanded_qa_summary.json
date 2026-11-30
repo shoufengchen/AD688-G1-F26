@@ -1,36 +1,36 @@
 {
   "cohorts": {
     "Combined": {
-      "n": 81,
-      "titles": 68,
-      "employer_labels": 25,
+      "n": 91,
+      "titles": 77,
+      "employer_labels": 29,
       "seniority": {
-        "advanced_title": 56,
-        "not_determined_by_title": 25
+        "advanced_title": 59,
+        "not_determined_by_title": 32
       },
       "structured_experience": {
-        "missing": 48,
-        "positive": 10,
-        "zero_unverified": 23
+        "missing": 51,
+        "positive": 15,
+        "zero_unverified": 25
       },
       "reviewed_experience": {
         "8": 3,
         "6": 3,
-        "5": 23,
+        "5": 29,
         "3": 7,
-        "4": 14,
-        "1": 3,
-        "7": 3,
+        "4": 15,
+        "1": 4,
+        "Unknown": 19,
+        "7": 4,
         "2": 4,
-        "Unknown": 18,
         "10": 3
       },
-      "manual_years_n": 63,
-      "reviewed_years_ge3": 56,
+      "manual_years_n": 72,
+      "reviewed_years_ge3": 64,
       "salary_source_status": {
-        "stored_body_text_match": 22,
-        "stored_salary_field_match": 31,
-        "excluded_structural_gate": 28
+        "stored_body_text_match": 23,
+        "stored_salary_field_match": 34,
+        "excluded_structural_gate": 34
       },
       "posting_months": {
         "2026-01": 2,
@@ -38,131 +38,131 @@
         "2026-03": 1,
         "2026-04": 2,
         "2026-05": 5,
-        "2026-06": 30,
-        "2026-07": 17,
+        "2026-06": 34,
+        "2026-07": 19,
         "2026-08": 10,
-        "2026-09": 13
+        "2026-09": 17
       },
-      "skill_covered": 70,
-      "link_present": 80
+      "skill_covered": 76,
+      "link_present": 90
     },
     "Direct": {
-      "n": 33,
-      "titles": 26,
-      "employer_labels": 12,
+      "n": 28,
+      "titles": 23,
+      "employer_labels": 10,
       "seniority": {
-        "advanced_title": 22,
-        "not_determined_by_title": 11
+        "not_determined_by_title": 9,
+        "advanced_title": 19
       },
       "structured_experience": {
-        "missing": 23,
-        "zero_unverified": 7,
+        "missing": 20,
+        "zero_unverified": 5,
         "positive": 3
       },
       "reviewed_experience": {
-        "5": 16,
-        "4": 4,
         "1": 1,
         "Unknown": 6,
+        "5": 13,
         "2": 2,
         "8": 2,
+        "4": 2,
         "3": 2
       },
-      "manual_years_n": 27,
-      "reviewed_years_ge3": 24,
+      "manual_years_n": 22,
+      "reviewed_years_ge3": 19,
       "salary_source_status": {
-        "excluded_structural_gate": 13,
-        "stored_salary_field_match": 14,
-        "stored_body_text_match": 6
+        "excluded_structural_gate": 12,
+        "stored_salary_field_match": 12,
+        "stored_body_text_match": 4
       },
       "posting_months": {
         "2026-01": 1,
         "2026-02": 1,
         "2026-05": 1,
-        "2026-06": 12,
+        "2026-06": 8,
         "2026-07": 3,
-        "2026-08": 9,
+        "2026-08": 8,
         "2026-09": 6
       },
-      "skill_covered": 28,
-      "link_present": 33
+      "skill_covered": 23,
+      "link_present": 28
     },
     "Adjacent": {
-      "n": 48,
-      "titles": 42,
-      "employer_labels": 16,
+      "n": 63,
+      "titles": 54,
+      "employer_labels": 22,
       "seniority": {
-        "advanced_title": 34,
-        "not_determined_by_title": 14
+        "advanced_title": 40,
+        "not_determined_by_title": 23
       },
       "structured_experience": {
-        "missing": 25,
-        "positive": 7,
-        "zero_unverified": 16
+        "missing": 31,
+        "positive": 12,
+        "zero_unverified": 20
       },
       "reviewed_experience": {
         "8": 1,
         "6": 3,
-        "5": 7,
+        "5": 16,
         "3": 5,
-        "4": 10,
-        "1": 2,
-        "7": 3,
+        "4": 13,
+        "1": 3,
+        "Unknown": 13,
+        "7": 4,
         "2": 2,
-        "Unknown": 12,
         "10": 3
       },
-      "manual_years_n": 36,
-      "reviewed_years_ge3": 32,
+      "manual_years_n": 50,
+      "reviewed_years_ge3": 45,
       "salary_source_status": {
-        "stored_body_text_match": 16,
-        "stored_salary_field_match": 17,
-        "excluded_structural_gate": 15
+        "stored_body_text_match": 19,
+        "stored_salary_field_match": 22,
+        "excluded_structural_gate": 22
       },
       "posting_months": {
         "2026-01": 1,
         "2026-03": 1,
         "2026-04": 2,
         "2026-05": 4,
-        "2026-06": 18,
-        "2026-07": 14,
-        "2026-08": 1,
-        "2026-09": 7
+        "2026-06": 26,
+        "2026-07": 16,
+        "2026-08": 2,
+        "2026-09": 11
       },
-      "skill_covered": 42,
-      "link_present": 47
+      "skill_covered": 53,
+      "link_present": 62
     },
     "Latest link": {
-      "n": 69,
-      "titles": 67,
-      "employer_labels": 23,
+      "n": 77,
+      "titles": 75,
+      "employer_labels": 27,
       "seniority": {
-        "advanced_title": 48,
-        "not_determined_by_title": 21
+        "advanced_title": 51,
+        "not_determined_by_title": 26
       },
       "structured_experience": {
-        "missing": 39,
-        "positive": 8,
-        "zero_unverified": 22
+        "missing": 42,
+        "positive": 11,
+        "zero_unverified": 24
       },
       "reviewed_experience": {
         "8": 3,
         "6": 3,
-        "5": 19,
+        "5": 23,
         "3": 6,
-        "4": 12,
-        "1": 3,
-        "7": 2,
+        "4": 13,
+        "1": 4,
+        "Unknown": 16,
+        "7": 3,
         "2": 4,
-        "Unknown": 15,
         "10": 2
       },
-      "manual_years_n": 54,
-      "reviewed_years_ge3": 47,
+      "manual_years_n": 61,
+      "reviewed_years_ge3": 53,
       "salary_source_status": {
-        "stored_body_text_match": 19,
-        "stored_salary_field_match": 28,
-        "excluded_structural_gate": 22
+        "stored_body_text_match": 20,
+        "stored_salary_field_match": 30,
+        "excluded_structural_gate": 27
       },
       "posting_months": {
         "2026-01": 2,
@@ -170,52 +170,52 @@
         "2026-03": 1,
         "2026-04": 2,
         "2026-05": 5,
-        "2026-06": 24,
-        "2026-07": 13,
+        "2026-06": 27,
+        "2026-07": 14,
         "2026-08": 8,
-        "2026-09": 13
+        "2026-09": 17
       },
-      "skill_covered": 61,
-      "link_present": 69
+      "skill_covered": 65,
+      "link_present": 77
     }
   },
   "duplicate_audit": {
-    "distinct_exact_content_signatures": 74,
+    "distinct_exact_content_signatures": 84,
     "repeat_text_groups": 7,
     "records_in_repeat_text_groups": 14,
-    "canonical_links": 69,
+    "canonical_links": 77,
     "missing_link_records": 1,
-    "reused_link_groups": 10,
-    "records_in_reused_link_groups": 21,
-    "excess_link_records": 11,
+    "reused_link_groups": 12,
+    "records_in_reused_link_groups": 25,
+    "excess_link_records": 13,
     "cross_cohort_links": 0,
     "salary_conflicting_link_groups": 0
   },
   "salary_sensitivity": {
     "combined": {
-      "n": 53,
-      "median": 241340.0,
-      "mean": 219319.43
+      "n": 57,
+      "median": 216000.0,
+      "mean": 214472.46
     },
     "latest_link": {
-      "n": 47,
-      "median": 235000.0,
-      "mean": 215352.61
+      "n": 50,
+      "median": 214500.0,
+      "mean": 211551.45
     },
     "any_nonconflicting_link": {
-      "n": 49,
-      "median": 241340.0,
-      "mean": 219497.4
+      "n": 53,
+      "median": 216000.0,
+      "mean": 214271.18
     },
     "excluding_roblox_strava": {
-      "n": 20,
+      "n": 24,
       "median": 156000.0,
-      "mean": 155355.0
+      "mean": 154504.17
     },
     "combined_body_only": {
-      "n": 22,
+      "n": 23,
       "median": 242525.0,
-      "mean": 229378.64
+      "mean": 226840.43
     }
   },
   "special_listing_notes": {
@@ -223,6 +223,5 @@
     "general_application_not_confirmed_open_vacancy": 1,
     "experience_conditional_on_masters": 1
   },
-  "cohort_version": "reviewed_legacy_81_v1",
-  "policy": "Reviewed retained strict full-time source records; no automatic vacancy deduplication; manual experience statements include conditional/preferred/domain context, not uniform eligibility. Historical direct-only evidence retained. No mandatory education imputation."
+  "policy": "91 strict full-time source records; no automatic vacancy deduplication; manual experience statements include conditional/preferred/domain context, not uniform eligibility. Historical direct-only evidence retained. No mandatory education imputation."
 }

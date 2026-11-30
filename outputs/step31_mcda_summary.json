@@ -1,5 +1,4 @@
 {
-  "cohort_version": "reviewed_legacy_81_v1",
   "dimensions": [
     "accessibility",
     "opportunity",
@@ -58,7 +57,7 @@
       "flexibility": 0.05
     }
   },
-  "reference_max_links": 20,
+  "reference_max_links": 18,
   "reference_skill_families": {
     "1": [
       "Adjacent: Business / Marketing / Operations",
@@ -88,101 +87,98 @@
     "skill": 3
   },
   "views": {
-    "Combined": 81,
-    "Latest link": 69,
-    "Exclude Roblox and Strava": 38
+    "Combined": 91,
+    "Latest link": 77,
+    "Exclude Roblox and Strava": 48
   },
   "combined": [
     {
       "view": "Combined",
       "family": "Adjacent: Business / Marketing / Operations",
-      "records": 7,
-      "experience_n": 6,
+      "records": 12,
+      "experience_n": 11,
       "short_nonadvanced_n": 1,
       "unknown_nonadvanced_n": 1,
-      "accessibility_known_years_share": 16.666667,
-      "accessibility_lower": 14.285714,
-      "accessibility_upper": 28.571429,
-      "canonical_links": 6,
+      "accessibility_lower": 8.333333,
+      "accessibility_upper": 16.666667,
+      "canonical_links": 9,
       "missing_link_n": 1,
-      "employer_labels": 6,
-      "hhi": 0.183673,
-      "skill_covered_n": 6,
+      "employer_labels": 9,
+      "hhi": 0.166667,
+      "skill_covered_n": 11,
       "transfer_comparators": 7,
       "strict_transfer_comparators": 6,
-      "strict_transferability": 50.845106,
-      "salary_n": 3,
+      "strict_transferability": 62.240943,
+      "salary_n": 7,
       "salary_median_usd": 110000.0,
       "short_candidate_salary_n": 1,
-      "mode_n": 3,
+      "mode_n": 4,
       "remote_hybrid_n": 2,
-      "flexibility_lower": 28.571429,
-      "flexibility_upper": 85.714286,
-      "advanced_title_n": 5,
+      "flexibility_lower": 16.666667,
+      "flexibility_upper": 83.333333,
+      "advanced_title_n": 7,
       "status": "eligible",
-      "accessibility": 14.285714,
-      "opportunity": 30.0,
-      "diversity": 81.632653,
-      "transferability": 62.39748,
+      "accessibility": 9.090909,
+      "opportunity": 50.0,
+      "diversity": 83.333333,
+      "transferability": 67.25785,
       "compensation": 5.0,
-      "flexibility": 66.666667,
-      "employment_50_subscore": 32.469388,
-      "development_30_subscore": 62.39748,
-      "benefits_20_subscore": 20.416667,
-      "default_score": 39.037271,
-      "default_lower_proxy": 37.132509,
-      "default_upper_proxy": 43.561081
+      "flexibility": 50.0,
+      "employment_50_subscore": 36.212121,
+      "development_30_subscore": 67.25785,
+      "benefits_20_subscore": 16.25,
+      "default_score": 41.533415,
+      "default_lower_proxy": 39.677355,
+      "default_upper_proxy": 45.094022
     },
     {
       "view": "Combined",
       "family": "Adjacent: Data Science / Platform",
-      "records": 18,
-      "experience_n": 13,
+      "records": 19,
+      "experience_n": 14,
       "short_nonadvanced_n": 1,
       "unknown_nonadvanced_n": 0,
-      "accessibility_known_years_share": 7.692308,
-      "accessibility_lower": 5.555556,
-      "accessibility_upper": 5.555556,
-      "canonical_links": 16,
+      "accessibility_lower": 5.263158,
+      "accessibility_upper": 5.263158,
+      "canonical_links": 17,
       "missing_link_n": 0,
-      "employer_labels": 5,
-      "hhi": 0.617284,
-      "skill_covered_n": 15,
+      "employer_labels": 6,
+      "hhi": 0.556787,
+      "skill_covered_n": 16,
       "transfer_comparators": 7,
       "strict_transfer_comparators": 6,
-      "strict_transferability": 27.616043,
+      "strict_transferability": 33.807135,
       "salary_n": 14,
       "salary_median_usd": 267885.0,
       "short_candidate_salary_n": 0,
-      "mode_n": 10,
-      "remote_hybrid_n": 2,
-      "flexibility_lower": 11.111111,
-      "flexibility_upper": 55.555556,
-      "advanced_title_n": 17,
+      "mode_n": 11,
+      "remote_hybrid_n": 3,
+      "flexibility_lower": 15.789474,
+      "flexibility_upper": 57.894737,
+      "advanced_title_n": 18,
       "status": "eligible",
-      "accessibility": 5.555556,
-      "opportunity": 80.0,
-      "diversity": 38.271605,
-      "transferability": 39.328332,
+      "accessibility": 7.142857,
+      "opportunity": 94.444444,
+      "diversity": 44.32133,
+      "transferability": 42.524894,
       "compensation": 83.9425,
-      "flexibility": 20.0,
-      "employment_50_subscore": 34.432099,
-      "development_30_subscore": 39.328332,
-      "benefits_20_subscore": 67.956875,
-      "default_score": 42.605924,
-      "default_lower_proxy": 42.16148,
-      "default_upper_proxy": 44.383702
+      "flexibility": 27.272727,
+      "employment_50_subscore": 40.769028,
+      "development_30_subscore": 42.524894,
+      "benefits_20_subscore": 69.775057,
+      "default_score": 47.096993,
+      "default_lower_proxy": 46.052906,
+      "default_upper_proxy": 48.158169
     },
     {
       "view": "Combined",
       "family": "Adjacent: Finance / Compensation",
       "records": 8,
-      "experience_n": 5,
+      "experience_n": 7,
       "short_nonadvanced_n": 1,
-      "unknown_nonadvanced_n": 2,
-      "accessibility_known_years_share": 20.0,
+      "unknown_nonadvanced_n": 0,
       "accessibility_lower": 12.5,
-      "accessibility_upper": 37.5,
+      "accessibility_upper": 12.5,
       "canonical_links": 7,
       "missing_link_n": 0,
       "employer_labels": 5,
@@ -190,7 +186,7 @@
       "skill_covered_n": 8,
       "transfer_comparators": 7,
       "strict_transfer_comparators": 6,
-      "strict_transferability": 64.163821,
+      "strict_transferability": 56.519711,
       "salary_n": 7,
       "salary_median_usd": 127500.0,
       "short_candidate_salary_n": 1,
@@ -200,69 +196,67 @@
       "flexibility_upper": 62.5,
       "advanced_title_n": 4,
       "status": "eligible",
-      "accessibility": 12.5,
-      "opportunity": 35.0,
+      "accessibility": 14.285714,
+      "opportunity": 38.888889,
       "diversity": 75.0,
-      "transferability": 67.41616,
+      "transferability": 66.665139,
       "compensation": 13.75,
       "flexibility": 0.0,
-      "employment_50_subscore": 31.75,
-      "development_30_subscore": 67.41616,
+      "employment_50_subscore": 33.809524,
+      "development_30_subscore": 66.665139,
       "benefits_20_subscore": 10.3125,
-      "default_score": 38.162348,
-      "default_lower_proxy": 38.162348,
-      "default_upper_proxy": 47.537348
+      "default_score": 38.966804,
+      "default_lower_proxy": 38.520375,
+      "default_upper_proxy": 41.645375
     },
     {
       "view": "Combined",
       "family": "Adjacent: People / Workforce",
-      "records": 6,
-      "experience_n": 1,
-      "short_nonadvanced_n": 0,
-      "unknown_nonadvanced_n": 3,
-      "accessibility_known_years_share": 0.0,
-      "accessibility_lower": 0.0,
-      "accessibility_upper": 50.0,
-      "canonical_links": 6,
+      "records": 7,
+      "experience_n": 3,
+      "short_nonadvanced_n": 1,
+      "unknown_nonadvanced_n": 2,
+      "accessibility_lower": 14.285714,
+      "accessibility_upper": 42.857143,
+      "canonical_links": 7,
       "missing_link_n": 0,
       "employer_labels": 3,
-      "hhi": 0.5,
+      "hhi": 0.428571,
       "skill_covered_n": 5,
       "transfer_comparators": 7,
       "strict_transfer_comparators": 6,
-      "strict_transferability": 54.496247,
-      "salary_n": 3,
-      "salary_median_usd": 186760.0,
-      "short_candidate_salary_n": 0,
-      "mode_n": 4,
+      "strict_transferability": 47.717917,
+      "salary_n": 4,
+      "salary_median_usd": 178880.0,
+      "short_candidate_salary_n": 1,
+      "mode_n": 5,
       "remote_hybrid_n": 1,
-      "flexibility_lower": 16.666667,
-      "flexibility_upper": 50.0,
+      "flexibility_lower": 14.285714,
+      "flexibility_upper": 42.857143,
       "advanced_title_n": 3,
-      "status": "insufficient_accessibility",
-      "accessibility": "",
-      "opportunity": 30.0,
-      "diversity": 50.0,
-      "transferability": 58.16105,
-      "compensation": 43.38,
-      "flexibility": 25.0,
-      "employment_50_subscore": "",
-      "development_30_subscore": 58.16105,
-      "benefits_20_subscore": 38.785,
-      "default_score": "",
-      "default_lower_proxy": "",
-      "default_upper_proxy": ""
+      "status": "eligible",
+      "accessibility": 33.333333,
+      "opportunity": 38.888889,
+      "diversity": 57.142857,
+      "transferability": 58.950359,
+      "compensation": 39.44,
+      "flexibility": 20.0,
+      "employment_50_subscore": 39.761905,
+      "development_30_subscore": 58.950359,
+      "benefits_20_subscore": 34.58,
+      "default_score": 44.48206,
+      "default_lower_proxy": 39.434441,
+      "default_upper_proxy": 48.00587
     },
     {
       "view": "Combined",
       "family": "Adjacent: Research",
       "records": 5,
-      "experience_n": 3,
+      "experience_n": 4,
       "short_nonadvanced_n": 0,
-      "unknown_nonadvanced_n": 2,
-      "accessibility_known_years_share": 0.0,
+      "unknown_nonadvanced_n": 1,
       "accessibility_lower": 0.0,
-      "accessibility_upper": 40.0,
+      "accessibility_upper": 20.0,
       "canonical_links": 5,
       "missing_link_n": 0,
       "employer_labels": 4,
@@ -270,7 +264,7 @@
       "skill_covered_n": 4,
       "transfer_comparators": 7,
       "strict_transfer_comparators": 6,
-      "strict_transferability": 61.330137,
+      "strict_transferability": 56.281012,
       "salary_n": 3,
       "salary_median_usd": 209500.0,
       "short_candidate_salary_n": 0,
@@ -281,97 +275,95 @@
       "advanced_title_n": 1,
       "status": "eligible",
       "accessibility": 0.0,
-      "opportunity": 25.0,
+      "opportunity": 27.777778,
       "diversity": 72.0,
-      "transferability": 71.670845,
+      "transferability": 71.950601,
       "compensation": 54.75,
       "flexibility": 0.0,
-      "employment_50_subscore": 21.9,
-      "development_30_subscore": 71.670845,
+      "employment_50_subscore": 22.733333,
+      "development_30_subscore": 71.950601,
       "benefits_20_subscore": 41.0625,
-      "default_score": 40.663754,
-      "default_lower_proxy": 40.663754,
-      "default_upper_proxy": 52.663754
+      "default_score": 41.164347,
+      "default_lower_proxy": 41.164347,
+      "default_upper_proxy": 48.164347
     },
     {
       "view": "Combined",
       "family": "Adjacent: Risk / Security / Compliance",
-      "records": 4,
-      "experience_n": 4,
-      "short_nonadvanced_n": 0,
+      "records": 12,
+      "experience_n": 11,
+      "short_nonadvanced_n": 1,
       "unknown_nonadvanced_n": 0,
-      "accessibility_known_years_share": 0.0,
-      "accessibility_lower": 0.0,
-      "accessibility_upper": 0.0,
-      "canonical_links": 3,
+      "accessibility_lower": 8.333333,
+      "accessibility_upper": 8.333333,
+      "canonical_links": 9,
       "missing_link_n": 0,
-      "employer_labels": 1,
-      "hhi": 1.0,
-      "skill_covered_n": 4,
+      "employer_labels": 5,
+      "hhi": 0.236111,
+      "skill_covered_n": 9,
       "transfer_comparators": 7,
       "strict_transfer_comparators": 0,
       "strict_transferability": "",
-      "salary_n": 3,
-      "salary_median_usd": 248010.0,
-      "short_candidate_salary_n": 0,
-      "mode_n": 3,
-      "remote_hybrid_n": 0,
-      "flexibility_lower": 0.0,
-      "flexibility_upper": 25.0,
-      "advanced_title_n": 4,
-      "status": "fewer_than_5_postings",
-      "accessibility": 0.0,
-      "opportunity": 15.0,
-      "diversity": 0.0,
-      "transferability": 63.737113,
-      "compensation": 74.005,
-      "flexibility": 0.0,
-      "employment_50_subscore": 4.5,
-      "development_30_subscore": 63.737113,
-      "benefits_20_subscore": 55.50375,
-      "default_score": "",
-      "default_lower_proxy": "",
-      "default_upper_proxy": ""
+      "salary_n": 6,
+      "salary_median_usd": 191895.0,
+      "short_candidate_salary_n": 1,
+      "mode_n": 7,
+      "remote_hybrid_n": 4,
+      "flexibility_lower": 33.333333,
+      "flexibility_upper": 75.0,
+      "advanced_title_n": 7,
+      "status": "eligible",
+      "accessibility": 9.090909,
+      "opportunity": 50.0,
+      "diversity": 76.388889,
+      "transferability": 63.370098,
+      "compensation": 45.9475,
+      "flexibility": 57.142857,
+      "employment_50_subscore": 34.823232,
+      "development_30_subscore": 63.370098,
+      "benefits_20_subscore": 48.746339,
+      "default_score": 46.171913,
+      "default_lower_proxy": 44.792043,
+      "default_upper_proxy": 46.875377
     },
     {
       "view": "Combined",
       "family": "Direct: Business Data / BI",
-      "records": 7,
-      "experience_n": 3,
-      "short_nonadvanced_n": 0,
-      "unknown_nonadvanced_n": 3,
-      "accessibility_known_years_share": 0.0,
-      "accessibility_lower": 0.0,
-      "accessibility_upper": 42.857143,
-      "canonical_links": 5,
+      "records": 5,
+      "experience_n": 2,
+      "short_nonadvanced_n": 1,
+      "unknown_nonadvanced_n": 2,
+      "accessibility_lower": 20.0,
+      "accessibility_upper": 60.0,
+      "canonical_links": 4,
       "missing_link_n": 0,
-      "employer_labels": 6,
-      "hhi": 0.183673,
-      "skill_covered_n": 5,
+      "employer_labels": 4,
+      "hhi": 0.28,
+      "skill_covered_n": 3,
       "transfer_comparators": 7,
       "strict_transfer_comparators": 6,
-      "strict_transferability": 47.120216,
-      "salary_n": 3,
-      "salary_median_usd": 109312.5,
+      "strict_transferability": 9.899453,
+      "salary_n": 1,
+      "salary_median_usd": "",
       "short_candidate_salary_n": 0,
       "mode_n": 3,
       "remote_hybrid_n": 3,
-      "flexibility_lower": 42.857143,
+      "flexibility_lower": 60.0,
       "flexibility_upper": 100.0,
       "advanced_title_n": 1,
-      "status": "eligible",
-      "accessibility": 0.0,
-      "opportunity": 25.0,
-      "diversity": 81.632653,
-      "transferability": 55.524665,
-      "compensation": 4.65625,
+      "status": "insufficient_accessibility; insufficient_compensation",
+      "accessibility": "",
+      "opportunity": 22.222222,
+      "diversity": 72.0,
+      "transferability": 51.810713,
+      "compensation": "",
       "flexibility": 100.0,
-      "employment_50_subscore": 23.826531,
-      "development_30_subscore": 55.524665,
-      "benefits_20_subscore": 28.492187,
-      "default_score": 34.269102,
-      "default_lower_proxy": 31.411959,
-      "default_upper_proxy": 44.983388
+      "employment_50_subscore": "",
+      "development_30_subscore": 51.810713,
+      "benefits_20_subscore": "",
+      "default_score": "",
+      "default_lower_proxy": "",
+      "default_upper_proxy": ""
     },
     {
       "view": "Combined",
@@ -380,7 +372,6 @@
       "experience_n": 2,
       "short_nonadvanced_n": 0,
       "unknown_nonadvanced_n": 0,
-      "accessibility_known_years_share": 0.0,
       "accessibility_lower": 0.0,
       "accessibility_upper": 0.0,
       "canonical_links": 1,
@@ -401,7 +392,7 @@
       "advanced_title_n": 2,
       "status": "fewer_than_5_postings; insufficient_accessibility; insufficient_transferability; insufficient_compensation; insufficient_flexibility",
       "accessibility": "",
-      "opportunity": 5.0,
+      "opportunity": 5.555556,
       "diversity": 0.0,
       "transferability": "",
       "compensation": "",
@@ -416,42 +407,41 @@
     {
       "view": "Combined",
       "family": "Direct: Product / Growth",
-      "records": 24,
-      "experience_n": 20,
-      "short_nonadvanced_n": 1,
-      "unknown_nonadvanced_n": 4,
-      "accessibility_known_years_share": 5.0,
-      "accessibility_lower": 4.166667,
-      "accessibility_upper": 20.833333,
-      "canonical_links": 20,
+      "records": 21,
+      "experience_n": 18,
+      "short_nonadvanced_n": 2,
+      "unknown_nonadvanced_n": 3,
+      "accessibility_lower": 9.52381,
+      "accessibility_upper": 23.809524,
+      "canonical_links": 18,
       "missing_link_n": 0,
       "employer_labels": 6,
-      "hhi": 0.315972,
-      "skill_covered_n": 22,
+      "hhi": 0.337868,
+      "skill_covered_n": 19,
       "transfer_comparators": 7,
       "strict_transfer_comparators": 6,
-      "strict_transferability": 67.249895,
-      "salary_n": 15,
+      "strict_transferability": 63.287241,
+      "salary_n": 13,
       "salary_median_usd": 242525.0,
-      "short_candidate_salary_n": 0,
-      "mode_n": 10,
-      "remote_hybrid_n": 2,
-      "flexibility_lower": 8.333333,
-      "flexibility_upper": 66.666667,
-      "advanced_title_n": 19,
+      "short_candidate_salary_n": 1,
+      "mode_n": 9,
+      "remote_hybrid_n": 1,
+      "flexibility_lower": 4.761905,
+      "flexibility_upper": 61.904762,
+      "advanced_title_n": 16,
       "status": "eligible",
-      "accessibility": 4.166667,
+      "accessibility": 11.111111,
       "opportunity": 100.0,
-      "diversity": 68.402778,
-      "transferability": 74.378148,
+      "diversity": 66.213152,
+      "transferability": 74.158022,
       "compensation": 71.2625,
-      "flexibility": 20.0,
-      "employment_50_subscore": 45.763889,
-      "development_30_subscore": 74.378148,
-      "benefits_20_subscore": 58.446875,
-      "default_score": 56.884764,
-      "default_lower_proxy": 56.30143,
-      "default_upper_proxy": 63.384764
+      "flexibility": 11.111111,
+      "employment_50_subscore": 48.798186,
+      "development_30_subscore": 74.158022,
+      "benefits_20_subscore": 56.224653,
+      "default_score": 57.89143,
+      "default_lower_proxy": 57.177145,
+      "default_upper_proxy": 63.605716
     }
   ],
   "rankings": [
@@ -459,562 +449,770 @@
       "view": "Combined",
       "scenario": "Default 50-30-20",
       "family": "Direct: Product / Growth",
-      "score": 56.884764,
+      "score": 57.89143,
       "rank": 1,
-      "eligible_segments": 6
+      "eligible_segments": 7
     },
     {
       "view": "Combined",
       "scenario": "Default 50-30-20",
       "family": "Adjacent: Data Science / Platform",
-      "score": 42.605924,
+      "score": 47.096993,
       "rank": 2,
-      "eligible_segments": 6
+      "eligible_segments": 7
     },
     {
       "view": "Combined",
       "scenario": "Default 50-30-20",
-      "family": "Adjacent: Research",
-      "score": 40.663753,
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 46.171913,
       "rank": 3,
-      "eligible_segments": 6
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Default 50-30-20",
+      "family": "Adjacent: People / Workforce",
+      "score": 44.48206,
+      "rank": 4,
+      "eligible_segments": 7
     },
     {
       "view": "Combined",
       "scenario": "Default 50-30-20",
       "family": "Adjacent: Business / Marketing / Operations",
-      "score": 39.037271,
-      "rank": 4,
-      "eligible_segments": 6
+      "score": 41.533416,
+      "rank": 5,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Default 50-30-20",
+      "family": "Adjacent: Research",
+      "score": 41.164347,
+      "rank": 6,
+      "eligible_segments": 7
     },
     {
       "view": "Combined",
       "scenario": "Default 50-30-20",
       "family": "Adjacent: Finance / Compensation",
-      "score": 38.162348,
+      "score": 38.966804,
+      "rank": 7,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Accessibility emphasis",
+      "family": "Direct: Product / Growth",
+      "score": 50.691884,
+      "rank": 1,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Accessibility emphasis",
+      "family": "Adjacent: People / Workforce",
+      "score": 43.013806,
+      "rank": 2,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Accessibility emphasis",
+      "family": "Adjacent: Data Science / Platform",
+      "score": 40.87299,
+      "rank": 3,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Accessibility emphasis",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 40.76156,
+      "rank": 4,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Accessibility emphasis",
+      "family": "Adjacent: Research",
+      "score": 36.175458,
+      "rank": 5,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Accessibility emphasis",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 35.77584,
+      "rank": 6,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Accessibility emphasis",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 34.70093,
+      "rank": 7,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Opportunity emphasis",
+      "family": "Direct: Product / Growth",
+      "score": 66.780319,
+      "rank": 1,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Opportunity emphasis",
+      "family": "Adjacent: Data Science / Platform",
+      "score": 55.827152,
+      "rank": 2,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Opportunity emphasis",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 50.262822,
+      "rank": 3,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Opportunity emphasis",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 45.624325,
+      "rank": 4,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Opportunity emphasis",
+      "family": "Adjacent: People / Workforce",
+      "score": 45.037616,
+      "rank": 5,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Opportunity emphasis",
+      "family": "Adjacent: Research",
+      "score": 43.942125,
+      "rank": 6,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Opportunity emphasis",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 41.427121,
+      "rank": 7,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Benefits emphasis within 20%",
+      "family": "Direct: Product / Growth",
+      "score": 54.883861,
+      "rank": 1,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Benefits emphasis within 20%",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 46.731681,
+      "rank": 2,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Benefits emphasis within 20%",
+      "family": "Adjacent: Data Science / Platform",
+      "score": 44.263505,
+      "rank": 3,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Benefits emphasis within 20%",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 43.783416,
+      "rank": 4,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Benefits emphasis within 20%",
+      "family": "Adjacent: People / Workforce",
+      "score": 43.51006,
+      "rank": 5,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Benefits emphasis within 20%",
+      "family": "Adjacent: Research",
+      "score": 38.426847,
+      "rank": 6,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Benefits emphasis within 20%",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 38.279304,
+      "rank": 7,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Employment 60-25-15 sensitivity",
+      "family": "Direct: Product / Growth",
+      "score": 56.17596,
+      "rank": 1,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Employment 60-25-15 sensitivity",
+      "family": "Adjacent: Data Science / Platform",
+      "score": 45.852989,
+      "rank": 2,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Employment 60-25-15 sensitivity",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 43.660579,
+      "rank": 3,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Employment 60-25-15 sensitivity",
+      "family": "Adjacent: People / Workforce",
+      "score": 43.173653,
+      "rank": 4,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Employment 60-25-15 sensitivity",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 40.875068,
+      "rank": 5,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Employment 60-25-15 sensitivity",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 37.604777,
+      "rank": 6,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Employment 60-25-15 sensitivity",
+      "family": "Adjacent: Research",
+      "score": 36.218206,
+      "rank": 7,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Development 40-40-20 sensitivity",
+      "family": "Direct: Product / Growth",
+      "score": 60.427414,
+      "rank": 1,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Development 40-40-20 sensitivity",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 49.0266,
+      "rank": 2,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Development 40-40-20 sensitivity",
+      "family": "Adjacent: Data Science / Platform",
+      "score": 47.27258,
+      "rank": 3,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Development 40-40-20 sensitivity",
+      "family": "Adjacent: People / Workforce",
+      "score": 46.400905,
+      "rank": 4,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Development 40-40-20 sensitivity",
+      "family": "Adjacent: Research",
+      "score": 46.086074,
+      "rank": 5,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Development 40-40-20 sensitivity",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 44.637988,
+      "rank": 6,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Development 40-40-20 sensitivity",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 42.252365,
+      "rank": 7,
+      "eligible_segments": 7
+    },
+    {
+      "view": "Combined",
+      "scenario": "Strict skill mentions >=2",
+      "family": "Direct: Product / Growth",
+      "score": 54.630196,
+      "rank": 1,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Combined",
+      "scenario": "Strict skill mentions >=2",
+      "family": "Adjacent: Data Science / Platform",
+      "score": 44.481666,
+      "rank": 2,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Combined",
+      "scenario": "Strict skill mentions >=2",
+      "family": "Adjacent: People / Workforce",
+      "score": 41.112327,
+      "rank": 3,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Combined",
+      "scenario": "Strict skill mentions >=2",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 40.028343,
+      "rank": 4,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Combined",
+      "scenario": "Strict skill mentions >=2",
+      "family": "Adjacent: Research",
+      "score": 36.46347,
       "rank": 5,
       "eligible_segments": 6
     },
     {
       "view": "Combined",
+      "scenario": "Strict skill mentions >=2",
+      "family": "Adjacent: Finance / Compensation",
+      "score": 35.923175,
+      "rank": 6,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
       "scenario": "Default 50-30-20",
-      "family": "Direct: Business Data / BI",
-      "score": 34.269102,
-      "rank": 6,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Accessibility emphasis",
       "family": "Direct: Product / Growth",
-      "score": 48.881292,
+      "score": 58.703683,
       "rank": 1,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Accessibility emphasis",
-      "family": "Adjacent: Data Science / Platform",
-      "score": 37.247899,
-      "rank": 2,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Accessibility emphasis",
-      "family": "Adjacent: Research",
-      "score": 35.813754,
-      "rank": 3,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Accessibility emphasis",
-      "family": "Adjacent: Business / Marketing / Operations",
-      "score": 34.88421,
-      "rank": 4,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Accessibility emphasis",
-      "family": "Adjacent: Finance / Compensation",
-      "score": 33.912348,
-      "rank": 5,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Accessibility emphasis",
-      "family": "Direct: Business Data / BI",
-      "score": 28.93747,
-      "rank": 6,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Opportunity emphasis",
-      "family": "Direct: Product / Growth",
-      "score": 66.468097,
-      "rank": 1,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Opportunity emphasis",
-      "family": "Adjacent: Data Science / Platform",
-      "score": 50.050368,
-      "rank": 2,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Opportunity emphasis",
-      "family": "Adjacent: Research",
-      "score": 43.163753,
-      "rank": 3,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Opportunity emphasis",
-      "family": "Adjacent: Business / Marketing / Operations",
-      "score": 40.6087,
-      "rank": 4,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Opportunity emphasis",
-      "family": "Adjacent: Finance / Compensation",
-      "score": 40.412348,
-      "rank": 5,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Opportunity emphasis",
-      "family": "Direct: Business Data / BI",
-      "score": 36.769102,
-      "rank": 6,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Benefits emphasis within 20%",
-      "family": "Direct: Product / Growth",
-      "score": 54.321639,
-      "rank": 1,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Benefits emphasis within 20%",
-      "family": "Adjacent: Business / Marketing / Operations",
-      "score": 42.120604,
-      "rank": 2,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Benefits emphasis within 20%",
-      "family": "Adjacent: Data Science / Platform",
-      "score": 39.408799,
-      "rank": 3,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Benefits emphasis within 20%",
-      "family": "Direct: Business Data / BI",
-      "score": 39.03629,
-      "rank": 4,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Benefits emphasis within 20%",
-      "family": "Adjacent: Research",
-      "score": 37.926254,
-      "rank": 5,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Benefits emphasis within 20%",
-      "family": "Adjacent: Finance / Compensation",
-      "score": 37.474848,
-      "rank": 6,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Employment 60-25-15 sensitivity",
-      "family": "Direct: Product / Growth",
-      "score": 54.811065,
-      "rank": 1,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Employment 60-25-15 sensitivity",
-      "family": "Adjacent: Data Science / Platform",
-      "score": 40.72016,
-      "rank": 2,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Employment 60-25-15 sensitivity",
-      "family": "Adjacent: Business / Marketing / Operations",
-      "score": 37.881683,
-      "rank": 3,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Employment 60-25-15 sensitivity",
-      "family": "Adjacent: Finance / Compensation",
-      "score": 36.47904,
-      "rank": 4,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Employment 60-25-15 sensitivity",
-      "family": "Adjacent: Research",
-      "score": 35.592711,
-      "rank": 5,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Employment 60-25-15 sensitivity",
-      "family": "Direct: Business Data / BI",
-      "score": 32.510057,
-      "rank": 6,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Development 40-40-20 sensitivity",
-      "family": "Direct: Product / Growth",
-      "score": 59.74619,
-      "rank": 1,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Development 40-40-20 sensitivity",
-      "family": "Adjacent: Research",
-      "score": 45.640838,
-      "rank": 2,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Development 40-40-20 sensitivity",
-      "family": "Adjacent: Data Science / Platform",
-      "score": 43.095547,
-      "rank": 3,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Development 40-40-20 sensitivity",
-      "family": "Adjacent: Business / Marketing / Operations",
-      "score": 42.03008,
-      "rank": 4,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Development 40-40-20 sensitivity",
-      "family": "Adjacent: Finance / Compensation",
-      "score": 41.728964,
-      "rank": 5,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Development 40-40-20 sensitivity",
-      "family": "Direct: Business Data / BI",
-      "score": 37.438916,
-      "rank": 6,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Strict skill mentions >=2",
-      "family": "Direct: Product / Growth",
-      "score": 54.746288,
-      "rank": 1,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Strict skill mentions >=2",
-      "family": "Adjacent: Data Science / Platform",
-      "score": 39.092237,
-      "rank": 2,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Strict skill mentions >=2",
-      "family": "Adjacent: Research",
-      "score": 37.561541,
-      "rank": 3,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Strict skill mentions >=2",
-      "family": "Adjacent: Finance / Compensation",
-      "score": 37.186646,
-      "rank": 4,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Strict skill mentions >=2",
-      "family": "Adjacent: Business / Marketing / Operations",
-      "score": 35.571559,
-      "rank": 5,
-      "eligible_segments": 6
-    },
-    {
-      "view": "Combined",
-      "scenario": "Strict skill mentions >=2",
-      "family": "Direct: Business Data / BI",
-      "score": 31.747768,
-      "rank": 6,
       "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Default 50-30-20",
-      "family": "Direct: Product / Growth",
-      "score": 57.575412,
-      "rank": 1,
-      "eligible_segments": 3
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 46.518437,
+      "rank": 2,
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Default 50-30-20",
       "family": "Adjacent: Data Science / Platform",
-      "score": 41.69771,
-      "rank": 2,
-      "eligible_segments": 3
+      "score": 46.294778,
+      "rank": 3,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Default 50-30-20",
+      "family": "Adjacent: People / Workforce",
+      "score": 44.48206,
+      "rank": 4,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Default 50-30-20",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 42.732015,
+      "rank": 5,
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Default 50-30-20",
       "family": "Adjacent: Research",
-      "score": 40.663753,
-      "rank": 3,
-      "eligible_segments": 3
+      "score": 41.164347,
+      "rank": 6,
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Accessibility emphasis",
       "family": "Direct: Product / Growth",
-      "score": 49.625412,
+      "score": 51.558621,
       "rank": 1,
-      "eligible_segments": 3
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Accessibility emphasis",
+      "family": "Adjacent: People / Workforce",
+      "score": 43.013806,
+      "rank": 2,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Accessibility emphasis",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 41.564733,
+      "rank": 3,
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Accessibility emphasis",
       "family": "Adjacent: Data Science / Platform",
-      "score": 36.213335,
-      "rank": 2,
-      "eligible_segments": 3
+      "score": 39.919641,
+      "rank": 4,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Accessibility emphasis",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 37.407941,
+      "rank": 5,
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Accessibility emphasis",
       "family": "Adjacent: Research",
-      "score": 35.813754,
-      "rank": 3,
-      "eligible_segments": 3
+      "score": 36.175458,
+      "rank": 6,
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Opportunity emphasis",
       "family": "Direct: Product / Growth",
-      "score": 67.075412,
+      "score": 67.453683,
       "rank": 1,
-      "eligible_segments": 3
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Opportunity emphasis",
       "family": "Adjacent: Data Science / Platform",
-      "score": 49.07271,
+      "score": 54.969992,
       "rank": 2,
-      "eligible_segments": 3
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Opportunity emphasis",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 50.268437,
+      "rank": 3,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Opportunity emphasis",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 46.482015,
+      "rank": 4,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Opportunity emphasis",
+      "family": "Adjacent: People / Workforce",
+      "score": 45.037616,
+      "rank": 5,
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Opportunity emphasis",
       "family": "Adjacent: Research",
-      "score": 43.163753,
-      "rank": 3,
-      "eligible_segments": 3
+      "score": 43.942125,
+      "rank": 6,
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Benefits emphasis within 20%",
       "family": "Direct: Product / Growth",
-      "score": 55.262287,
+      "score": 55.854844,
       "rank": 1,
-      "eligible_segments": 3
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Benefits emphasis within 20%",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 46.693437,
+      "rank": 2,
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Benefits emphasis within 20%",
       "family": "Adjacent: Data Science / Platform",
-      "score": 39.245696,
-      "rank": 2,
-      "eligible_segments": 3
+      "score": 44.231653,
+      "rank": 3,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Benefits emphasis within 20%",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 44.148682,
+      "rank": 4,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Benefits emphasis within 20%",
+      "family": "Adjacent: People / Workforce",
+      "score": 43.51006,
+      "rank": 5,
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Benefits emphasis within 20%",
       "family": "Adjacent: Research",
-      "score": 37.926254,
-      "rank": 3,
-      "eligible_segments": 3
+      "score": 38.426847,
+      "rank": 6,
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Employment 60-25-15 sensitivity",
       "family": "Direct: Product / Growth",
-      "score": 55.514615,
+      "score": 57.034742,
       "rank": 1,
-      "eligible_segments": 3
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Employment 60-25-15 sensitivity",
       "family": "Adjacent: Data Science / Platform",
-      "score": 40.427756,
+      "score": 45.643263,
       "rank": 2,
-      "eligible_segments": 3
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Employment 60-25-15 sensitivity",
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 44.149932,
+      "rank": 3,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Employment 60-25-15 sensitivity",
+      "family": "Adjacent: People / Workforce",
+      "score": 43.173653,
+      "rank": 4,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Employment 60-25-15 sensitivity",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 42.016649,
+      "rank": 5,
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Employment 60-25-15 sensitivity",
       "family": "Adjacent: Research",
-      "score": 35.592711,
-      "rank": 3,
-      "eligible_segments": 3
+      "score": 36.218206,
+      "rank": 6,
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Development 40-40-20 sensitivity",
       "family": "Direct: Product / Growth",
-      "score": 60.440758,
+      "score": 61.182292,
       "rank": 1,
-      "eligible_segments": 3
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Development 40-40-20 sensitivity",
-      "family": "Adjacent: Research",
-      "score": 45.640838,
+      "family": "Adjacent: Risk / Security / Compliance",
+      "score": 49.248965,
       "rank": 2,
-      "eligible_segments": 3
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Development 40-40-20 sensitivity",
       "family": "Adjacent: Data Science / Platform",
-      "score": 42.180117,
+      "score": 46.498428,
       "rank": 3,
-      "eligible_segments": 3
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Development 40-40-20 sensitivity",
+      "family": "Adjacent: People / Workforce",
+      "score": 46.400905,
+      "rank": 4,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Development 40-40-20 sensitivity",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 46.158119,
+      "rank": 5,
+      "eligible_segments": 6
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Development 40-40-20 sensitivity",
+      "family": "Adjacent: Research",
+      "score": 46.086074,
+      "rank": 6,
+      "eligible_segments": 6
     },
     {
       "view": "Latest link",
       "scenario": "Strict skill mentions >=2",
       "family": "Direct: Product / Growth",
-      "score": 55.490159,
+      "score": 55.561816,
       "rank": 1,
-      "eligible_segments": 3
+      "eligible_segments": 5
     },
     {
       "view": "Latest link",
       "scenario": "Strict skill mentions >=2",
       "family": "Adjacent: Data Science / Platform",
-      "score": 38.068997,
+      "score": 43.616611,
       "rank": 2,
-      "eligible_segments": 3
+      "eligible_segments": 5
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Strict skill mentions >=2",
+      "family": "Adjacent: People / Workforce",
+      "score": 41.112327,
+      "rank": 3,
+      "eligible_segments": 5
+    },
+    {
+      "view": "Latest link",
+      "scenario": "Strict skill mentions >=2",
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 40.653248,
+      "rank": 4,
+      "eligible_segments": 5
     },
     {
       "view": "Latest link",
       "scenario": "Strict skill mentions >=2",
       "family": "Adjacent: Research",
-      "score": 37.561541,
-      "rank": 3,
-      "eligible_segments": 3
+      "score": 36.46347,
+      "rank": 5,
+      "eligible_segments": 5
     },
     {
       "view": "Exclude Roblox and Strava",
       "scenario": "Default 50-30-20",
-      "family": "Direct: Business Data / BI",
-      "score": 34.269102,
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 38.44164,
       "rank": 1,
       "eligible_segments": 1
     },
     {
       "view": "Exclude Roblox and Strava",
       "scenario": "Accessibility emphasis",
-      "family": "Direct: Business Data / BI",
-      "score": 28.93747,
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 33.828545,
       "rank": 1,
       "eligible_segments": 1
     },
     {
       "view": "Exclude Roblox and Strava",
       "scenario": "Opportunity emphasis",
-      "family": "Direct: Business Data / BI",
-      "score": 36.769102,
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 40.346402,
       "rank": 1,
       "eligible_segments": 1
     },
     {
       "view": "Exclude Roblox and Strava",
       "scenario": "Benefits emphasis within 20%",
-      "family": "Direct: Business Data / BI",
-      "score": 39.03629,
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 39.875494,
       "rank": 1,
       "eligible_segments": 1
     },
     {
       "view": "Exclude Roblox and Strava",
       "scenario": "Employment 60-25-15 sensitivity",
-      "family": "Direct: Business Data / BI",
-      "score": 32.510057,
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 37.463929,
       "rank": 1,
       "eligible_segments": 1
     },
     {
       "view": "Exclude Roblox and Strava",
       "scenario": "Development 40-40-20 sensitivity",
-      "family": "Direct: Business Data / BI",
-      "score": 37.438916,
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 41.229057,
       "rank": 1,
       "eligible_segments": 1
     },
     {
       "view": "Exclude Roblox and Strava",
       "scenario": "Strict skill mentions >=2",
-      "family": "Direct: Business Data / BI",
-      "score": 31.747768,
+      "family": "Adjacent: Business / Marketing / Operations",
+      "score": 35.228157,
       "rank": 1,
       "eligible_segments": 1
     }
   ],
-  "policy": "Employment 50%, development proxy 30%, benefits 20%. Accessibility is the short required-experience/nonadvanced-title count divided by all segment records; preferred, ideal and degree-conditional statements do not establish ordinary-route eligibility. It is not hiring eligibility. Opportunities are canonical links, not open vacancies. Skill transferability is mean cosine against other fixed full-panel skill profiles, not observed career transitions or forecast. Pay uses all eligible salaries, not graduate starting pay. Flexibility is known-mode share, not a personal preference. No composite if a criterion lacks evidence or n<5. Unknown-data bounds vary only accessibility and flexibility; not confidence intervals."
+  "policy": "Employment 50%, development proxy 30%, benefits 20%. Accessibility is a short-experience/nonadvanced-title signal, not eligibility. Opportunities are canonical links, not open vacancies. Skill transferability is mean cosine against other fixed full-panel skill profiles, not observed career transitions or forecast. Pay uses all eligible salaries, not graduate starting pay. Flexibility is known-mode share, not a personal preference. No composite if a criterion lacks evidence or n<5. Unknown-data bounds vary only accessibility and flexibility; not confidence intervals."
 }

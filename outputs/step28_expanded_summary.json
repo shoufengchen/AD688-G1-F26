@@ -1,64 +1,63 @@
 {
-  "cohort_version": "reviewed_legacy_81_v1",
   "coverage": {
     "Combined": {
-      "n": 81,
-      "skills": 70,
-      "city_labels": 59,
-      "known_arrangement": 39,
-      "positive_structured_years": 10,
-      "manual_experience_reviewed": 63,
-      "salary_structural": 53,
-      "salary_reconciled": 53,
+      "n": 91,
+      "skills": 76,
+      "city_labels": 63,
+      "known_arrangement": 45,
+      "positive_structured_years": 15,
+      "manual_experience_reviewed": 22,
+      "salary_structural": 57,
+      "salary_reconciled": 57,
       "required_education_min": 0,
       "v3_state": 0
     },
     "Direct": {
-      "n": 33,
-      "skills": 28,
-      "city_labels": 19,
-      "known_arrangement": 13,
+      "n": 28,
+      "skills": 23,
+      "city_labels": 18,
+      "known_arrangement": 12,
       "positive_structured_years": 3,
-      "manual_experience_reviewed": 27,
-      "salary_structural": 20,
-      "salary_reconciled": 20,
+      "manual_experience_reviewed": 22,
+      "salary_structural": 16,
+      "salary_reconciled": 16,
       "required_education_min": 0,
       "v3_state": 0
     },
     "Adjacent": {
-      "n": 48,
-      "skills": 42,
-      "city_labels": 40,
-      "known_arrangement": 26,
-      "positive_structured_years": 7,
-      "manual_experience_reviewed": 36,
-      "salary_structural": 33,
-      "salary_reconciled": 33,
+      "n": 63,
+      "skills": 53,
+      "city_labels": 45,
+      "known_arrangement": 33,
+      "positive_structured_years": 12,
+      "manual_experience_reviewed": 0,
+      "salary_structural": 41,
+      "salary_reconciled": 41,
       "required_education_min": 0,
       "v3_state": 0
     },
     "Latest link": {
-      "n": 69,
-      "skills": 61,
-      "city_labels": 52,
-      "known_arrangement": 33,
-      "positive_structured_years": 8,
-      "manual_experience_reviewed": 54,
-      "salary_structural": 47,
-      "salary_reconciled": 47,
+      "n": 77,
+      "skills": 65,
+      "city_labels": 55,
+      "known_arrangement": 37,
+      "positive_structured_years": 11,
+      "manual_experience_reviewed": 19,
+      "salary_structural": 50,
+      "salary_reconciled": 50,
       "required_education_min": 0,
       "v3_state": 0
     }
   },
   "families": {
-    "Adjacent: Data Science / Platform": 18,
-    "Adjacent: Business / Marketing / Operations": 7,
+    "Adjacent: Data Science / Platform": 19,
+    "Adjacent: Business / Marketing / Operations": 12,
     "Adjacent: Finance / Compensation": 8,
+    "Adjacent: Risk / Security / Compliance": 12,
+    "Adjacent: People / Workforce": 7,
     "Adjacent: Research": 5,
-    "Adjacent: People / Workforce": 6,
-    "Adjacent: Risk / Security / Compliance": 4,
-    "Direct: Product / Growth": 24,
-    "Direct: Business Data / BI": 7,
+    "Direct: Business Data / BI": 5,
+    "Direct: Product / Growth": 21,
     "Direct: Experimentation": 2
   },
   "employers": {
@@ -67,9 +66,12 @@
     "ClickHouse": 2,
     "Clio": 1,
     "Curve-Dental": 1,
-    "Figma": 4,
+    "Elastic": 3,
+    "Everlaw": 2,
+    "Figma": 5,
+    "Govworx": 2,
     "Nintendo": 1,
-    "Notion": 9,
+    "Notion": 10,
     "Roblox": 32,
     "Smokeball - Legal Software": 1,
     "Sona": 1,
@@ -79,6 +81,7 @@
     "Tekion": 1,
     "Tekion Corp": 1,
     "Tendo": 1,
+    "Uplight": 1,
     "Wolters Kluwer": 3,
     "Bikky": 1,
     "Contentful": 1,
@@ -90,81 +93,85 @@
   },
   "arrangement": {
     "Remote": 3,
-    "Unknown": 42,
-    "On-site": 29,
-    "Hybrid": 7
+    "Unknown": 46,
+    "Hybrid": 11,
+    "On-site": 31
   },
   "city_labels": {
     "New York (label)": 12,
     "Provo": 1,
-    "Ca \u2022 New York": 4,
+    "Oakland": 2,
+    "Ca \u2022 New York": 5,
     "Redmond": 1,
+    "San Francisco": 6,
     "California": 1,
-    "San Francisco": 5,
     "San Mateo": 32,
     "Chicago": 2,
     "Illinois": 1,
     "Denver": 1,
     "Bay Area": 1
   },
-  "city_missing": 22,
+  "city_missing": 28,
   "structured_experience": {
-    "Unknown/nonpositive": 71,
+    "Unknown/nonpositive": 76,
     "6.0": 1,
+    "5.0": 3,
     "3.0": 5,
     "2.0": 2,
+    "7.0": 1,
     "4.0": 1,
+    "1.0": 1,
     "8.0": 1
   },
   "salary_source_status": {
     "Combined": {
-      "stored_body_text_match": 22,
-      "stored_salary_field_match": 31,
-      "excluded_structural_gate": 28
+      "stored_body_text_match": 23,
+      "stored_salary_field_match": 34,
+      "excluded_structural_gate": 34
     },
     "Direct": {
-      "excluded_structural_gate": 13,
-      "stored_salary_field_match": 14,
-      "stored_body_text_match": 6
+      "excluded_structural_gate": 12,
+      "stored_salary_field_match": 12,
+      "stored_body_text_match": 4
     },
     "Adjacent": {
-      "stored_body_text_match": 16,
-      "stored_salary_field_match": 17,
-      "excluded_structural_gate": 15
+      "stored_body_text_match": 19,
+      "stored_salary_field_match": 22,
+      "excluded_structural_gate": 22
     },
     "Latest link": {
-      "stored_body_text_match": 19,
-      "stored_salary_field_match": 28,
-      "excluded_structural_gate": 22
+      "stored_body_text_match": 20,
+      "stored_salary_field_match": 30,
+      "excluded_structural_gate": 27
     }
   },
   "salary_stats": {
     "Combined": {
-      "n": 53,
-      "median": 241340.0,
-      "mean": 219319.43
+      "n": 57,
+      "median": 216000.0,
+      "mean": 214472.46
     },
     "Direct": {
-      "n": 20,
-      "median": 242525.0,
-      "mean": 221582.0
+      "n": 16,
+      "median": 246262.5,
+      "mean": 236313.44
     },
     "Adjacent": {
-      "n": 33,
-      "median": 213000.0,
-      "mean": 217948.18
+      "n": 41,
+      "median": 207545.0,
+      "mean": 205949.15
     },
     "Latest link": {
-      "n": 47,
-      "median": 235000.0,
-      "mean": 215352.61
+      "n": 50,
+      "median": 214500.0,
+      "mean": 211551.45
     }
   },
   "salary_bins": {
     "Combined": {
-      "Under $100k": 2,
-      "$100k-<150k": 7,
-      "$150k-<200k": 9,
+      "Under $100k": 3,
+      "$100k-<150k": 8,
+      "$150k-<200k": 11,
       "$200k-<250k": 20,
       "$250k-<300k": 11,
       "$300k-<400k": 4,
@@ -172,40 +179,42 @@
     },
     "Direct": {
       "Under $100k": 0,
-      "$100k-<150k": 3,
+      "$100k-<150k": 1,
       "$150k-<200k": 2,
-      "$200k-<250k": 7,
+      "$200k-<250k": 5,
       "$250k-<300k": 8,
       "$300k-<400k": 0,
       "$400k+": 0
     },
     "Adjacent": {
-      "Under $100k": 2,
-      "$100k-<150k": 4,
-      "$150k-<200k": 7,
-      "$200k-<250k": 13,
+      "Under $100k": 3,
+      "$100k-<150k": 7,
+      "$150k-<200k": 9,
+      "$200k-<250k": 15,
       "$250k-<300k": 3,
       "$300k-<400k": 4,
       "$400k+": 0
     },
     "Latest link": {
-      "Under $100k": 2,
+      "Under $100k": 3,
       "$100k-<150k": 6,
-      "$150k-<200k": 9,
+      "$150k-<200k": 11,
       "$200k-<250k": 19,
       "$250k-<300k": 8,
       "$300k-<400k": 3,
       "$400k+": 0
     }
   },
-  "link_groups": 69,
+  "link_groups": 77,
   "missing_links": 1,
   "salary_employer_counts": {
     "Addepar": 1,
     "Air": 1,
     "ClickHouse": 2,
     "Clio": 1,
-    "Figma": 3,
+    "Elastic": 1,
+    "Figma": 4,
+    "Govworx": 1,
     "Notion": 3,
     "Roblox": 27,
     "Smokeball - Legal Software": 1,
@@ -213,60 +222,61 @@
     "Strava": 6,
     "Tekion": 1,
     "Tekion Corp": 1,
+    "Uplight": 1,
     "Wolters Kluwer": 3,
     "RevenueCat": 1,
     "Thunkable": 1
   },
   "salary_excluding_roblox_strava": {
-    "n": 20,
+    "n": 24,
     "median": 156000.0,
-    "mean": 155355.0
+    "mean": 154504.17
   },
   "top_competencies": [
     {
       "competency": "SQL",
       "combined_count": 41,
-      "combined_covered_share": 0.585714,
-      "direct_count": 25,
-      "adjacent_count": 16,
+      "combined_covered_share": 0.539474,
+      "direct_count": 21,
+      "adjacent_count": 20,
       "latest_link_count": 37
     },
     {
       "competency": "Data science",
       "combined_count": 39,
-      "combined_covered_share": 0.557143,
-      "direct_count": 22,
-      "adjacent_count": 17,
+      "combined_covered_share": 0.513158,
+      "direct_count": 18,
+      "adjacent_count": 21,
       "latest_link_count": 34
     },
     {
       "competency": "Python",
       "combined_count": 36,
-      "combined_covered_share": 0.514286,
-      "direct_count": 21,
-      "adjacent_count": 15,
+      "combined_covered_share": 0.473684,
+      "direct_count": 19,
+      "adjacent_count": 17,
       "latest_link_count": 33
     },
     {
       "competency": "Data engineering",
       "combined_count": 32,
-      "combined_covered_share": 0.457143,
-      "direct_count": 19,
-      "adjacent_count": 13,
+      "combined_covered_share": 0.421053,
+      "direct_count": 16,
+      "adjacent_count": 16,
       "latest_link_count": 27
     },
     {
       "competency": "Causal inference",
       "combined_count": 26,
-      "combined_covered_share": 0.371429,
-      "direct_count": 13,
-      "adjacent_count": 13,
+      "combined_covered_share": 0.342105,
+      "direct_count": 12,
+      "adjacent_count": 14,
       "latest_link_count": 22
     },
     {
       "competency": "Statistical analysis and modeling",
       "combined_count": 26,
-      "combined_covered_share": 0.371429,
+      "combined_covered_share": 0.342105,
       "direct_count": 14,
       "adjacent_count": 12,
       "latest_link_count": 23
@@ -274,43 +284,51 @@
     {
       "competency": "Machine learning",
       "combined_count": 21,
-      "combined_covered_share": 0.3,
-      "direct_count": 9,
-      "adjacent_count": 12,
+      "combined_covered_share": 0.276316,
+      "direct_count": 8,
+      "adjacent_count": 13,
       "latest_link_count": 18
     },
     {
       "competency": "Experimentation and A/B testing",
       "combined_count": 18,
-      "combined_covered_share": 0.257143,
-      "direct_count": 10,
-      "adjacent_count": 8,
+      "combined_covered_share": 0.236842,
+      "direct_count": 8,
+      "adjacent_count": 10,
       "latest_link_count": 16
     },
     {
       "competency": "Product analytics and strategy",
       "combined_count": 16,
-      "combined_covered_share": 0.228571,
-      "direct_count": 12,
-      "adjacent_count": 4,
+      "combined_covered_share": 0.210526,
+      "direct_count": 10,
+      "adjacent_count": 6,
       "latest_link_count": 12
     },
     {
       "competency": "BI and visualization",
       "combined_count": 12,
-      "combined_covered_share": 0.171429,
-      "direct_count": 9,
-      "adjacent_count": 3,
+      "combined_covered_share": 0.157895,
+      "direct_count": 6,
+      "adjacent_count": 6,
       "latest_link_count": 10
+    },
+    {
+      "competency": "Tableau",
+      "combined_count": 7,
+      "combined_covered_share": 0.092105,
+      "direct_count": 2,
+      "adjacent_count": 5,
+      "latest_link_count": 5
     },
     {
       "competency": "Excel",
       "combined_count": 6,
-      "combined_covered_share": 0.085714,
+      "combined_covered_share": 0.078947,
       "direct_count": 1,
       "adjacent_count": 5,
       "latest_link_count": 5
     }
   ],
-  "policy": "Reviewed legacy-subset source records are the main descriptive population, direct and adjacent strata retained. One missing URL excluded from link sensitivity; links are not vacancies. Adjacent salaries audited against stored source, not live employers. Comparable experience uses positive structured values for all; manual direct experience remains separate. Adjacent title families are descriptive, not proof of direct product analytics."
+  "policy": "Expanded 91 source records are the main descriptive population, direct and adjacent strata retained. One missing URL excluded from link sensitivity; links are not vacancies. Adjacent salaries audited against stored source, not live employers. Comparable experience uses positive structured values for all; manual direct experience remains separate. Adjacent title families are descriptive, not proof of direct product analytics."
 }

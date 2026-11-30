@@ -1,18 +1,18 @@
 view,scenario,scoreable,common_with_default,comparable_pairs,concordant_pairs,pair_order_agreement,top_segment,top_comparison_meaningful
-Combined,Default 50-30-20,6,6,15,15,1.0,Direct: Product / Growth,yes
-Combined,Accessibility emphasis,6,6,15,15,1.0,Direct: Product / Growth,yes
-Combined,Opportunity emphasis,6,6,15,15,1.0,Direct: Product / Growth,yes
-Combined,Benefits emphasis within 20%,6,6,15,11,0.733333,Direct: Product / Growth,yes
-Combined,Employment 60-25-15 sensitivity,6,6,15,13,0.866667,Direct: Product / Growth,yes
-Combined,Development 40-40-20 sensitivity,6,6,15,14,0.933333,Direct: Product / Growth,yes
-Combined,Strict skill mentions >=2,6,6,15,14,0.933333,Direct: Product / Growth,yes
-Latest link,Default 50-30-20,3,3,3,3,1.0,Direct: Product / Growth,yes
-Latest link,Accessibility emphasis,3,3,3,3,1.0,Direct: Product / Growth,yes
-Latest link,Opportunity emphasis,3,3,3,3,1.0,Direct: Product / Growth,yes
-Latest link,Benefits emphasis within 20%,3,3,3,3,1.0,Direct: Product / Growth,yes
-Latest link,Employment 60-25-15 sensitivity,3,3,3,3,1.0,Direct: Product / Growth,yes
-Latest link,Development 40-40-20 sensitivity,3,3,3,2,0.666667,Direct: Product / Growth,yes
-Latest link,Strict skill mentions >=2,3,3,3,3,1.0,Direct: Product / Growth,yes
+Combined,Default 50-30-20,7,7,21,21,1.0,Direct: Product / Growth,yes
+Combined,Accessibility emphasis,7,7,21,18,0.857143,Direct: Product / Growth,yes
+Combined,Opportunity emphasis,7,7,21,20,0.952381,Direct: Product / Growth,yes
+Combined,Benefits emphasis within 20%,7,7,21,19,0.904762,Direct: Product / Growth,yes
+Combined,Employment 60-25-15 sensitivity,7,7,21,20,0.952381,Direct: Product / Growth,yes
+Combined,Development 40-40-20 sensitivity,7,7,21,19,0.904762,Direct: Product / Growth,yes
+Combined,Strict skill mentions >=2,6,6,15,15,1.0,Direct: Product / Growth,yes
+Latest link,Default 50-30-20,6,6,15,14,0.933333,Direct: Product / Growth,yes
+Latest link,Accessibility emphasis,6,6,15,12,0.8,Direct: Product / Growth,yes
+Latest link,Opportunity emphasis,6,6,15,14,0.933333,Direct: Product / Growth,yes
+Latest link,Benefits emphasis within 20%,6,6,15,13,0.866667,Direct: Product / Growth,yes
+Latest link,Employment 60-25-15 sensitivity,6,6,15,15,1.0,Direct: Product / Growth,yes
+Latest link,Development 40-40-20 sensitivity,6,6,15,14,0.933333,Direct: Product / Growth,yes
+Latest link,Strict skill mentions >=2,5,5,10,10,1.0,Direct: Product / Growth,yes
 Exclude Roblox and Strava,Default 50-30-20,1,1,0,0,,,no
 Exclude Roblox and Strava,Accessibility emphasis,1,1,0,0,,,no
 Exclude Roblox and Strava,Opportunity emphasis,1,1,0,0,,,no

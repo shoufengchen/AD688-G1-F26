@@ -1,67 +1,67 @@
 min_mentions,from_family,to_family,cosine
 1,Adjacent: Business / Marketing / Operations,Adjacent: Business / Marketing / Operations,1.0
-1,Adjacent: Business / Marketing / Operations,Adjacent: Data Science / Platform,0.29970746
-1,Adjacent: Business / Marketing / Operations,Adjacent: Finance / Compensation,0.77898084
-1,Adjacent: Business / Marketing / Operations,Adjacent: People / Workforce,0.69801006
-1,Adjacent: Business / Marketing / Operations,Adjacent: Research,0.62988978
-1,Adjacent: Business / Marketing / Operations,Adjacent: Risk / Security / Compliance,0.57353933
-1,Adjacent: Business / Marketing / Operations,Direct: Business Data / BI,0.69537949
+1,Adjacent: Business / Marketing / Operations,Adjacent: Data Science / Platform,0.43059049
+1,Adjacent: Business / Marketing / Operations,Adjacent: Finance / Compensation,0.78432889
+1,Adjacent: Business / Marketing / Operations,Adjacent: People / Workforce,0.65594873
+1,Adjacent: Business / Marketing / Operations,Adjacent: Research,0.66348568
+1,Adjacent: Business / Marketing / Operations,Adjacent: Risk / Security / Compliance,0.59702231
+1,Adjacent: Business / Marketing / Operations,Direct: Business Data / BI,0.80913718
 1,Adjacent: Business / Marketing / Operations,Direct: Experimentation,
-1,Adjacent: Business / Marketing / Operations,Direct: Product / Growth,0.69231664
-1,Adjacent: Data Science / Platform,Adjacent: Business / Marketing / Operations,0.29970746
+1,Adjacent: Business / Marketing / Operations,Direct: Product / Growth,0.76753618
+1,Adjacent: Data Science / Platform,Adjacent: Business / Marketing / Operations,0.43059049
 1,Adjacent: Data Science / Platform,Adjacent: Data Science / Platform,1.0
-1,Adjacent: Data Science / Platform,Adjacent: Finance / Compensation,0.3416009
-1,Adjacent: Data Science / Platform,Adjacent: People / Workforce,0.07590721
-1,Adjacent: Data Science / Platform,Adjacent: Research,0.49639728
-1,Adjacent: Data Science / Platform,Adjacent: Risk / Security / Compliance,0.46948553
-1,Adjacent: Data Science / Platform,Direct: Business Data / BI,0.30641294
+1,Adjacent: Data Science / Platform,Adjacent: Finance / Compensation,0.38207085
+1,Adjacent: Data Science / Platform,Adjacent: People / Workforce,0.12191014
+1,Adjacent: Data Science / Platform,Adjacent: Research,0.5360016
+1,Adjacent: Data Science / Platform,Adjacent: Risk / Security / Compliance,0.51245299
+1,Adjacent: Data Science / Platform,Direct: Business Data / BI,0.20131055
 1,Adjacent: Data Science / Platform,Direct: Experimentation,
-1,Adjacent: Data Science / Platform,Direct: Product / Growth,0.76347192
-1,Adjacent: Finance / Compensation,Adjacent: Business / Marketing / Operations,0.77898084
-1,Adjacent: Finance / Compensation,Adjacent: Data Science / Platform,0.3416009
+1,Adjacent: Data Science / Platform,Direct: Product / Growth,0.79240594
+1,Adjacent: Finance / Compensation,Adjacent: Business / Marketing / Operations,0.78432889
+1,Adjacent: Finance / Compensation,Adjacent: Data Science / Platform,0.38207085
 1,Adjacent: Finance / Compensation,Adjacent: Finance / Compensation,1.0
 1,Adjacent: Finance / Compensation,Adjacent: People / Workforce,0.65593605
 1,Adjacent: Finance / Compensation,Adjacent: Research,0.78482497
 1,Adjacent: Finance / Compensation,Adjacent: Risk / Security / Compliance,0.66697297
-1,Adjacent: Finance / Compensation,Direct: Business Data / BI,0.70014004
+1,Adjacent: Finance / Compensation,Direct: Business Data / BI,0.60024505
 1,Adjacent: Finance / Compensation,Direct: Experimentation,
-1,Adjacent: Finance / Compensation,Direct: Product / Growth,0.79067546
-1,Adjacent: People / Workforce,Adjacent: Business / Marketing / Operations,0.69801006
-1,Adjacent: People / Workforce,Adjacent: Data Science / Platform,0.07590721
+1,Adjacent: Finance / Compensation,Direct: Product / Growth,0.79218096
+1,Adjacent: People / Workforce,Adjacent: Business / Marketing / Operations,0.65594873
+1,Adjacent: People / Workforce,Adjacent: Data Science / Platform,0.12191014
 1,Adjacent: People / Workforce,Adjacent: Finance / Compensation,0.65593605
 1,Adjacent: People / Workforce,Adjacent: People / Workforce,1.0
 1,Adjacent: People / Workforce,Adjacent: Research,0.79559225
 1,Adjacent: People / Workforce,Adjacent: Risk / Security / Compliance,0.6761234
-1,Adjacent: People / Workforce,Direct: Business Data / BI,0.53674504
+1,Adjacent: People / Workforce,Direct: Business Data / BI,0.5976143
 1,Adjacent: People / Workforce,Direct: Experimentation,
-1,Adjacent: People / Workforce,Direct: Product / Growth,0.63295947
-1,Adjacent: Research,Adjacent: Business / Marketing / Operations,0.62988978
-1,Adjacent: Research,Adjacent: Data Science / Platform,0.49639728
+1,Adjacent: People / Workforce,Direct: Product / Growth,0.62340025
+1,Adjacent: Research,Adjacent: Business / Marketing / Operations,0.66348568
+1,Adjacent: Research,Adjacent: Data Science / Platform,0.5360016
 1,Adjacent: Research,Adjacent: Finance / Compensation,0.78482497
 1,Adjacent: Research,Adjacent: People / Workforce,0.79559225
 1,Adjacent: Research,Adjacent: Research,1.0
 1,Adjacent: Research,Adjacent: Risk / Security / Compliance,0.88252261
-1,Adjacent: Research,Direct: Business Data / BI,0.53783159
+1,Adjacent: Research,Direct: Business Data / BI,0.48536267
 1,Adjacent: Research,Direct: Experimentation,
-1,Adjacent: Research,Direct: Product / Growth,0.8899007
-1,Adjacent: Risk / Security / Compliance,Adjacent: Business / Marketing / Operations,0.57353933
-1,Adjacent: Risk / Security / Compliance,Adjacent: Data Science / Platform,0.46948553
+1,Adjacent: Research,Direct: Product / Growth,0.88875231
+1,Adjacent: Risk / Security / Compliance,Adjacent: Business / Marketing / Operations,0.59702231
+1,Adjacent: Risk / Security / Compliance,Adjacent: Data Science / Platform,0.51245299
 1,Adjacent: Risk / Security / Compliance,Adjacent: Finance / Compensation,0.66697297
 1,Adjacent: Risk / Security / Compliance,Adjacent: People / Workforce,0.6761234
 1,Adjacent: Risk / Security / Compliance,Adjacent: Research,0.88252261
 1,Adjacent: Risk / Security / Compliance,Adjacent: Risk / Security / Compliance,1.0
-1,Adjacent: Risk / Security / Compliance,Direct: Business Data / BI,0.4330127
+1,Adjacent: Risk / Security / Compliance,Direct: Business Data / BI,0.35355339
 1,Adjacent: Risk / Security / Compliance,Direct: Experimentation,
-1,Adjacent: Risk / Security / Compliance,Direct: Product / Growth,0.75994139
-1,Direct: Business Data / BI,Adjacent: Business / Marketing / Operations,0.69537949
-1,Direct: Business Data / BI,Adjacent: Data Science / Platform,0.30641294
-1,Direct: Business Data / BI,Adjacent: Finance / Compensation,0.70014004
-1,Direct: Business Data / BI,Adjacent: People / Workforce,0.53674504
-1,Direct: Business Data / BI,Adjacent: Research,0.53783159
-1,Direct: Business Data / BI,Adjacent: Risk / Security / Compliance,0.4330127
+1,Adjacent: Risk / Security / Compliance,Direct: Product / Growth,0.74725918
+1,Direct: Business Data / BI,Adjacent: Business / Marketing / Operations,0.80913718
+1,Direct: Business Data / BI,Adjacent: Data Science / Platform,0.20131055
+1,Direct: Business Data / BI,Adjacent: Finance / Compensation,0.60024505
+1,Direct: Business Data / BI,Adjacent: People / Workforce,0.5976143
+1,Direct: Business Data / BI,Adjacent: Research,0.48536267
+1,Direct: Business Data / BI,Adjacent: Risk / Security / Compliance,0.35355339
 1,Direct: Business Data / BI,Direct: Business Data / BI,1.0
 1,Direct: Business Data / BI,Direct: Experimentation,
-1,Direct: Business Data / BI,Direct: Product / Growth,0.67720474
+1,Direct: Business Data / BI,Direct: Product / Growth,0.57952675
 1,Direct: Experimentation,Adjacent: Business / Marketing / Operations,
 1,Direct: Experimentation,Adjacent: Data Science / Platform,
 1,Direct: Experimentation,Adjacent: Finance / Compensation,
@@ -71,60 +71,60 @@ min_mentions,from_family,to_family,cosine
 1,Direct: Experimentation,Direct: Business Data / BI,
 1,Direct: Experimentation,Direct: Experimentation,
 1,Direct: Experimentation,Direct: Product / Growth,
-1,Direct: Product / Growth,Adjacent: Business / Marketing / Operations,0.69231664
-1,Direct: Product / Growth,Adjacent: Data Science / Platform,0.76347192
-1,Direct: Product / Growth,Adjacent: Finance / Compensation,0.79067546
-1,Direct: Product / Growth,Adjacent: People / Workforce,0.63295947
-1,Direct: Product / Growth,Adjacent: Research,0.8899007
-1,Direct: Product / Growth,Adjacent: Risk / Security / Compliance,0.75994139
-1,Direct: Product / Growth,Direct: Business Data / BI,0.67720474
+1,Direct: Product / Growth,Adjacent: Business / Marketing / Operations,0.76753618
+1,Direct: Product / Growth,Adjacent: Data Science / Platform,0.79240594
+1,Direct: Product / Growth,Adjacent: Finance / Compensation,0.79218096
+1,Direct: Product / Growth,Adjacent: People / Workforce,0.62340025
+1,Direct: Product / Growth,Adjacent: Research,0.88875231
+1,Direct: Product / Growth,Adjacent: Risk / Security / Compliance,0.74725918
+1,Direct: Product / Growth,Direct: Business Data / BI,0.57952675
 1,Direct: Product / Growth,Direct: Experimentation,
 1,Direct: Product / Growth,Direct: Product / Growth,1.0
 2,Adjacent: Business / Marketing / Operations,Adjacent: Business / Marketing / Operations,1.0
-2,Adjacent: Business / Marketing / Operations,Adjacent: Data Science / Platform,0.04085889
-2,Adjacent: Business / Marketing / Operations,Adjacent: Finance / Compensation,0.66697297
-2,Adjacent: Business / Marketing / Operations,Adjacent: People / Workforce,0.68599434
-2,Adjacent: Business / Marketing / Operations,Adjacent: Research,0.63960215
+2,Adjacent: Business / Marketing / Operations,Adjacent: Data Science / Platform,0.43059049
+2,Adjacent: Business / Marketing / Operations,Adjacent: Finance / Compensation,0.78432889
+2,Adjacent: Business / Marketing / Operations,Adjacent: People / Workforce,0.5802014
+2,Adjacent: Business / Marketing / Operations,Adjacent: Research,0.67885645
 2,Adjacent: Business / Marketing / Operations,Adjacent: Risk / Security / Compliance,
-2,Adjacent: Business / Marketing / Operations,Direct: Business Data / BI,0.51052747
+2,Adjacent: Business / Marketing / Operations,Direct: Business Data / BI,0.4975186
 2,Adjacent: Business / Marketing / Operations,Direct: Experimentation,
-2,Adjacent: Business / Marketing / Operations,Direct: Product / Growth,0.50675055
-2,Adjacent: Data Science / Platform,Adjacent: Business / Marketing / Operations,0.04085889
+2,Adjacent: Business / Marketing / Operations,Direct: Product / Growth,0.76296077
+2,Adjacent: Data Science / Platform,Adjacent: Business / Marketing / Operations,0.43059049
 2,Adjacent: Data Science / Platform,Adjacent: Data Science / Platform,1.0
-2,Adjacent: Data Science / Platform,Adjacent: Finance / Compensation,0.32206645
-2,Adjacent: Data Science / Platform,Adjacent: People / Workforce,0.04204345
-2,Adjacent: Data Science / Platform,Adjacent: Research,0.22648977
+2,Adjacent: Data Science / Platform,Adjacent: Finance / Compensation,0.38207085
+2,Adjacent: Data Science / Platform,Adjacent: People / Workforce,0.12368995
+2,Adjacent: Data Science / Platform,Adjacent: Research,0.29944058
 2,Adjacent: Data Science / Platform,Adjacent: Risk / Security / Compliance,
-2,Adjacent: Data Science / Platform,Direct: Business Data / BI,0.28011445
+2,Adjacent: Data Science / Platform,Direct: Business Data / BI,0.0
 2,Adjacent: Data Science / Platform,Direct: Experimentation,
-2,Adjacent: Data Science / Platform,Direct: Product / Growth,0.74538958
-2,Adjacent: Finance / Compensation,Adjacent: Business / Marketing / Operations,0.66697297
-2,Adjacent: Finance / Compensation,Adjacent: Data Science / Platform,0.32206645
+2,Adjacent: Data Science / Platform,Direct: Product / Growth,0.79263626
+2,Adjacent: Finance / Compensation,Adjacent: Business / Marketing / Operations,0.78432889
+2,Adjacent: Finance / Compensation,Adjacent: Data Science / Platform,0.38207085
 2,Adjacent: Finance / Compensation,Adjacent: Finance / Compensation,1.0
 2,Adjacent: Finance / Compensation,Adjacent: People / Workforce,0.66551226
 2,Adjacent: Finance / Compensation,Adjacent: Research,0.77563153
 2,Adjacent: Finance / Compensation,Adjacent: Risk / Security / Compliance,
-2,Adjacent: Finance / Compensation,Direct: Business Data / BI,0.63679422
+2,Adjacent: Finance / Compensation,Direct: Business Data / BI,0.0
 2,Adjacent: Finance / Compensation,Direct: Experimentation,
-2,Adjacent: Finance / Compensation,Direct: Product / Growth,0.7828518
-2,Adjacent: People / Workforce,Adjacent: Business / Marketing / Operations,0.68599434
-2,Adjacent: People / Workforce,Adjacent: Data Science / Platform,0.04204345
+2,Adjacent: Finance / Compensation,Direct: Product / Growth,0.78363913
+2,Adjacent: People / Workforce,Adjacent: Business / Marketing / Operations,0.5802014
+2,Adjacent: People / Workforce,Adjacent: Data Science / Platform,0.12368995
 2,Adjacent: People / Workforce,Adjacent: Finance / Compensation,0.66551226
 2,Adjacent: People / Workforce,Adjacent: People / Workforce,1.0
 2,Adjacent: People / Workforce,Adjacent: Research,0.87752691
 2,Adjacent: People / Workforce,Adjacent: Risk / Security / Compliance,
-2,Adjacent: People / Workforce,Direct: Business Data / BI,0.37523459
+2,Adjacent: People / Workforce,Direct: Business Data / BI,0.0
 2,Adjacent: People / Workforce,Direct: Experimentation,
-2,Adjacent: People / Workforce,Direct: Product / Growth,0.62346327
-2,Adjacent: Research,Adjacent: Business / Marketing / Operations,0.63960215
-2,Adjacent: Research,Adjacent: Data Science / Platform,0.22648977
+2,Adjacent: People / Workforce,Direct: Product / Growth,0.61614451
+2,Adjacent: Research,Adjacent: Business / Marketing / Operations,0.67885645
+2,Adjacent: Research,Adjacent: Data Science / Platform,0.29944058
 2,Adjacent: Research,Adjacent: Finance / Compensation,0.77563153
 2,Adjacent: Research,Adjacent: People / Workforce,0.87752691
 2,Adjacent: Research,Adjacent: Research,1.0
 2,Adjacent: Research,Adjacent: Risk / Security / Compliance,
-2,Adjacent: Research,Direct: Business Data / BI,0.40428077
+2,Adjacent: Research,Direct: Business Data / BI,0.0
 2,Adjacent: Research,Direct: Experimentation,
-2,Adjacent: Research,Direct: Product / Growth,0.75627706
+2,Adjacent: Research,Direct: Product / Growth,0.74540523
 2,Adjacent: Risk / Security / Compliance,Adjacent: Business / Marketing / Operations,
 2,Adjacent: Risk / Security / Compliance,Adjacent: Data Science / Platform,
 2,Adjacent: Risk / Security / Compliance,Adjacent: Finance / Compensation,
@@ -134,15 +134,15 @@ min_mentions,from_family,to_family,cosine
 2,Adjacent: Risk / Security / Compliance,Direct: Business Data / BI,
 2,Adjacent: Risk / Security / Compliance,Direct: Experimentation,
 2,Adjacent: Risk / Security / Compliance,Direct: Product / Growth,
-2,Direct: Business Data / BI,Adjacent: Business / Marketing / Operations,0.51052747
-2,Direct: Business Data / BI,Adjacent: Data Science / Platform,0.28011445
-2,Direct: Business Data / BI,Adjacent: Finance / Compensation,0.63679422
-2,Direct: Business Data / BI,Adjacent: People / Workforce,0.37523459
-2,Direct: Business Data / BI,Adjacent: Research,0.40428077
+2,Direct: Business Data / BI,Adjacent: Business / Marketing / Operations,0.4975186
+2,Direct: Business Data / BI,Adjacent: Data Science / Platform,0.0
+2,Direct: Business Data / BI,Adjacent: Finance / Compensation,0.0
+2,Direct: Business Data / BI,Adjacent: People / Workforce,0.0
+2,Direct: Business Data / BI,Adjacent: Research,0.0
 2,Direct: Business Data / BI,Adjacent: Risk / Security / Compliance,
 2,Direct: Business Data / BI,Direct: Business Data / BI,1.0
 2,Direct: Business Data / BI,Direct: Experimentation,
-2,Direct: Business Data / BI,Direct: Product / Growth,0.62026142
+2,Direct: Business Data / BI,Direct: Product / Growth,0.09644856
 2,Direct: Experimentation,Adjacent: Business / Marketing / Operations,
 2,Direct: Experimentation,Adjacent: Data Science / Platform,
 2,Direct: Experimentation,Adjacent: Finance / Compensation,
@@ -152,12 +152,12 @@ min_mentions,from_family,to_family,cosine
 2,Direct: Experimentation,Direct: Business Data / BI,
 2,Direct: Experimentation,Direct: Experimentation,
 2,Direct: Experimentation,Direct: Product / Growth,
-2,Direct: Product / Growth,Adjacent: Business / Marketing / Operations,0.50675055
-2,Direct: Product / Growth,Adjacent: Data Science / Platform,0.74538958
-2,Direct: Product / Growth,Adjacent: Finance / Compensation,0.7828518
-2,Direct: Product / Growth,Adjacent: People / Workforce,0.62346327
-2,Direct: Product / Growth,Adjacent: Research,0.75627706
+2,Direct: Product / Growth,Adjacent: Business / Marketing / Operations,0.76296077
+2,Direct: Product / Growth,Adjacent: Data Science / Platform,0.79263626
+2,Direct: Product / Growth,Adjacent: Finance / Compensation,0.78363913
+2,Direct: Product / Growth,Adjacent: People / Workforce,0.61614451
+2,Direct: Product / Growth,Adjacent: Research,0.74540523
 2,Direct: Product / Growth,Adjacent: Risk / Security / Compliance,
-2,Direct: Product / Growth,Direct: Business Data / BI,0.62026142
+2,Direct: Product / Growth,Direct: Business Data / BI,0.09644856
 2,Direct: Product / Growth,Direct: Experimentation,
 2,Direct: Product / Growth,Direct: Product / Growth,1.0

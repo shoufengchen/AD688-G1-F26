@@ -1,10 +1,10 @@
 family,records,status,accessibility_weighted_points,opportunity_weighted_points,diversity_weighted_points,transferability_weighted_points,compensation_weighted_points,flexibility_weighted_points,default_score,employment_points,development_points,benefit_points
-Adjacent: Business / Marketing / Operations,7,eligible,3.571429,4.5,8.163265,18.719244,0.75,3.333333,39.037271,16.234694,18.719244,4.083333
-Adjacent: Data Science / Platform,18,eligible,1.388889,12.0,3.827161,11.7985,12.591375,1.0,42.605924,17.21605,11.7985,13.591375
-Adjacent: Finance / Compensation,8,eligible,3.125,5.25,7.5,20.224848,2.0625,0.0,38.162348,15.875,20.224848,2.0625
-Adjacent: People / Workforce,6,insufficient_accessibility,,4.5,5.0,17.448315,6.507,1.25,,,17.448315,7.757
-Adjacent: Research,5,eligible,0.0,3.75,7.2,21.501254,8.2125,0.0,40.663754,10.95,21.501254,8.2125
-Adjacent: Risk / Security / Compliance,4,fewer_than_5_postings,0.0,2.25,0.0,19.121134,11.10075,0.0,,2.25,19.121134,11.10075
-Direct: Business Data / BI,7,eligible,0.0,3.75,8.163265,16.6574,0.698437,5.0,34.269102,11.913265,16.6574,5.698437
-Direct: Experimentation,2,fewer_than_5_postings; insufficient_accessibility; insufficient_transferability; insufficient_compensation; insufficient_flexibility,,0.75,0.0,,,,,,,
-Direct: Product / Growth,24,eligible,1.041667,15.0,6.840278,22.313444,10.689375,1.0,56.884764,22.881945,22.313444,11.689375
+Adjacent: Business / Marketing / Operations,12,eligible,2.272727,7.5,8.333333,20.177355,0.75,2.5,41.533415,18.10606,20.177355,3.25
+Adjacent: Data Science / Platform,19,eligible,1.785714,14.166667,4.432133,12.757468,12.591375,1.363636,47.096993,20.384514,12.757468,13.955011
+Adjacent: Finance / Compensation,8,eligible,3.571429,5.833333,7.5,19.999542,2.0625,0.0,38.966804,16.904762,19.999542,2.0625
+Adjacent: People / Workforce,7,eligible,8.333333,5.833333,5.714286,17.685108,5.916,1.0,44.48206,19.880952,17.685108,6.916
+Adjacent: Research,5,eligible,0.0,4.166667,7.2,21.58518,8.2125,0.0,41.164347,11.366667,21.58518,8.2125
+Adjacent: Risk / Security / Compliance,12,eligible,2.272727,7.5,7.638889,19.011029,6.892125,2.857143,46.171913,17.411616,19.011029,9.749268
+Direct: Business Data / BI,5,insufficient_accessibility; insufficient_compensation,,3.333333,7.2,15.543214,,5.0,,,15.543214,
+Direct: Experimentation,2,fewer_than_5_postings; insufficient_accessibility; insufficient_transferability; insufficient_compensation; insufficient_flexibility,,0.833333,0.0,,,,,,,
+Direct: Product / Growth,21,eligible,2.777778,15.0,6.621315,22.247407,10.689375,0.555556,57.89143,24.399093,22.247407,11.244931
