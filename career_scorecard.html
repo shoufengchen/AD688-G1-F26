@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d18862ec1e69272cb98cecd81d632842.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-951b37de519d3fdd217480ab2f78e28a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -259,6 +259,11 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+<ul>
+<li><strong>Employment (50%).</strong> Accessibility (25%) pairs the reviewed 1–2 year experience signal with a title check. Observed opportunities (15%) count distinct canonical posting links against the fixed maximum of 18. Employer diversity (10%) gives more credit when postings are spread across employers.</li>
+<li><strong>Development (30%).</strong> First build a profile from the frequency of the mapped competencies. Then compare it with each other eligible career profile using cosine similarity and average those comparisons. The resulting skill-overlap measure receives the full 30%.</li>
+<li><strong>Benefits (20%).</strong> Compensation (15%) uses the median reconciled annual advertised pay midpoint, scaled between $100,000 and $300,000. Work flexibility (5%) uses the share of hybrid or remote postings among records with a known work arrangement.</li>
+</ul>
 <p><strong>Score = 0.25A + 0.15O + 0.10D + 0.30T + 0.15S + 0.05F.</strong></p>
 <p>These are descriptive proxies, not hiring probabilities. Only eight records meet the short-experience/title screen; some years are preferred, domain-specific or degree-conditional. They span eight links and eight employer labels, and five have reconciled pay. Overall opportunities include senior roles. Employer diversity uses source labels, not consolidated corporate parents. Compensation measures advertised all-career pay, not graduate starting pay. Flexibility is conditional on known modes, not a personal preference. The weights and pay anchors are analyst-selected planning choices.</p>
 <p>A composite requires at least five source records and three reviewed numeric experience, salary, work-mode and skill-covered records, plus a nonzero mapped skill vector. Missing dimensions are blank, not zero; there is no reweighting over missing criteria. These are descriptive minimum gates, not statistical confidence guarantees.</p>
@@ -636,7 +641,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="interactive-preference-explorer" class="level2">
 <h2 class="anchored" data-anchor-id="interactive-preference-explorer"><span class="numbered-title"><span>6. </span><span>Interactive preference explorer</span></span></h2>
-<p>Adjust all six weights or select a sample view. Weights normalize by their positive total; the agreed default is 50/30/20. An all-zero selection produces no ranking. Fixed evidence gates remain in effect even with zero weight on a criterion. No individual data is used.</p>
+<p>Use the six sliders to explore your preferences, or select a different sample view. Reset restores the report defaults (25%, 15%, 10%, 30%, 15%, and 5%). Weights normalize by their positive total; the agreed default is 50/30/20. An all-zero selection produces no ranking. Fixed evidence gates remain in effect even with zero weight on a criterion. No individual data is used.</p>
 <div id="mcda-explorer">
 <label for="mcda-view"><strong>Sample view</strong></label>
 <select id="mcda-view" class="form-select mb-3"><option>Combined</option><option>Latest link</option><option>Exclude Roblox and Strava</option></select>

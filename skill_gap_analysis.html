@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d18862ec1e69272cb98cecd81d632842.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-951b37de519d3fdd217480ab2f78e28a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -166,7 +166,10 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#current-reviewed-skill-benchmark" id="toc-current-reviewed-skill-benchmark" class="nav-link active" data-scroll-target="#current-reviewed-skill-benchmark"><span class="numbered-title"><span>1. </span><span>Market skill benchmark</span></span></a></li>
+  <li><a href="#current-reviewed-skill-benchmark" id="toc-current-reviewed-skill-benchmark" class="nav-link active" data-scroll-target="#current-reviewed-skill-benchmark"><span class="numbered-title"><span>1. </span><span>Market skill benchmark</span></span></a>
+  <ul class="collapse">
+  <li><a href="#skills-knowledge-tools" id="toc-skills-knowledge-tools" class="nav-link" data-scroll-target="#skills-knowledge-tools">Skills, knowledge and tools</a></li>
+  </ul></li>
   <li><a href="#expanded-sensitivity-to-employer-and-link-concentration" id="toc-expanded-sensitivity-to-employer-and-link-concentration" class="nav-link" data-scroll-target="#expanded-sensitivity-to-employer-and-link-concentration"><span class="numbered-title"><span>2. </span><span>Employer and link sensitivity</span></span></a></li>
   <li><a href="#direct-stratum-historical-evidence" id="toc-direct-stratum-historical-evidence" class="nav-link" data-scroll-target="#direct-stratum-historical-evidence"><span class="numbered-title"><span>3. </span><span>Historical direct-pathway benchmark</span></span></a></li>
   <li><a href="#team-self-assessment-and-gap-calculation" id="toc-team-self-assessment-and-gap-calculation" class="nav-link" data-scroll-target="#team-self-assessment-and-gap-calculation"><span class="numbered-title"><span>4. </span><span>Team assessment and skill gaps</span></span></a>
@@ -207,6 +210,41 @@ ul.task-list li input[type="checkbox"] {
 <section id="current-reviewed-skill-benchmark" class="level2">
 <h2 class="anchored" data-anchor-id="current-reviewed-skill-benchmark"><span class="numbered-title"><span>1. </span><span>Market skill benchmark</span></span></h2>
 <p>The Step 28 skill benchmark covers 91 strict Full-time source postings: 28 direct and 63 adjacent. <strong>76/91</strong> have extracted skills (83.5%); 65/77 latest-link units have extracted skills. Each label or competency contributes at most once per posting; no missing lists are imputed. The combined benchmark is the general learning-planning input; direct evidence is the target-pathway reference, and adjacent evidence supports comparisons of skill transfer.</p>
+<section id="skills-knowledge-tools" class="level3">
+<h3 class="anchored" data-anchor-id="skills-knowledge-tools">Skills, knowledge and tools</h3>
+<p>Of the 91 records, 76 have extracted competency labels (23 direct and 53 adjacent). The same posting can appear in several rows.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Category</th>
+<th>What it captures</th>
+<th>Observed mentions among 76 labeled postings</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Skills</td>
+<td>Tasks and methods someone can apply</td>
+<td>Data engineering (32), statistical analysis and modeling (26), causal inference (26), experimentation (18), BI and visualization (12)</td>
+</tr>
+<tr class="even">
+<td>Knowledge</td>
+<td>Domains and concepts someone should understand</td>
+<td>Data science (39), machine learning (21), product analytics and strategy (16)</td>
+</tr>
+<tr class="odd">
+<td>Tools</td>
+<td>Languages and software someone can use</td>
+<td>SQL (41), Python (36), Tableau (7), Excel (6)</td>
+</tr>
+</tbody>
+</table>
+<p>Each label is grouped by its main emphasis for reporting. Broad labels can cover more than one category. The counts show mentions in extracted data. Tableau remains a subset of BI in the weighted benchmark.</p>
 <p><img src="figures/expanded_scope/skills.svg" class="img-fluid"></p>
 <table class="caption-top table">
 <colgroup>
@@ -316,6 +354,7 @@ ul.task-list li input[type="checkbox"] {
 <p>The 11 scored learning competencies retain a proposed intermediate target of 3. The active weighted gap now uses <strong>combined competency counts</strong>, normalized across the 11 scored groups; the direct-only benchmark remains an alternative for direct-career planning. Tableau is still a BI subset and not separately weighted. The three-member skill-gap analysis is complete, with all 33 submitted ratings confirmed unchanged.</p>
 <p><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_competency_benchmark.csv">Expanded skill benchmark</a> | <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_raw_skills.csv">Expanded raw skill labels</a></p>
 <hr>
+</section>
 </section>
 <section id="expanded-sensitivity-to-employer-and-link-concentration" class="level2">
 <h2 class="anchored" data-anchor-id="expanded-sensitivity-to-employer-and-link-concentration"><span class="numbered-title"><span>2. </span><span>Employer and link sensitivity</span></span></h2>
@@ -596,35 +635,41 @@ ul.task-list li input[type="checkbox"] {
 </table>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Member</th>
-<th>Core-priority learning plan</th>
-<th>Evidence of completion</th>
+<th>Career direction to explore</th>
+<th>First learning priorities</th>
+<th>Portfolio evidence</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>A</td>
-<td>SQL joins, CTEs and window functions; Spark data pipeline; product funnel/retention metrics</td>
-<td>Tested SQL queries, a validated Parquet pipeline and a KPI notebook.</td>
+<td>Product &amp; Data Analytics with a product or growth focus</td>
+<td>SQL joins and window functions, data pipelines, funnel and retention metrics</td>
+<td>A validated pipeline and a SQL notebook that explains where users drop off</td>
 </tr>
 <tr class="even">
 <td>B</td>
-<td>SQL analytical queries; data engineering; causal reasoning</td>
-<td>Reproducible pipeline, SQL case and an experiment-design memo explaining confounding.</td>
+<td>Product &amp; Data Analytics with an experimentation focus</td>
+<td>Analytical SQL, data engineering, and causal inference</td>
+<td>A reproducible pipeline and an experiment-design memo explaining potential confounders</td>
 </tr>
 <tr class="odd">
 <td>C</td>
-<td>Python analysis; statistical inference/model diagnostics; machine learning</td>
-<td>Independent Python notebook, evaluated baseline model, and interpretation of uncertainty.</td>
+<td>Product &amp; Data Analytics with a modeling focus</td>
+<td>Python, statistical modeling, and machine learning</td>
+<td>A Python notebook with an evaluated baseline model and an explanation of uncertainty</td>
 </tr>
 </tbody>
 </table>
+<p>A, B, and C are the three pseudonymous members. Each emphasis follows that member’s own gaps weighted by core-pathway demand. All three share the Product &amp; Data Analytics target.</p>
 <p>Member A changes from machine learning to product analytics in the core top three; B and C retain their combined top-three priorities. These are proposed learning activities, not evidence of completed training. See <a href="./career_recommendations.html">Career Recommendations</a> for implementation.</p>
 </section>
 <section id="reproduction" class="level2">
