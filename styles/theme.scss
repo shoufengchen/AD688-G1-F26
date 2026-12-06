@@ -63,6 +63,16 @@ div.callout-note { border-left-color: #6977a9; }
 #mcda-sliders label { display: block; font-size: .9rem; }
 #mcda-sliders strong { float: right; font-weight: 500; }
 #mcda-explorer .form-select { border-radius: 0; min-height: 3rem; }
+#mcda-sliders .form-range::-webkit-slider-runnable-track {
+  background: #7a839c;
+  border-radius: .25rem;
+}
+
+#mcda-sliders .form-range::-moz-range-track {
+  background: #7a839c;
+  border-radius: .25rem;
+}
+
 .form-range::-webkit-slider-thumb { background: #282e50; }
 .form-range::-moz-range-thumb { background: #282e50; }
 .btn { border-radius: 2rem; }
