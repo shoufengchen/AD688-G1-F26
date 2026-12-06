@@ -32,7 +32,7 @@ The 91-record combined and 28-record core benchmarks agree on SQL, data engineer
 
 {{< include _includes/m05_member_priorities.qmd >}}
 
-{{< include _includes/m05_member_plan.qmd >}}
+{{< include _includes/m05_member_career_paths.qmd >}}
 
 ### 4.1 Shared portfolio project {#shared-portfolio-project}
 
@@ -46,6 +46,6 @@ Before applying, independently verify active vacancies, qualifications and fit. 
 
 ## 6. Team contributions {#remaining-review}
 
-Shoufeng Chen focused on cleaning the posting data and presented the sample selection and salary findings. Ethan Meng focused on the Word report and notebooks 04–06, which cover market skills, team skill gaps, and final analytics. Annabella Xu focused on the website, checked that its figures and conclusions agreed with the notebooks and report, and presented the scorecard and recommendations. All three worked together on parts of the analysis, sometimes on one computer.
+{{< include _includes/m05_team_contributions.qmd >}}
 
 [View the contributions and supporting evidence on GitHub](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/M05_TEAM_CONTRIBUTIONS.md).

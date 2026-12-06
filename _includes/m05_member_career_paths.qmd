@@ -1,0 +1,8 @@
+| Member | Career direction to explore | First learning priorities | Portfolio evidence |
+|---|---|---|---|
+| A | Product & Data Analytics with a product or growth focus | SQL joins and window functions, data pipelines, funnel and retention metrics | A validated pipeline and a SQL notebook that explains where users drop off |
+| B | Product & Data Analytics with an experimentation focus | Analytical SQL, data engineering, and causal inference | A reproducible pipeline and an experiment-design memo explaining potential confounders |
+| C | Product & Data Analytics with a modeling focus | Python, statistical modeling, and machine learning | A Python notebook with an evaluated baseline model and an explanation of uncertainty |
+
+
+A, B, and C are the three pseudonymous members. Each emphasis follows that member’s own gaps weighted by core-pathway demand. All three share the Product & Data Analytics target.

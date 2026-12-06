@@ -7,6 +7,10 @@ subtitle: "Market evidence and team learning priorities"
 
 The Step 28 skill benchmark covers 91 strict Full-time source postings: 28 direct and 63 adjacent. **76/91** have extracted skills (83.5%); 65/77 latest-link units have extracted skills. Each label or competency contributes at most once per posting; no missing lists are imputed. The combined benchmark is the general learning-planning input; direct evidence is the target-pathway reference, and adjacent evidence supports comparisons of skill transfer.
 
+### Skills, knowledge and tools {#skills-knowledge-tools}
+
+{{< include _includes/m05_skill_categories.qmd >}}
+
 ![](figures/expanded_scope/skills.svg)
 
 | Competency | Combined count (76 covered) | Direct count (23 covered) | Adjacent count (53 covered) | Latest links (65 covered) |
@@ -76,7 +80,7 @@ The earlier direct-only analysis remains reproducible in [Step 27 outputs](https
 
 {{< include _includes/m05_member_priorities.qmd >}}
 
-{{< include _includes/m05_member_plan.qmd >}}
+{{< include _includes/m05_member_career_paths.qmd >}}
 
 Member A changes from machine learning to product analytics in the core top three; B and C retain their combined top-three priorities. These are proposed learning activities, not evidence of completed training. See [Career Recommendations](career_recommendations.qmd) for implementation.
 

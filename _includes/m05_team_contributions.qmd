@@ -1,0 +1,7 @@
+All three members contributed to the analysis and supplied their own skill ratings. The team completed some work together on one computer.
+
+| Member | Final presentation | Main contribution |
+|---|---|---|
+| Shoufeng Chen | Slides 1–5 | Data cleaning, sample selection and market baseline, including the salary comparison |
+| Ethan Meng | Slides 6–8 | Word report and notebooks 04–06 on market skills, team skill gaps and final analytics |
+| Annabella Xu | Slides 9–11 | Website, consistency checks across notebooks and report, and presentation of the scorecard and recommendations |

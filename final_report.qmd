@@ -64,15 +64,7 @@ The normalized state and separated minimum-degree fields are unpopulated; this d
 
 ## 4.1 Skills, knowledge and tools in the postings
 
-Of the 91 records, 76 have extracted competency labels (23 direct and 53 adjacent). The same posting can appear in several rows.
-
-| Category | What it captures | Observed mentions among 76 labeled postings |
-|---|---|---|
-| Skills | Tasks and methods someone can apply | Data engineering (32), statistical analysis and modeling (26), causal inference (26), experimentation (18), BI and visualization (12) |
-| Knowledge | Domains and concepts someone should understand | Data science (39), machine learning (21), product analytics and strategy (16) |
-| Tools | Languages and software someone can use | SQL (41), Python (36), Tableau (7), Excel (6) |
-
-Each label is grouped by its main emphasis for reporting. Broad labels can cover more than one category. The counts show mentions in extracted data. Tableau remains a subset of BI in the weighted benchmark.
+{{< include _includes/m05_skill_categories.qmd >}}
 
 ![](figures/report/skills.png){fig-alt="Combined skill benchmark with direct and adjacent comparisons" width=100%}
 
@@ -96,9 +88,7 @@ $$Score=0.25A+0.15O+0.10D+0.30T+0.15S+0.05F.$$
 
 ### What goes into each weight
 
-- **Employment (50%).** Accessibility (25%) pairs the reviewed 1–2 year experience signal with a title check. Observed opportunities (15%) count distinct canonical posting links against the fixed maximum of 18. Employer diversity (10%) gives more credit when postings are spread across employers.
-- **Development (30%).** First build a profile from the frequency of the mapped competencies. Then compare it with each other eligible career profile using cosine similarity and average those comparisons. The resulting skill-overlap measure receives the full 30%.
-- **Benefits (20%).** Compensation (15%) uses the median reconciled annual advertised pay midpoint, scaled between $100,000 and $300,000. Work flexibility (5%) uses the share of hybrid or remote postings among records with a known work arrangement.
+{{< include _includes/m05_weight_details.qmd >}}
 
 A composite requires at least five postings and three reviewed numeric experience, reconciled pay, known work-mode and skill-covered records, with a nonzero skill profile. Missing dimensions are not imputed or reweighted. The 100k/300k pay anchors and coverage gates are planning conventions. Full reference vectors and link anchor remain fixed across reduced views; stricter mention sensitivity rebuilds the relevant reference profiles.
 
@@ -132,14 +122,9 @@ This is a bounded, employer-concentrated 2026 posting snapshot. The score does n
 
 Prioritize the core Product/Growth and Business Data/BI search vocabulary while checking real qualifications and currently open listings. Do not equate high score with entry eligibility. Advanced experimentation is a potential specialist goal rather than a supported entry-level market ranking. Data science/platform, business operations, risk/compliance and finance analytics can be explored as comparative alternatives when duties and domain knowledge match.
 
-| Member | Career direction to explore | First learning priorities | Portfolio evidence |
-|---|---|---|---|
-| A | Product & Data Analytics with a product or growth focus | SQL joins and window functions, data pipelines, funnel and retention metrics | A validated pipeline and a SQL notebook that explains where users drop off |
-| B | Product & Data Analytics with an experimentation focus | Analytical SQL, data engineering, and causal inference | A reproducible pipeline and an experiment-design memo explaining potential confounders |
-| C | Product & Data Analytics with a modeling focus | Python, statistical modeling, and machine learning | A Python notebook with an evaluated baseline model and an explanation of uncertainty |
+{{< include _includes/m05_member_career_paths.qmd >}}
 
-
-A, B, and C are the three pseudonymous members. Each emphasis follows that member’s own gaps weighted by core-pathway demand. All three share the Product & Data Analytics target. Independently verify work authorization, required experience, education and job availability before applying.
+Independently verify work authorization, required experience, education and job availability before applying.
 
 # 7. Limitations and next steps
 
@@ -147,13 +132,7 @@ The sample is small, concentrated, bounded in time and not a random or represent
 
 # 8. Team contributions
 
-All three members contributed to the analysis and supplied their own skill ratings. The team completed some work together on one computer.
-
-| Member | Final presentation | Main contribution |
-|---|---|---|
-| Shoufeng Chen | Slides 1–5 | Data cleaning, sample selection and market baseline, including the salary comparison |
-| Ethan Meng | Slides 6–8 | Word report and notebooks 04–06 on market skills, team skill gaps and final analytics |
-| Annabella Xu | Slides 9–11 | Website, consistency checks across notebooks and report, and presentation of the scorecard and recommendations |
+{{< include _includes/m05_team_contributions.qmd >}}
 
 # References
 

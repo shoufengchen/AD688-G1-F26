@@ -11,6 +11,8 @@ Which software-publishing analytics pathways balance immediate employability and
 
 {{< include _includes/m05_scorecard_criteria.qmd >}}
 
+{{< include _includes/m05_weight_details.qmd >}}
+
 **Score = 0.25A + 0.15O + 0.10D + 0.30T + 0.15S + 0.05F.**
 
 These are descriptive proxies, not hiring probabilities. Only eight records meet the short-experience/title screen; some years are preferred, domain-specific or degree-conditional. They span eight links and eight employer labels, and five have reconciled pay. Overall opportunities include senior roles. Employer diversity uses source labels, not consolidated corporate parents. Compensation measures advertised all-career pay, not graduate starting pay. Flexibility is conditional on known modes, not a personal preference. The weights and pay anchors are analyst-selected planning choices.
@@ -82,7 +84,7 @@ The displayed ranges vary only unknown accessibility and flexible-mode assumptio
 
 ## 6. Interactive preference explorer {#interactive-preference-explorer}
 
-Adjust all six weights or select a sample view. Weights normalize by their positive total; the agreed default is 50/30/20. An all-zero selection produces no ranking. Fixed evidence gates remain in effect even with zero weight on a criterion. No individual data is used.
+Use the six sliders to explore your preferences, or select a different sample view. Reset restores the report defaults (25%, 15%, 10%, 30%, 15%, and 5%). Weights normalize by their positive total; the agreed default is 50/30/20. An all-zero selection produces no ranking. Fixed evidence gates remain in effect even with zero weight on a criterion. No individual data is used.
 
 ```{=html}
 <div id="mcda-explorer">
