@@ -43,9 +43,3 @@ Build a product-event analytics pipeline: validate data and document a dictionar
 Use the default 50/30/20 allocation as a graduate-oriented planning preference. Compare criterion-level evidence, not just the composite. The 91-record view supports seven complete segment scores; the 77-link view supports six and the employer-exclusion view only one. These outcomes are sensitive to source concentration and missing data. Do not infer employment probability, current vacancies, graduate starting pay, future occupational growth, actual career transitions or promotions.
 
 Before applying, independently verify active vacancies, qualifications and fit. After graduation, reassess the market with newer evidence if available. The present study does not test whether recommendations improve real hiring outcomes.
-
-## 6. Team contributions {#remaining-review}
-
-{{< include _includes/m05_team_contributions.qmd >}}
-
-[View the contributions and supporting evidence on GitHub](https://github.com/shoufengchen/AD688-G1-F26/blob/main/docs/M05_TEAM_CONTRIBUTIONS.md).
