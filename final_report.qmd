@@ -36,7 +36,7 @@ Jobs_2026 U.S. V3 contains 20 Parquet parts and 815,193 source posting records. 
 | Adjacent comparison occupations | 63 |
 | Combined career sample | 91 |
 
-Retain only records with an unambiguous Full-time job type and no conflicting employment evidence. Role-duty and title screening distinguishes core and adjacent analytics roles. The exclusion audit preserves missing and insufficient duty evidence; the unreviewed remainder is not claimed to contain no relevant roles. The 91 retained records span observed January?September 2026 dates. Repeated links and exact content are flagged; there are 77 canonical links among 90 records with links, 84 exact-content signatures and one missing link. The 77-link view retains the latest record per link for sensitivity, not verified vacancies.
+Retain only records with an unambiguous Full-time job type and no conflicting employment evidence. Role-duty and title screening distinguishes core and adjacent analytics roles. The exclusion audit preserves missing and insufficient duty evidence; the unreviewed remainder is not claimed to contain no relevant roles. The 91 retained records span observed January–September 2026 dates. Repeated links and exact content are flagged; there are 77 canonical links among 90 records with links, 84 exact-content signatures and one missing link. The 77-link view retains the latest record per link for sensitivity, not verified vacancies.
 
 {{< include _includes/m05_data_scope.qmd >}}
 
@@ -62,7 +62,17 @@ The normalized state and separated minimum-degree fields are unpopulated; this d
 
 # 4. Skill-gap analysis
 
-Of 91 records, 76 have extracted skills (23 direct and 53 adjacent). SQL appears in 41 of 76, data science 39, Python 36, data engineering 32, statistical analysis/modeling and causal inference 26 each, ML 21, experimentation 18, product analytics/strategy 16, BI/visualization 12, Excel 6. Tableau (7) is treated as a BI subset. Counts are conditional on skill coverage and competencies overlap.
+## 4.1 Skills, knowledge and tools in the postings
+
+Of the 91 records, 76 have extracted competency labels (23 direct and 53 adjacent). The same posting can appear in several rows.
+
+| Category | What it captures | Observed mentions among 76 labeled postings |
+|---|---|---|
+| Skills | Tasks and methods someone can apply | Data engineering (32), statistical analysis and modeling (26), causal inference (26), experimentation (18), BI and visualization (12) |
+| Knowledge | Domains and concepts someone should understand | Data science (39), machine learning (21), product analytics and strategy (16) |
+| Tools | Languages and software someone can use | SQL (41), Python (36), Tableau (7), Excel (6) |
+
+Each label is grouped by its main emphasis for reporting. Broad labels can cover more than one category. The counts show mentions in extracted data. Tableau remains a subset of BI in the weighted benchmark.
 
 ![](figures/report/skills.png){fig-alt="Combined skill benchmark with direct and adjacent comparisons" width=100%}
 
@@ -77,11 +87,18 @@ Of 91 records, 76 have extracted skills (23 direct and 53 adjacent). SQL appears
 {{< include _includes/m05_member_priorities.qmd >}}
 
 # 5. Final analytics
+
 The scoring equation is:
 
 $$Score=0.25A+0.15O+0.10D+0.30T+0.15S+0.05F.$$
 
 {{< include _includes/m05_scorecard_criteria.qmd >}}
+
+### What goes into each weight
+
+- **Employment (50%).** Accessibility (25%) pairs the reviewed 1–2 year experience signal with a title check. Observed opportunities (15%) count distinct canonical posting links against the fixed maximum of 18. Employer diversity (10%) gives more credit when postings are spread across employers.
+- **Development (30%).** First build a profile from the frequency of the mapped competencies. Then compare it with each other eligible career profile using cosine similarity and average those comparisons. The resulting skill-overlap measure receives the full 30%.
+- **Benefits (20%).** Compensation (15%) uses the median reconciled annual advertised pay midpoint, scaled between $100,000 and $300,000. Work flexibility (5%) uses the share of hybrid or remote postings among records with a known work arrangement.
 
 A composite requires at least five postings and three reviewed numeric experience, reconciled pay, known work-mode and skill-covered records, with a nonzero skill profile. Missing dimensions are not imputed or reweighted. The 100k/300k pay anchors and coverage gates are planning conventions. Full reference vectors and link anchor remain fixed across reduced views; stricter mention sensitivity rebuilds the relevant reference profiles.
 
@@ -115,16 +132,28 @@ This is a bounded, employer-concentrated 2026 posting snapshot. The score does n
 
 Prioritize the core Product/Growth and Business Data/BI search vocabulary while checking real qualifications and currently open listings. Do not equate high score with entry eligibility. Advanced experimentation is a potential specialist goal rather than a supported entry-level market ranking. Data science/platform, business operations, risk/compliance and finance analytics can be explored as comparative alternatives when duties and domain knowledge match.
 
-{{< include _includes/m05_member_plan.qmd >}}
+| Member | Career direction to explore | First learning priorities | Portfolio evidence |
+|---|---|---|---|
+| A | Product & Data Analytics with a product or growth focus | SQL joins and window functions, data pipelines, funnel and retention metrics | A validated pipeline and a SQL notebook that explains where users drop off |
+| B | Product & Data Analytics with an experimentation focus | Analytical SQL, data engineering, and causal inference | A reproducible pipeline and an experiment-design memo explaining potential confounders |
+| C | Product & Data Analytics with a modeling focus | Python, statistical modeling, and machine learning | A Python notebook with an evaluated baseline model and an explanation of uncertainty |
 
 
-The proposed individual plans use confirmed self-ratings and core-pathway demand weights. Independently verify work authorization, required experience, education and job availability before applying.
+A, B, and C are the three pseudonymous members. Each emphasis follows that member’s own gaps weighted by core-pathway demand. All three share the Product & Data Analytics target. Independently verify work authorization, required experience, education and job availability before applying.
 
 # 7. Limitations and next steps
 
 The sample is small, concentrated, bounded in time and not a random or representative sample. Link deduplication is a sensitivity analysis, not vacancy verification. Source employer labels are not fully consolidated. Skill extraction may omit job requirements; the 11 competencies omit specialist domains. Career transferability is an overlap proxy, not longitudinal mobility. Advertised salary is not graduate starting compensation, and missing work mode or geography cannot be inferred. The model is a preference-weighted decision aid and has no verified hiring outcome labels. No claim of forecast accuracy, promotion or actual hiring success is justified.
 
-**Team contributions.** Shoufeng Chen focused on cleaning the posting data and presented the sample selection and salary findings. Ethan Meng focused on the Word report and notebooks 04–06, which cover market skills, team skill gaps, and final analytics. Annabella Xu focused on the website, checked that its figures and conclusions agreed with the notebooks and report, and presented the scorecard and recommendations. All three worked together on parts of the analysis, sometimes on one computer.
+# 8. Team contributions
+
+All three members contributed to the analysis and supplied their own skill ratings. The team completed some work together on one computer.
+
+| Member | Final presentation | Main contribution |
+|---|---|---|
+| Shoufeng Chen | Slides 1–5 | Data cleaning, sample selection and market baseline, including the salary comparison |
+| Ethan Meng | Slides 6–8 | Word report and notebooks 04–06 on market skills, team skill gaps and final analytics |
+| Annabella Xu | Slides 9–11 | Website, consistency checks across notebooks and report, and presentation of the scorecard and recommendations |
 
 # References
 
