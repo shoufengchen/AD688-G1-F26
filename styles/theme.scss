@@ -63,18 +63,57 @@ div.callout-note { border-left-color: #6977a9; }
 #mcda-sliders label { display: block; font-size: .9rem; }
 #mcda-sliders strong { float: right; font-weight: 500; }
 #mcda-explorer .form-select { border-radius: 0; min-height: 3rem; }
+#mcda-explorer {
+  --mcda-accent: #40588f;
+  --mcda-track: #9ba6bd;
+}
+
+#mcda-sliders .form-range {
+  --mcda-fill: linear-gradient(to right, var(--mcda-accent) var(--mcda-position, 0%), var(--mcda-track) var(--mcda-position, 0%));
+  cursor: pointer;
+}
+
 #mcda-sliders .form-range::-webkit-slider-runnable-track {
-  background: #7a839c;
-  border-radius: .25rem;
+  height: .375rem;
+  background: var(--mcda-fill);
+  border-radius: 1rem;
 }
 
 #mcda-sliders .form-range::-moz-range-track {
-  background: #7a839c;
-  border-radius: .25rem;
+  height: .375rem;
+  background: var(--mcda-fill);
+  border-radius: 1rem;
 }
 
-.form-range::-webkit-slider-thumb { background: #282e50; }
-.form-range::-moz-range-thumb { background: #282e50; }
+#mcda-sliders .form-range::-webkit-slider-thumb {
+  margin-top: -.3125rem;
+  background: var(--mcda-accent);
+  border: 2px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--mcda-accent);
+}
+
+#mcda-sliders .form-range::-moz-range-thumb {
+  background: var(--mcda-accent);
+  border: 2px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--mcda-accent);
+}
+
+#mcda-reset {
+  color: #304879;
+  background: #e8edf8;
+  border-color: #9ba6bd;
+  font-weight: 600;
+  padding-inline: .9rem;
+}
+
+#mcda-reset:hover {
+  color: white;
+  background: var(--mcda-accent);
+  border-color: var(--mcda-accent);
+}
+
 .btn { border-radius: 2rem; }
 
 /* Reference: centered typography, staggered architecture imagery and fine rules. */

@@ -110,7 +110,10 @@ const controls=labels.map((name,i)=>{
 });
 function render(){
  const raw=controls.map(x=>Number(x.input.value)),total=raw.reduce((a,b)=>a+b,0);
- controls.forEach((x,i)=>x.output.textContent=raw[i]+' / '+(total?(100*raw[i]/total).toFixed(1)+'%':'?'));
+ controls.forEach((x,i)=>{
+  x.input.style.setProperty('--mcda-position',raw[i]+'%');
+  x.output.textContent=raw[i]+' / '+(total?(100*raw[i]/total).toFixed(1)+'%':'?');
+ });
  ranks.replaceChildren();
  if(!total){summary.textContent='Choose at least one positive weight.';note.textContent='No ranking.';return;}
  const w=raw.map(x=>x/total);
