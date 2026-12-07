@@ -5,3 +5,16 @@ The three personal scorecards apply individual weights to the same six market cr
 ![](figures/report/personal_scorecard_b.png){fig-alt="Member B personal career scorecard" width=100%}
 
 ![](figures/report/personal_scorecard_c.png){fig-alt="Member C personal career scorecard" width=100%}
+
+**Team-average preference scenario.** Each member contributes equally to the mean of the six preference weights. The three group totals are 56.0% employment, 23.7% development and 20.3% benefits. Scores use the unrounded weights and the same market evidence and eligibility rules as the Graduate-first baseline.
+
+| Criterion | Mean weight |
+|---|---:|
+| Accessibility | 30.67% |
+| Observed opportunities | 19.00% |
+| Employer diversity | 6.33% |
+| Skill transferability | 23.67% |
+| Compensation | 14.67% |
+| Work flexibility | 5.67% |
+
+![](figures/report/team_average_scorecard.png){fig-alt="Career segments ranked using the team's average preference weights" width=100%}
