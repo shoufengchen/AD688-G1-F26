@@ -87,19 +87,11 @@ The earlier direct-only analysis remains reproducible in [Step 27 outputs](https
 
 {{< include _includes/m05_skill_interpretation.qmd >}}
 
-| Skill | Combined mentions / covered | Core mentions / covered | Combined weight | Core weight |
-| --- | --- | --- | --- | --- |
-| SQL | 41/76 | 21/23 | 15.0% | 15.8% |
-| Data engineering | 32/76 | 16/23 | 11.7% | 12.0% |
-| Machine learning | 21/76 | 8/23 | 7.7% | 6.0% |
-| Python | 36/76 | 19/23 | 13.2% | 14.3% |
-| Product analytics | 16/76 | 10/23 | 5.9% | 7.5% |
-| Causal inference | 26/76 | 12/23 | 9.5% | 9.0% |
-| Statistical modeling | 26/76 | 14/23 | 9.5% | 10.5% |
-| BI / visualization | 12/76 | 6/23 | 4.4% | 4.5% |
-| Data science | 39/76 | 18/23 | 14.3% | 13.5% |
-| Excel | 6/76 | 1/23 | 2.2% | 0.8% |
-| Experimentation / A/B testing | 18/76 | 8/23 | 6.6% | 6.0% |
+![](figures/m03_team/market_demand_weights.png){fig-alt="Paired bars compare the Combined and Core demand weights for all 11 skills. Text beside each bar gives its weight and mentions among covered postings." width=100%}
+
+Each label shows the demand weight and, in parentheses, the number of postings mentioning the competency out of 76 covered Combined postings or 23 covered Core postings. Bar lengths show the competency’s share of all mapped mentions in that view.
+
+[Download the competency counts and weights](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/m03_team/core_pathway_sensitivity.csv)
 
 ### 4.1 Team proficiency and weighted gaps {#team-proficiency-and-market-weighted-gaps}
 
