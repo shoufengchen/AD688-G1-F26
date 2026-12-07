@@ -97,7 +97,7 @@ def main():
     html += '<div class="section-topline"><h2 id="team-results-heading">A shared starting point.<br>A practical learning plan.</h2>'
     html += f'<p>{len(members)} members · {len(by_skill)} competencies · {len(ratings)} confirmed ratings<br>Published with pseudonymous identifiers.</p></div>\n'
     html += '<div class="limits-grid">'+''.join(cards)+'</div>\n'
-    html += '<p class="snapshot-note">The top three priorities agree in both market views. Product analytics rises from fifth to fourth in the direct-pathway view. These are learning priorities, not hiring probabilities.</p>\n'
+    html += '<p class="snapshot-note">The top three priorities agree in both market views. Data engineering, SQL and Python lead in both views. These are learning priorities, not hiring probabilities.</p>\n'
     html += '<a class="text-link" href="skill_gap_analysis.html#team-proficiency-and-market-weighted-gaps">Explore all team results and individual plans</a>\n</section>\n'
     (ROOT / '_includes/home_team_summary.html').write_text(html)
     print(f'Validated {len(ratings)} confirmed ratings and {len(summary)} team rows against both market weight sets; refreshed website tables.')

@@ -28,7 +28,7 @@ Other adjacent categories remain comparison evidence in the scorecard. The score
 
 ## 4. Learning priorities {#evidence-based-learning-priorities}
 
-The 91-record combined and 28-record core benchmarks agree on SQL, data engineering and machine learning as the three largest team learning priorities. Core weighting moves product analytics above Python. Treat SQL and engineering as foundational; develop ML through a small evaluated model where relevant, while emphasizing product metrics and decision communication in the shared portfolio.
+Data engineering, SQL and Python are the three highest team learning priorities in both the 91-record combined and 28-record core benchmarks. Machine learning ranks fourth. A shared portfolio can combine a validated pipeline, SQL funnel metrics and reproducible Python analysis, while each member focuses on their own highest-priority gaps.
 
 {{< include _includes/m05_member_priorities.qmd >}}
 

@@ -1,10 +1,10 @@
 member_id,priority,competency,positive_gap,weighted_gap,activity
 A,1,SQL,1,0.15018315018315018,"Practice joins, CTEs and window functions on a business dataset."
-A,2,Data engineering,1,0.11721611721611722,Implement a Parquet/Spark pipeline with quality checks.
-A,3,Machine learning,1,0.07692307692307693,Train and validate a baseline model and explain limitations.
-B,1,SQL,1,0.15018315018315018,"Practice joins, CTEs and window functions on a business dataset."
+A,2,Data science,1,0.14285714285714285,Complete an end-to-end analytical case with validation.
+A,3,Python,1,0.13186813186813187,"Build an independent cleaning, analysis and visualization notebook."
+B,1,Python,1,0.13186813186813187,"Build an independent cleaning, analysis and visualization notebook."
 B,2,Data engineering,1,0.11721611721611722,Implement a Parquet/Spark pipeline with quality checks.
 B,3,Causal inference,1,0.09523809523809523,Document identification assumptions and confounding in a case.
-C,1,Python,1,0.13186813186813187,"Build an independent cleaning, analysis and visualization notebook."
-C,2,Statistical analysis and modeling,1,0.09523809523809523,"Review inference, regression and model diagnostics."
+C,1,SQL,1,0.15018315018315018,"Practice joins, CTEs and window functions on a business dataset."
+C,2,Data engineering,1,0.11721611721611722,Implement a Parquet/Spark pipeline with quality checks.
 C,3,Machine learning,1,0.07692307692307693,Train and validate a baseline model and explain limitations.

@@ -1,13 +1,13 @@
 | Competency | Mean rating | Below 3 (of 3) | Combined gap | Core gap | Combined rank | Core rank |
 | --- | --- | --- | --- | --- | --- | --- |
-| SQL | 2.33 | 2 | 0.1001 | 0.1053 | 1 | 1 |
-| Data engineering | 2.33 | 2 | 0.0781 | 0.0802 | 2 | 2 |
-| Machine learning | 2.00 | 3 | 0.0769 | 0.0602 | 3 | 3 |
-| Python | 3.00 | 1 | 0.0440 | 0.0476 | 4 | 5 |
-| Product analytics | 2.67 | 2 | 0.0391 | 0.0501 | 5 | 4 |
-| Causal inference | 3.00 | 1 | 0.0317 | 0.0301 | 6 | 7 |
-| Statistical modeling | 3.33 | 1 | 0.0317 | 0.0351 | 6 | 6 |
-| BI / visualization | 3.00 | 0 | 0.0000 | 0.0000 | — | — |
-| Data science | 3.67 | 0 | 0.0000 | 0.0000 | — | — |
+| Data engineering | 2.00 | 3 | 0.1172 | 0.1203 | 1 | 1 |
+| SQL | 2.33 | 2 | 0.1001 | 0.1053 | 2 | 2 |
+| Python | 2.67 | 2 | 0.0879 | 0.0952 | 3 | 3 |
+| Machine learning | 2.00 | 3 | 0.0769 | 0.0602 | 4 | 4 |
+| Data science | 3.00 | 1 | 0.0476 | 0.0451 | 5 | 5 |
+| Causal inference | 3.00 | 1 | 0.0317 | 0.0301 | 6 | 6 |
+| Experimentation / A/B testing | 3.00 | 1 | 0.0220 | 0.0201 | 7 | 7 |
+| BI / visualization | 3.33 | 0 | 0.0000 | 0.0000 | — | — |
 | Excel | 3.67 | 0 | 0.0000 | 0.0000 | — | — |
-| Experimentation / A/B testing | 3.00 | 0 | 0.0000 | 0.0000 | — | — |
+| Product analytics | 3.33 | 0 | 0.0000 | 0.0000 | — | — |
+| Statistical modeling | 4.00 | 0 | 0.0000 | 0.0000 | — | — |

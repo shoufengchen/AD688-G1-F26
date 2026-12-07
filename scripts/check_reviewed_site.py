@@ -57,7 +57,7 @@ def main():
   active=' '.join(' '.join(page.text).split())
   for pattern in [r'81 reviewed posting',r'81-record main',r'70\s*/\s*81',r'69 canonical links',r'43 of 81']:
    assert not re.search(pattern,active),(pattern,active[:100])
- for phrase in ['28 Direct','63 Adjacent','23 of 28','21/23','19/23','0.1053','0.0802','0.0602','57.9','47.1','46.2','77 canonical links']:
+ for phrase in ['28 Direct','63 Adjacent','23 of 28','21/23','19/23','0.1053','0.1203','0.0952','57.9','47.1','46.2','77 canonical links']:
   assert phrase in home,phrase
  print('Restored cohort, four homepage charts and all',len(payload),'interactive score rows passed.')
 if __name__=='__main__':main()
