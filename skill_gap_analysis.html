@@ -415,7 +415,7 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 <p>SQL (41/76), Data Science (39/76), Python (36/76), and Data Engineering (32/76) lead the combined competency counts. Statistical analysis and causal inference each appear in 26 covered records. SQL and Python remain strong direct-career signals; the larger adjacent cohort contains more varied specialties and dilutes direct product-specific frequencies. The combined benchmark covers a broader career search rather than an identical occupational market.</p>
-<p>The 11 scored learning competencies retain a proposed intermediate target of 3. The active weighted gap now uses <strong>combined competency counts</strong>, normalized across the 11 scored groups; the direct-only benchmark remains an alternative for direct-career planning. Tableau is still a BI subset and not separately weighted. The three-member skill-gap analysis is complete, with all 33 submitted ratings confirmed unchanged.</p>
+<p>The 11 scored learning competencies retain a proposed intermediate target of 3. The active weighted gap now uses <strong>combined competency counts</strong>, normalized across the 11 scored groups; the direct-only benchmark remains an alternative for direct-career planning. Tableau is still a BI subset and not separately weighted. The three-member skill-gap analysis is complete, with 33 ratings from the latest self-assessment.</p>
 <p><a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_competency_benchmark.csv">Expanded skill benchmark</a> | <a href="https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step28_expanded_raw_skills.csv">Expanded raw skill labels</a></p>
 <hr>
 </section>
@@ -433,10 +433,10 @@ ul.task-list li input[type="checkbox"] {
 <section id="team-self-assessment-and-gap-calculation" class="level2">
 <h2 class="anchored" data-anchor-id="team-self-assessment-and-gap-calculation"><span class="numbered-title"><span>4. </span><span>Team assessment and skill gaps</span></span></h2>
 <p><strong>Confirmed team results.</strong> The project coordinator approved publication of the pseudonymous skill-analysis results.</p>
-<p>All three group members submitted 11 ratings on the 1–5 scale and share the Product &amp; Data Analytics career target. Team-analysis consent was recorded for all three; the project coordinator confirmed all submitted ratings without modification and approved publication of the skill-analysis results. Members are identified only as A, B and C. The same 33 ratings are used in both market views. The target of 3 represents an educational planning convention, not a verified employer proficiency threshold. The mean positive gap is calculated for each skill before weighting, so higher ratings do not cancel a teammate’s below-target rating.</p>
+<p>All three group members submitted 11 ratings on the 1–5 scale and share the Product &amp; Data Analytics career target. Team-analysis consent was recorded for all three; the project coordinator confirmed all submitted ratings without modification and approved publication of the skill-analysis results. Members are identified only as A, B and C. The same 33 ratings from the latest self-assessment are used in both market views. The target of 3 represents an educational planning convention, not a verified employer proficiency threshold. The mean positive gap is calculated for each skill before weighting, so higher ratings do not cancel a teammate’s below-target rating.</p>
 <p>The combined benchmark uses 91 selected postings, 76 with extracted skills; the direct-core benchmark uses 28 postings, 23 with extracted skills. For each view, the demand weight is the competency’s mention count divided by the sum of the 11 competency counts. Tableau is included in BI, not counted separately. Thus the combined and core denominators are sums of overlapping competency mentions, not posting counts. Positive gap = max(0, 3 − rating); team priority = mean positive gap × normalized demand weight. Zero positive gaps receive no priority rank; ties share a rank.</p>
-<p>SQL and data engineering are first and second in both views, supporting a common foundation for the three members. Machine learning remains third, but its weighted gap falls from 0.0769 to 0.0602 when adjacent occupations are removed. Product analytics rises from fifth (0.0391) to fourth (0.0501), overtaking Python in the direct-core view. Statistical modeling and causal inference tie in the combined view; the core view places statistical modeling sixth and causal inference seventh. The largest common shortfall is machine learning (all three rate it 2), while SQL and data engineering each have two members below target. Python has a mean of 3.00 but one member below target; the mean alone conceals that learning need.</p>
-<p>For product-oriented recruiting, prioritize a portfolio that joins product event data with SQL, builds a validated data pipeline, defines funnel/retention metrics, and communicates a reproducible decision analysis. Keep machine learning as a targeted learning goal rather than assuming every product analyst role requires advanced ML. Python, statistics and causal reasoning support different individual needs. All three report at least intermediate proficiency in data science, BI, experimentation and Excel; these are self-reported strengths to demonstrate in projects, not proof of employer readiness.</p>
+<p>Data engineering, SQL and Python rank first, second and third in both views. Their weighted gaps are 0.1172, 0.1001 and 0.0879 in the combined view, and 0.1203, 0.1053 and 0.0952 in the direct-core view. Machine learning ranks fourth in both views. All three members rate themselves below target in data engineering and machine learning. Two members are below target in SQL and two in Python.</p>
+<p>For product-oriented recruiting, build a portfolio project that uses a validated data pipeline, SQL for funnel and retention metrics, and Python for reproducible analysis. Each member’s plan uses their own gaps and the core-market weights. All three members rate themselves at or above target in statistical modeling, BI and visualization, and Excel.</p>
 <p>The top three priorities agree under the two tested weight sets, but the core sample is small and nested within the combined sample. This is a scope sensitivity check, not an independent validation or evidence of sector-wide stability. Extracted skill labels are incomplete and employer-concentrated; neither a mention nor its absence establishes required proficiency. A higher learning-priority score is not a hiring probability or measured return on training. The market-only six-criterion career scorecard remains unchanged. Verify individual job requirements, experience, education, authorization and vacancy status separately; advanced titles and limited short-experience records remain material constraints.</p>
 <table class="caption-top table">
 <colgroup>
@@ -560,49 +560,49 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
+<td>Data engineering</td>
+<td>2.00</td>
+<td>3</td>
+<td>0.1172</td>
+<td>0.1203</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr class="even">
 <td>SQL</td>
 <td>2.33</td>
 <td>2</td>
 <td>0.1001</td>
 <td>0.1053</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr class="even">
-<td>Data engineering</td>
-<td>2.33</td>
-<td>2</td>
-<td>0.0781</td>
-<td>0.0802</td>
 <td>2</td>
 <td>2</td>
 </tr>
 <tr class="odd">
+<td>Python</td>
+<td>2.67</td>
+<td>2</td>
+<td>0.0879</td>
+<td>0.0952</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr class="even">
 <td>Machine learning</td>
 <td>2.00</td>
 <td>3</td>
 <td>0.0769</td>
 <td>0.0602</td>
-<td>3</td>
-<td>3</td>
-</tr>
-<tr class="even">
-<td>Python</td>
-<td>3.00</td>
-<td>1</td>
-<td>0.0440</td>
-<td>0.0476</td>
 <td>4</td>
-<td>5</td>
+<td>4</td>
 </tr>
 <tr class="odd">
-<td>Product analytics</td>
-<td>2.67</td>
-<td>2</td>
-<td>0.0391</td>
-<td>0.0501</td>
+<td>Data science</td>
+<td>3.00</td>
+<td>1</td>
+<td>0.0476</td>
+<td>0.0451</td>
 <td>5</td>
-<td>4</td>
+<td>5</td>
 </tr>
 <tr class="even">
 <td>Causal inference</td>
@@ -611,20 +611,20 @@ ul.task-list li input[type="checkbox"] {
 <td>0.0317</td>
 <td>0.0301</td>
 <td>6</td>
-<td>7</td>
+<td>6</td>
 </tr>
 <tr class="odd">
-<td>Statistical modeling</td>
-<td>3.33</td>
+<td>Experimentation / A/B testing</td>
+<td>3.00</td>
 <td>1</td>
-<td>0.0317</td>
-<td>0.0351</td>
-<td>6</td>
-<td>6</td>
+<td>0.0220</td>
+<td>0.0201</td>
+<td>7</td>
+<td>7</td>
 </tr>
 <tr class="even">
 <td>BI / visualization</td>
-<td>3.00</td>
+<td>3.33</td>
 <td>0</td>
 <td>0.0000</td>
 <td>0.0000</td>
@@ -632,15 +632,6 @@ ul.task-list li input[type="checkbox"] {
 <td>—</td>
 </tr>
 <tr class="odd">
-<td>Data science</td>
-<td>3.67</td>
-<td>0</td>
-<td>0.0000</td>
-<td>0.0000</td>
-<td>—</td>
-<td>—</td>
-</tr>
-<tr class="even">
 <td>Excel</td>
 <td>3.67</td>
 <td>0</td>
@@ -649,9 +640,18 @@ ul.task-list li input[type="checkbox"] {
 <td>—</td>
 <td>—</td>
 </tr>
+<tr class="even">
+<td>Product analytics</td>
+<td>3.33</td>
+<td>0</td>
+<td>0.0000</td>
+<td>0.0000</td>
+<td>—</td>
+<td>—</td>
+</tr>
 <tr class="odd">
-<td>Experimentation / A/B testing</td>
-<td>3.00</td>
+<td>Statistical modeling</td>
+<td>4.00</td>
 <td>0</td>
 <td>0.0000</td>
 <td>0.0000</td>
@@ -682,18 +682,18 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>A</td>
-<td>SQL; Data engineering; Machine learning</td>
-<td>SQL; Data engineering; Product analytics</td>
+<td>SQL, data science, Python</td>
+<td>SQL, Python, data science</td>
 </tr>
 <tr class="even">
 <td>B</td>
-<td>SQL; Data engineering; Causal inference</td>
-<td>SQL; Data engineering; Causal inference</td>
+<td>Python, data engineering, causal inference</td>
+<td>Python, data engineering, causal inference</td>
 </tr>
 <tr class="odd">
 <td>C</td>
-<td>Python; Statistical modeling; Machine learning</td>
-<td>Python; Statistical modeling; Machine learning</td>
+<td>SQL, data engineering, machine learning</td>
+<td>SQL, data engineering, machine learning</td>
 </tr>
 </tbody>
 </table>
@@ -716,25 +716,25 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>A</td>
 <td>Product &amp; Data Analytics with a product or growth focus</td>
-<td>SQL joins and window functions, data pipelines, funnel and retention metrics</td>
-<td>A validated pipeline and a SQL notebook that explains where users drop off</td>
+<td>SQL, Python and data science</td>
+<td>Use SQL to define a product funnel, then analyze retention in Python and validate the findings against source events.</td>
 </tr>
 <tr class="even">
 <td>B</td>
 <td>Product &amp; Data Analytics with an experimentation focus</td>
-<td>Analytical SQL, data engineering, and causal inference</td>
-<td>A reproducible pipeline and an experiment-design memo explaining potential confounders</td>
+<td>Python, data engineering and causal inference</td>
+<td>Build a reproducible experiment dataset, analyze outcomes in Python and explain possible confounding.</td>
 </tr>
 <tr class="odd">
 <td>C</td>
 <td>Product &amp; Data Analytics with a modeling focus</td>
-<td>Python, statistical modeling, and machine learning</td>
-<td>A Python notebook with an evaluated baseline model and an explanation of uncertainty</td>
+<td>SQL, data engineering and machine learning</td>
+<td>Build a validated SQL data pipeline, evaluate a baseline model and explain where it performs poorly.</td>
 </tr>
 </tbody>
 </table>
-<p>A, B, and C are the three pseudonymous members. Each emphasis follows that member’s own gaps weighted by core-pathway demand. All three share the Product &amp; Data Analytics target.</p>
-<p>Member A changes from machine learning to product analytics in the core top three; B and C retain their combined top-three priorities. These are proposed learning activities, not evidence of completed training. See <a href="./career_recommendations.html">Career Recommendations</a> for implementation.</p>
+<p>A, B, and C are the three pseudonymous members. The learning priorities use the latest individual gaps and core-pathway demand weights. The career directions are portfolio suggestions within the shared Product &amp; Data Analytics target.</p>
+<p>Member A has the same three priorities under both benchmarks. Python moves ahead of data science in the core view. B and C retain the same order under both benchmarks.</p>
 </section>
 <section id="reproduction" class="level2">
 <h2 class="anchored" data-anchor-id="reproduction"><span class="numbered-title"><span>6. </span><span>Reproducing the analysis</span></span></h2>

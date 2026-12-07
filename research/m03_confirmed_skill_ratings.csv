@@ -1,33 +1,33 @@
 member_id,competency,self_rating_1_to_5,target_career_direction,consent_for_team_analysis,rating_status
 A,SQL,2,Product & Data Analytics,yes,confirmed
-A,Python,4,Product & Data Analytics,yes,confirmed
-A,Data science,4,Product & Data Analytics,yes,confirmed
+A,Python,2,Product & Data Analytics,yes,confirmed
+A,Data science,2,Product & Data Analytics,yes,confirmed
 A,Data engineering,2,Product & Data Analytics,yes,confirmed
 A,Statistical analysis and modeling,4,Product & Data Analytics,yes,confirmed
-A,Causal inference,3,Product & Data Analytics,yes,confirmed
-A,Product analytics and strategy,2,Product & Data Analytics,yes,confirmed
-A,Experimentation and A/B testing,3,Product & Data Analytics,yes,confirmed
+A,Causal inference,4,Product & Data Analytics,yes,confirmed
+A,Product analytics and strategy,3,Product & Data Analytics,yes,confirmed
+A,Experimentation and A/B testing,4,Product & Data Analytics,yes,confirmed
 A,Machine learning,2,Product & Data Analytics,yes,confirmed
 A,BI and visualization,3,Product & Data Analytics,yes,confirmed
 A,Excel,3,Product & Data Analytics,yes,confirmed
-B,SQL,2,Product & Data Analytics,yes,confirmed
-B,Python,3,Product & Data Analytics,yes,confirmed
+B,SQL,3,Product & Data Analytics,yes,confirmed
+B,Python,2,Product & Data Analytics,yes,confirmed
 B,Data science,3,Product & Data Analytics,yes,confirmed
 B,Data engineering,2,Product & Data Analytics,yes,confirmed
 B,Statistical analysis and modeling,4,Product & Data Analytics,yes,confirmed
 B,Causal inference,2,Product & Data Analytics,yes,confirmed
-B,Product analytics and strategy,2,Product & Data Analytics,yes,confirmed
-B,Experimentation and A/B testing,3,Product & Data Analytics,yes,confirmed
+B,Product analytics and strategy,4,Product & Data Analytics,yes,confirmed
+B,Experimentation and A/B testing,2,Product & Data Analytics,yes,confirmed
 B,Machine learning,2,Product & Data Analytics,yes,confirmed
-B,BI and visualization,3,Product & Data Analytics,yes,confirmed
+B,BI and visualization,4,Product & Data Analytics,yes,confirmed
 B,Excel,4,Product & Data Analytics,yes,confirmed
-C,SQL,3,Product & Data Analytics,yes,confirmed
-C,Python,2,Product & Data Analytics,yes,confirmed
+C,SQL,2,Product & Data Analytics,yes,confirmed
+C,Python,4,Product & Data Analytics,yes,confirmed
 C,Data science,4,Product & Data Analytics,yes,confirmed
-C,Data engineering,3,Product & Data Analytics,yes,confirmed
-C,Statistical analysis and modeling,2,Product & Data Analytics,yes,confirmed
-C,Causal inference,4,Product & Data Analytics,yes,confirmed
-C,Product analytics and strategy,4,Product & Data Analytics,yes,confirmed
+C,Data engineering,2,Product & Data Analytics,yes,confirmed
+C,Statistical analysis and modeling,4,Product & Data Analytics,yes,confirmed
+C,Causal inference,3,Product & Data Analytics,yes,confirmed
+C,Product analytics and strategy,3,Product & Data Analytics,yes,confirmed
 C,Experimentation and A/B testing,3,Product & Data Analytics,yes,confirmed
 C,Machine learning,2,Product & Data Analytics,yes,confirmed
 C,BI and visualization,3,Product & Data Analytics,yes,confirmed
