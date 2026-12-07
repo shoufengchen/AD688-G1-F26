@@ -171,7 +171,10 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#current-scorecard" id="toc-current-scorecard" class="nav-link" data-scroll-target="#current-scorecard"><span class="numbered-title"><span>3. </span><span>Career scores</span></span></a></li>
   <li><a href="#skill-transferability" id="toc-skill-transferability" class="nav-link" data-scroll-target="#skill-transferability"><span class="numbered-title"><span>4. </span><span>Skill transferability</span></span></a></li>
   <li><a href="#sensitivity" id="toc-sensitivity" class="nav-link" data-scroll-target="#sensitivity"><span class="numbered-title"><span>5. </span><span>Sensitivity analysis</span></span></a></li>
-  <li><a href="#interactive-preference-explorer" id="toc-interactive-preference-explorer" class="nav-link" data-scroll-target="#interactive-preference-explorer"><span class="numbered-title"><span>6. </span><span>Interactive preference explorer</span></span></a></li>
+  <li><a href="#interactive-preference-explorer" id="toc-interactive-preference-explorer" class="nav-link" data-scroll-target="#interactive-preference-explorer"><span class="numbered-title"><span>6. </span><span>Interactive preference explorer</span></span></a>
+  <ul class="collapse">
+  <li><a href="#personal-career-scorecards" id="toc-personal-career-scorecards" class="nav-link" data-scroll-target="#personal-career-scorecards">Personal career scorecards</a></li>
+  </ul></li>
   <li><a href="#reproducibility-and-limitations" id="toc-reproducibility-and-limitations" class="nav-link" data-scroll-target="#reproducibility-and-limitations"><span class="numbered-title"><span>7. </span><span>Reproducibility and limitations</span></span></a></li>
   </ul>
 </nav>
@@ -692,6 +695,13 @@ function render(){
 view.addEventListener('change',render);el('mcda-reset').addEventListener('click',()=>{controls.forEach((x,i)=>x.input.value=defaults[i]);view.value='Combined';render()});render();
 })();
 </script>
+<section id="personal-career-scorecards" class="level3">
+<h3 class="anchored" data-anchor-id="personal-career-scorecards">Personal career scorecards</h3>
+<p>The three personal scorecards apply individual weights to the same six market criteria and Combined sample used by the Graduate-first baseline. Seven career segments meet the evidence requirements. Self-ratings inform the skill-gap analysis.</p>
+<p><img src="figures/report/personal_scorecard_a.png" class="img-fluid" style="width:100.0%" alt="Member A personal career scorecard"></p>
+<p><img src="figures/report/personal_scorecard_b.png" class="img-fluid" style="width:100.0%" alt="Member B personal career scorecard"></p>
+<p><img src="figures/report/personal_scorecard_c.png" class="img-fluid" style="width:100.0%" alt="Member C personal career scorecard"></p>
+</section>
 </section>
 <section id="reproducibility-and-limitations" class="level2">
 <h2 class="anchored" data-anchor-id="reproducibility-and-limitations"><span class="numbered-title"><span>7. </span><span>Reproducibility and limitations</span></span></h2>
