@@ -19,7 +19,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const chart = document.createElement('div');
     const title = document.createElement('p');
     chart.className = 'competency-chart';
-    chart.setAttribute('aria-hidden', 'true');
     title.textContent = 'Mentions among 76 postings with skill labels';
     chart.append(title);
 
@@ -34,12 +33,13 @@ document.addEventListener('DOMContentLoaded', () => {
       track.className = 'competency-chart-track';
       label.textContent = name;
       bar.style.width = share;
-      value.textContent = count;
+      track.setAttribute('aria-hidden', 'true');
+      value.textContent = count + ' (' + share + ')';
       track.append(bar);
       row.append(label, track, value);
       chart.append(row);
     }
-    table.before(chart);
+    table.replaceWith(chart);
   }
 });
 </script>

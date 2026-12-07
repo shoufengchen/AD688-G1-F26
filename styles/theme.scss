@@ -163,7 +163,7 @@ div.callout-note { border-left-color: #6977a9; }
 .competency-chart p { margin-bottom: .75rem; color: #525d75; font-size: .85rem; }
 .competency-chart-row {
   display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) 2ch;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) max-content;
   gap: .65rem;
   align-items: center;
   margin-bottom: .65rem;
@@ -172,7 +172,7 @@ div.callout-note { border-left-color: #6977a9; }
 }
 .competency-chart-track { height: .85rem; background: #e8edf5; }
 .competency-chart-track span { display: block; height: 100%; background: #356887; }
-.competency-chart-row strong { text-align: right; }
+.competency-chart-row strong { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 
 .btn { border-radius: 2rem; }
 
