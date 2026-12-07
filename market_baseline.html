@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e4fd9df27f33ac3ef9affa6af37fd497.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6a6d88f449ccf236a7f0d5c71dfc4e6a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -205,53 +205,7 @@ ul.task-list li input[type="checkbox"] {
 <p>The team has expanded the analytical scope to <strong>91 strict Full-time source postings</strong> within exact NAICS 513210: <strong>28 direct Product &amp; Data Analytics records and 63 adjacent analytics-related records</strong>. This is the expanded descriptive view; the direct stratum remains the reference for target-pathway conclusions. The combined population supports descriptive analysis, with the 28 direct records as the sole target occupational stratum and the 63 adjacent records as comparison alternatives; report strata separately where relevant. The 1,980-record strict Full-time industry population and prior filtering rules are unchanged. The expanded snapshot covers the observed January–September 2026 career-posting dates. It is not a representative census, an independent vacancy count, or a claim that all adjacent roles have direct product duties.</p>
 <section id="career-segments-and-employers" class="level3">
 <h3 class="anchored" data-anchor-id="career-segments-and-employers"><span class="numbered-title"><span>1.1 </span><span>Career segments and employers</span></span></h3>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Career segment</th>
-<th>Posting records</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Direct: Product / Growth</td>
-<td>21</td>
-</tr>
-<tr class="even">
-<td>Adjacent: Data Science / Platform</td>
-<td>19</td>
-</tr>
-<tr class="odd">
-<td>Adjacent: Business / Marketing / Operations</td>
-<td>12</td>
-</tr>
-<tr class="even">
-<td>Adjacent: Risk / Security / Compliance</td>
-<td>12</td>
-</tr>
-<tr class="odd">
-<td>Adjacent: Finance / Compensation</td>
-<td>8</td>
-</tr>
-<tr class="even">
-<td>Adjacent: People / Workforce</td>
-<td>7</td>
-</tr>
-<tr class="odd">
-<td>Adjacent: Research</td>
-<td>5</td>
-</tr>
-<tr class="even">
-<td>Direct: Business Data / BI</td>
-<td>5</td>
-</tr>
-<tr class="odd">
-<td>Direct: Experimentation</td>
-<td>2</td>
-</tr>
-</tbody>
-</table>
-<p><img src="figures/expanded_scope/families.svg" class="img-fluid"></p>
+<p><img src="figures/expanded_scope/families.svg" class="img-fluid" alt="Posting counts by career segment, led by Product/Growth with 21 and Data Science/Platform with 19"></p>
 <p><img src="figures/expanded_scope/employers.svg" class="img-fluid"></p>
 <p>There are 29 employer-name values (aliases are not consolidated). Roblox (32) and Strava (11) remain concentrated: 43/91 records. Adjacent groups are transparent title-based descriptive buckets; risk/security, finance and people analytics are exploratory alternative career tracks, not direct Product Analytics.</p>
 </section>
@@ -259,6 +213,11 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="salary-evidence-and-sensitivity"><span class="numbered-title"><span>1.2 </span><span>Salary evidence</span></span></h3>
 <p>The adjacent records underwent the same stored BODY/SALARIES text reconciliation as direct postings. All 41 structurally eligible adjacent salaries reconcile, giving <strong>57 eligible records</strong> (23 BODY matches, 34 structured SALARIES matches). The remaining 34 are excluded without imputation. This is advertised annual USD midpoint evidence, not live employer confirmation or actual wages.</p>
 <p><img src="figures/expanded_scope/salary.svg" class="img-fluid"></p>
+<p><img src="figures/expanded_scope/salary_scenario_medians.svg" class="img-fluid" alt="Salary medians for the combined sample, latest-link sample, and sample excluding Roblox and Strava, with eligible record counts"></p>
+<details class="analysis-details">
+<summary>
+See all salary scenarios and exact values
+</summary>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -313,6 +272,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+</details>
 <p>The combined median is $216,000, lower than the narrower direct snapshot. Excluding Roblox and Strava yields $156,000 with 24 eligible records; employer and role composition still matter. There are 77 canonical link groups among 90 records with a usable URL; one has no link and is retained in the posting-level analysis only. Latest-link salary results are a sensitivity view, not verified distinct vacancies.</p>
 </section>
 <section id="work-arrangement-location-and-experience" class="level3">
@@ -321,99 +281,15 @@ ul.task-list li input[type="checkbox"] {
 <p>31 onsite, 11 hybrid, 3 remote, and 46 unknown. Unknown is not imputed to onsite.</p>
 <p><img src="figures/expanded_scope/locations.svg" class="img-fluid"></p>
 <p>The fallback location labels appear in 63 records; 28 lack a usable label. These are raw or harmonized location mentions, including compound and regional labels (e.g., California and combined CA/New York), not verified cities/states. No state map or regional wage comparison is supported.</p>
-<p><img src="figures/expanded_scope/experience.svg" class="img-fluid"></p>
 <p>For an apples-to-apples comparison across all 91 records, only 15 positive structured experience values are currently usable (3 direct, 12 adjacent); 76 are missing, zero or otherwise not positive. Manual review now covers both strata: 72 records have stated relevant years (22 direct, 50 adjacent). The chart below is the active experience distribution. The structured fields are retained only as a coverage comparison; no entry-level share can be inferred. The separated minimum-degree field is unavailable for all 91 records. This is a field-coverage limitation, not evidence that no posting states an education requirement.</p>
 <p><img src="figures/expanded_qa/reviewed_experience.svg" class="img-fluid"></p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Experience years / lower bound</th>
-<th>Combined (91)</th>
-<th>Direct (28)</th>
-<th>Adjacent (63)</th>
-<th>Latest link (77)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>1</td>
-<td>4</td>
-<td>1</td>
-<td>3</td>
-<td>4</td>
-</tr>
-<tr class="even">
-<td>2</td>
-<td>4</td>
-<td>2</td>
-<td>2</td>
-<td>4</td>
-</tr>
-<tr class="odd">
-<td>3</td>
-<td>7</td>
-<td>2</td>
-<td>5</td>
-<td>6</td>
-</tr>
-<tr class="even">
-<td>4</td>
-<td>15</td>
-<td>2</td>
-<td>13</td>
-<td>13</td>
-</tr>
-<tr class="odd">
-<td>5</td>
-<td>29</td>
-<td>13</td>
-<td>16</td>
-<td>23</td>
-</tr>
-<tr class="even">
-<td>6</td>
-<td>3</td>
-<td>0</td>
-<td>3</td>
-<td>3</td>
-</tr>
-<tr class="odd">
-<td>7</td>
-<td>4</td>
-<td>0</td>
-<td>4</td>
-<td>3</td>
-</tr>
-<tr class="even">
-<td>8</td>
-<td>3</td>
-<td>2</td>
-<td>1</td>
-<td>3</td>
-</tr>
-<tr class="odd">
-<td>10</td>
-<td>3</td>
-<td>0</td>
-<td>3</td>
-<td>2</td>
-</tr>
-<tr class="even">
-<td>Unknown</td>
-<td>19</td>
-<td>6</td>
-<td>13</td>
-<td>16</td>
-</tr>
-</tbody>
-</table>
+<details class="analysis-details">
+<summary>
+See experience data checks
+</summary>
+<p><img src="figures/expanded_scope/experience.svg" class="img-fluid" alt="Distribution from the structured experience field"></p>
+<p><a href="./data_preparation.html#experience-source-review-and-seniority">Reviewed experience counts by sample</a></p>
+</details>
 <p><img src="figures/expanded_qa/seniority.svg" class="img-fluid"></p>
 <p>59 records contain advanced title markers and 32 do not establish seniority by title.</p>
 <p><img src="figures/expanded_qa/months.svg" class="img-fluid"></p>
