@@ -74,8 +74,6 @@ The normalized state and separated minimum-degree fields are unpopulated; this d
 
 ![](figures/m03_team/core_pathway_sensitivity.png){fig-alt="Combined and core learning priorities" width=100%}
 
-{{< include _includes/m05_member_priorities.qmd >}}
-
 # 5. Final analytics
 
 The scoring equation is:

@@ -1,7 +1,7 @@
-| Member | Career direction to explore | First learning priorities | Portfolio evidence |
+| Member | Career direction to explore | Top 3 learning priorities (Core) | Portfolio evidence |
 |---|---|---|---|
 | A | Product & Data Analytics with a product or growth focus | SQL, Python and data science | Use SQL to define a product funnel, then analyze retention in Python and validate the findings against source events. |
 | B | Product & Data Analytics with an experimentation focus | Python, data engineering and causal inference | Build a reproducible experiment dataset, analyze outcomes in Python and explain possible confounding. |
 | C | Product & Data Analytics with a modeling focus | SQL, data engineering and machine learning | Build a validated SQL data pipeline, evaluate a baseline model and explain where it performs poorly. |
 
-A, B, and C are the three pseudonymous members. The learning priorities use the latest individual gaps and core-pathway demand weights. The career directions are portfolio suggestions within the shared Product & Data Analytics target.
+A, B, and C are the three pseudonymous members. The same three skills rank highest for each member in both views. For A, the Combined view ranks data science ahead of Python. B and C have the same order in both views. The career directions are portfolio suggestions within the shared Product & Data Analytics target.

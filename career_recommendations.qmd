@@ -30,8 +30,6 @@ Other adjacent categories remain comparison evidence in the scorecard. The score
 
 Data engineering, SQL and Python are the three highest team learning priorities in both the 91-record combined and 28-record core benchmarks. Machine learning ranks fourth. A shared portfolio can combine a validated pipeline, SQL funnel metrics and reproducible Python analysis, while each member focuses on their own highest-priority gaps.
 
-{{< include _includes/m05_member_priorities.qmd >}}
-
 {{< include _includes/m05_member_career_paths.qmd >}}
 
 ### 4.1 Shared portfolio project {#shared-portfolio-project}

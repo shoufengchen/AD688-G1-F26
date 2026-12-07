@@ -103,11 +103,7 @@ Each label shows the demand weight and, in parentheses, the number of postings m
 
 ## 5. Individual learning priorities {#individual-priorities-and-practical-interpretation}
 
-{{< include _includes/m05_member_priorities.qmd >}}
-
 {{< include _includes/m05_member_career_paths.qmd >}}
-
-Member A has the same three priorities under both benchmarks. Python moves ahead of data science in the core view. B and C retain the same order under both benchmarks.
 
 ## 6. Reproducing the analysis {#reproduction}
 
