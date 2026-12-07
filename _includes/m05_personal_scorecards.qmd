@@ -1,10 +1,34 @@
 The three personal scorecards apply individual weights to the same six market criteria and Combined sample used by the Graduate-first baseline. Seven career segments meet the evidence requirements. Self-ratings inform the skill-gap analysis.
 
+:::: {.content-visible when-format="html"}
+
+::: {.panel-tabset}
+
+#### A
+
+![](figures/report/personal_scorecard_a.png){fig-alt="Member A personal career scorecard" width=100%}
+
+#### B
+
+![](figures/report/personal_scorecard_b.png){fig-alt="Member B personal career scorecard" width=100%}
+
+#### C
+
+![](figures/report/personal_scorecard_c.png){fig-alt="Member C personal career scorecard" width=100%}
+
+:::
+
+::::
+
+::: {.content-hidden when-format="html"}
+
 ![](figures/report/personal_scorecard_a.png){fig-alt="Member A personal career scorecard" width=100%}
 
 ![](figures/report/personal_scorecard_b.png){fig-alt="Member B personal career scorecard" width=100%}
 
 ![](figures/report/personal_scorecard_c.png){fig-alt="Member C personal career scorecard" width=100%}
+
+:::
 
 **Team-average preference scenario.** Each member contributes equally to the mean of the six preference weights. The three group totals are 56.0% employment, 23.7% development and 20.3% benefits. Scores use the unrounded weights and the same market evidence and eligibility rules as the Graduate-first baseline.
 
