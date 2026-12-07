@@ -93,7 +93,10 @@ Use the six sliders to explore your preferences, or select a different sample vi
 <div id="mcda-sliders"></div>
 <button type="button" id="mcda-reset" class="btn btn-outline-primary btn-sm my-2">Reset to 50/30/20</button>
 <p id="mcda-summary" aria-live="polite"></p>
-<div style="overflow-x:auto"><table class="table table-sm"><thead><tr><th>Career segment</th><th>Records</th><th>Score</th></tr></thead><tbody id="mcda-ranks"></tbody></table></div>
+<div class="mcda-chart" role="group" aria-label="Career scores out of 100">
+  <div class="mcda-axis" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
+  <ol id="mcda-ranks" class="mcda-ranks"></ol>
+</div>
 <p id="mcda-note" aria-live="polite"></p>
 <noscript>JavaScript is disabled. Use the static scorecard above.</noscript>
 </div>
@@ -119,7 +122,29 @@ function render(){
  const w=raw.map(x=>x/total);
  summary.textContent='Normalized group weights: Employment '+(100*(w[0]+w[1]+w[2])).toFixed(1)+'%, Development '+(100*w[3]).toFixed(1)+'%, Benefits '+(100*(w[4]+w[5])).toFixed(1)+'%.';
  const result=data.filter(x=>x.view===view.value).map(x=>({...x,score:x.status==='eligible'?x.values.reduce((s,v,i)=>s+v*w[i],0):null})).sort((a,b)=>(b.score??-1)-(a.score??-1)||a.family.localeCompare(b.family));
- result.forEach(x=>{const tr=document.createElement('tr');[x.family,String(x.records),x.score===null?'Not scored':x.score.toFixed(1)].forEach(v=>{const td=document.createElement('td');td.textContent=v;tr.append(td)});ranks.append(tr)});
+ result.forEach(segment => {
+  const row = document.createElement('li');
+  const heading = document.createElement('div');
+  const label = document.createElement('span');
+  const value = document.createElement('strong');
+  const track = document.createElement('div');
+  row.className = 'mcda-chart-row';
+  heading.className = 'mcda-chart-heading';
+  label.textContent = segment.family + ' (' + segment.records + ' records)';
+  value.textContent = segment.score === null ? 'Not scored' : segment.score.toFixed(1);
+  heading.append(label, value);
+  row.append(heading);
+  if (segment.score !== null) {
+   const bar = document.createElement('div');
+   track.className = 'mcda-chart-track';
+   track.setAttribute('aria-hidden', 'true');
+   bar.className = 'mcda-chart-bar';
+   bar.style.width = segment.score + '%';
+   track.append(bar);
+   row.append(track);
+  }
+  ranks.append(row);
+ });
  const n=result.filter(x=>x.score!==null).length;note.textContent=n+' of '+result.length+' segments pass the evidence gate. '+(n<2?'No meaningful comparative ranking in this view.':'Descriptive scores, not hiring probabilities.');
 }
 view.addEventListener('change',render);el('mcda-reset').addEventListener('click',()=>{controls.forEach((x,i)=>x.input.value=defaults[i]);view.value='Combined';render()});render();

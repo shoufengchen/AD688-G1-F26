@@ -114,6 +114,36 @@ div.callout-note { border-left-color: #6977a9; }
   border-color: var(--mcda-accent);
 }
 
+.mcda-chart { margin: 1.25rem 0; }
+.mcda-axis {
+  display: flex;
+  justify-content: space-between;
+  color: #525d75;
+  font-size: .75rem;
+}
+.mcda-ranks { list-style: none; margin: 0; padding: 0; }
+.mcda-chart-row { margin: .55rem 0 1rem; }
+.mcda-chart-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: .5rem;
+  font-size: .9rem;
+  line-height: 1.3;
+}
+.mcda-chart-heading strong { white-space: nowrap; }
+.mcda-chart-track {
+  height: .55rem;
+  margin-top: .35rem;
+  background: #dce2ee;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+.mcda-chart-bar {
+  height: 100%;
+  background: var(--mcda-accent);
+  border-radius: inherit;
+}
+
 .btn { border-radius: 2rem; }
 
 /* Reference: centered typography, staggered architecture imagery and fine rules. */
