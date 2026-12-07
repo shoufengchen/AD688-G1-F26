@@ -11,8 +11,6 @@ The Step 28 skill benchmark covers 91 strict Full-time source postings: 28 direc
 
 {{< include _includes/m05_skill_categories.qmd >}}
 
-![](figures/expanded_scope/skills.svg)
-
 | Competency | Combined count (76 covered) | Direct count (23 covered) | Adjacent count (53 covered) | Latest links (65 covered) |
 | --- | --- | --- | --- | --- |
 | SQL | 41 | 21 | 20 | 37 |

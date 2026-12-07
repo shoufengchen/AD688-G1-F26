@@ -127,6 +127,10 @@ view.addEventListener('change',render);el('mcda-reset').addEventListener('click'
 </script>
 ```
 
+### Personal career scorecards {#personal-career-scorecards}
+
+{{< include _includes/m05_personal_scorecards.qmd >}}
+
 ## 7. Reproducibility and limitations {#reproducibility-and-limitations}
 
 - [Six-criterion scorecard](https://github.com/shoufengchen/AD688-G1-F26/blob/main/outputs/step31_mcda_scorecard.csv)

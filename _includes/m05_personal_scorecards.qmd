@@ -1,0 +1,7 @@
+The three personal scorecards apply individual weights to the same six market criteria and Combined sample used by the Graduate-first baseline. Seven career segments meet the evidence requirements. Self-ratings inform the skill-gap analysis.
+
+![](figures/report/personal_scorecard_a.png){fig-alt="Member A personal career scorecard" width=100%}
+
+![](figures/report/personal_scorecard_b.png){fig-alt="Member B personal career scorecard" width=100%}
+
+![](figures/report/personal_scorecard_c.png){fig-alt="Member C personal career scorecard" width=100%}

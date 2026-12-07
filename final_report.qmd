@@ -66,8 +66,6 @@ The normalized state and separated minimum-degree fields are unpopulated; this d
 
 {{< include _includes/m05_skill_categories.qmd >}}
 
-![](figures/report/skills.png){fig-alt="Combined skill benchmark with direct and adjacent comparisons" width=100%}
-
 {{< include _includes/m05_skill_interpretation.qmd >}}
 
 {{< include _includes/m05_team_gap_table.qmd >}}
@@ -103,6 +101,10 @@ A composite requires at least five postings and three reviewed numeric experienc
 ![](figures/report/scorecard.png){fig-alt="Weighted contributions to the seven complete career-segment scores" width=100%}
 
 Business Data/BI and Experimentation are core segments, but lack the minimum evidence for a complete score. The model is a decision aid, not a reason to discard them.
+
+### Personal career scorecards
+
+{{< include _includes/m05_personal_scorecards.qmd >}}
 
 ## 5.3 Evaluation
 

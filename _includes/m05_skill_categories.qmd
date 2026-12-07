@@ -1,9 +1,30 @@
 Of the 91 records, 76 have extracted competency labels (23 direct and 53 adjacent). The same posting can appear in several rows.
 
-| Category | What it captures | Observed mentions among 76 labeled postings |
-|---|---|---|
-| Skills | Tasks and methods someone can apply | Data engineering (32), statistical analysis and modeling (26), causal inference (26), experimentation (18), BI and visualization (12) |
-| Knowledge | Domains and concepts someone should understand | Data science (39), machine learning (21), product analytics and strategy (16) |
-| Tools | Languages and software someone can use | SQL (41), Python (36), Tableau (7), Excel (6) |
+**Skills**
+
+| Competency | Posting records | Share of 76 |
+|---|---:|---:|
+| Data engineering | 32 | 42.1% |
+| statistical analysis and modeling | 26 | 34.2% |
+| causal inference | 26 | 34.2% |
+| experimentation | 18 | 23.7% |
+| BI and visualization | 12 | 15.8% |
+
+**Knowledge**
+
+| Competency | Posting records | Share of 76 |
+|---|---:|---:|
+| Data science | 39 | 51.3% |
+| machine learning | 21 | 27.6% |
+| product analytics and strategy | 16 | 21.1% |
+
+**Tools**
+
+| Competency | Posting records | Share of 76 |
+|---|---:|---:|
+| SQL | 41 | 53.9% |
+| Python | 36 | 47.4% |
+| Tableau | 7 | 9.2% |
+| Excel | 6 | 7.9% |
 
 Each label is grouped by its main emphasis for reporting. Broad labels can cover more than one category. The counts show mentions in extracted data. Tableau remains a subset of BI in the weighted benchmark.
