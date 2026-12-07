@@ -9,19 +9,7 @@ The team has expanded the analytical scope to **91 strict Full-time source posti
 
 ### 1.1 Career segments and employers {#career-segments-and-employers}
 
-| Career segment | Posting records |
-| --- | --- |
-| Direct: Product / Growth | 21 |
-| Adjacent: Data Science / Platform | 19 |
-| Adjacent: Business / Marketing / Operations | 12 |
-| Adjacent: Risk / Security / Compliance | 12 |
-| Adjacent: Finance / Compensation | 8 |
-| Adjacent: People / Workforce | 7 |
-| Adjacent: Research | 5 |
-| Direct: Business Data / BI | 5 |
-| Direct: Experimentation | 2 |
-
-![](figures/expanded_scope/families.svg)
+![](figures/expanded_scope/families.svg){fig-alt="Posting counts by career segment, led by Product/Growth with 21 and Data Science/Platform with 19"}
 
 ![](figures/expanded_scope/employers.svg)
 
@@ -33,6 +21,11 @@ The adjacent records underwent the same stored BODY/SALARIES text reconciliation
 
 ![](figures/expanded_scope/salary.svg)
 
+![](figures/expanded_scope/salary_scenario_medians.svg){fig-alt="Salary medians for the combined sample, latest-link sample, and sample excluding Roblox and Strava, with eligible record counts"}
+
+<details class="analysis-details">
+<summary>See all salary scenarios and exact values</summary>
+
 | Analysis unit | Salary n | Median USD | Mean USD |
 | --- | --- | --- | --- |
 | Combined | 57 | 216,000 | 214,472 |
@@ -42,6 +35,8 @@ The adjacent records underwent the same stored BODY/SALARIES text reconciliation
 | Any reconciled nonconflicting link | 53 | 216,000 | 214,271 |
 | Combined BODY-source only | 23 | 242,525 | 226,840 |
 | Combined excluding Roblox and Strava | 24 | 156,000 | 154,504 |
+
+</details>
 
 The combined median is $216,000, lower than the narrower direct snapshot. Excluding Roblox and Strava yields $156,000 with 24 eligible records; employer and role composition still matter. There are 77 canonical link groups among 90 records with a usable URL; one has no link and is retained in the posting-level analysis only. Latest-link salary results are a sensitivity view, not verified distinct vacancies.
 
@@ -55,24 +50,18 @@ The combined median is $216,000, lower than the narrower direct snapshot. Exclud
 
 {{< include _includes/m05_location.qmd >}}
 
-![](figures/expanded_scope/experience.svg)
-
 For an apples-to-apples comparison across all 91 records, only 15 positive structured experience values are currently usable (3 direct, 12 adjacent); 76 are missing, zero or otherwise not positive. Manual review now covers both strata: 72 records have stated relevant years (22 direct, 50 adjacent). The chart below is the active experience distribution. The structured fields are retained only as a coverage comparison; no entry-level share can be inferred. The separated minimum-degree field is unavailable for all 91 records. This is a field-coverage limitation, not evidence that no posting states an education requirement.
 
 ![](figures/expanded_qa/reviewed_experience.svg)
 
-| Experience years / lower bound | Combined (91) | Direct (28) | Adjacent (63) | Latest link (77) |
-| --- | --- | --- | --- | --- |
-| 1 | 4 | 1 | 3 | 4 |
-| 2 | 4 | 2 | 2 | 4 |
-| 3 | 7 | 2 | 5 | 6 |
-| 4 | 15 | 2 | 13 | 13 |
-| 5 | 29 | 13 | 16 | 23 |
-| 6 | 3 | 0 | 3 | 3 |
-| 7 | 4 | 0 | 4 | 3 |
-| 8 | 3 | 2 | 1 | 3 |
-| 10 | 3 | 0 | 3 | 2 |
-| Unknown | 19 | 6 | 13 | 16 |
+<details class="analysis-details">
+<summary>See experience data checks</summary>
+
+![](figures/expanded_scope/experience.svg){fig-alt="Distribution from the structured experience field"}
+
+[Reviewed experience counts by sample](data_preparation.qmd#experience-source-review-and-seniority)
+
+</details>
 
 ![](figures/expanded_qa/seniority.svg)
 

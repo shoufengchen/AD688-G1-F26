@@ -322,3 +322,30 @@ body:has(.compass-home) main.content { margin: 0; padding: 0; grid-column: scree
   html { scroll-behavior: auto !important; }
   *, *::before, *::after { transition: none !important; }
 }
+
+.analysis-details {
+  margin: .85rem 0 1.25rem;
+  padding: .65rem .85rem;
+  background: #f5f7fb;
+  border: 1px solid #dce2ee;
+  border-radius: .35rem;
+}
+.analysis-details summary { color: #304879; cursor: pointer; font-weight: 600; }
+.analysis-details[open] summary { margin-bottom: .7rem; }
+.sample-selection-flow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr));
+  gap: .65rem;
+  list-style: none;
+  margin: 1.25rem 0;
+  padding: 0;
+}
+.sample-selection-flow li {
+  padding: .75rem;
+  border-top: .2rem solid #356887;
+  background: #eef2f7;
+}
+.sample-selection-flow strong, .sample-selection-flow span { display: block; }
+.sample-selection-flow strong { color: #203b60; font-size: 1.25rem; }
+.sample-selection-flow span { font-size: .8rem; }
+.sample-selection-flow li:last-child { border-color: #478478; }

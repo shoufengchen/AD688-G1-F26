@@ -33,7 +33,7 @@ A composite requires at least five source records and three reviewed numeric exp
 | Business Data / BI | 5 | — | 22.2 | 72.0 | 51.8 | — | 100.0 | — |
 | Experimentation | 2 | — | 5.6 | 0.0 | — | — | — | — |
 
-![](figures/graduate_mcda/scorecard.svg)
+[View the Graduate-first score breakdown chart](final_analytics.qmd#result-and-score-decomposition)
 
 Product/Growth leads under the default (57.9), followed by Data Science/Platform (47.1) and Risk/Compliance (46.2). The first two have only two and one short-experience candidates, respectively. Business Data/BI and Experimentation remain visible but unscored.
 
@@ -76,9 +76,7 @@ The first four scenarios retain 50/30/20; the last two test alternative allocati
 
 The strict two-mention test leaves six scoreable combined segments. Excluding Roblox and Strava leaves only one segment meeting all six evidence criteria, so there is no meaningful comparative ranking in that view. Different scoreable populations must not be treated as equivalent.
 
-![](figures/graduate_mcda/missingness.svg)
-
-*Dots show default scores. Accessibility uses postings with reviewed numeric experience, and flexibility uses postings with a known work mode. Bars use all postings in each segment for both denominators and vary the assumptions about missing data.*
+[View the missing-data sensitivity chart](final_analytics.qmd#evaluation-of-ranking-performance)
 
 The displayed ranges vary only unknown accessibility and flexible-mode assumptions, holding other criteria fixed; they are not confidence intervals. Accessibility lower bound uses known short/nonadvanced records over all postings; upper additionally includes unknown-years/nonadvanced records. Flexibility lower/upper assign none/all unknown modes to flexible. No actual graduate eligibility, future growth, wage growth or advancement is inferred.
 
