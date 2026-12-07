@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-28c9ff57dd0f955b6f626d4a32b7290b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-84a3942d10aa3f8f669df9ce23c8479f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -652,8 +652,9 @@ ul.task-list li input[type="checkbox"] {
 <button type="button" id="mcda-reset" class="btn btn-outline-primary btn-sm my-2">Reset to 50/30/20</button>
 <p id="mcda-summary" aria-live="polite"></p>
 <div class="mcda-chart" role="group" aria-label="Career scores out of 100">
-  <div class="mcda-axis" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
   <ol id="mcda-ranks" class="mcda-ranks"></ol>
+  <div class="mcda-axis" aria-hidden="true"><span>0</span><span>20</span><span>40</span><span>60</span><span>80</span><span>100</span></div>
+  <ul id="mcda-legend" class="mcda-legend"></ul>
 </div>
 <p id="mcda-note" aria-live="polite"></p>
 <noscript>JavaScript is disabled. Use the static scorecard above.</noscript>
@@ -669,6 +670,14 @@ const controls=labels.map((name,i)=>{
  input.type='range';input.min='0';input.max='100';input.step='1';input.value=defaults[i];input.id='mcda-w-'+i;input.className='form-range';
  row.append(label,input);el('mcda-sliders').append(row);input.addEventListener('input',render);return {input,output};
 });
+const groups = [
+ { name: 'Employment', key: 'employment', indices: [0, 1, 2] },
+ { name: 'Development', key: 'development', indices: [3] },
+ { name: 'Benefits', key: 'benefits', indices: [4, 5] },
+];
+const legend = el('mcda-legend');
+const chart = ranks.parentElement;
+
 function render(){
  const raw=controls.map(x=>Number(x.input.value)),total=raw.reduce((a,b)=>a+b,0);
  controls.forEach((x,i)=>{
@@ -676,31 +685,58 @@ function render(){
   x.output.textContent=raw[i]+' / '+(total?(100*raw[i]/total).toFixed(1)+'%':'?');
  });
  ranks.replaceChildren();
- if(!total){summary.textContent='Choose at least one positive weight.';note.textContent='No ranking.';return;}
- const w=raw.map(x=>x/total);
- summary.textContent='Normalized group weights: Employment '+(100*(w[0]+w[1]+w[2])).toFixed(1)+'%, Development '+(100*w[3]).toFixed(1)+'%, Benefits '+(100*(w[4]+w[5])).toFixed(1)+'%.';
- const result=data.filter(x=>x.view===view.value).map(x=>({...x,score:x.status==='eligible'?x.values.reduce((s,v,i)=>s+v*w[i],0):null})).sort((a,b)=>(b.score??-1)-(a.score??-1)||a.family.localeCompare(b.family));
+ legend.replaceChildren();
+ chart.hidden = !total;
+ if (!total) {
+  summary.textContent = 'Choose at least one positive weight.';
+  note.textContent = 'No ranking.';
+  return;
+ }
+ const weights = raw.map(value => value / total);
+ const weightLabels = groups.map(group => {
+  const percent = 100 * group.indices.reduce((sum, i) => sum + weights[i], 0);
+  const text = group.name + ' ' + percent.toFixed(1) + '%';
+  const item = document.createElement('li');
+  const swatch = document.createElement('span');
+  swatch.className = 'mcda-swatch mcda-' + group.key;
+  swatch.setAttribute('aria-hidden', 'true');
+  item.append(swatch, text);
+  legend.append(item);
+  return text;
+ });
+ summary.textContent = 'Normalized group weights: ' + weightLabels.join(', ') + '.';
+ const result = data.filter(segment => segment.view === view.value).map(segment => {
+  const parts = segment.status === 'eligible' ? groups.map(group =>
+   group.indices.reduce((sum, i) => sum + segment.values[i] * weights[i], 0)
+  ) : null;
+  return { ...segment, parts, score: parts ? parts.reduce((sum, part) => sum + part, 0) : null };
+ }).sort((a,b) => (b.score ?? -1) - (a.score ?? -1) || a.family.localeCompare(b.family));
  result.forEach(segment => {
   const row = document.createElement('li');
-  const heading = document.createElement('div');
   const label = document.createElement('span');
-  const value = document.createElement('strong');
   const track = document.createElement('div');
+  const value = document.createElement('strong');
   row.className = 'mcda-chart-row';
-  heading.className = 'mcda-chart-heading';
   label.textContent = segment.family + ' (' + segment.records + ' records)';
-  value.textContent = segment.score === null ? 'Not scored' : segment.score.toFixed(1);
-  heading.append(label, value);
-  row.append(heading);
-  if (segment.score !== null) {
-   const bar = document.createElement('div');
+  value.className = 'mcda-chart-value';
+  if (segment.parts) {
    track.className = 'mcda-chart-track';
-   track.setAttribute('aria-hidden', 'true');
-   bar.className = 'mcda-chart-bar';
-   bar.style.width = segment.score + '%';
-   track.append(bar);
-   row.append(track);
+   segment.parts.forEach((points, i) => {
+    const bar = document.createElement('span');
+    bar.className = 'mcda-chart-bar mcda-' + groups[i].key;
+    bar.style.width = points + '%';
+    bar.setAttribute('aria-hidden', 'true');
+    track.append(bar);
+   });
+   value.textContent = segment.score.toFixed(1);
+   value.style.setProperty('--mcda-score', segment.score + '%');
+   value.title = groups.map((group, i) => group.name + ' ' + segment.parts[i].toFixed(2)).join(', ');
+  } else {
+   track.className = 'mcda-chart-unscored';
+   value.textContent = 'Not scored';
   }
+  track.append(value);
+  row.append(label, track);
   ranks.append(row);
  });
  const n=result.filter(x=>x.score!==null).length;note.textContent=n+' of '+result.length+' segments pass the evidence gate. '+(n<2?'No meaningful comparative ranking in this view.':'Descriptive scores, not hiring probabilities.');
