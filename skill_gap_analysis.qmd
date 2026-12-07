@@ -11,6 +11,41 @@ The Step 28 skill benchmark covers 91 strict Full-time source postings: 28 direc
 
 {{< include _includes/m05_skill_categories.qmd >}}
 
+```{=html}
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const categories = document.getElementById('competency-categories');
+  for (const table of categories.querySelectorAll('table')) {
+    const chart = document.createElement('div');
+    const title = document.createElement('p');
+    chart.className = 'competency-chart';
+    chart.setAttribute('aria-hidden', 'true');
+    title.textContent = 'Mentions among 76 postings with skill labels';
+    chart.append(title);
+
+    for (const entry of table.tBodies[0].rows) {
+      const [name, count, share] = Array.from(entry.cells, cell => cell.textContent.trim());
+      const row = document.createElement('div');
+      const label = document.createElement('span');
+      const track = document.createElement('div');
+      const bar = document.createElement('span');
+      const value = document.createElement('strong');
+      row.className = 'competency-chart-row';
+      track.className = 'competency-chart-track';
+      label.textContent = name;
+      bar.style.width = share;
+      value.textContent = count;
+      track.append(bar);
+      row.append(label, track, value);
+      chart.append(row);
+    }
+    table.before(chart);
+  }
+});
+</script>
+```
+
+
 | Competency | Combined count (76 covered) | Direct count (23 covered) | Adjacent count (53 covered) | Latest links (65 covered) |
 | --- | --- | --- | --- | --- |
 | SQL | 41 | 21 | 20 | 37 |

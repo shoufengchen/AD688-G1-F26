@@ -1,6 +1,10 @@
 Of the 91 records, 76 have extracted competency labels (23 direct and 53 adjacent). The same posting can appear in several rows.
 
-**Skills**
+:::: {#competency-categories}
+
+::: {.panel-tabset}
+
+#### Skills
 
 | Competency | Posting records | Share of 76 |
 |---|---:|---:|
@@ -10,7 +14,7 @@ Of the 91 records, 76 have extracted competency labels (23 direct and 53 adjacen
 | experimentation | 18 | 23.7% |
 | BI and visualization | 12 | 15.8% |
 
-**Knowledge**
+#### Knowledge
 
 | Competency | Posting records | Share of 76 |
 |---|---:|---:|
@@ -18,7 +22,7 @@ Of the 91 records, 76 have extracted competency labels (23 direct and 53 adjacen
 | machine learning | 21 | 27.6% |
 | product analytics and strategy | 16 | 21.1% |
 
-**Tools**
+#### Tools
 
 | Competency | Posting records | Share of 76 |
 |---|---:|---:|
@@ -26,5 +30,9 @@ Of the 91 records, 76 have extracted competency labels (23 direct and 53 adjacen
 | Python | 36 | 47.4% |
 | Tableau | 7 | 9.2% |
 | Excel | 6 | 7.9% |
+
+:::
+
+::::
 
 Each label is grouped by its main emphasis for reporting. Broad labels can cover more than one category. The counts show mentions in extracted data. Tableau remains a subset of BI in the weighted benchmark.
